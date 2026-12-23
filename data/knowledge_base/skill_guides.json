@@ -1,0 +1,122 @@
+[
+  {
+    "id": "guide-python",
+    "title": "Python Mastery Guide",
+    "skill": "Python",
+    "category": "Programming Languages",
+    "content": "Focus on clean syntax, list/dict comprehensions, generators, decorators, type hints, async/await, and virtual environments. For interviews, practice solving array, hash map, and graph problems in Python while tracking time and space complexity. Build a FastAPI or data processing project to demonstrate real-world proficiency.",
+    "source_url": "https://docs.python.org/3/tutorial/"
+  },
+  {
+    "id": "guide-javascript",
+    "title": "JavaScript Fundamentals & Modern ES6+",
+    "skill": "JavaScript",
+    "category": "Programming Languages",
+    "content": "Master closures, prototypes, the event loop, promises, async/await, destructuring, array methods (map/filter/reduce), and ES modules. Common interview traps include hoisting, 'this' binding, shallow vs deep copy, and microtask vs macrotask execution order.",
+    "source_url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+  },
+  {
+    "id": "guide-java",
+    "title": "Java & Object-Oriented Engineering Guide",
+    "skill": "Java",
+    "category": "Programming Languages",
+    "content": "Strengthen core OOP principles, Collections Framework (HashMap, ArrayList, PriorityQueue), exception handling, streams API, generics, and multithreading basics. Understand JVM memory regions (heap, stack, garbage collection) for technical rounds at enterprise and product companies.",
+    "source_url": "https://dev.java/learn/"
+  },
+  {
+    "id": "guide-react",
+    "title": "React.js Production Patterns",
+    "skill": "React.js",
+    "category": "Frontend Libraries and Frameworks",
+    "content": "Learn component composition, state lifting, hooks (useState, useEffect, useMemo, useCallback, useContext), controlled forms, client-side routing, and error boundaries. Practice explaining reconciliation, key props in lists, avoiding unnecessary re-renders, and fetching data cleanly with loading/error states.",
+    "source_url": "https://react.dev/learn"
+  },
+  {
+    "id": "guide-nodejs",
+    "title": "Node.js Backend Essentials",
+    "skill": "Node.js",
+    "category": "Backend Frameworks and Runtimes",
+    "content": "Understand the single-threaded event loop, non-blocking I/O, streams, middleware chains, environment configuration, and structured error handling. Combine Node.js with Express.js and a relational or MongoDB database to build authenticated REST APIs.",
+    "source_url": "https://nodejs.org/en/learn"
+  },
+  {
+    "id": "guide-fastapi",
+    "title": "FastAPI & Async Python APIs",
+    "skill": "FastAPI",
+    "category": "Backend Frameworks and Runtimes",
+    "content": "Build typed APIs using Pydantic validation, dependency injection, async SQLAlchemy sessions, OpenAPI documentation, and proper HTTP status codes. Separate routers, services, schemas, and models cleanly to keep services maintainable and testable with pytest and HTTPX.",
+    "source_url": "https://fastapi.tiangolo.com/tutorial/"
+  },
+  {
+    "id": "guide-sql",
+    "title": "SQL & Query Optimization Guide",
+    "skill": "SQL",
+    "category": "Query Languages",
+    "content": "Practice SELECT filtering, INNER/LEFT/SELF JOINs, GROUP BY/HAVING, subqueries, CTEs, and window functions (ROW_NUMBER, RANK, LAG/LEAD). Understand how indexes accelerate lookups, the cost of full table scans, and how to read EXPLAIN query plans.",
+    "source_url": "https://www.postgresql.org/docs/current/tutorial.html"
+  },
+  {
+    "id": "guide-postgresql",
+    "title": "PostgreSQL for Production Systems",
+    "skill": "PostgreSQL",
+    "category": "Databases",
+    "content": "Learn ACID transactions, isolation levels, foreign keys, unique/check constraints, B-tree and GIN indexes, JSONB columns, and schema migrations with Alembic. Know when to use connection pooling and parameterized queries to prevent SQL injection.",
+    "source_url": "https://www.postgresql.org/docs/"
+  },
+  {
+    "id": "guide-mongodb",
+    "title": "MongoDB Document Modeling Guide",
+    "skill": "MongoDB",
+    "category": "Databases",
+    "content": "Understand collections, BSON documents, embedding vs referencing tradeoffs, compound indexes, and the aggregation pipeline ($match, $group, $lookup, $project). Explain clearly when a flexible document store is preferable to a normalized relational schema.",
+    "source_url": "https://www.mongodb.com/docs/"
+  },
+  {
+    "id": "guide-rest-apis",
+    "title": "REST API Design & Security",
+    "skill": "REST APIs",
+    "category": "APIs and Authentication",
+    "content": "Design resource-oriented URLs with proper HTTP methods (GET, POST, PUT, PATCH, DELETE), idempotency, pagination, filtering, and consistent error envelopes. Protect endpoints using rate limiting, strict input validation, CORS allowlists, and token authentication.",
+    "source_url": "https://restfulapi.net/"
+  },
+  {
+    "id": "guide-jwt",
+    "title": "JWT Authentication & Session Security",
+    "skill": "JWT",
+    "category": "APIs and Authentication",
+    "content": "Use short-lived access tokens paired with rotated refresh tokens stored server-side as hashes so sessions can be revoked on logout or reuse detection. Never store secrets in frontend code and always validate token signature, expiration, issuer, and audience.",
+    "source_url": "https://datatracker.ietf.org/doc/html/rfc7519"
+  },
+  {
+    "id": "guide-dsa",
+    "title": "Data Structures & Algorithms Roadmap",
+    "skill": "Data Structures and Algorithms",
+    "category": "Computer Science Fundamentals",
+    "content": "Build fluency in order: arrays & strings, hashing, two pointers & sliding window, stacks & queues, linked lists, binary search, trees & BSTs, heaps, graphs (BFS/DFS/Dijkstra), greedy algorithms, and dynamic programming. Always analyze time and space complexity before coding.",
+    "source_url": "https://cp-algorithms.com/"
+  },
+  {
+    "id": "guide-dbms",
+    "title": "DBMS Core Concepts for Interviews",
+    "skill": "Database Management Systems",
+    "category": "Computer Science Fundamentals",
+    "content": "Revise ER modeling, normalization (1NF, 2NF, 3NF, BCNF), ACID properties, concurrency control (locks, deadlocks, serializability), indexing (B+ trees), and hashing. Connect theory directly to practical SQL schema design decisions from your projects.",
+    "source_url": "https://www.geeksforgeeks.org/dbms/"
+  },
+  {
+    "id": "guide-docker",
+    "title": "Docker & Containerization Essentials",
+    "skill": "Docker",
+    "category": "Cloud and DevOps",
+    "content": "Learn images vs containers, multi-stage Dockerfiles, layer caching, .dockerignore, volumes, bridge networks, healthchecks, and docker-compose. Containerize both your frontend and backend with non-root users and environment-based configuration.",
+    "source_url": "https://docs.docker.com/get-started/"
+  },
+  {
+    "id": "guide-rag",
+    "title": "RAG & Vector Search Foundations",
+    "skill": "RAG",
+    "category": "AI and Machine Learning",
+    "content": "Retrieval-Augmented Generation grounds LLM answers in verified external knowledge by chunking documents, generating dense vector embeddings, storing them in a vector database like Qdrant, retrieving the most relevant chunks with cosine similarity and metadata filters, and prompting the LLM to cite sources strictly without hallucinating.",
+    "source_url": "https://qdrant.tech/documentation/"
+  }
+]

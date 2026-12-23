@@ -1,0 +1,62 @@
+[
+  {
+    "id": "faq-resume-ats",
+    "title": "How to Write an ATS-Friendly Tech Resume",
+    "category": "Resume Preparation",
+    "content": "Keep your resume to one clean page for early-career roles. Use standard headings (Education, Skills, Projects, Experience, Certifications), avoid multi-column tables or graphics that break parsers, and quantify impact in project bullet points using action verbs and measurable results (latency reduced, users served, accuracy achieved)."
+  },
+  {
+    "id": "faq-project-impact",
+    "title": "How to Present Engineering Projects in Interviews",
+    "category": "Interview Preparation",
+    "content": "Explain every project using a structured flow: problem statement, architecture and tech stack choices, your specific contributions, one hard technical challenge you debugged, and measurable outcome or next improvement. Be ready to draw the request flow and discuss database schemas and edge cases."
+  },
+  {
+    "id": "faq-dsa-plan",
+    "title": "8-Week DSA Preparation Strategy",
+    "category": "Placement Strategy",
+    "content": "Weeks 1–2: arrays, strings, hashing, two pointers, sliding window. Weeks 3–4: binary search, linked lists, stacks, queues, recursion. Weeks 5–6: trees, BSTs, heaps, tries. Weeks 7–8: graphs (BFS/DFS/shortest path), greedy, and core dynamic programming patterns. Focus on solving 2–3 problems daily and reviewing mistakes rather than memorizing solutions."
+  },
+  {
+    "id": "faq-star-method",
+    "title": "Answering Behavioral Questions with the STAR Method",
+    "category": "Interview Preparation",
+    "content": "Structure behavioral stories around Situation (brief context), Task (your goal or responsibility), Action (specific steps you took), and Result (concrete outcome and what you learned). Prepare 4–5 versatile stories covering conflict resolution, tight deadlines, debugging under pressure, leadership, and learning a new technology quickly."
+  },
+  {
+    "id": "faq-cgpa-eligibility",
+    "title": "How CGPA and Backlogs Affect Campus Eligibility",
+    "category": "Eligibility & Placements",
+    "content": "Many IT services companies set minimum cutoffs around 6.0–6.5 CGPA, while major product and SaaS companies often look for 7.0–7.5+ CGPA with zero active backlogs. Note that exact cutoffs vary by campus drive, track, and hiring year, so always confirm against the official company notice."
+  },
+  {
+    "id": "faq-system-design-basics",
+    "title": "System Design Basics for Freshers & Junior Engineers",
+    "category": "Interview Preparation",
+    "content": "Start by clarifying functional and non-functional requirements (scale, latency, consistency). Cover the API contract, data model (SQL vs NoSQL), stateless application servers behind a load balancer, caching for hot reads, asynchronous queues for slow tasks, and basic monitoring/error handling."
+  },
+  {
+    "id": "faq-skill-gap-closing",
+    "title": "Prioritizing Skill Gaps Before Applications",
+    "category": "Career Planning",
+    "content": "Rank missing skills by two factors: whether the skill is mandatory for your target role and its importance weight. Close high-weight mandatory gaps first (for example, SQL and REST APIs for backend roles) by building a small deployable feature rather than passively watching tutorials."
+  },
+  {
+    "id": "faq-git-portfolio",
+    "title": "Building a Standout GitHub Portfolio",
+    "category": "Career Planning",
+    "content": "Pin 3–4 complete projects with clear README files covering architecture diagrams, setup instructions, environment variable examples (never real secrets), and live screenshots or tests. Clean commit history and passing automated tests signal production readiness to reviewers."
+  },
+  {
+    "id": "faq-sql-vs-nosql",
+    "title": "Choosing Between SQL and NoSQL Databases",
+    "category": "Technical Fundamentals",
+    "content": "Choose relational SQL databases (PostgreSQL, MySQL) when data is structured with clear relationships, complex joins, and strong ACID transaction guarantees. Choose NoSQL stores (MongoDB, vector databases like Qdrant) when schemas vary frequently, read patterns are document-centric, or you need specialized indexing such as dense vector similarity search."
+  },
+  {
+    "id": "faq-mock-interviews",
+    "title": "Making the Most of Mock Interviews",
+    "category": "Interview Preparation",
+    "content": "Simulate real constraints: speak your thought process aloud, clarify edge cases before writing code, dry-run your solution on a small example, and ask for structured feedback on correctness, complexity, and communication clarity. Track recurring weak spots in your study plan."
+  }
+]

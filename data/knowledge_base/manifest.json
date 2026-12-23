@@ -1,0 +1,72 @@
+{
+  "manifest_version": "2.0",
+  "generated_at": "2026-12-23T07:41:28.682707+00:00",
+  "datasets": [
+    {
+      "dataset_name": "skills.json",
+      "dataset_version": "2.0",
+      "schema_version": "2.0",
+      "record_count": 112,
+      "unique_count": 112,
+      "sha256": "b924353b42da2735397662dc83ba458692e52a0b4e8fb790ca243ab822260c51",
+      "source_classification": "talentorbit_curated"
+    },
+    {
+      "dataset_name": "companies.json",
+      "dataset_version": "2.0",
+      "schema_version": "2.0",
+      "record_count": 20,
+      "unique_count": 20,
+      "sha256": "46b146dd8771fb7e3b0e7a5f4c7a3694eab525d6c14001f4a15bb189c3eb45d5",
+      "source_classification": "official_url_referenced"
+    },
+    {
+      "dataset_name": "career_roles.json",
+      "dataset_version": "2.0",
+      "schema_version": "2.0",
+      "record_count": 15,
+      "unique_count": 15,
+      "sha256": "91531e242192f46f7d710aeee054d6f63fc24741a157636323f623ace987ecff",
+      "source_classification": "talentorbit_heuristic"
+    },
+    {
+      "dataset_name": "learning_resources.json",
+      "dataset_version": "2.0",
+      "schema_version": "2.0",
+      "record_count": 129,
+      "unique_count": 129,
+      "sha256": "7130abbeb027240c33ff95f7a69509d282fc0531f9cf04973024730379febe2f",
+      "source_classification": "url_not_checked"
+    },
+    {
+      "dataset_name": "interview_questions.json",
+      "dataset_version": "2.0",
+      "schema_version": "2.0",
+      "record_count": 200,
+      "unique_count": 200,
+      "sha256": "05cb7333a9fe79257d56b58a725a4e12c400c1daf46ba6b0423d632b4bc4384c",
+      "source_classification": "talentorbit_original"
+    },
+    {
+      "dataset_name": "skill_guides.json",
+      "dataset_version": "2.0",
+      "schema_version": "2.0",
+      "record_count": 15,
+      "unique_count": 15,
+      "sha256": "758310a400142a579774a574c3e7ba2cc30cde76bd2dcb4635b52f9d5df79781",
+      "source_classification": "talentorbit_authored"
+    },
+    {
+      "dataset_name": "career_faqs.json",
+      "dataset_version": "2.0",
+      "schema_version": "2.0",
+      "record_count": 10,
+      "unique_count": 10,
+      "sha256": "351e7a4a4b1195d1a92398a67b880905da306081046dec3b2ddf6f93e40fc946",
+      "source_classification": "talentorbit_authored"
+    }
+  ],
+  "role_skill_mappings": 168,
+  "evaluation_queries": 40,
+  "note": "Learning resource URLs are marked url_not_checked in offline mode; company eligibility cutoffs are left null where unverified."
+}

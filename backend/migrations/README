@@ -1,0 +1,2 @@
+Generic single-database async configuration for TalentOrbit (SQLAlchemy 2.x + Alembic).
+Database URL is read from backend core.config.settings.DATABASE_URL (never hardcoded in alembic.ini).
