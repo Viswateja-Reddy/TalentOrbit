@@ -103,10 +103,10 @@ export const SIDEBAR_SECTIONS = [
       },
       {
         id: 'scenario-sim',
-        label: 'Scenario Simulator',
+        label: 'Career Readiness',
+        to: ROUTES.CAREER_READINESS,
         icon: FlaskConical,
-        available: false,
-        comingSoonLabel: 'Coming soon',
+        available: true,
       },
       {
         id: 'analytics',

@@ -24,5 +24,6 @@ export const ROUTES = {
   MOCK_INTERVIEWS_SESSION: '/mock-interviews/:id',
   MOCK_INTERVIEWS_REPORT: '/mock-interviews/:id/report',
   CAREER_TWIN: '/career-twin',
+  CAREER_READINESS: '/career-readiness',
   SETTINGS: '/settings',
 }
