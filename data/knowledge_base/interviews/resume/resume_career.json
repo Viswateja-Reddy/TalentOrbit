@@ -1,0 +1,1682 @@
+[
+  {
+    "question_id": "iq-res10-001",
+    "category": "resume",
+    "topic": "Education",
+    "skills": [
+      "Academic Foundations",
+      "Communication",
+      "Self-Reflection"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "Which course or subject from your education has been most useful in your practical work so far, and how have you applied it?",
+    "reference_answer": "Guide the candidate to name a specific course concept, briefly explain what clicked, and link it directly to a real project, debugging task, or engineering decision.",
+    "expected_key_points": [
+      "Connects classroom theory to concrete applied work",
+      "Explains the concept accurately in practical terms",
+      "Shows genuine understanding beyond memorizing exam topics"
+    ],
+    "common_misconceptions": [
+      "Listing five favorite courses with no real-world application",
+      "Reciting textbook definitions instead of giving an applied example"
+    ],
+    "follow_ups": [
+      "Which part of that course felt theoretical at first but later proved essential?",
+      "How did you deepen your understanding of it outside class?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-002",
+    "category": "resume",
+    "topic": "Education",
+    "skills": [
+      "Self-Direction",
+      "Curriculum Alignment",
+      "Learning"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "Looking at your academic background, what is one topic you wish your curriculum had covered more deeply—and how did you fill that gap?",
+    "reference_answer": "Look for honest awareness of academic vs industry differences (testing, Git workflows, deployment, debugging, communication) and concrete self-initiated steps taken to bridge it.",
+    "expected_key_points": [
+      "Identifies a practical gap fairly without dismissing their degree",
+      "Shows proactive effort to learn outside required coursework",
+      "Points to an artifact, project, or habit built to close the gap"
+    ],
+    "common_misconceptions": [
+      "Complaining about the college curriculum without taking personal initiative",
+      "Assuming formal coursework covers everything needed on the job"
+    ],
+    "follow_ups": [
+      "How did you choose resources to fill that gap?",
+      "What advice would you give a junior student facing the same gap?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-003",
+    "category": "resume",
+    "topic": "Education",
+    "skills": [
+      "Academic Projects",
+      "Teamwork",
+      "Time Management"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "Tell me about an academic lab, capstone, or seminar project on your resume that taught you something unexpected about working with technical constraints.",
+    "reference_answer": "Expect a concise summary of the assignment goal, the specific constraint (deadline, hardware limit, rubric, team skill mix), what surprised them, and the takeaway carried forward.",
+    "expected_key_points": [
+      "Frames the academic project with clear context and constraints",
+      "Highlights a real lesson beyond 'we got a good grade'",
+      "States their personal role clearly"
+    ],
+    "common_misconceptions": [
+      "Focusing solely on the grade earned instead of engineering decisions",
+      "Treating group coursework as indistinguishable from solo work"
+    ],
+    "follow_ups": [
+      "What would you change about how your team approached that assignment?",
+      "How does that lesson show up in your newer projects?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-004",
+    "category": "resume",
+    "topic": "Education",
+    "skills": [
+      "Academic Rigor",
+      "Problem Solving",
+      "Adaptability"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "Describe a challenging subject or semester in your education where your usual study approach stopped working. How did you adapt?",
+    "reference_answer": "A strong answer identifies why the old method failed (passive reading vs active practice, harder conceptual depth), describes concrete adjustments made, and reflects on the outcome honestly.",
+    "expected_key_points": [
+      "Diagnoses the mismatch between study method and subject demand",
+      "Applies active learning or structured practice adjustments",
+      "Demonstrates resilience and self-awareness"
+    ],
+    "common_misconceptions": [
+      "Blaming the instructor or exam difficulty with no personal reflection",
+      "Offering vague advice like 'I just studied harder'"
+    ],
+    "follow_ups": [
+      "Do you still use that adapted learning strategy when picking up new tools?",
+      "How did you verify you truly understood the material before assessments?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-005",
+    "category": "resume",
+    "topic": "Education",
+    "skills": [
+      "Applied Learning",
+      "Research Skills",
+      "Fundamentals"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "If you had to connect your academic thesis, capstone, or major specialization to the day-to-day responsibilities of this role, what translates directly and what doesn't?",
+    "reference_answer": "Look for realistic translation of transferable skills (modeling, experimentation, system design, reading papers, writing clearly) alongside candor about what production roles require differently.",
+    "expected_key_points": [
+      "Maps specific academic skills accurately to role responsibilities",
+      "Acknowledges genuine differences between academia and production teams",
+      "Avoids exaggerating scope or relevance"
+    ],
+    "common_misconceptions": [
+      "Assuming academic benchmarks mirror live production engineering",
+      "Dismissing their academic work as completely irrelevant"
+    ],
+    "follow_ups": [
+      "Which academic habit is most helpful to keep—and which one would you unlearn?",
+      "What part of this role's workflow are you most eager to practice first?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-006",
+    "category": "resume",
+    "topic": "Education",
+    "skills": [
+      "Critical Thinking",
+      "Continuous Learning",
+      "Foundations"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "resume",
+    "question": "How do you judge whether a strong foundation in computer science or your core discipline actually helped you solve a modern tooling problem—or when practical experience mattered more?",
+    "reference_answer": "Guide the candidate to distinguish enduring fundamentals (data structures, networking, OS, statistics, logic) from ephemeral frameworks, giving concrete examples of where each pulled its weight.",
+    "expected_key_points": [
+      "Draws a balanced distinction between durable fundamentals and practical craft",
+      "Grounds both sides in specific project moments",
+      "Shows curiosity for deepening whichever side is currently weaker"
+    ],
+    "common_misconceptions": [
+      "Taking an extreme stance that either theory or tooling is useless",
+      "Speaking abstractly without referencing lived work"
+    ],
+    "follow_ups": [
+      "Which fundamental concept do you want to revisit more rigorously this year?",
+      "How do you decide when to dig into internals versus use a high-level abstraction?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-007",
+    "category": "resume",
+    "topic": "Internships",
+    "skills": [
+      "Work Experience",
+      "Ownership",
+      "Communication"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "Walk me through the core responsibilities and main deliverable from your most recent internship or practical work experience.",
+    "reference_answer": "Expect a clear snapshot: team context, what problem the team worked on, the candidate's specific scoped tasks, who used or reviewed the output, and what was delivered by the end.",
+    "expected_key_points": [
+      "Provides clear context for the team and product",
+      "Separates personal deliverables from the broader team's roadmap",
+      "Explains how the work was reviewed or handed off"
+    ],
+    "common_misconceptions": [
+      "Reading resume bullets verbatim with no additional context",
+      "Describing team achievements without clarifying individual work"
+    ],
+    "follow_ups": [
+      "Which part of your deliverable are you most proud of explaining technically?",
+      "How did your day-to-day workflow differ from working on solo projects?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-008",
+    "category": "resume",
+    "topic": "Internships",
+    "skills": [
+      "Feedback",
+      "Growth Mindset",
+      "Collaboration"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "What was the most useful piece of constructive feedback you received from a mentor or manager during an internship or early role, and how did you act on it?",
+    "reference_answer": "Look for specific, believable feedback (communication clarity, PR sizing, asking questions earlier, edge-case testing), immediate actions taken, and evidence the habit stuck.",
+    "expected_key_points": [
+      "Shares genuine, non-generic feedback without defensiveness",
+      "Describes concrete behavioral changes made afterward",
+      "Demonstrates openness to coaching"
+    ],
+    "common_misconceptions": [
+      "Giving a cliché non-feedback like 'they told me I work too hard'",
+      "Reacting defensively or implying the feedback was unfair"
+    ],
+    "follow_ups": [
+      "How did you check back in to see if your adjustment was working?",
+      "How does that feedback shape how you collaborate today?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-009",
+    "category": "resume",
+    "topic": "Internships",
+    "skills": [
+      "Codebase Navigation",
+      "Onboarding",
+      "Autonomy"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "During an internship or early experience, how did you ramp up on an existing codebase or unfamiliar internal process during your first couple of weeks?",
+    "reference_answer": "A strong answer describes practical onboarding steps: reading existing PRs/tests, tracing a small bug end-to-end, asking focused questions after checking docs, and taking notes to avoid asking twice.",
+    "expected_key_points": [
+      "Uses structured tactics to understand unfamiliar systems",
+      "Balances independent investigation with timely, well-framed questions",
+      "Starts with small, safe contributions to build context"
+    ],
+    "common_misconceptions": [
+      "Expecting a complete line-by-line walkthrough from senior engineers",
+      "Waiting days in silence while completely blocked"
+    ],
+    "follow_ups": [
+      "How did you decide when you had investigated long enough and needed to ask for help?",
+      "What onboarding note or improvement did you leave behind for the next intern?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-010",
+    "category": "resume",
+    "topic": "Internships",
+    "skills": [
+      "Cross-Functional Work",
+      "Stakeholder Communication"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "Tell me about a time in an internship or practical role when you worked closely with someone outside your immediate specialty—such as QA, design, product, or operations.",
+    "reference_answer": "Expect clarity on differing priorities, how technical details were translated without jargon, what friction or misalignment came up, and how the outcome improved through collaboration.",
+    "expected_key_points": [
+      "Respects the perspective and constraints of the partner role",
+      "Adapts communication style to the audience",
+      "Links collaboration directly to a better shared outcome"
+    ],
+    "common_misconceptions": [
+      "Complaining that non-engineers 'didn't understand the tech'",
+      "Treating cross-functional handoffs as tossing work over a wall"
+    ],
+    "follow_ups": [
+      "What did you learn about how that partner defines quality or success?",
+      "What would you communicate earlier next time?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-011",
+    "category": "resume",
+    "topic": "Internships",
+    "skills": [
+      "Impact",
+      "Production Standards",
+      "Accountability"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "resume",
+    "question": "Looking back at your internship or work experience, what is one contribution that didn't go as smoothly as you hoped—perhaps delayed, reworked, or never shipped—and what did it teach you about real-world engineering?",
+    "reference_answer": "Look for candid analysis of organizational or technical reality (shifting priorities, underestimated review cycles, legacy constraints, unclear acceptance criteria) and durable lessons taken forward.",
+    "expected_key_points": [
+      "Owns the controllable parts of the setback candidly",
+      "Distinguishes technical issues from scoping/process realities",
+      "Articulates a concrete change in how they plan or execute now"
+    ],
+    "common_misconceptions": [
+      "Blaming the company or mentor entirely for an unfinished deliverable",
+      "Pretending every internship task went seamlessly from start to finish"
+    ],
+    "follow_ups": [
+      "If you could redo the first week of that task, what question would you ask?",
+      "How do you validate that a deliverable is aligned with team priorities before investing heavily?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-012",
+    "category": "resume",
+    "topic": "Internships",
+    "skills": [
+      "Technical Growth",
+      "Independent Judgment"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "resume",
+    "question": "What engineering practice—such as code review rigor, automated testing, documentation, or observability—changed the most in your mindset after working in a real team environment?",
+    "reference_answer": "Guide the candidate to contrast their pre-internship habit with the team practice they observed, explain *why* that practice mattered at team scale, and show how they kept applying it afterward.",
+    "expected_key_points": [
+      "Contrasts solo habits with team-scale engineering practices",
+      "Explains the underlying risk the practice protects against",
+      "Shows lasting adoption in subsequent personal or team work"
+    ],
+    "common_misconceptions": [
+      "Listing tools learned without reflecting on engineering habits",
+      "Following team processes purely by rule without understanding why they exist"
+    ],
+    "follow_ups": [
+      "Where would you relax that practice for a quick prototype, and where would you never skip it?",
+      "How do you explain the value of that practice to peers on student projects?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-013",
+    "category": "resume",
+    "topic": "Certifications",
+    "skills": [
+      "Continuous Learning",
+      "Goal Setting"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "Pick one certification, online course, or structured program listed on your resume. What motivated you to pursue it instead of learning casually?",
+    "reference_answer": "Look for intentionality: filling a specific skill gap, preparing for a role direction, validating baseline knowledge, or building discipline through a structured syllabus.",
+    "expected_key_points": [
+      "States a clear, role-relevant motivation for pursuing the credential",
+      "Explains what structured element helped (labs, syllabus, assessment)",
+      "Connects it to adjacent projects or career goals"
+    ],
+    "common_misconceptions": [
+      "Listing certifications purely to pad resume keywords",
+      "Forgetting core concepts from a certification completed recently"
+    ],
+    "follow_ups": [
+      "Which module challenged your prior assumptions the most?",
+      "How did you retain what you learned after finishing the course?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-014",
+    "category": "resume",
+    "topic": "Certifications",
+    "skills": [
+      "Applied Knowledge",
+      "Hands-On Practice"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "What is one concept you learned through a certification or training program that you have since put into practice in a real project or lab?",
+    "reference_answer": "Expect a concrete bridge from credential to execution: naming the concept, describing the project context where it was used, and explaining what differed in practice from the course example.",
+    "expected_key_points": [
+      "Translates certification content into tangible hands-on work",
+      "Notes at least one nuance that only appeared during real implementation",
+      "Avoids treating certificate completion as mastery by itself"
+    ],
+    "common_misconceptions": [
+      "Reciting exam topics without ever building anything with them",
+      "Claiming expert production fluency based solely on a beginner badge"
+    ],
+    "follow_ups": [
+      "What broke the first time you tried applying that concept outside a guided lab?",
+      "How would you deepen that skill further?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-015",
+    "category": "resume",
+    "topic": "Certifications",
+    "skills": [
+      "Critical Evaluation",
+      "Skill Depth"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "Where did a certification or structured course fall short of preparing you for real-world scenarios, and how did you bridge that difference?",
+    "reference_answer": "A strong answer realistically notes what certifications do well (breadth, terminology, baseline concepts) and what they miss (debugging messy state, trade-offs, ambiguity, maintenance), plus follow-up practice.",
+    "expected_key_points": [
+      "Demonstrates realistic perspective on what credentials prove and don't prove",
+      "Identifies specific real-world skills missing from structured exams",
+      "Describes concrete follow-up steps taken to gain practical fluency"
+    ],
+    "common_misconceptions": [
+      "Equating passing a multiple-choice exam with job readiness",
+      "Dismissing structured learning as useless instead of complementary"
+    ],
+    "follow_ups": [
+      "If you were mentoring someone preparing for that same role, what would you tell them to build alongside the course?",
+      "Which part of the topic still requires supervision or practice for you?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-016",
+    "category": "resume",
+    "topic": "Certifications",
+    "skills": [
+      "Learning Strategy",
+      "Prioritization"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "With so many courses and certifications available today, how do you decide which ones are genuinely worth your time versus which ones to skip?",
+    "reference_answer": "Look for a discerning filter: alignment with target role fundamentals, hands-on project depth over passive videos, credibility of material, and opportunity cost compared to building original projects.",
+    "expected_key_points": [
+      "Uses clear criteria tied to actual skill gaps and role needs",
+      "Weighs course time against hands-on building time",
+      "Checks for practical depth rather than superficial certificates"
+    ],
+    "common_misconceptions": [
+      "Collecting dozens of introductory certificates without deepening any skill",
+      "Chasing every new buzzword credential out of fear of missing out"
+    ],
+    "follow_ups": [
+      "Tell me about a course or certification you intentionally skipped or stopped halfway—and why.",
+      "How do you measure whether a learning investment paid off?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-017",
+    "category": "resume",
+    "topic": "Certifications",
+    "skills": [
+      "Self-Assessment",
+      "Standards Compliance"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "resume",
+    "question": "If we removed every certification and course badge from your resume, what evidence in your work best demonstrates the same underlying capabilities—and where would you still want formal validation?",
+    "reference_answer": "Guide the candidate to anchor claimed knowledge in verifiable evidence (projects, code, labs, write-ups, troubleshooting examples) while honestly noting domains where formal standards or regulated certifications still add genuine value.",
+    "expected_key_points": [
+      "Grounds capability claims in observable work rather than credentials alone",
+      "Distinguishes signal of projects from signal of standardized exams",
+      "Identifies realistic areas where formal validation matters (cloud/security/compliance)"
+    ],
+    "common_misconceptions": [
+      "Becoming defensive about the value of their credentials",
+      "Being unable to point to any applied proof behind a listed skill"
+    ],
+    "follow_ups": [
+      "Which single skill on your resume is strongest in applied evidence right now?",
+      "Which one currently rests mostly on coursework and needs a real project next?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-018",
+    "category": "resume",
+    "topic": "Claimed Skills",
+    "skills": [
+      "Technical Depth",
+      "Honesty",
+      "Self-Assessment"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "Looking at the skills section on your resume, pick the one you feel most comfortable being tested on today and explain how you built that confidence.",
+    "reference_answer": "Look for calibrated self-awareness: naming a specific skill, explaining the contexts where it was used repeatedly (projects, debugging, teamwork), and stating what makes them reliable with it.",
+    "expected_key_points": [
+      "Selects a skill backed by concrete repeated usage",
+      "Explains both routine usage and common pitfalls handled",
+      "Stays realistic about depth relative to their experience level"
+    ],
+    "common_misconceptions": [
+      "Claiming equal mastery across fifteen listed languages and tools",
+      "Naming a skill used only once in a guided tutorial"
+    ],
+    "follow_ups": [
+      "What is one subtle trap or common bug in that skill you now catch quickly?",
+      "What is the next deeper layer of that skill you haven't explored yet?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-019",
+    "category": "resume",
+    "topic": "Claimed Skills",
+    "skills": [
+      "Self-Awareness",
+      "Transparency",
+      "Learning"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "Now pick a skill on your resume where you'd honestly describe yourself as a beginner or intermediate—what can you do with it today, and what would you still look up?",
+    "reference_answer": "A strong answer shows calibrated honesty: clearly defining current working scope, distinguishing conceptual familiarity from fluency, and expressing comfort using docs responsibly.",
+    "expected_key_points": [
+      "Demonstrates honest calibration of skill level",
+      "Draws a clear line between independent tasks and areas needing guidance",
+      "Avoids bluffing or inflating proficiency"
+    ],
+    "common_misconceptions": [
+      "Listing introductory skills as 'expert' and refusing to admit gaps",
+      "Listing skills they cannot explain even basic concepts for"
+    ],
+    "follow_ups": [
+      "Why did you include that skill on your resume at this stage?",
+      "What small project would move you one tier higher in comfort with it?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-020",
+    "category": "resume",
+    "topic": "Claimed Skills",
+    "skills": [
+      "Transferable Skills",
+      "Soft Skills",
+      "Evidence"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "Most resumes list soft skills like problem-solving, communication, or adaptability. Pick one you claim and walk me through a concrete situation that proves it.",
+    "reference_answer": "Expect a grounded mini-story (context, specific action taken, tangible result) instead of abstract personality adjectives, showing how the candidate actually applies that skill under pressure.",
+    "expected_key_points": [
+      "Backs a soft-skill claim with a specific, verifiable example",
+      "Explains concrete behaviors rather than generic traits",
+      "Highlights the positive impact on teammates, users, or outcomes"
+    ],
+    "common_misconceptions": [
+      "Repeating definitions of 'good communication' with no story",
+      "Telling a story where the outcome had nothing to do with their action"
+    ],
+    "follow_ups": [
+      "How do you know the other person felt that communication went well?",
+      "When has that exact strength been hardest for you to maintain?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-021",
+    "category": "resume",
+    "topic": "Claimed Skills",
+    "skills": [
+      "Skill Integration",
+      "Systems Thinking"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "Tell me about a time you had to combine two different skills from your resume—such as frontend and API design, SQL and analytics, or coding and DevOps—to complete one deliverable.",
+    "reference_answer": "Look for understanding of the seam between the two disciplines: how decisions in one affected the other, what translation or trade-off was required, and what integrating both taught them.",
+    "expected_key_points": [
+      "Clearly explains how the two skills interact on a shared boundary",
+      "Highlights a real trade-off or friction point between them",
+      "Shows broader perspective beyond isolated single-tool tasks"
+    ],
+    "common_misconceptions": [
+      "Describing two separate tasks that happened to live in the same project",
+      "Ignoring how choices in one layer impacted the other"
+    ],
+    "follow_ups": [
+      "Which of the two skills felt like the bigger stretch during that integration?",
+      "How does understanding both sides make you a better collaborator with specialists?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-022",
+    "category": "resume",
+    "topic": "Claimed Skills",
+    "skills": [
+      "Skill Maintenance",
+      "Technical Currency"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "resume",
+    "question": "Is there a skill or tool still listed on your resume that you haven't touched in a while? How do you decide what stays on your resume, and how do you keep core skills sharp?",
+    "reference_answer": "Guide the candidate to show integrity around resume accuracy, awareness of skill decay, and a practical approach to curating a truthful, role-relevant skills section.",
+    "expected_key_points": [
+      "Demonstrates honesty about recency and fluency decay",
+      "Explains a clear bar for keeping versus removing skills from a resume",
+      "Describes practical habits for maintaining core technical sharpness"
+    ],
+    "common_misconceptions": [
+      "Treating a resume as a permanent museum of every tool touched once",
+      "Assuming syntax or ecosystem details never rust or evolve"
+    ],
+    "follow_ups": [
+      "If an interviewer asked you to write code in an older listed language today, how would you handle it?",
+      "Which skill on your current resume is the best candidate to prune or update?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-023",
+    "category": "resume",
+    "topic": "Claimed Skills",
+    "skills": [
+      "Calibration",
+      "Technical Credibility",
+      "Communication"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "resume",
+    "question": "When you list a broad umbrella term on your resume—like 'System Design', 'Machine Learning', 'Cloud', or 'Full-Stack'—how do you define what that specifically means for you right now?",
+    "reference_answer": "Look for crisp decomposition into concrete sub-skills, tools, and boundaries—distinguishing what they have actually designed/shipped from what they have only read about or followed in a tutorial.",
+    "expected_key_points": [
+      "Breaks broad buzzwords into specific, defensible sub-capabilities",
+      "Separates hands-on implementation from conceptual awareness",
+      "Invites fair, appropriately scoped technical evaluation"
+    ],
+    "common_misconceptions": [
+      "Hiding behind broad buzzwords without being able to specify concrete components",
+      "Overstating production readiness across an entire discipline"
+    ],
+    "follow_ups": [
+      "Which specific sub-area under that umbrella do you want to master next?",
+      "How would you rewrite that bullet on your resume to be even more precise?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-024",
+    "category": "resume",
+    "topic": "Achievements",
+    "skills": [
+      "Impact",
+      "Pride in Work",
+      "Storytelling"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "Which single achievement on your resume means the most to you personally—not necessarily the biggest title—and why did it stand out?",
+    "reference_answer": "Look for authentic motivation: overcoming a meaningful hurdle, helping real users, earning trust, or building something durable—articulated clearly with context and personal effort.",
+    "expected_key_points": [
+      "Explains why the achievement mattered personally and practically",
+      "Provides concise context, effort involved, and outcome",
+      "Shows genuine pride balanced with humility"
+    ],
+    "common_misconceptions": [
+      "Picking an achievement solely because it sounds prestigious without a clear story",
+      "Skipping the actual effort or problem behind the bullet"
+    ],
+    "follow_ups": [
+      "What almost prevented that achievement from happening?",
+      "Who else played a key role in making it possible?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-025",
+    "category": "resume",
+    "topic": "Achievements",
+    "skills": [
+      "Metrics",
+      "Quantifying Impact",
+      "Honesty"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "If your resume highlights a number, ranking, or outcome—such as a performance improvement, user count, or hackathon result—walk me through how you measured or achieved it.",
+    "reference_answer": "Expect transparent grounding: what was measured, the baseline, the methodology (even if simple), and honest acknowledgment of sample size or context without inflating numbers.",
+    "expected_key_points": [
+      "Explains the concrete basis behind any stated outcome or metric",
+      "Avoids exaggerating or fabricating precision",
+      "Describes the specific actions that drove the result"
+    ],
+    "common_misconceptions": [
+      "Putting impressive percentages on a resume with no clue how they were computed",
+      "Confusing correlation or team metrics with solo impact"
+    ],
+    "follow_ups": [
+      "What limitations or caveats apply to that metric?",
+      "How would you measure the same outcome more rigorously next time?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-026",
+    "category": "resume",
+    "topic": "Achievements",
+    "skills": [
+      "Initiative",
+      "Leadership",
+      "Community"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "Tell me about an achievement outside standard coursework or assigned duties—such as an open-source contribution, club initiative, hackathon, or mentoring effort—and what sparked it.",
+    "reference_answer": "A strong answer highlights self-direction: recognizing a need or curiosity, taking sustained action beyond minimum requirements, and delivering something useful to others.",
+    "expected_key_points": [
+      "Shows intrinsic motivation and follow-through",
+      "Explains concrete impact on a project, peer group, or community",
+      "Reflects honestly on lessons learned from leading or contributing"
+    ],
+    "common_misconceptions": [
+      "Treating one-day attendance at an event as a major achievement",
+      "Focusing only on winning/recognition instead of what was built or learned"
+    ],
+    "follow_ups": [
+      "What kept you motivated when no grade or deadline forced you to continue?",
+      "What did you learn about coordinating with volunteers or peers?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-027",
+    "category": "resume",
+    "topic": "Achievements",
+    "skills": [
+      "Competition",
+      "Execution Under Pressure",
+      "Collaboration"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "If you've participated in a hackathon, coding contest, or tight-deadline challenge on your resume, how did you balance speed with delivering something coherent?",
+    "reference_answer": "Expect realistic time-boxed strategy: fast scoping, dividing responsibilities cleanly, cutting non-essential polish, stabilizing a working demo early, and handling surprises calmly.",
+    "expected_key_points": [
+      "Demonstrates disciplined prioritization under severe time pressure",
+      "Explains how team effort or tasks were coordinated",
+      "Separates smart sprint trade-offs from everyday engineering habits"
+    ],
+    "common_misconceptions": [
+      "Highlighting chaos and sleeplessness as the main strategy",
+      "Shipping a broken mock with no reflection on what would change for production"
+    ],
+    "follow_ups": [
+      "What part of the result would you rebuild properly before keeping it in production?",
+      "How did your team decide what to demo vs what to leave unfinished?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-028",
+    "category": "resume",
+    "topic": "Achievements",
+    "skills": [
+      "Impact Evaluation",
+      "Engineering Maturity"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "resume",
+    "question": "Think about an achievement you are proud of that had few external metrics—like improving code clarity, mentoring someone, or preventing a bug. How do you evaluate whether it truly mattered?",
+    "reference_answer": "Guide the candidate to articulate qualitative and proxy evidence: fewer repeated questions, smoother onboarding, faster code reviews, positive feedback, or reduced incident risk—without inventing fake percentages.",
+    "expected_key_points": [
+      "Recognizes that not all high-value engineering work has flashy numbers",
+      "Uses credible qualitative or proxy signals to assess impact",
+      "Explains why the effort mattered to the broader team or project"
+    ],
+    "common_misconceptions": [
+      "Inventing artificial percentages for purely qualitative work",
+      "Dismissing invisible maintenance or enablement work as unimportant"
+    ],
+    "follow_ups": [
+      "How do you communicate invisible impact concisely on a resume?",
+      "When should you invest in invisible improvements versus visible feature delivery?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-029",
+    "category": "resume",
+    "topic": "Achievements",
+    "skills": [
+      "Continuous Improvement",
+      "Self-Reflection"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "resume",
+    "question": "Looking at the strongest achievement on your resume, if you were handed the exact same challenge today with your current skills, how would you aim to raise the bar even higher?",
+    "reference_answer": "Look for growth trajectory: comparing past capabilities to current ones, pinpointing concrete upgrades in architecture, measurement, teamwork, or reach, and staying grounded rather than dismissive of past work.",
+    "expected_key_points": [
+      "Demonstrates measurable growth since that achievement occurred",
+      "Names specific upgrades in quality, process, or impact",
+      "Balances ambition with respect for what was realistic at the time"
+    ],
+    "common_misconceptions": [
+      "Describing minor cosmetic tweaks rather than deeper engineering growth",
+      "Saying they couldn't possibly improve on a past success"
+    ],
+    "follow_ups": [
+      "What specific experience since then gave you that upgraded perspective?",
+      "What kind of challenge would push you beyond your current bar?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-030",
+    "category": "resume",
+    "topic": "Career Goals",
+    "skills": [
+      "Career Vision",
+      "Self-Awareness",
+      "Motivation"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "What kind of problems or work energize you most right now, and how do you hope to see that reflected in your next role?",
+    "reference_answer": "Look for genuine alignment between interests (building user interfaces, reliable APIs, data insight, automation, solving customer pain) and the practical reality of the role they are pursuing.",
+    "expected_key_points": [
+      "Articulates concrete types of work or problems they enjoy",
+      "Connects those interests logically to their target role",
+      "Avoids overly rehearsed or vague slogans"
+    ],
+    "common_misconceptions": [
+      "Saying 'I'll do literally anything' with no sense of direction",
+      "Describing only perks, salary, or company prestige as goals"
+    ],
+    "follow_ups": [
+      "What kind of day-to-day work tends to drain your energy in contrast?",
+      "How have your projects helped confirm what energizes you?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-031",
+    "category": "resume",
+    "topic": "Career Goals",
+    "skills": [
+      "Short-Term Planning",
+      "Onboarding"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "Over your first six to twelve months in this role, what would make you feel that you had genuinely succeeded and grown?",
+    "reference_answer": "Expect grounded early-career or role-transition milestones: ramping up cleanly, owning small-to-medium deliverables end-to-end, earning team trust through reliable reviews, and building domain context.",
+    "expected_key_points": [
+      "Sets realistic, contribution-focused goals for the first year",
+      "Balances learning the domain with delivering tangible value",
+      "Includes collaboration and feedback alongside technical output"
+    ],
+    "common_misconceptions": [
+      "Expecting to lead major company architecture in month one",
+      "Listing only personal learning goals with no mention of team contribution"
+    ],
+    "follow_ups": [
+      "What support or feedback from a manager helps you hit those milestones?",
+      "How will you know if you're ramping up faster or slower than expected?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-032",
+    "category": "resume",
+    "topic": "Career Goals",
+    "skills": [
+      "Long-Term Direction",
+      "Adaptability"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "Where would you like your technical or domain skills to grow over the next two to three years, and what kind of experiences will help you get there?",
+    "reference_answer": "A strong answer describes capability direction (depth vs breadth, ownership scope, mentoring, system design, domain expertise) rather than rigidly demanding a specific title.",
+    "expected_key_points": [
+      "Focuses on skills, scope, and impact rather than just job titles",
+      "Leaves room to adapt as the industry and interests evolve",
+      "Connects current strengths to a realistic next tier of growth"
+    ],
+    "common_misconceptions": [
+      "Giving a rigid cliché five-year title plan with no skill substance",
+      "Describing goals completely unrelated to the role they are applying for"
+    ],
+    "follow_ups": [
+      "What kind of project would stretch you just enough toward that two-year goal?",
+      "How do you stay open to unexpected career paths while keeping focus?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-033",
+    "category": "resume",
+    "topic": "Career Goals",
+    "skills": [
+      "Depth vs Breadth",
+      "Specialization"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "Right now, are you leaning more toward going deep in one specialty or staying broad across adjacent areas—and why does that fit this stage of your career?",
+    "reference_answer": "Look for thoughtful reasoning around T-shaped growth: the benefits of depth (reliability, solving hard bugs) versus breadth (flexibility, end-to-end ownership), grounded in their current experience.",
+    "expected_key_points": [
+      "Understands the trade-off between specialization and generalist breadth",
+      "Connects their current preference to past project experiences",
+      "Shows willingness to flex based on team needs"
+    ],
+    "common_misconceptions": [
+      "Treating specialization and breadth as mutually exclusive forever",
+      "Changing preference purely based on what sounds marketable today"
+    ],
+    "follow_ups": [
+      "If a team needed you to lean into the opposite mode for six months, how would you handle it?",
+      "Which adjacent skill complements your primary strength best?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-034",
+    "category": "resume",
+    "topic": "Career Goals",
+    "skills": [
+      "Decision Framework",
+      "Values",
+      "Prioritization"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "resume",
+    "question": "When evaluating opportunities—like learning curve, mentorship, stability, product impact, or engineering autonomy—how do you weigh trade-offs if no role maximizes all of them?",
+    "reference_answer": "Guide the candidate to state clear personal priorities for their current career stage, explain why certain trade-offs are acceptable right now, and show maturity about choosing intentionally.",
+    "expected_key_points": [
+      "Names realistic trade-offs honestly without claiming everything is #1",
+      "Grounds priorities in their current stage of growth",
+      "Shows self-knowledge about environments where they thrive"
+    ],
+    "common_misconceptions": [
+      "Giving a diplomatic answer that avoids committing to any real priority",
+      "Evaluating roles solely on brand name without assessing fit"
+    ],
+    "follow_ups": [
+      "How do you evaluate whether a prospective team genuinely offers your top priority?",
+      "Have your priorities shifted compared to a year ago?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-035",
+    "category": "resume",
+    "topic": "Career Goals",
+    "skills": [
+      "Industry Awareness",
+      "Adaptation",
+      "AI & Tooling"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "resume",
+    "question": "As tools, frameworks, and AI assistants continue changing how technical work gets done, how are you shaping your career goals so your core value stays durable?",
+    "reference_answer": "Look for balanced, pragmatic thinking: adopting modern tools responsibly while doubling down on durable skills—problem framing, verification, systems thinking, communication, domain judgment, and accountability.",
+    "expected_key_points": [
+      "Distinguishes durable human/engineering judgment from replaceable routine tasks",
+      "Uses modern tooling to accelerate without outsourcing understanding",
+      "Keeps learning goals anchored in fundamentals and real user impact"
+    ],
+    "common_misconceptions": [
+      "Either dismissing changing tooling entirely or blindly trusting automated output",
+      "Focusing career plans exclusively on memorizing one tool's syntax"
+    ],
+    "follow_ups": [
+      "What is one skill you deliberately practice manually even when tools can assist?",
+      "How do you verify correctness when using generated or automated suggestions?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-036",
+    "category": "resume",
+    "topic": "Learning Trajectory",
+    "skills": [
+      "Learning Process",
+      "Self-Directed Learning"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "Walk me through how you typically go about learning a brand-new technical skill from scratch—from day one to feeling productive.",
+    "reference_answer": "Expect a repeatable pattern: scanning core concepts and official docs, building a tiny working example, breaking/debugging it intentionally, consulting targeted resources when stuck, and applying it in a real mini-project.",
+    "expected_key_points": [
+      "Describes a structured, hands-on learning loop",
+      "Prioritizes active building over passive consumption",
+      "Knows how to use official documentation alongside examples"
+    ],
+    "common_misconceptions": [
+      "Watching hours of video tutorials without writing any code",
+      "Jumping straight into massive production codebases with zero mental model"
+    ],
+    "follow_ups": [
+      "How do you avoid getting stuck in 'tutorial hell'?",
+      "At what point do you switch from reading docs to asking someone experienced?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-037",
+    "category": "resume",
+    "topic": "Learning Trajectory",
+    "skills": [
+      "Growth Tracking",
+      "Reflection"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "Compare a project or piece of work you built a year ago to something you built recently. What is the clearest sign that you've grown?",
+    "reference_answer": "Look for concrete before-and-after differences: cleaner organization, fewer bugs, better error handling, clearer docs, stronger testing, or faster debugging—not just newer buzzwords.",
+    "expected_key_points": [
+      "Identifies specific, observable improvements in engineering habits",
+      "Reflects kindly and objectively on earlier work",
+      "Connects growth directly to practice and feedback"
+    ],
+    "common_misconceptions": [
+      "Saying 'I learned more languages' without explaining better judgment",
+      "Being unable to recall any meaningful difference over the past year"
+    ],
+    "follow_ups": [
+      "What sparked that biggest improvement—a bug, a review, a book, or a teammate?",
+      "Which habit from a year ago do you still catch yourself slipping back into?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-038",
+    "category": "resume",
+    "topic": "Learning Trajectory",
+    "skills": [
+      "Unlearning",
+      "Adaptability",
+      "Feedback"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "Tell me about a technical habit or assumption you used to rely on strongly, but eventually had to unlearn as your work grew more complex.",
+    "reference_answer": "A strong answer highlights a realistic evolution (e.g., skipping tests, optimizing too early, giant single files, ignoring error paths, working in isolation), what broke the old habit, and what replaced it.",
+    "expected_key_points": [
+      "Demonstrates intellectual humility and willingness to revise habits",
+      "Pinpoints the real-world consequence that forced the shift",
+      "Explains the healthier replacement practice"
+    ],
+    "common_misconceptions": [
+      "Claiming their instincts were always right from the beginning",
+      "Unlearning something purely because a blog post said it was 'bad'"
+    ],
+    "follow_ups": [
+      "How do you stay alert for habits that might be limiting you right now?",
+      "When might your old habit still make sense in a tiny throwaway script?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-039",
+    "category": "resume",
+    "topic": "Learning Trajectory",
+    "skills": [
+      "Knowledge Retention",
+      "Documentation",
+      "Focus"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "With new frameworks and best practices appearing constantly, how do you filter what deserves deep study versus what only needs surface awareness?",
+    "reference_answer": "Look for a disciplined learning filter: grounding in timeless fundamentals, picking depth tied to current projects or job goals, skimming trends lightly until proven, and limiting parallel learning tracks.",
+    "expected_key_points": [
+      "Protects focus by separating core investments from background awareness",
+      "Ties deep learning to active use cases so knowledge sticks",
+      "Avoids burnout from chasing every new release"
+    ],
+    "common_misconceptions": [
+      "Trying to learn five unrelated frameworks simultaneously",
+      "Confusing skimming announcement threads with genuine competence"
+    ],
+    "follow_ups": [
+      "What topic are you intentionally ignoring right now to protect your focus?",
+      "How do you capture notes or learnings so you can revisit them months later?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-040",
+    "category": "resume",
+    "topic": "Learning Trajectory",
+    "skills": [
+      "Plateau Breaking",
+      "Deep Learning",
+      "Mastery"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "resume",
+    "question": "Describe a time you hit a plateau in a skill—where basic tasks felt easy, yet advanced problems still felt out of reach—and how you pushed past it.",
+    "reference_answer": "Guide the candidate through recognizing the plateau, seeking harder feedback loops (reading stronger codebases, building from scratch, tackling edge cases, requesting rigorous reviews, teaching others), and measuring real progress.",
+    "expected_key_points": [
+      "Articulates what separates comfortable competence from deeper mastery",
+      "Chooses deliberate practice over repeating familiar tasks",
+      "Seeks external feedback or harder problems to expose blind spots"
+    ],
+    "common_misconceptions": [
+      "Assuming time spent repeating easy tasks automatically builds seniority",
+      "Giving up on deeper mastery once basic tutorials feel comfortable"
+    ],
+    "follow_ups": [
+      "What feedback loop helps you spot your own blind spots fastest?",
+      "Where do you feel yourself approaching a plateau right now?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-041",
+    "category": "resume",
+    "topic": "Transition Stories",
+    "skills": [
+      "Career Transition",
+      "Motivation",
+      "Narrative"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "If your resume reflects a shift in focus—such as moving between domains, specializations, or study-to-industry—what drew you toward this direction?",
+    "reference_answer": "Expect a coherent, positive narrative connecting what sparked the interest, what steps validated it (projects, coursework, conversations), and why the target direction makes sense now.",
+    "expected_key_points": [
+      "Tells a clear, forward-looking story rather than running away from something",
+      "Shows concrete actions taken to test interest before committing",
+      "Connects past experiences constructively to the new direction"
+    ],
+    "common_misconceptions": [
+      "Speaking negatively about a previous field, major, or employer",
+      "Framing the transition as an impulsive last-minute decision"
+    ],
+    "follow_ups": [
+      "What confirmed for you that you actually enjoyed the day-to-day work of this field?",
+      "Which part of your previous background surprises people with how useful it still is?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-042",
+    "category": "resume",
+    "topic": "Transition Stories",
+    "skills": [
+      "Transferable Skills",
+      "Adaptability"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "When stepping into a new domain, stack, or type of role, which strengths from your previous experience transferred immediately—and which ones needed reshaping?",
+    "reference_answer": "Look for honest mapping: universal habits (structured problem solving, communication, documentation, stakeholder empathy, analytical rigor) vs context-specific norms that had to be learned fresh.",
+    "expected_key_points": [
+      "Identifies genuinely transferable capabilities with examples",
+      "Recognizes where old playbooks do not apply verbatim",
+      "Demonstrates humility while learning new domain conventions"
+    ],
+    "common_misconceptions": [
+      "Assuming success in one domain automatically translates without adaptation",
+      "Undervaluing all prior experience as 'starting from zero'"
+    ],
+    "follow_ups": [
+      "Can you share a moment where a habit from your old domain helped catch a blind spot?",
+      "What new norm took the longest to feel natural?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-043",
+    "category": "resume",
+    "topic": "Transition Stories",
+    "skills": [
+      "Resilience",
+      "Handling Gaps",
+      "Self-Direction"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "During a transition—whether switching tracks, finishing a degree, or taking a pause—how did you maintain momentum and keep your practical skills active?",
+    "reference_answer": "A strong answer highlights steady, realistic consistency: small scoped projects, structured practice, peer groups, reading, or volunteering—while speaking calmly and honestly about any gap or slowdown.",
+    "expected_key_points": [
+      "Demonstrates self-motivation during less structured periods",
+      "Focuses on tangible progress made rather than defensive explanations",
+      "Shows realistic pacing and sustainability"
+    ],
+    "common_misconceptions": [
+      "Getting defensive or overly apologetic about a natural transition gap",
+      "Claiming constant productivity with no concrete artifacts to discuss"
+    ],
+    "follow_ups": [
+      "What routine helped you stay consistent when there was no external deadline?",
+      "What did you learn about how you manage ambiguity during that period?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-044",
+    "category": "resume",
+    "topic": "Transition Stories",
+    "skills": [
+      "Risk Management",
+      "Decision Making"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "resume",
+    "question": "Tell me about a pivotal choice on your resume—switching projects, tracks, roles, or opportunities—where both paths had real upside and real risk. How did you make the call?",
+    "reference_answer": "Guide the candidate through criteria weighed (learning trajectory, sustainability, fit, reversibility), information gathered before deciding, what risk they knowingly accepted, and how they evaluated it afterward.",
+    "expected_key_points": [
+      "Frames the choice fairly around real trade-offs rather than hindsight certainty",
+      "Gathers evidence or conversations before committing",
+      "Owns the risk accepted and reflects objectively on the outcome"
+    ],
+    "common_misconceptions": [
+      "Rewriting history to pretend the decision was obviously risk-free",
+      "Making major career choices passively without personal criteria"
+    ],
+    "follow_ups": [
+      "What evidence would have led you to choose the other path?",
+      "How did that experience sharpen how you evaluate major decisions today?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-045",
+    "category": "resume",
+    "topic": "Transition Stories",
+    "skills": [
+      "Overcoming Doubt",
+      "Persistence",
+      "Onboarding"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "resume",
+    "question": "When making a shift into an environment where peers seemed ahead of you in domain context or tooling, how did you earn credibility early without pretending to know everything?",
+    "reference_answer": "Look for grounded confidence: listening closely, documenting what they learn, delivering reliably on scoped commitments, asking sharp questions, and pairing humility with visible momentum.",
+    "expected_key_points": [
+      "Balances honest acknowledgment of gaps with reliable execution",
+      "Builds trust through follow-through and clear communication",
+      "Learns actively from peers instead of comparing defensively"
+    ],
+    "common_misconceptions": [
+      "Bluffing through unfamiliar concepts to avoid looking inexperienced",
+      "Shrinking back and withholding good ideas solely due to being newer"
+    ],
+    "follow_ups": [
+      "What small early win helped build your confidence in that new environment?",
+      "How do you pay that forward when someone newer joins your team?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-046",
+    "category": "resume",
+    "topic": "Role Fit",
+    "skills": [
+      "Role Alignment",
+      "Communication",
+      "Self-Awareness"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "Based on your resume and projects so far, why do you see yourself as a strong fit for this specific type of role?",
+    "reference_answer": "Expect a focused pitch linking 2–3 concrete pieces of evidence (projects, internships, core skills, working style) directly to the core responsibilities of the role.",
+    "expected_key_points": [
+      "Connects specific resume evidence to key role responsibilities",
+      "Stays concise and grounded rather than generic",
+      "Highlights both technical alignment and working-style fit"
+    ],
+    "common_misconceptions": [
+      "Giving a canned pitch that could apply to any job title",
+      "Reciting every bullet on the resume instead of curating the most relevant ones"
+    ],
+    "follow_ups": [
+      "If you could emphasize just one strength from your background for this role, which one leads?",
+      "What part of the role description made you pause and look closer?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-047",
+    "category": "resume",
+    "topic": "Role Fit",
+    "skills": [
+      "Gap Awareness",
+      "Learning Readiness"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "resume",
+    "question": "Looking closely at what this role typically requires, where is the clearest gap between your current experience and the full scope of the job—and how would you close it?",
+    "reference_answer": "Look for candid identification of a real, bridgeable gap (e.g., scale, specific framework, cloud tooling, domain knowledge) paired with a practical, realistic ramp-up plan.",
+    "expected_key_points": [
+      "Identifies a genuine gap without catastrophizing or dodging the question",
+      "Connects the gap to adjacent skills already mastered",
+      "Presents a sensible, concrete plan to get up to speed"
+    ],
+    "common_misconceptions": [
+      "Claiming zero gaps for a role they are still growing into",
+      "Pointing out a disqualifying core gap with no plan to address it"
+    ],
+    "follow_ups": [
+      "How long do you realistically think it would take to contribute independently in that area?",
+      "What resource or feedback loop would speed up that ramp?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-048",
+    "category": "resume",
+    "topic": "Role Fit",
+    "skills": [
+      "Working Style",
+      "Team Dynamics",
+      "Culture Fit"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "Describe the kind of team environment, feedback rhythm, and collaboration style in which you do your best work.",
+    "reference_answer": "A strong answer describes concrete habits (clear written goals, constructive code reviews, psychological safety to ask questions, steady autonomy balanced with check-ins) and shows adaptability.",
+    "expected_key_points": [
+      "Articulates concrete working-style preferences grounded in past teams",
+      "Distinguishes healthy collaboration needs from rigid demands",
+      "Shows willingness to adapt to different team cadences"
+    ],
+    "common_misconceptions": [
+      "Saying 'I only work well alone' or giving vague buzzwords like 'fast-paced'",
+      "Describing an ideal environment that leaves no room for compromise"
+    ],
+    "follow_ups": [
+      "How do you adapt when a team moves with less structure or documentation than you prefer?",
+      "What working habit of yours do teammates usually appreciate most?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-049",
+    "category": "resume",
+    "topic": "Role Fit",
+    "skills": [
+      "Problem Ownership",
+      "Expectation Setting"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "resume",
+    "question": "Imagine joining a team where your first assignment is loosely defined and touches a part of the system you've never seen before. How would you approach your first week on it?",
+    "reference_answer": "Expect a structured first-week approach: clarifying expected outcome and constraints, exploring existing docs/tests/history, sketching a small plan for early feedback, and delivering an incremental checkpoint.",
+    "expected_key_points": [
+      "Clarifies goals and definition of done before diving into code",
+      "Explores existing context respectfully before proposing changes",
+      "Seeks early alignment through a short written plan or checkpoint"
+    ],
+    "common_misconceptions": [
+      "Spending all week polishing a huge solution in isolation before confirming direction",
+      "Asking teammates to break down every tiny line before reading any docs"
+    ],
+    "follow_ups": [
+      "What three questions would you ask your manager or buddy on day one?",
+      "How would you handle discovering the task is larger than originally estimated?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-res10-050",
+    "category": "resume",
+    "topic": "Role Fit",
+    "skills": [
+      "Mutual Evaluation",
+      "Career Judgment",
+      "Impact"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "resume",
+    "question": "Looking beyond the immediate match on paper, what would make this role a great long-term fit for both you *and* the team—and what kind of situation might signal it isn't the right match?",
+    "reference_answer": "Guide the candidate to articulate mutual value: how their strengths solve real team needs, what growth keeps them engaged, and mature, respectful awareness of mismatches (values, pace, clarity, scope).",
+    "expected_key_points": [
+      "Frames role fit as a two-way partnership rather than a one-sided plea",
+      "Connects personal strengths directly to durable team value",
+      "Identifies realistic mismatch signals thoughtfully without cynicism"
+    ],
+    "common_misconceptions": [
+      "Pretending any team environment is an equally great fit",
+      "Listing minor inconveniences as dealbreakers with no nuance"
+    ],
+    "follow_ups": [
+      "What question would you ask a future teammate to verify that fit yourself?",
+      "How would you try to resolve a minor mismatch before assuming it's time to move on?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  }
+]

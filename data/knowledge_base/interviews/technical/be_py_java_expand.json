@@ -1,0 +1,2549 @@
+[
+  {
+    "question_id": "iq-t101-be-e-001",
+    "category": "technical",
+    "topic": "HTTP 401 vs 403 vs 404 Semantics",
+    "skills": [
+      "REST APIs",
+      "HTTP"
+    ],
+    "roles": [
+      "Backend Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "When designing a protected REST API, how do you choose between returning HTTP 401, 403, and 404 for a request to a resource?",
+    "reference_answer": "Return 401 Unauthorized when the caller has not provided valid authentication credentials, such as a missing or expired token. Return 403 Forbidden when the caller is authenticated but lacks permission to perform the action or access the resource. Return 404 Not Found when the resource does not exist—or intentionally to avoid leaking whether a private resource exists to an unauthorized user.",
+    "expected_key_points": [
+      "Distinguishes authentication (401) from authorization (403)",
+      "Explains when 404 is used for missing resources",
+      "Notes returning 404 instead of 403 to prevent resource-existence enumeration"
+    ],
+    "common_misconceptions": [
+      "Confusing 401 Unauthorized with authorization failures because of the status name",
+      "Returning 200 OK with an error body instead of using standard HTTP semantics"
+    ],
+    "follow_ups": [
+      "How does a `WWW-Authenticate` header pair with a 401 response?",
+      "When would an API return 404 rather than 403 for a valid user requesting another tenant's record ID?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-be-e-002",
+    "category": "technical",
+    "topic": "Offset vs Cursor Pagination",
+    "skills": [
+      "REST APIs",
+      "SQL"
+    ],
+    "roles": [
+      "Backend Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "scenario",
+    "question": "A feed endpoint uses `LIMIT 20 OFFSET N` and becomes noticeably slow on page 500 while also showing duplicate items when new posts arrive. How would you redesign its pagination?",
+    "reference_answer": "Switch to cursor-based (keyset) pagination using an indexed, deterministic ordering key such as `(created_at, id)`. Instead of asking the database to scan and discard thousands of preceding rows, the client passes the last seen cursor so the query seeks directly to the next slice using a `WHERE` clause. This keeps page latency consistent regardless of depth and prevents items from shifting into duplicate or skipped rows during concurrent inserts.",
+    "expected_key_points": [
+      "Identifies linear scan/discard cost of large OFFSET values",
+      "Proposes cursor/keyset pagination with a tie-breaker like `id`",
+      "Explains why concurrent inserts cause drift with offset pagination",
+      "Notes trade-off that jumping to an arbitrary page number is harder"
+    ],
+    "common_misconceptions": [
+      "Using only `created_at` as the cursor without a unique tie-breaker when timestamps collide",
+      "Assuming `OFFSET` stops reading skipped rows at the database layer"
+    ],
+    "follow_ups": [
+      "What composite index would you create to support `(created_at DESC, id DESC)` pagination efficiently?",
+      "Should cursors be raw database IDs or opaque encoded tokens in a public API?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-be-e-003",
+    "category": "technical",
+    "topic": "Secrets and Configuration Hygiene",
+    "skills": [
+      "Web Security",
+      "CI/CD"
+    ],
+    "roles": [
+      "Backend Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "Why should database passwords and API keys never be committed to Git, and how should a backend service receive them across local, staging, and production environments?",
+    "reference_answer": "Secrets committed to Git remain permanently in commit history and can leak via forks, CI logs, or developer laptops even after a later commit deletes the line. Services should read configuration from runtime environment variables or a dedicated secrets manager that injects credentials per environment with least-privilege access and auditing. If a secret is ever committed, it must be rotated immediately rather than merely removed in a new commit.",
+    "expected_key_points": [
+      "Notes that Git history retains deleted secrets",
+      "Recommends environment injection or a secrets manager with per-environment isolation",
+      "Emphasizes immediate credential rotation after exposure"
+    ],
+    "common_misconceptions": [
+      "Thinking deleting a secret in a follow-up commit or making a repo private makes it safe",
+      "Storing base64-encoded secrets in config files and treating encoding as encryption"
+    ],
+    "follow_ups": [
+      "How do you prevent accidental secret commits before they reach a remote repository?",
+      "What advantages does a managed secrets store offer over static `.env` files in production?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-be-h-001",
+    "category": "technical",
+    "topic": "Transactional Outbox Pattern",
+    "skills": [
+      "System Design",
+      "Database Management Systems"
+    ],
+    "roles": [
+      "Backend Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Your service must insert a new order into PostgreSQL and publish an `OrderCreated` event to a message broker without losing events or emitting events for rolled-back transactions. How do you design this reliably?",
+    "reference_answer": "Use the transactional outbox pattern: write the order row and an `outbox` event record inside the same local database transaction so both commit or roll back atomically. A separate relay process—either polling unpublished rows or tailing the database WAL via CDC—publishes those events to the broker and marks them sent. Because the relay can crash after publishing but before marking the row sent, downstream consumers must be idempotent and deduplicate by event ID.",
+    "expected_key_points": [
+      "Explains why dual writes (DB + broker) fail without atomicity",
+      "Places business data and outbox event in the same local DB transaction",
+      "Contrasts polling relay vs CDC/WAL tailing",
+      "Calls out at-least-once delivery and idempotent consumers"
+    ],
+    "common_misconceptions": [
+      "Assuming publishing to the broker inside the DB transaction before `COMMIT` guarantees consistency",
+      "Expecting exactly-once end-to-end delivery from an outbox without consumer deduplication"
+    ],
+    "follow_ups": [
+      "How do you prevent the outbox table from bloating indefinitely under high write throughput?",
+      "What failure modes occur if you run multiple polling relay instances concurrently?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-be-h-002",
+    "category": "technical",
+    "topic": "Distributed Rate Limiting Algorithms",
+    "skills": [
+      "Redis",
+      "System Design"
+    ],
+    "roles": [
+      "Backend Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "You need to enforce per-API-key rate limits across 30 stateless API gateway nodes with burst tolerance and minimal latency overhead. Which algorithm and coordination design would you pick, and what happens if the limiter store fails?",
+    "reference_answer": "A token bucket or sliding-window counter backed by Redis with atomic Lua scripts balances burst tolerance, accuracy, and low memory overhead compared to storing every request timestamp. To reduce Redis round trips at high QPS, gateways can use local in-memory caches with periodic batch synchronization or reserve small token leases per node, accepting slight temporary overage. You must also explicitly choose a fail-open policy to preserve availability for critical traffic or fail-closed policy for sensitive endpoints when Redis is unreachable.",
+    "expected_key_points": [
+      "Compares token bucket, leaky bucket, fixed window, and sliding window trade-offs",
+      "Uses atomic Redis operations (e.g., Lua scripts) to avoid race conditions",
+      "Addresses multi-node latency with local batching/leasing or sharding",
+      "Defines explicit fail-open vs fail-closed behavior during store outages"
+    ],
+    "common_misconceptions": [
+      "Running separate `GET`, check, and `INCR` commands in Redis without atomicity",
+      "Ignoring boundary bursts in fixed-window counters that allow 2x traffic across window edges"
+    ],
+    "follow_ups": [
+      "How does a fixed-window counter allow a spike of twice the configured limit?",
+      "How would you prevent clock skew across gateway nodes from distorting rate-limit windows?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-be-h-003",
+    "category": "technical",
+    "topic": "Zero-Downtime Expand-and-Contract Migrations",
+    "skills": [
+      "PostgreSQL",
+      "CI/CD"
+    ],
+    "roles": [
+      "Backend Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "You need to split a `full_name` column into `first_name` and `last_name` on a busy 200-million-row PostgreSQL table while rolling deployments keep old and new application pods running simultaneously. Walk through your migration plan.",
+    "reference_answer": "Follow expand-and-contract across multiple deployments: first add nullable `first_name` and `last_name` columns without blocking writes, then deploy app code that dual-writes to both old and new columns while reading with fallback. Next, backfill existing rows in throttled batches to avoid table locks, replication lag, and bloat, then add constraints like `NOT NULL` using `NOT VALID` followed by `VALIDATE CONSTRAINT`. Only after all pods read and write exclusively from the new columns do you stop writing `full_name` and drop it in a final release.",
+    "expected_key_points": [
+      "Sequences backward-compatible expand, dual-write, backfill, switch-read, and contract phases",
+      "Uses batched throttled backfills to protect I/O, locks, and replication lag",
+      "Handles `NOT NULL` or check constraints safely without long `ACCESS EXCLUSIVE` locks",
+      "Accounts for old and new app versions coexisting during rollout and rollback"
+    ],
+    "common_misconceptions": [
+      "Renaming or dropping the old column in the same deploy as the code change",
+      "Running a single giant `UPDATE` across 200M rows in one transaction"
+    ],
+    "follow_ups": [
+      "Why is `SET lock_timeout` critical when executing DDL on a high-traffic PostgreSQL table?",
+      "How would you verify the backfill reached 100% consistency before cutting reads over?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-be-h-004",
+    "category": "technical",
+    "topic": "Distributed Locking and Fencing Tokens",
+    "skills": [
+      "Redis",
+      "System Design"
+    ],
+    "roles": [
+      "Backend Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "Two workers occasionally overwrite the same report in object storage even though both acquire a Redis lease lock with a 30-second TTL before writing. How can this happen, and how do you make it safe?",
+    "reference_answer": "Worker A can acquire the lock, pause for more than 30 seconds due to a GC pause, CPU throttling, or network stall, and wake up after its lease expired and Worker B acquired the lock. Both workers then believe they hold exclusivity and write out of order, corrupting the report. To prevent stale writes, pair the lease with a monotonically increasing fencing token issued by the lock/coordination service and require the storage layer to reject any write carrying a token lower than the highest seen for that resource.",
+    "expected_key_points": [
+      "Identifies TTL expiry during process pauses (GC/network/CPU) as the root cause",
+      "Explains why checking lock ownership on the client alone is insufficient (TOCTOU)",
+      "Introduces monotonic fencing tokens validated by the storage/target system",
+      "Mentions safe lock release comparing a unique owner token in an atomic script"
+    ],
+    "common_misconceptions": [
+      "Assuming simply increasing the lock TTL permanently eliminates split-brain writes",
+      "Deleting the Redis lock key unconditionally in a `finally` block without checking ownership"
+    ],
+    "follow_ups": [
+      "Why can't Redlock guarantee strict safety against arbitrary process pauses without fencing tokens?",
+      "How could you implement fencing validation if your target is a PostgreSQL table?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-be-h-005",
+    "category": "technical",
+    "topic": "Outbound Webhook Delivery and Replay Protection",
+    "skills": [
+      "REST APIs",
+      "Web Security"
+    ],
+    "roles": [
+      "Backend Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "You are building an outbound webhook platform that notifies customer URLs of billing events. How do you ensure reliable delivery, protect your infrastructure from slow or malicious endpoints, and let receivers verify authenticity?",
+    "reference_answer": "Enqueue webhook deliveries asynchronously and retry transient failures with exponential backoff and jitter, moving persistent failures to a dead-letter state with replay tooling and delivery logs. Protect your egress workers using strict timeouts, per-destination concurrency limits/circuit breakers, and SSRF protections that block private IP ranges and DNS rebinding. Sign every payload using HMAC-SHA256 over a timestamped raw body with a per-endpoint secret so receivers can verify integrity and reject replayed requests outside a narrow time window.",
+    "expected_key_points": [
+      "Decouples event generation from HTTP delivery with async retries, backoff, and DLQ",
+      "Signs timestamped raw payloads with HMAC and supports secret rotation",
+      "Addresses SSRF defenses (blocking private/metadata IPs, DNS rebinding, redirects)",
+      "Isolates slow customer endpoints with timeouts and per-tenant concurrency limits"
+    ],
+    "common_misconceptions": [
+      "Sending webhooks synchronously inside the API request transaction",
+      "Signing only the JSON body without a timestamp, leaving receivers vulnerable to replay attacks"
+    ],
+    "follow_ups": [
+      "How do you handle rotating a webhook signing secret without causing false signature failures?",
+      "Why should you disable or re-validate HTTP redirects when delivering webhooks?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-be-h-006",
+    "category": "technical",
+    "topic": "Multi-Tenant Data Isolation Trade-offs",
+    "skills": [
+      "Database Design",
+      "System Design"
+    ],
+    "roles": [
+      "Backend Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Compare database-per-tenant, schema-per-tenant, and shared-table with tenant ID isolation for a B2B SaaS backend scaling from 50 small customers to 10,000 tenants including regulated enterprises.",
+    "reference_answer": "Shared tables with a `tenant_id` column (ideally reinforced by PostgreSQL Row-Level Security) maximize resource density, simplify migrations, and scale easily to tens of thousands of tenants, though noisy neighbors and accidental missing filters are risks. Schema-per-tenant offers moderate logical isolation but degrades operationally at high counts due to catalog bloat, connection pooling complexity, and slow migrations. Database-per-tenant provides the strongest isolation, per-tenant backup/restore, and data residency, so mature platforms often use a hybrid model—shared pools for standard tiers and dedicated databases for regulated enterprises.",
+    "expected_key_points": [
+      "Compares operational cost, migration speed, and isolation strength across all three models",
+      "Mentions Row-Level Security (RLS) and composite indexing starting with `tenant_id`",
+      "Identifies noisy-neighbor contention and data residency requirements",
+      "Suggests a tiered/hybrid approach when customer sizes diverge"
+    ],
+    "common_misconceptions": [
+      "Assuming schema-per-tenant scales effortlessly to tens of thousands of tenants in PostgreSQL",
+      "Relying purely on application-level `WHERE tenant_id = ?` without automated enforcement or tests"
+    ],
+    "follow_ups": [
+      "How does `pgbouncer` transaction pooling interact with `SET app.tenant_id` for Row-Level Security?",
+      "How would you migrate a fast-growing customer from the shared pool to a dedicated database without downtime?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-be-h-007",
+    "category": "technical",
+    "topic": "Idempotency Keys Under Concurrent Retries",
+    "skills": [
+      "REST APIs",
+      "PostgreSQL"
+    ],
+    "roles": [
+      "Backend Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "A client retries a `POST /payments` request with the same `Idempotency-Key` header 15 milliseconds after the first request, before the first request finishes calling the card processor. How do you guarantee only one charge happens?",
+    "reference_answer": "Persist the idempotency key in PostgreSQL with a unique constraint scoped to `(tenant_id, key)` and a request payload hash before calling the external processor. If the concurrent retry hits the unique constraint while the first row is `in_progress`, reject it with a retryable status such as `409 Conflict` (or wait briefly and poll) rather than issuing a second charge. Once the first call succeeds, atomically store the response status/body so future retries replay the exact result; reject reuse of the same key with a different request hash.",
+    "expected_key_points": [
+      "Uses a database unique constraint on `(scope, idempotency_key)` to serialize duplicates",
+      "Handles the `in_progress` state explicitly when concurrent requests overlap",
+      "Validates a payload hash to catch key reuse with mismatched parameters",
+      "Stores and replays the final response, with a retention/TTL cleanup strategy"
+    ],
+    "common_misconceptions": [
+      "Doing a `SELECT` check-then-insert in application code without a unique constraint",
+      "Assuming HTTP retries only happen sequentially after a timeout"
+    ],
+    "follow_ups": [
+      "What happens if your server crashes after charging the card provider but before updating the idempotency row?",
+      "How long should idempotency keys be retained before cleanup?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-be-h-008",
+    "category": "technical",
+    "topic": "Hot Key Mitigation in Distributed Caches",
+    "skills": [
+      "Redis",
+      "System Design"
+    ],
+    "roles": [
+      "Backend Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "A single celebrity profile key in your Redis cluster is receiving 150,000 reads/sec, saturating one shard's CPU to 100% while the other 11 shards sit idle. How do you relieve the hotspot?",
+    "reference_answer": "Because consistent hashing maps a key to a single shard, adding more Redis nodes alone does not split a single hot key's load. Add a small local in-process L1 cache (with a very short TTL like 1–5 seconds or jittered refresh) on the API pods to absorb the bulk of reads before hitting Redis. Alternatively, replicate the hot key across multiple suffixes (e.g., `profile:{id}:r1..rN`) and read from a random replica key, updating all copies on write or letting them expire rapidly.",
+    "expected_key_points": [
+      "Explains why scaling out Redis shards does not help a single hot key",
+      "Proposes short-TTL L1 in-process caching to absorb repeated reads",
+      "Describes key salting/replication across shards as a distributed alternative",
+      "Addresses cache invalidation lag and detection of hot keys"
+    ],
+    "common_misconceptions": [
+      "Expecting adding more replicas to the cluster automatically fixes a write-heavy or primary-routed hot key",
+      "Setting unbounded L1 cache sizes that risk pod OOMs"
+    ],
+    "follow_ups": [
+      "How can you automatically detect emerging hot keys in Redis without slowing down production?",
+      "How would you keep L1 caches reasonably fresh when the celebrity edits their profile?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-be-h-009",
+    "category": "technical",
+    "topic": "Split-Brain and Quorum-Based Leader Election",
+    "skills": [
+      "System Design",
+      "Computer Networks"
+    ],
+    "roles": [
+      "Backend Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "conceptual",
+    "question": "During a network partition in a 5-node clustered database, 2 nodes are isolated from the other 3. How does quorum-based consensus prevent split-brain writes, and why is an odd cluster size standard?",
+    "reference_answer": "A quorum requires strictly more than half of the cluster nodes to agree (`floor(N/2) + 1`), so in a 5-node cluster a majority is 3 nodes. The isolated 2-node partition cannot form a quorum, cannot elect a new leader, and refuses writes (or steps down if it held leadership), while the 3-node side continues safely. An odd number of nodes maximizes fault tolerance per node: both 5 and 6 nodes tolerate at most 2 failures, while 4 nodes only tolerate 1, so even counts add cost and write latency without improving resilience.",
+    "expected_key_points": [
+      "Defines strict majority quorum (`floor(N/2)+1`) ensuring at most one writable partition",
+      "Explains how the minority partition steps down or blocks writes",
+      "Shows why odd counts (3, 5) beat even counts (4, 6) for fault tolerance efficiency"
+    ],
+    "common_misconceptions": [
+      "Thinking a 2-node cluster with a heartbeating primary/backup can safely auto-failover without a tie-breaker/witness",
+      "Assuming 4 nodes tolerate 2 failures when losing 2 leaves no strict majority"
+    ],
+    "follow_ups": [
+      "What role does a Raft term number or epoch play when an old leader reconnects after a partition heals?",
+      "When might a system choose AP availability over CP quorum safety during a partition?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-be-h-010",
+    "category": "technical",
+    "topic": "Tail Latency Amplification and Hedged Requests",
+    "skills": [
+      "System Design",
+      "Monitoring and Logging"
+    ],
+    "roles": [
+      "Backend Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "A gateway fans out in parallel to 15 downstream microservices where each service has a p99 latency of 100ms, yet the gateway's p99 latency exceeds 400ms. Why does this happen, and how can you reduce it without overloading downstream services?",
+    "reference_answer": "With parallel fan-out, the overall response waits for the slowest of the 15 calls, so the probability that at least one call hits its tail increases sharply—even independent 1% tails compound to roughly `1 - 0.99^15 ≈ 14%` of requests experiencing a p99+ stall. You can mitigate tail amplification using hedged requests: send a duplicate read request to another replica only after a short delay (around p95) and cancel whichever finishes second, bounded by a strict retry budget (e.g., max 5% extra traffic) and idempotency guarantees. Pair this with profiling the root cause of tails (GC pauses, noisy neighbors, lock contention, queueing) and considering response degradation for non-critical fan-out branches.",
+    "expected_key_points": [
+      "Explains tail-latency amplification math in parallel fan-out",
+      "Describes delayed hedged requests for idempotent reads with cancellation",
+      "Enforces retry/hedging budgets to avoid amplifying load during outages",
+      "Includes root-cause investigation and optional partial/graceful degradation"
+    ],
+    "common_misconceptions": [
+      "Only tracking average latency instead of p95/p99 histograms",
+      "Applying unthrottled hedged requests to non-idempotent writes or during brownouts"
+    ],
+    "follow_ups": [
+      "Why does hedging fail catastrophically if downstream latency is high due to saturation rather than transient jitter?",
+      "How would you separate true server processing time from queueing delay in your metrics?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-be-h-011",
+    "category": "technical",
+    "topic": "Event Sourcing and Schema Upcasting",
+    "skills": [
+      "Database Design",
+      "System Design"
+    ],
+    "roles": [
+      "Backend Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "A team using event sourcing needs to rename fields and split an event type in their immutable event log containing 500 million historical events. How should they evolve event schemas safely?",
+    "reference_answer": "Never mutate historical events in place; treat old event versions as immutable facts with explicit schema versions in metadata. Implement upcasters in the read/replay pipeline that transform older event versions (`v1`) on the fly into the current domain shape (`v2`) before passing them to aggregates or projections. To keep aggregate reconstruction fast as streams grow, combine upcasting with periodic snapshots and test old persisted event fixtures in CI so deployments never break replay.",
+    "expected_key_points": [
+      "Preserves immutability of historical events instead of rewriting history",
+      "Uses versioned event schemas and chained upcasters during deserialization/replay",
+      "Mentions snapshots to bound replay latency for long-lived aggregates",
+      "Notes backward-compatibility testing against archived event payloads"
+    ],
+    "common_misconceptions": [
+      "Running `UPDATE` migrations directly on the append-only event store to rename fields",
+      "Overwriting event payloads without versioning when semantics change"
+    ],
+    "follow_ups": [
+      "How do you handle a GDPR right-to-erasure request when personal data is stored inside an immutable event log?",
+      "When should you introduce a new event type instead of upcasting an existing one?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-be-h-012",
+    "category": "technical",
+    "topic": "Query Planner Regressions and Data Skew",
+    "skills": [
+      "PostgreSQL",
+      "Query Optimization"
+    ],
+    "roles": [
+      "Backend Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "A parameterized SQL query in PostgreSQL runs in 2ms for most tenants but suddenly takes 45 seconds after a few executions, even though the table has the right indexes. What could cause this, and how do you diagnose it?",
+    "reference_answer": "PostgreSQL can switch from custom plans (tailored to specific parameter values) to a generic plan after several executions of a prepared statement. On skewed data—such as one enterprise tenant owning 40% of rows while most own 0.01%—a generic plan optimized for the average row count may pick a nested-loop index scan that explodes for the huge tenant or a sequential scan that hurts small tenants. Diagnose using `EXPLAIN (ANALYZE, BUFFERS)` with realistic parameters, inspect `pg_stats` for correlation/skew and stale statistics, run `ANALYZE` or increase `default_statistics_target`, and consider `plan_cache_mode = force_custom_plan`, partial indexes, or query hints/rewrites.",
+    "expected_key_points": [
+      "Explains custom vs generic prepared-statement plan switching under data skew",
+      "Uses `EXPLAIN (ANALYZE, BUFFERS)` and `pg_stats` to compare estimated vs actual rows",
+      "Proposes tuning statistics (`ANALYZE`, stats target), `force_custom_plan`, or partial indexes"
+    ],
+    "common_misconceptions": [
+      "Assuming adding another index automatically fixes severe cardinality-estimation errors",
+      "Running plain `EXPLAIN` without `ANALYZE` and trusting estimated row counts"
+    ],
+    "follow_ups": [
+      "How do multi-column extended statistics (`CREATE STATISTICS`) help when two filtered columns are strongly correlated?",
+      "Why might increasing `work_mem` change a plan from spilling hash/sort to disk to running in memory?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-e-001",
+    "category": "technical",
+    "topic": "Lists vs Tuples vs Sets",
+    "skills": [
+      "Python",
+      "Data Structures and Algorithms"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "In Python, how do `list`, `tuple`, and `set` differ in mutability, ordering, lookup performance, and typical use cases?",
+    "reference_answer": "A `list` is an ordered, mutable sequence ideal for homogeneous collections that grow or reorder, with O(n) membership tests. A `tuple` is an ordered, immutable sequence commonly used for fixed heterogeneous records or dictionary keys when its contents are hashable, and it uses slightly less memory. A `set` is an unordered collection of unique hashable elements backed by a hash table, providing O(1) average-time membership checks and set operations like union and intersection.",
+    "expected_key_points": [
+      "Contrasts mutability of `list`/`set` vs immutability of `tuple`",
+      "Identifies O(1) average membership lookup in `set` vs O(n) in `list`/`tuple`",
+      "Notes hashability requirement for `set` elements and `tuple` dict keys"
+    ],
+    "common_misconceptions": [
+      "Believing a tuple guarantees deep immutability even when it holds a mutable list inside",
+      "Using a list for repeated `x in collection` checks on large datasets instead of a set"
+    ],
+    "follow_ups": [
+      "Why can't you put a tuple containing a list into a Python `set`?",
+      "When would you prefer `frozenset` over `set`?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-e-002",
+    "category": "technical",
+    "topic": "`*args` and `**kwargs` Mechanics",
+    "skills": [
+      "Python"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "What do `*args` and `**kwargs` do in a Python function definition versus a function call, and when is using them helpful or harmful?",
+    "reference_answer": "In a function definition, `*args` collects extra positional arguments into a tuple and `**kwargs` collects extra keyword arguments into a dictionary. At a call site, `*seq` unpacks an iterable into positional arguments and `**mapping` unpacks a dictionary into keyword arguments. They are very useful for decorators, wrappers, and forwarding APIs, but overusing them in core domain functions hides the explicit signature from readers, IDEs, and static type checkers.",
+    "expected_key_points": [
+      "Distinguishes packing in definitions from unpacking at call sites",
+      "Notes `args` is a tuple and `kwargs` is a dict",
+      "Explains trade-off between forwarding flexibility and clear signatures/typing"
+    ],
+    "common_misconceptions": [
+      "Thinking the names `args` and `kwargs` are reserved Python keywords rather than conventions",
+      "Modifying `kwargs` inside a function and expecting the caller's dictionary to mutate"
+    ],
+    "follow_ups": [
+      "What do bare `*` and `/` do in a Python function signature?",
+      "How do you pass a dictionary's values as keyword arguments while overriding one specific key?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-e-003",
+    "category": "technical",
+    "topic": "Exception Chaining (`raise ... from`)",
+    "skills": [
+      "Python",
+      "Debugging"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "What is the difference between `raise CustomError(...)`, `raise CustomError(...) from err`, and `raise CustomError(...) from None` inside an `except` block?",
+    "reference_answer": "A plain `raise CustomError(...)` inside an `except` block sets `__context__` automatically so Python prints that the new exception happened during handling of the original. Using `from err` explicitly chains `__cause__`, clearly signaling an intentional translation from a lower-level error to a domain error. Using `from None` suppresses the original exception context from tracebacks, which is useful when the underlying error is noisy or could leak sensitive details.",
+    "expected_key_points": [
+      "Explains implicit `__context__` vs explicit `__cause__` chaining",
+      "Describes when `from err` improves debuggability across abstraction layers",
+      "Notes `from None` suppresses noisy or sensitive chained tracebacks"
+    ],
+    "common_misconceptions": [
+      "Catching `Exception as e` and raising a new message without chaining, or using bare `raise` incorrectly",
+      "Using `from None` indiscriminately and hiding root causes needed in production logs"
+    ],
+    "follow_ups": [
+      "What is the difference between `raise` and `raise e` when re-raising the same exception?",
+      "How do `from err` tracebacks affect automated error-tracking tools?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-e-004",
+    "category": "technical",
+    "topic": "Dictionary Keys and Hashability",
+    "skills": [
+      "Python",
+      "Data Structures and Algorithms"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "debugging",
+    "question": "Why does Python raise `TypeError: unhashable type: 'list'` when you try to use a list as a dictionary key, and what invariant must custom keys satisfy?",
+    "reference_answer": "Dictionaries locate keys by computing `hash(key)` to find a hash-table bucket, so a key's hash must remain constant for as long as it resides in the dict. Lists are mutable, so if they were hashable, mutating a list after insertion would change its hash and make the entry unfindable. Any custom key class must satisfy the hash-equality contract: if `a == b`, then `hash(a) == hash(b)`, and ideally derive both from immutable attributes.",
+    "expected_key_points": [
+      "Connects dictionary lookup to stable hash values",
+      "Explains why mutable built-ins like `list`, `dict`, and `set` are unhashable",
+      "States the contract: equal objects must produce equal hashes"
+    ],
+    "common_misconceptions": [
+      "Believing unequal objects can never share the same hash value",
+      "Overriding `__eq__` on a custom class without realizing Python sets `__hash__ = None` automatically"
+    ],
+    "follow_ups": [
+      "What happens if you mutate a field used in `__hash__` after inserting an object into a `set`?",
+      "Why does `dict` allow `True` and `1` to collide into the same key?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-e-005",
+    "category": "technical",
+    "topic": "`dataclass` vs `NamedTuple` vs Regular Classes",
+    "skills": [
+      "Python",
+      "Object-Oriented Programming"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "When choosing how to model a lightweight record in Python, how do you decide between `@dataclass`, `typing.NamedTuple`, and a regular class?",
+    "reference_answer": "Use `@dataclass` for structured domain records that benefit from generated `__init__`, `__repr__`, and `__eq__`, optional mutability or `frozen=True`, defaults, and `slots=True` for lower memory. Use `NamedTuple` when you want a lightweight immutable tuple-compatible record that supports unpacking, indexing, and minimal memory overhead. Use a regular class when the object is primarily behavior-driven, manages complex lifecycle/resources, or needs custom initialization logic that outgrows dataclass ergonomics.",
+    "expected_key_points": [
+      "Compares mutability, tuple unpacking, and generated boilerplate",
+      "Mentions `frozen=True` and `slots=True` on dataclasses",
+      "Explains when a plain class is clearer than data containers"
+    ],
+    "common_misconceptions": [
+      "Setting a mutable default directly like `tags: list[str] = []` in a dataclass instead of `field(default_factory=list)`",
+      "Assuming `NamedTuple` fields can be mutated in place"
+    ],
+    "follow_ups": [
+      "Why does `@dataclass` raise a `ValueError` if you assign a mutable list literal as a default?",
+      "What does `__post_init__` let you do in a frozen vs non-frozen dataclass?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-e-006",
+    "category": "technical",
+    "topic": "`if __name__ == '__main__':` Guard",
+    "skills": [
+      "Python",
+      "Software Engineering"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "scenario",
+    "question": "A teammate writes a helper script that runs a database cleanup at the top level of the file. When you import one utility function from it in a unit test, the cleanup runs immediately. Why, and how do you fix it?",
+    "reference_answer": "In Python, importing a module executes all of its top-level statements immediately. When a file is run directly (`python script.py`), its `__name__` attribute is set to `'__main__'`; when imported, `__name__` is the module's import path. Moving the execution logic into a `main()` function guarded by `if __name__ == '__main__': main()` keeps the module safe to import in tests or other scripts while preserving CLI execution.",
+    "expected_key_points": [
+      "Explains that import executes top-level module code",
+      "Contrasts `__name__ == '__main__'` during direct execution vs import",
+      "Recommends isolating side-effecting entry logic inside a `main()` function"
+    ],
+    "common_misconceptions": [
+      "Assuming Python only executes functions or classes on import and skips standalone calls",
+      "Putting heavy I/O or global mutable state setup outside the guard"
+    ],
+    "follow_ups": [
+      "Why is `if __name__ == '__main__':` especially critical on Windows or macOS when using `multiprocessing`?",
+      "How does `pyproject.toml` `[project.scripts]` relate to `main()` entry points?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-e-007",
+    "category": "technical",
+    "topic": "f-Strings, Lazy Logging, and SQL Injection",
+    "skills": [
+      "Python",
+      "Web Security"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "debugging",
+    "question": "During a code review you see f-strings used in both `logger.debug(f'User {user_id} data: {expensive()}')` and `cursor.execute(f'SELECT * FROM users WHERE email = \"{email}\"')`. What problems does each line introduce?",
+    "reference_answer": "In the SQL line, interpolating user input directly into a query string creates a critical SQL injection vulnerability; it must use parameterized queries (`cursor.execute('... WHERE email = %s', (email,))`) so the driver separates code from data. In the logging line, the f-string eagerly evaluates `expensive()` and allocates the formatted string even when `DEBUG` logging is disabled. Using lazy `%`-style formatting (`logger.debug('User %s data: %s', user_id, ...)` or checking `logger.isEnabledFor(logging.DEBUG)`) avoids wasted work when the log level is suppressed.",
+    "expected_key_points": [
+      "Flags SQL injection risk and mandates parameterized queries",
+      "Explains eager evaluation cost of f-strings in suppressed log calls",
+      "Recommends lazy logging or `isEnabledFor` guards"
+    ],
+    "common_misconceptions": [
+      "Thinking escaping quotes manually with `.replace()` makes f-string SQL safe",
+      "Believing `logger.debug(f'...')` skips string formatting when the level is `INFO`"
+    ],
+    "follow_ups": [
+      "If you pass `expensive()` as an argument to `logger.debug('... %s', expensive())`, is `expensive()` still evaluated?",
+      "How does structured logging (key-value extras) improve over interpolated log strings?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-e-008",
+    "category": "technical",
+    "topic": "Iterators, Iterables, and Single-Pass Exhaustion",
+    "skills": [
+      "Python"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "debugging",
+    "question": "A function accepts `items`, logs `print(f'Processing {len(list(items))} items')`, and then loops `for item in items: process(item)`. When callers pass a generator, zero items get processed. Why?",
+    "reference_answer": "An iterator (including a generator) maintains internal traversal state and can only be consumed once, whereas a reusable iterable like a `list` creates a fresh iterator on each pass. Calling `list(items)` exhausts the generator to the end, raising `StopIteration` internally, so the subsequent `for` loop immediately sees an empty iterator. Fix this by converting `items = list(items)` once if it fits in memory and you need the length, or by counting items during the single processing pass to preserve streaming memory usage.",
+    "expected_key_points": [
+      "Distinguishes reusable iterables from single-pass stateful iterators/generators",
+      "Explains how `list(items)` silently exhausts a generator before the loop",
+      "Offers single-pass counting vs materializing once as appropriate fixes"
+    ],
+    "common_misconceptions": [
+      "Assuming every object usable in a `for` loop can be iterated multiple times",
+      "Calling `list()` on a huge generator purely for logging and defeating streaming"
+    ],
+    "follow_ups": [
+      "What methods define Python's iterator protocol (`__iter__` and `__next__`)?",
+      "Why does `itertools.tee` still consume memory if one branch lags far behind the other?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-e-009",
+    "category": "technical",
+    "topic": "`try / except / else / finally` Control Flow",
+    "skills": [
+      "Python"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "What is the purpose of the `else` block in a Python `try / except / else / finally` statement, and how does it differ from simply putting code at the end of the `try` block?",
+    "reference_answer": "The `else` block runs only if the `try` block completes with no exception, while `finally` always runs afterward for cleanup regardless of success or failure. Putting post-success code in `else` narrows the `try` block to only the line(s) expected to raise the caught exception. That prevents accidentally swallowing an unrelated bug thrown by follow-up processing code under the same `except` clause.",
+    "expected_key_points": [
+      "Clearly describes execution order of `try`, `except`, `else`, and `finally`",
+      "Explains why narrowing `try` via `else` avoids catching unintended exceptions",
+      "Notes `finally` always runs even on `return` or unhandled exceptions"
+    ],
+    "common_misconceptions": [
+      "Thinking `else` runs when an exception is caught (like an `if/else`)",
+      "Returning a value inside `finally`, which silently overrides exceptions or earlier `return` values"
+    ],
+    "follow_ups": [
+      "What happens if a `try` block executes `return 1` and the `finally` block executes `return 2`?",
+      "When is a `with` context manager preferable to a manual `try / finally`?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-e-010",
+    "category": "technical",
+    "topic": "Resolving Circular Imports",
+    "skills": [
+      "Python",
+      "Software Engineering"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "scenario",
+    "question": "Module `users.py` imports `Order` from `orders.py`, and `orders.py` imports `User` from `users.py`, causing an `ImportError: cannot import name ...` at startup. How do you fix this cleanly?",
+    "reference_answer": "Circular imports usually indicate tightly coupled modules executing top-level lookups before the other module finishes initializing. The cleanest fix is refactoring shared types or domain logic into a third module that both import, flattening the dependency graph into a DAG. If the import is only needed for static type annotations, guard it with `if TYPE_CHECKING:` (and quoted annotations or `from __future__ import annotations`); local function-level imports are a pragmatic last resort.",
+    "expected_key_points": [
+      "Explains why partially initialized modules cause `ImportError` / `AttributeError`",
+      "Recommends extracting shared types/contracts into a separate module as the primary fix",
+      "Mentions `typing.TYPE_CHECKING` for type-only circular dependencies"
+    ],
+    "common_misconceptions": [
+      "Moving all imports inside functions across the codebase instead of fixing coupling",
+      "Ignoring import order without understanding that module top-level code runs sequentially"
+    ],
+    "follow_ups": [
+      "Why might `import orders` succeed while `from orders import Order` fails in a circular import?",
+      "How can `from __future__ import annotations` interact with runtime introspection tools like Pydantic?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-m-001",
+    "category": "technical",
+    "topic": "Method Resolution Order (MRO) and `super()`",
+    "skills": [
+      "Python",
+      "Object-Oriented Programming"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "conceptual",
+    "question": "In a Python diamond multiple-inheritance hierarchy (`class D(B, C)` where both inherit from `A`), how does Python decide which method runs, and how does `super()` behave?",
+    "reference_answer": "Python computes a deterministic linearized Method Resolution Order (MRO) using the C3 linearization algorithm, accessible via `D.__mro__` or `D.mro()`, ensuring every class appears before its parents while preserving left-to-right base order. `super()` does not necessarily call the lexical parent class; it dispatches to the next class in the runtime instance's MRO. Because of this, cooperative multiple inheritance requires every class in the hierarchy to call `super()` consistently (often accepting `**kwargs`) so base class `A` runs once rather than twice or being skipped.",
+    "expected_key_points": [
+      "References C3 linearization and `cls.__mro__`",
+      "Clarifies that `super()` calls the next class in the MRO, not always the direct parent",
+      "Explains cooperative `super()` and why direct `Base.__init__(self)` breaks diamond hierarchies"
+    ],
+    "common_misconceptions": [
+      "Assuming `super()` inside `B` always invokes `A` even when invoked on an instance of `D(B, C)`",
+      "Calling `A.__init__(self)` directly in both `B` and `C`, causing duplicate initialization"
+    ],
+    "follow_ups": [
+      "When does Python raise a `TypeError: Cannot create a consistent method resolution order (MRO)`?",
+      "Why do dataclasses or mixins sometimes struggle with positional arguments in cooperative `super().__init__`?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-m-002",
+    "category": "technical",
+    "topic": "`functools.lru_cache` Memory Leak on Methods",
+    "skills": [
+      "Python",
+      "Debugging"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "A developer decorates an instance method with `@functools.lru_cache(maxsize=128)` inside a request-scoped service class. Over time, memory usage climbs steadily and instances are never garbage collected. Why?",
+    "reference_answer": "`lru_cache` stores references to all passed arguments as part of the cache key, and for an instance method the first argument is `self`. Because the cache lives on the function object attached to the class rather than on each instance, the cache retains strong references to up to 128 service instances—keeping them and everything they reference alive indefinitely. Avoid applying `lru_cache` directly to instance methods; instead, cache a module-level pure function keyed by primitive identifiers, move the logic to a `@staticmethod`, or store a bounded per-instance cache (or `weakref` wrapper).",
+    "expected_key_points": [
+      "Identifies that `self` is retained strongly in the class-level cache key",
+      "Explains why short-lived instances fail to be garbage collected",
+      "Offers clean alternatives: pure/static cached helper keyed by IDs or per-instance cache"
+    ],
+    "common_misconceptions": [
+      "Assuming the cache is automatically cleared when a service instance goes out of scope",
+      "Using `lru_cache(maxsize=None)` in long-running services with unbounded input keys"
+    ],
+    "follow_ups": [
+      "What happens if an instance method cached with `lru_cache` lives on a class that is unhashable?",
+      "How does `cache_info()` help diagnose poor cache hit rates or thrashing?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-m-003",
+    "category": "technical",
+    "topic": "`asyncio.gather` vs `asyncio.TaskGroup`",
+    "skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "scenario",
+    "question": "Your async endpoint fires three concurrent HTTP calls to populate a dashboard. With `asyncio.gather()`, when one call fails immediately with an exception, the other two keep running in the background and consume resources. How does `asyncio.TaskGroup` (Python 3.11+) improve this?",
+    "reference_answer": "`asyncio.TaskGroup` implements structured concurrency: when any task inside the `async with` block raises an unhandled exception, the task group automatically cancels all remaining sibling tasks and waits for them to finish before exiting the block. Instead of losing subsequent exceptions or leaking orphan background tasks, it surfaces all failures together in an `ExceptionGroup` (handled cleanly with `except*`). With `asyncio.gather()`, you get either the first error while sibling tasks linger (`return_exceptions=False`) or you must manually inspect results and cancel tasks yourself.",
+    "expected_key_points": [
+      "Contrasts structured concurrency cancellation in `TaskGroup` vs lingering tasks in `gather`",
+      "Mentions `ExceptionGroup` and `except*` handling for multiple concurrent failures",
+      "Notes that `TaskGroup` waits for sibling cleanup before propagating errors"
+    ],
+    "common_misconceptions": [
+      "Thinking `asyncio.gather()` automatically cancels all other tasks on the first exception",
+      "Catching `Exception` instead of handling `ExceptionGroup` when multiple `TaskGroup` tasks fail"
+    ],
+    "follow_ups": [
+      "When would you still choose `asyncio.gather(..., return_exceptions=True)` over `TaskGroup`?",
+      "What happens if you catch `asyncio.CancelledError` inside a task and swallow it?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-m-004",
+    "category": "technical",
+    "topic": "Django ORM N+1 Queries",
+    "skills": [
+      "Django",
+      "Query Optimization"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "A Django REST endpoint serializing 100 orders takes 2 seconds and executes 201 SQL queries: each order accesses `order.customer.name` and iterates over `order.items.all()`. How do you diagnose and fix this?",
+    "reference_answer": "This is the classic N+1 query problem caused by lazy evaluation of related objects inside a loop: 1 query fetches the 100 orders, 100 fetch each `customer` ForeignKey, and 100 fetch each order's `items` reverse relation. Fix it using `select_related('customer')` for single-valued relationships (ForeignKey/OneToOne), which performs a SQL `JOIN`, and `prefetch_related('items')` for multi-valued relationships (reverse FK/ManyToMany), which executes one extra `IN (...)` query and joins in Python. Verify with `django-debug-toolbar`, `connection.queries`, or `assertNumQueries` in automated tests.",
+    "expected_key_points": [
+      "Diagnoses the 1 + 100 + 100 lazy-loading pattern",
+      "Applies `select_related` for FK/1:1 (SQL JOIN) and `prefetch_related` for reverse/M2M",
+      "Mentions verifying query counts with `assertNumQueries` or query logging"
+    ],
+    "common_misconceptions": [
+      "Calling `.filter()` on a prefetched relation inside the loop, which bypasses the prefetch cache and re-queries the DB",
+      "Using `select_related` for ManyToMany fields (which Django rejects)"
+    ],
+    "follow_ups": [
+      "When should you use `Prefetch(..., queryset=...)` instead of a plain `prefetch_related` string?",
+      "How can `only()` or `values()` accidentally trigger extra queries if misused with serializers?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-m-005",
+    "category": "technical",
+    "topic": "FastAPI Dependency Injection Lifecycles",
+    "skills": [
+      "FastAPI",
+      "Python"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "scenario",
+    "question": "In FastAPI, how does a `yield` dependency manage a database session per request, what happens if an endpoint raises an exception, and how is dependency caching scoped within a single request?",
+    "reference_answer": "Code before `yield` runs before the path operation and provides the dependency value (such as a SQLAlchemy session); code after `yield` runs as teardown after the response finishes, whether the endpoint succeeded or raised an exception, making a `try ... finally` block essential for guaranteed closing and rollback handling. By default (`use_cache=True`), FastAPI caches each dependency's result within a single request tree so multiple sub-dependencies requesting the same `get_db` receive the same session instance. Teardown executes after response generation, though exceptions raised inside a `yield` dependency's `finally` require careful handling when headers are already sent.",
+    "expected_key_points": [
+      "Explains setup before `yield` and guaranteed teardown after `yield`",
+      "Describes per-request dependency caching (`use_cache=True` by default)",
+      "Notes proper rollback/close handling inside `try/except/finally`"
+    ],
+    "common_misconceptions": [
+      "Assuming FastAPI caches `Depends()` results globally across all users/requests",
+      "Doing expensive connection creation or omitting `finally` cleanup in `yield` dependencies"
+    ],
+    "follow_ups": [
+      "How does `app.dependency_overrides` help test FastAPI endpoints cleanly?",
+      "Why should a background task not reuse a request-scoped `yield` database session?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-m-006",
+    "category": "technical",
+    "topic": "Monkeypatching vs Dependency Injection in Tests",
+    "skills": [
+      "Python",
+      "Unit Testing"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "conceptual",
+    "question": "When testing Python services that call external APIs or databases, how do you decide between `unittest.mock.patch` (monkeypatching) and explicit dependency injection?",
+    "reference_answer": "Explicit dependency injection passes collaborators (like an HTTP client, repository, or clock) into constructors or functions, making tests clean, refactor-safe, and easy to swap with lightweight fakes or stubs. `unittest.mock.patch` is convenient for legacy code or global seams you cannot easily inject, but it couples tests tightly to internal import paths and call details—breaking when modules are reorganized even if behavior is unchanged. Prefer DI with simple fakes for core business logic and reserve patching for thin integration boundaries or third-party globals.",
+    "expected_key_points": [
+      "Contrasts explicit DI/fakes against `mock.patch` coupling to import paths",
+      "Notes the classic pitfall of patching where a symbol is defined instead of where it is looked up",
+      "Recommends fakes for core domain behavior and minimal mocking at boundaries"
+    ],
+    "common_misconceptions": [
+      "Patching `module_a.func` when `module_b` already did `from module_a import func`",
+      "Over-mocking internal private helpers so tests pass while real integrations break"
+    ],
+    "follow_ups": [
+      "Why does `from requests import get` break a test that patches `requests.get`?",
+      "How do `typing.Protocol` interfaces make fake collaborators cleaner in pytest?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-m-007",
+    "category": "technical",
+    "topic": "Floating-Point Precision and `Decimal`",
+    "skills": [
+      "Python",
+      "Software Engineering"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "A Python billing calculation sums `0.1 + 0.2` and checks `total == 0.3`, unexpectedly marking invoices as underpaid. Why does this happen, and how should you represent money in Python?",
+    "reference_answer": "Python `float` uses IEEE 754 binary floating point, where base-10 fractions like `0.1` and `0.2` cannot be represented exactly, producing `0.30000000000000004`. For financial amounts, use `decimal.Decimal` constructed from strings (e.g., `Decimal('0.10')`)—never from floats—or store integer minor units (like cents) with explicit rounding rules (`ROUND_HALF_EVEN` or `ROUND_HALF_UP`). For scientific/tolerance comparisons where floats are appropriate, use `math.isclose()` instead of exact `==`.",
+    "expected_key_points": [
+      "Explains IEEE 754 binary representation error for base-10 fractions",
+      "Recommends `Decimal` from strings or integer minor units for money",
+      "Mentions explicit rounding modes and `math.isclose()` for float comparisons"
+    ],
+    "common_misconceptions": [
+      "Writing `Decimal(0.1)` instead of `Decimal('0.1')`, which preserves the binary float error",
+      "Using `round(val, 2)` on floats without realizing rounding behavior and binary storage stay imprecise"
+    ],
+    "follow_ups": [
+      "What is banker's rounding (`ROUND_HALF_EVEN`), which Python uses by default?",
+      "How should you serialize `Decimal` values safely across JSON APIs and databases?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-m-008",
+    "category": "technical",
+    "topic": "Flask Application and Request Contexts",
+    "skills": [
+      "Flask",
+      "Python"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "A developer spawns a background thread inside a Flask route and passes `request.json` or tries to access `current_app.config` inside the thread, triggering `RuntimeError: Working outside of application/request context`. Why?",
+    "reference_answer": "Flask uses context-local proxies (`current_app`, `g`, `request`, `session`) backed by `contextvars` so concurrent requests see isolated state without passing objects everywhere. A newly spawned thread does not automatically inherit the active request or application context from the handler thread. To fix it, extract the plain data you need (like the parsed payload dict or config values) before launching the thread, or explicitly push `with app.app_context():` inside the worker when it truly needs app-level extensions.",
+    "expected_key_points": [
+      "Explains Flask's context-local proxies (`request`, `current_app`, `g`)",
+      "Identifies why new threads fail with `Working outside of context`",
+      "Recommends passing plain extracted data or pushing `app.app_context()` explicitly"
+    ],
+    "common_misconceptions": [
+      "Treating `request` or `current_app` as ordinary thread-safe globals",
+      "Pushing `app_context()` when expecting `request` data to be available outside the request lifecycle"
+    ],
+    "follow_ups": [
+      "What is the difference between Flask's application context and request context?",
+      "Why does `g` not persist data across separate HTTP requests?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-h-001",
+    "category": "technical",
+    "topic": "Metaclasses vs `__init_subclass__`",
+    "skills": [
+      "Python",
+      "Object-Oriented Programming"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "You are designing a Python framework where every subclass of `BasePlugin` must automatically validate required attributes and register itself in a central registry. Would you reach for a metaclass or `__init_subclass__`, and why?",
+    "reference_answer": "Prefer `__init_subclass__` (PEP 487) for subclass registration and validation because it is simpler, composable with inheritance, and avoids metaclass conflicts when users combine two base classes from different libraries. Metaclasses should be reserved for deeper class-creation interception—such as modifying namespaces before class body execution via `__prepare__`, customizing `isinstance`/`issubclass` hooks, or building full declarative ORMs. Using a metaclass unnecessarily increases cognitive load and creates `TypeError: metaclass conflict` for downstream consumers.",
+    "expected_key_points": [
+      "Prefers `__init_subclass__` for simple registration and validation hooks",
+      "Identifies metaclass conflicts as a major composition drawback",
+      "Notes legitimate metaclass uses like `__prepare__` or custom class-level protocols"
+    ],
+    "common_misconceptions": [
+      "Reaching for a custom metaclass whenever subclass customization is needed",
+      "Forgetting to call `super().__init_subclass__(**kwargs)` in cooperative base classes"
+    ],
+    "follow_ups": [
+      "How can a class decorator solve a similar problem, and what limitation does it have for subclasses?",
+      "What is the difference between `type.__new__` and `type.__init__` inside a metaclass?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-h-002",
+    "category": "technical",
+    "topic": "Multiprocessing `fork` vs `spawn` Deadlocks",
+    "skills": [
+      "Python",
+      "Operating Systems"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "On Linux, a multithreaded Python service occasionally hangs permanently right after starting a `multiprocessing.Pool` worker. Why does this happen, and how do you eliminate the deadlock?",
+    "reference_answer": "On Linux, Python traditionally defaults to the `fork` start method, which duplicates the parent process's address space—including locks—but only copies the calling thread. If another thread held an internal lock (such as a logging lock, allocator lock, or database/OpenSSL mutex) at the moment of `fork()`, that lock stays permanently locked in the child process with no thread left to release it, causing a deadlock. Fix this by using the `spawn` or `forkserver` start method (Python 3.14 also moves away from `fork` by default on POSIX), and guard entry points with `if __name__ == '__main__':`.",
+    "expected_key_points": [
+      "Explains that `fork()` copies only the calling thread while preserving locked mutexes",
+      "Connects hangs to logging, malloc, or third-party C/library locks held by other threads",
+      "Recommends `spawn` or `forkserver` start methods (and creating pools before spawning threads)"
+    ],
+    "common_misconceptions": [
+      "Assuming `fork()` is always safe as long as you only use pure Python code",
+      "Increasing pool timeouts instead of addressing the fork-after-threads hazard"
+    ],
+    "follow_ups": [
+      "What is the startup and pickling trade-off when switching from `fork` to `spawn`?",
+      "Why does `forkserver` offer a middle ground between `fork` and `spawn` on Linux?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-h-003",
+    "category": "technical",
+    "topic": "Backpressure in `asyncio` Queues and Streams",
+    "skills": [
+      "Python",
+      "System Design"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "An `asyncio` ingestion service consumes events from a fast websocket and dispatches work via `asyncio.create_task()` into an unbounded queue, eventually getting OOMKilled during traffic spikes. How do you design proper backpressure?",
+    "reference_answer": "Replace unbounded queues and fire-and-forget `create_task()` calls with a bounded `asyncio.Queue(maxsize=N)` and a fixed pool of consumer workers so `await queue.put(item)` naturally suspends producers when memory fills. On stream writers, call `await writer.drain()` after writes to pause until the OS socket buffer drops below its high-water mark, and apply a concurrency semaphore for outbound fan-out. Finally, define an explicit overload policy—throttling upstream, shedding low-priority messages, or returning 429/503—when bounded buffers stay full.",
+    "expected_key_points": [
+      "Uses bounded `asyncio.Queue(maxsize=N)` and fixed worker pools instead of unbounded task spawning",
+      "Mentions `await writer.drain()` for socket-level write backpressure",
+      "Includes an explicit overload/shedding policy when consumers cannot keep up"
+    ],
+    "common_misconceptions": [
+      "Calling `asyncio.create_task()` in a loop without tracking references or bounding concurrency",
+      "Thinking `async`/`await` automatically provides backpressure without bounded buffers"
+    ],
+    "follow_ups": [
+      "Why can unreferenced tasks created with `asyncio.create_task()` be garbage collected mid-execution?",
+      "How does `asyncio.Semaphore` interact with request timeouts when waiting to acquire a slot?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-h-004",
+    "category": "technical",
+    "topic": "Free-Threaded CPython and Thread Safety",
+    "skills": [
+      "Python",
+      "Operating Systems"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "conceptual",
+    "question": "In free-threaded CPython builds (PEP 703, no GIL), why might existing multi-threaded Python code that previously seemed safe suddenly exhibit race conditions or data corruption?",
+    "reference_answer": "Even though the GIL was never a substitute for application-level synchronization, it historically masked many compound read-modify-write races and C-extension assumptions by allowing only one thread to execute bytecode at a time. Without the GIL, multiple threads execute Python bytecode truly in parallel on separate CPU cores, exposing non-atomic shared state updates (like `counter += 1`, check-then-set on dicts, or lazy singleton initialization) and unsafe C extensions lacking internal locking. Code must use explicit `threading.Lock` or `Queue` synchronization, favor immutable data structures, and audit C extensions for free-threading compatibility.",
+    "expected_key_points": [
+      "Explains that the GIL previously hid compound race conditions without making code truly thread-safe",
+      "Identifies non-atomic operations (`+=`, check-then-act) and C-extension state as newly exposed hazards",
+      "Recommends explicit locks, thread-safe queues, and auditing native extensions"
+    ],
+    "common_misconceptions": [
+      "Assuming Python's `list.append()` or `counter += 1` is always safe without synchronization",
+      "Expecting single-threaded performance to automatically improve when disabling the GIL"
+    ],
+    "follow_ups": [
+      "Why does `counter += 1` remain a race condition even when a single GIL exists?",
+      "What happens if a Python process loads an older C extension that hasn't declared GIL-free safety?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-h-005",
+    "category": "technical",
+    "topic": "SQLAlchemy Session Scopes and Detached Instances",
+    "skills": [
+      "Python",
+      "Database Management Systems"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "A Python service returns a SQLAlchemy ORM object from a repository function that closes its `Session`, and the caller later throws `DetachedInstanceError` when reading `user.orders`. Why does this happen, and how do you architect around it?",
+    "reference_answer": "By default in SQLAlchemy, relationships are lazy-loaded and attributes expire on commit (`expire_on_commit=True`). Once the session closes, the ORM instance is detached and has no database connection left to issue lazy SQL queries for `user.orders` or expired attributes. Fix the boundary cleanly by returning immutable DTOs/schemas populated inside the session, eagerly loading required relationships (`selectinload` / `joinedload`) before closing, or passing the unit-of-work session explicitly across the service call rather than leaking live ORM entities.",
+    "expected_key_points": [
+      "Explains `DetachedInstanceError` from lazy loading / `expire_on_commit` after session close",
+      "Recommends eager loading (`selectinload`/`joinedload`) and mapping to DTOs at repository boundaries",
+      "Mentions scoping sessions as a unit-of-work per request or task"
+    ],
+    "common_misconceptions": [
+      "Enabling `expire_on_commit=False` globally without realizing lazy relationships still fail when detached",
+      "Keeping database sessions open across slow external HTTP calls or serialization layers"
+    ],
+    "follow_ups": [
+      "How does `selectinload` compare to `joinedload` for one-to-many collections?",
+      "Why is sharing a single SQLAlchemy `Session` across multiple threads or async tasks unsafe?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-h-006",
+    "category": "technical",
+    "topic": "Unsafe Deserialization (`pickle`) Alternatives",
+    "skills": [
+      "Python",
+      "Web Security"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "A team caches user session objects in Redis using `pickle.dumps()`/`pickle.loads()`. During a security review, this is flagged as a critical risk even though Redis is on an internal network. Why, and how should they replace it?",
+    "reference_answer": "Python's `pickle` format is a stack-based virtual machine that can execute arbitrary code via `__reduce__` during deserialization. If an attacker compromises Redis, injects data through another service, or gains write access to a message queue, `pickle.loads()` turns a cache poisoning issue into full remote code execution (RCE) in the Python app. Replace it with a safe, language-neutral data format like JSON (or MessagePack/Protobuf with explicit schemas) and validate parsed payloads using Pydantic or dataclasses; never trust unverified bytes even on internal networks.",
+    "expected_key_points": [
+      "Identifies arbitrary code execution via `__reduce__` in `pickle.loads()`",
+      "Explains why internal-network trust does not eliminate defense-in-depth risk",
+      "Proposes JSON/MessagePack/Protobuf plus schema validation as safe replacements"
+    ],
+    "common_misconceptions": [
+      "Thinking subclassing `pickle.Unpickler` with a small allowlist makes arbitrary untrusted pickle completely safe",
+      "Assuming `yaml.load()` without `SafeLoader` is safer than `pickle`"
+    ],
+    "follow_ups": [
+      "What is the defense-in-depth role of HMAC-signing serialized payloads even after switching to JSON?",
+      "When is `pickle` still acceptable in Python ecosystems (e.g., local trusted IPC)?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-h-007",
+    "category": "technical",
+    "topic": "Django Zero-Downtime Migrations on Large Tables",
+    "skills": [
+      "Django",
+      "PostgreSQL"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "Adding a new `status` field with `default='active'` and an index on a 50-million-row Django model triggers an outage during deploy. What went wrong in PostgreSQL, and how do you rewrite the migration safely?",
+    "reference_answer": "Django's default `AddIndex` runs a blocking `CREATE INDEX` that locks writes until completion, and older or non-constant defaults (or backfilling in the same transaction) can rewrite rows and hold long locks. Replace standard `AddIndex` with `AddIndexConcurrently` inside a migration with `atomic = False` so PostgreSQL builds the index without blocking concurrent writes. For defaults/constraints, split into separate steps: add a nullable column (or PostgreSQL 11+ fast constant default), backfill in batches if needed, and add constraints/indexes concurrently while keeping `lock_timeout` short.",
+    "expected_key_points": [
+      "Identifies blocking write locks from standard `CREATE INDEX`",
+      "Uses `AddIndexConcurrently` with `atomic = False` in Django migrations",
+      "Splits schema addition, backfill, and constraint enforcement into safe phases"
+    ],
+    "common_misconceptions": [
+      "Running `AddIndexConcurrently` inside Django's default atomic transaction (PostgreSQL rejects it)",
+      "Assuming `python manage.py migrate` is automatically zero-downtime on production tables"
+    ],
+    "follow_ups": [
+      "What happens if `CREATE INDEX CONCURRENTLY` fails halfway through, and how do you clean up?",
+      "How does `django-migration-linter` or CI checks catch unsafe migrations before merge?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-h-008",
+    "category": "technical",
+    "topic": "Buffer Protocol and `memoryview` Zero-Copy I/O",
+    "skills": [
+      "Python",
+      "Operating Systems"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "conceptual",
+    "question": "You are parsing a 2GB binary network frame buffer in Python and slicing `data[offset:offset+length]` repeatedly causes high memory spikes and GC pressure. How does `memoryview` solve this?",
+    "reference_answer": "Slicing a `bytes` or `bytearray` object allocates a brand-new copy of the slice on the heap every time. Wrapping a buffer-protocol object (like `bytearray`, `bytes`, or `array.array`) in a `memoryview` lets you slice, index, and pass chunks to I/O APIs like `sock.recv_into()` or `struct.unpack_from()` with zero copying—only a lightweight view header points at the underlying memory. Just be careful not to retain a tiny `memoryview` slice long after parsing, because it keeps the entire backing buffer alive until all views are released.",
+    "expected_key_points": [
+      "Contrasts copying behavior of `bytes` slicing with zero-copy `memoryview` slicing",
+      "Mentions buffer protocol compatibility (`bytearray`, `recv_into`, `unpack_from`)",
+      "Notes lifetime caveat: a small `memoryview` pins the whole parent buffer in memory"
+    ],
+    "common_misconceptions": [
+      "Assuming slicing `bytes` in Python creates a view like Go slices or Rust `&[u8]`",
+      "Trying to resize a `bytearray` while an active `memoryview` is exported (`BufferError`)"
+    ],
+    "follow_ups": [
+      "Why does `bytearray.append()` fail with `BufferError` when a `memoryview` points to it?",
+      "How do NumPy arrays leverage Python's buffer protocol?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-h-009",
+    "category": "technical",
+    "topic": "`contextvars` for Request Tracing in Async Services",
+    "skills": [
+      "Python",
+      "Monitoring and Logging"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "In an `asyncio` FastAPI service, storing `request_id` in a `threading.local()` object causes logs from concurrent requests to show each other's request IDs. Why, and how does `contextvars.ContextVar` fix it?",
+    "reference_answer": "`threading.local()` isolates data per OS thread, not per coroutine task. Because an `asyncio` event loop multiplexes hundreds of concurrent requests onto a single OS thread, any task that yields at `await` lets another task overwrite the same thread-local slot. `contextvars.ContextVar` gives each `asyncio.Task` its own copy-on-write logical context that propagates automatically across `await` boundaries and into child tasks, keeping correlation IDs and tracing spans isolated per request.",
+    "expected_key_points": [
+      "Explains why `threading.local()` fails when many coroutines share one thread",
+      "Introduces `contextvars.ContextVar` for task-scoped logical isolation",
+      "Mentions calling `token = var.set(...)` and `var.reset(token)` in cleanup"
+    ],
+    "common_misconceptions": [
+      "Assuming `threading.local()` provides coroutine isolation inside `asyncio`",
+      "Forgetting to reset a `ContextVar` token in middleware or reused tasks"
+    ],
+    "follow_ups": [
+      "What happens to a `ContextVar` when you offload work to a thread pool via `loop.run_in_executor`?",
+      "Why should you avoid mutating a shared dict stored directly inside a `ContextVar`?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-h-010",
+    "category": "technical",
+    "topic": "Plugin Architectures with Entry Points",
+    "skills": [
+      "Python",
+      "Software Engineering"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "How would you design an extensible Python CLI or data pipeline where third-party teams can ship independent pip-installable plugins without editing the core application?",
+    "reference_answer": "Use standard Python packaging entry points declared in each plugin's `pyproject.toml` under `[project.entry-points.\"mytool.plugins\"]`. At runtime, the core app discovers registered plugins cleanly using `importlib.metadata.entry_points(group='mytool.plugins')`, loads only the ones needed (lazy loading), and validates them against a documented `typing.Protocol` or ABC contract. Pair discovery with explicit API versioning, clear error isolation when a broken plugin fails to import, and an allowlist option for security-sensitive deployments.",
+    "expected_key_points": [
+      "Uses `pyproject.toml` entry points and `importlib.metadata.entry_points`",
+      "Enforces plugin contracts via `Protocol` or ABC plus version compatibility checks",
+      "Addresses lazy loading, error isolation, and security considerations"
+    ],
+    "common_misconceptions": [
+      "Hardcoding plugin imports or scanning `site-packages` manually on disk",
+      "Eagerly importing every installed plugin at startup, slowing CLI boot time and crashing on broken plugins"
+    ],
+    "follow_ups": [
+      "How can you test plugin discovery locally without publishing to PyPI?",
+      "What risks arise from automatically executing third-party entry points in a privileged tool?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-h-011",
+    "category": "technical",
+    "topic": "Streaming Large Responses in FastAPI",
+    "skills": [
+      "FastAPI",
+      "Python"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "An endpoint exports a 3GB CSV report from PostgreSQL. Returning a list of dicts crashes the pod with OOM. How do you redesign it to stream safely with bounded memory?",
+    "reference_answer": "Use a server-side database cursor (fetching rows in small batches rather than `.all()`) feeding a generator wrapped in FastAPI's `StreamingResponse`, formatting and yielding CSV chunks on the fly so peak RAM stays flat regardless of dataset size. Ensure you do not block the event loop with synchronous DB drivers or large CPU formatting inside an `async` generator—use async drivers or a regular `def` generator run in a threadpool, and manage cursor/connection cleanup cleanly in a `try/finally`. For very large or slow exports, consider generating the file asynchronously into object storage (e.g., S3) and returning a presigned download URL so HTTP connections aren't pinned for minutes.",
+    "expected_key_points": [
+      "Replaces full in-memory buffering with server-side cursor + `StreamingResponse`",
+      "Protects the event loop from blocking synchronous I/O inside async generators",
+      "Handles cursor/connection teardown cleanly even if the client disconnects mid-stream",
+      "Mentions async export + object storage presigned URL as an alternative for huge reports"
+    ],
+    "common_misconceptions": [
+      "Returning `StreamingResponse` while still calling `query.all()` upfront before yielding",
+      "Assuming a `yield` dependency always keeps the DB session usable inside backgrounded streaming loops without testing lifecycle"
+    ],
+    "follow_ups": [
+      "How does client disconnection affect cleanup inside a `StreamingResponse` generator?",
+      "What response headers should you set for a streamed CSV file download?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-h-012",
+    "category": "technical",
+    "topic": "Diagnosing Native C-Extension Segfaults",
+    "skills": [
+      "Python",
+      "Debugging"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "Your Python ML worker occasionally dies abruptly with exit code 139 (`SIGSEGV`) without producing any Python traceback or hitting `except Exception`. How do you capture diagnostics and narrow down the root cause?",
+    "reference_answer": "Python `try/except` blocks cannot catch fatal OS signals like `SIGSEGV` triggered by native C/C++ extensions (such as NumPy, PyTorch, or database drivers) or memory corruption. Enable Python's built-in `faulthandler` module (`faulthandler.enable()` or `python -X faulthandler`) so the interpreter dumps the active Python stack trace for all threads immediately when a fatal signal hits. Combine that with enabling core dumps in the container environment for inspection with `gdb`/`lldb`, checking native library version mismatches or ABI conflicts, and reproducing under AddressSanitizer or isolated minimal inputs.",
+    "expected_key_points": [
+      "Explains why `SIGSEGV` bypasses Python exceptions and tracebacks",
+      "Uses `faulthandler` (`-X faulthandler`) to capture Python stacks on fatal signals",
+      "Mentions core dumps with `gdb` and investigating native library/ABI/memory issues"
+    ],
+    "common_misconceptions": [
+      "Wrapping the worker loop in `except BaseException:` expecting to catch a segmentation fault",
+      "Assuming exit code 139 means out-of-memory (which is typically exit code 137 / `SIGKILL`)"
+    ],
+    "follow_ups": [
+      "How do you distinguish exit code 137 (`SIGKILL`/OOM) from exit code 139 (`SIGSEGV`) in Kubernetes?",
+      "How can `faulthandler.dump_traceback_later()` help diagnose hangs rather than crashes?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-py-h-013",
+    "category": "technical",
+    "topic": "Canonical JSON Signing and Timing-Safe Verification",
+    "skills": [
+      "Python",
+      "Cryptography"
+    ],
+    "roles": [
+      "Python Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "Two Python microservices exchange signed JSON payloads using HMAC-SHA256, but verification intermittently fails when one service re-serializes the dict with different key order or whitespace. How do you make signing and verification robust?",
+    "reference_answer": "JSON object key order and whitespace are not guaranteed to match after round-tripping through parsers, so you should sign the exact raw request bytes whenever possible. If you must sign a decoded structure, produce a canonical representation using deterministic rules (e.g., `json.dumps(payload, sort_keys=True, separators=(',', ':'), ensure_ascii=False)` or RFC 8785 JCS) and encode strictly as UTF-8. Always compare expected and received HMAC digests using `hmac.compare_digest()` rather than `==` to prevent timing side-channel attacks.",
+    "expected_key_points": [
+      "Recommends signing raw transmitted bytes first, or canonicalized JSON (`sort_keys`, compact separators)",
+      "Mandates `hmac.compare_digest()` to prevent timing attacks",
+      "Calls out UTF-8 encoding consistency and float/Unicode edge cases"
+    ],
+    "common_misconceptions": [
+      "Comparing HMAC signatures using standard `==` string equality",
+      "Re-serializing `request.json()` with default `json.dumps()` formatting and assuming byte-for-byte stability"
+    ],
+    "follow_ups": [
+      "Why does `hmac.compare_digest()` prevent attackers from forging signatures incrementally?",
+      "What subtle canonicalization mismatch can happen with integers vs floats like `1` vs `1.0` across languages?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-e-001",
+    "category": "technical",
+    "topic": "Abstract Classes vs Interfaces in Modern Java",
+    "skills": [
+      "Java",
+      "Object-Oriented Programming"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "With modern Java allowing `default`, `static`, and `private` methods in interfaces, how do you decide between an abstract class and an interface?",
+    "reference_answer": "Choose an interface to define a capability or contract that unrelated classes can implement, since a class can implement multiple interfaces. Choose an abstract class when subclasses share an 'is-a' identity along with mutable instance fields, constructors, or non-public protected helper state that interfaces cannot hold. In practice, prefer interfaces for public API boundaries and composition, using abstract classes selectively to factor shared stateful skeleton logic.",
+    "expected_key_points": [
+      "Notes single inheritance for abstract classes vs multiple implementation for interfaces",
+      "Identifies instance fields, constructors, and protected state as abstract-class exclusives",
+      "Explains role of `default` methods in evolving interfaces without breaking implementers"
+    ],
+    "common_misconceptions": [
+      "Thinking interfaces can store mutable instance state once `default` methods were added",
+      "Using an abstract base class purely to share a couple of stateless utility methods"
+    ],
+    "follow_ups": [
+      "What happens if a class implements two interfaces that define the same `default` method signature?",
+      "How do `sealed` interfaces expand what you can model compared to classic interfaces?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-e-002",
+    "category": "technical",
+    "topic": "`final`, `finally`, and `finalize()`",
+    "skills": [
+      "Java"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "Contrast `final`, `finally`, and `finalize()` in Java, and explain why `finalize()` is deprecated for removal.",
+    "reference_answer": "`final` is a modifier enforcing immutability of assignment: a `final` variable cannot be reassigned, a `final` method cannot be overridden, and a `final` class cannot be subclassed. `finally` is a block attached to `try/catch` that always executes for deterministic cleanup regardless of whether an exception occurred (unless the JVM exits abruptly). `finalize()` was a GC callback intended for cleanup, but it is deprecated for removal because its timing is unpredictable, it can resurrect objects, it severely hurts GC performance, and it cannot reliably release native resources; use `try-with-resources` or `Cleaner` instead.",
+    "expected_key_points": [
+      "Accurately defines `final` on variables, methods, and classes",
+      "Explains `finally` deterministic cleanup semantics",
+      "Explains why `finalize()` is unreliable/deprecated and names modern replacements"
+    ],
+    "common_misconceptions": [
+      "Believing a `final List<String>` reference makes the list's elements immutable",
+      "Relying on `finalize()` to close files or database connections"
+    ],
+    "follow_ups": [
+      "What is the difference between `final` and an immutable object in Java?",
+      "In what rare situations does a `finally` block fail to execute?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-e-003",
+    "category": "technical",
+    "topic": "Java Records vs Traditional POJOs",
+    "skills": [
+      "Java",
+      "Software Engineering"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "What does Java's `record` keyword generate for you, and when should you avoid using a record for a domain object?",
+    "reference_answer": "A Java `record` declares a shallowly immutable data carrier and automatically generates `private final` fields, a canonical constructor, component accessors, `equals()`, `hashCode()`, and `toString()`. It is ideal for DTOs, API payloads, value objects, and map keys. Avoid records for mutable entities such as JPA `@Entity` classes (which rely on no-arg constructors, mutable fields, and proxy subclassing) or when you need class inheritance, since records are implicitly `final` and extend `java.lang.Record`.",
+    "expected_key_points": [
+      "Lists generated members: canonical constructor, accessors, `equals`, `hashCode`, `toString`",
+      "Notes records are implicitly `final` and shallowly immutable",
+      "Explains why JPA entities usually avoid records"
+    ],
+    "common_misconceptions": [
+      "Assuming a record containing a mutable `List` field is deeply immutable without defensive copying",
+      "Trying to extend another class from a record"
+    ],
+    "follow_ups": [
+      "How do you validate invariants inside a record's compact constructor?",
+      "Can a Java record implement interfaces and contain custom methods?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-e-004",
+    "category": "technical",
+    "topic": "`try-with-resources` and `AutoCloseable`",
+    "skills": [
+      "Java"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "How does `try-with-resources` improve upon manual `try/finally` resource cleanup in Java, especially when both the `try` body and `close()` throw exceptions?",
+    "reference_answer": "`try-with-resources` automatically calls `close()` in reverse declaration order on any resource implementing `AutoCloseable`, eliminating verbose null checks and leaked handles. When both the `try` block and `close()` throw exceptions, `try-with-resources` preserves the primary exception from the `try` block and attaches the `close()` exception as a suppressed exception retrievable via `getSuppressed()`. In a naive manual `try/finally`, an exception thrown during `close()` overwrites and hides the original root-cause exception.",
+    "expected_key_points": [
+      "Requires `AutoCloseable` and closes resources automatically in reverse order",
+      "Explains suppressed exceptions preserving the primary `try` exception",
+      "Contrasts with manual `finally` overwriting the original failure"
+    ],
+    "common_misconceptions": [
+      "Opening nested streams without declaring each one properly or assuming closing swallows exceptions",
+      "Using `finally` with `resource.close()` without guarding against `NullPointerException`"
+    ],
+    "follow_ups": [
+      "In what order are multiple resources closed when declared in the same `try (...)` header?",
+      "What is the difference between `Closeable` and `AutoCloseable`?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-e-005",
+    "category": "technical",
+    "topic": "Java Pass-by-Value for Object References",
+    "skills": [
+      "Java"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "debugging",
+    "question": "A developer writes `void reassign(List<String> list) { list.add('a'); list = new ArrayList<>(); }` and is surprised that after calling it, the caller's list contains `'a'` rather than being empty. Why?",
+    "reference_answer": "Java is strictly pass-by-value for both primitives and object references. When calling `reassign`, Java passes a copy of the reference pointing to the same `List` object on the heap. Calling `list.add('a')` mutates the shared object visible to the caller, whereas `list = new ArrayList<>()` only reassigns the local parameter copy and leaves the caller's reference pointing to the original list.",
+    "expected_key_points": [
+      "States clearly that Java is always pass-by-value",
+      "Distinguishes mutating the referenced object from reassigning the local reference copy",
+      "Accurately predicts the caller sees `'a'` in the original list"
+    ],
+    "common_misconceptions": [
+      "Claiming Java uses 'pass-by-reference' for objects",
+      "Expecting a `swap(a, b)` helper method to swap caller variables"
+    ],
+    "follow_ups": [
+      "Why can't you write a method `void swap(Integer a, Integer b)` that swaps two caller variables in Java?",
+      "How does passing an immutable object like `String` differ in observable behavior?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-e-006",
+    "category": "technical",
+    "topic": "Spring Bean Scopes and Stateful Singletons",
+    "skills": [
+      "Spring Boot",
+      "Java"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "scenario",
+    "question": "Two concurrent users intermittently see each other's filter criteria in a Spring Boot `@Service` that stores `private SearchFilter currentFilter;` as an instance field. Why does this happen, and how do you fix it?",
+    "reference_answer": "Spring beans default to `singleton` scope—meaning one shared instance serves all concurrent HTTP threads across the entire application context. Storing mutable per-request state in an instance field creates race conditions and cross-user data leaks. Remove the mutable field and pass `SearchFilter` as a local method parameter/return value to keep the service stateless; only use `request`/`session` scopes (with scoped proxies when injected into singletons) if per-request lifecycle state is truly required.",
+    "expected_key_points": [
+      "Identifies `singleton` as the default Spring bean scope shared across all threads",
+      "Connects mutable instance fields to cross-user race conditions",
+      "Recommends stateless services using local variables/parameters (or request scope where appropriate)"
+    ],
+    "common_misconceptions": [
+      "Assuming Spring creates a new `@Service` instance per HTTP request",
+      "Injecting a `prototype` bean directly into a `singleton` and expecting a fresh instance on every method call"
+    ],
+    "follow_ups": [
+      "If you inject a `prototype`-scoped bean into a `singleton` service, how many instances are created by default?",
+      "How does `ObjectProvider<T>` help retrieve a fresh prototype bean on demand?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-e-007",
+    "category": "technical",
+    "topic": "`Comparable` vs `Comparator`",
+    "skills": [
+      "Java",
+      "Data Structures and Algorithms"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "How do `Comparable<T>` and `Comparator<T>` differ in Java, and when should you choose each when sorting domain objects?",
+    "reference_answer": "`Comparable<T>` defines a class's single natural ordering directly inside the class via `compareTo(T other)`, making it convenient for types with one obvious order like dates or amounts. `Comparator<T>` defines external, reusable, or ad-hoc ordering strategies via `compare(T a, T b)`, allowing multiple sort orders (by price, rating, name) without modifying the target class. Modern Java makes `Comparator` especially clean with factory methods like `Comparator.comparing(...).thenComparing(...)` and `nullsLast()`.",
+    "expected_key_points": [
+      "Contrasts internal natural ordering (`Comparable`) vs external flexible strategies (`Comparator`)",
+      "Mentions `compareTo` vs `compare` signatures",
+      "Notes consistency with `equals()` for sorted sets/maps like `TreeSet`"
+    ],
+    "common_misconceptions": [
+      "Writing `return a.id - b.id;`, which risks integer overflow on large negative/positive values instead of `Integer.compare`",
+      "Forgetting that `TreeSet` uses `compareTo() == 0`—not `equals()`—for element uniqueness"
+    ],
+    "follow_ups": [
+      "Why is `return a - b;` dangerous inside a `Comparator`?",
+      "How does `TreeSet` behave when two unequal objects compare as `0`?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-e-008",
+    "category": "technical",
+    "topic": "`static` Method Hiding vs Polymorphism",
+    "skills": [
+      "Java",
+      "Object-Oriented Programming"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "debugging",
+    "question": "A subclass declares a `static void greet()` method with the same signature as its superclass. When you call `Parent p = new Child(); p.greet();`, which version runs and why?",
+    "reference_answer": "The `Parent` version runs because `static` methods belong to the class rather than an instance and are resolved at compile time using the reference type—not dispatched dynamically at runtime. This is called method hiding, not method overriding. To avoid confusion, always invoke static methods via the class name (`Parent.greet()`) rather than through an instance reference.",
+    "expected_key_points": [
+      "Explains that `static` methods are statically bound at compile time (hiding vs overriding)",
+      "Correctly predicts `Parent.greet()` executes",
+      "Recommends calling static methods on the class name, never on an instance"
+    ],
+    "common_misconceptions": [
+      "Assuming all methods with matching signatures participate in runtime polymorphism",
+      "Trying to apply `@Override` to a `static` method (compiler rejects it)"
+    ],
+    "follow_ups": [
+      "Are instance fields polymorphic in Java when redeclared in a subclass?",
+      "Why does Java forbid overriding `private` methods?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-e-009",
+    "category": "technical",
+    "topic": "Centralized REST Error Handling with `@RestControllerAdvice`",
+    "skills": [
+      "Spring Boot",
+      "REST APIs"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "scenario",
+    "question": "Instead of repeating `try/catch` blocks across 20 Spring Boot controllers, how would you standardize API error responses and HTTP status codes cleanly?",
+    "reference_answer": "Use a centralized `@RestControllerAdvice` class with `@ExceptionHandler` methods that map domain exceptions (like `ResourceNotFoundException` or `MethodArgumentNotValidException`) to consistent HTTP status codes and structured JSON error payloads (such as RFC 9457 `ProblemDetail` in Spring 6+). Keep a fallback handler for unexpected `Exception` instances that logs the full stack trace server-side with a correlation ID while returning a generic 500 response so internal details never leak to clients.",
+    "expected_key_points": [
+      "Proposes `@RestControllerAdvice` with targeted `@ExceptionHandler` methods",
+      "Returns consistent structured error bodies (e.g., `ProblemDetail`) and proper HTTP status codes",
+      "Prevents leaking stack traces or SQL details in fallback 500 responses"
+    ],
+    "common_misconceptions": [
+      "Returning HTTP 200 OK with an error JSON field for validation or not-found errors",
+      "Catching `Exception` generically without logging the original cause and correlation ID"
+    ],
+    "follow_ups": [
+      "Does `@RestControllerAdvice` catch exceptions thrown inside a Servlet `Filter` before reaching `DispatcherServlet`?",
+      "How do you handle Bean Validation (`@Valid`) field errors cleanly in `@RestControllerAdvice`?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-e-010",
+    "category": "technical",
+    "topic": "Java `enum` Capabilities and Singletons",
+    "skills": [
+      "Java"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "What makes Java `enum` types much more powerful than integer constants, and why are they also recommended for implementing singletons?",
+    "reference_answer": "Java enums are full classes extending `java.lang.Enum`, so they provide compile-time type safety, readable `toString()` names, `switch` exhaustiveness checking, and can declare constructors, fields, methods, and implement interfaces. The JVM guarantees enum constants are instantiated once per classloader in a thread-safe manner and handles serialization safely without creating duplicate instances. A single-element enum (`enum Instance { VALUE }`) therefore resists reflection and serialization pitfalls common in manual singleton implementations.",
+    "expected_key_points": [
+      "Highlights type safety, fields/methods, and interface implementation on enums",
+      "Explains JVM thread-safe single-instance guarantee and serialization safety",
+      "Mentions specialized collections like `EnumSet` and `EnumMap`"
+    ],
+    "common_misconceptions": [
+      "Storing mutable shared state inside enum constants without considering thread safety",
+      "Persisting enum `.ordinal()` positions in a database where reordering constants corrupts data"
+    ],
+    "follow_ups": [
+      "Why should you persist an enum's explicit code or `name()` instead of `ordinal()` in SQL?",
+      "Why are `EnumSet` and `EnumMap` faster and smaller than `HashSet`/`HashMap`?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-e-011",
+    "category": "technical",
+    "topic": "JUnit 5 Unit Tests and Mockito Boundaries",
+    "skills": [
+      "Java",
+      "Unit Testing"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "scenario",
+    "question": "In a JUnit 5 + Mockito unit test for an `OrderService`, how do you keep tests fast, isolated, and resilient to refactoring?",
+    "reference_answer": "Use `@ExtendWith(MockitoExtension.class)` with `@Mock` collaborators and `@InjectMocks` (or explicit constructor injection) so no Spring context boots during pure unit tests. Assert observable return values and state changes first, and reserve `verify()` strictly for important side-effecting interactions like sending an email or charging a payment gateway. Avoid mocking simple value objects or DTOs, and use realistic parameterized tests (`@ParameterizedTest`) to cover edge cases without duplicating test methods.",
+    "expected_key_points": [
+      "Separates fast pure Mockito unit tests from heavier `@SpringBootTest` slice/integration tests",
+      "Prefers constructor injection and state assertions over excessive `verify()` calls",
+      "Mentions JUnit 5 features like `@ParameterizedTest` and descriptive assertions"
+    ],
+    "common_misconceptions": [
+      "Annotating every unit test with `@SpringBootTest` and making builds painfully slow",
+      "Using `verify()` on every internal helper call, making tests brittle during refactors"
+    ],
+    "follow_ups": [
+      "When would you choose `@WebMvcTest` or `@DataJpaTest` instead of `@SpringBootTest`?",
+      "What is the risk of Mockito's strict stubbing mode vs lenient stubbing?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-m-001",
+    "category": "technical",
+    "topic": "Spring Security Filter Chain Ordering",
+    "skills": [
+      "Spring Boot",
+      "Web Security"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "You add a custom JWT authentication filter in Spring Security, yet requests to `/api/public/health` still return 401 or your filter runs twice per request. What are the usual causes and fixes?",
+    "reference_answer": "If a custom filter is annotated with `@Component`, Spring Boot automatically registers it as a top-level Servlet container filter in addition to adding it inside the Spring Security filter chain—causing it to run twice and bypass security ignore rules. Remove `@Component` (or disable auto-registration via `FilterRegistrationBean.setEnabled(false)`), extend `OncePerRequestFilter`, and explicitly register it with `.addFilterBefore(jwtFilter, UsernamePasswordAuthenticationFilter.class)` inside your `SecurityFilterChain` bean. Check `shouldNotFilter()` and URL matcher ordering (`permitAll()` rules before `.anyRequest().authenticated()`).",
+    "expected_key_points": [
+      "Explains double execution when a `@Component` filter is also added to `SecurityFilterChain`",
+      "Recommends `OncePerRequestFilter` and explicit `addFilterBefore` ordering",
+      "Checks `permitAll()` rule order and `shouldNotFilter()` for public endpoints"
+    ],
+    "common_misconceptions": [
+      "Annotating security filters with `@Component` and assuming Spring Security deduplicates them automatically",
+      "Calling `SecurityContextHolder.getContext().setAuthentication(...)` without clearing/handling invalid tokens cleanly"
+    ],
+    "follow_ups": [
+      "Why should a stateless JWT API set `SessionCreationPolicy.STATELESS`?",
+      "How do you handle exceptions thrown inside a custom JWT filter since `@RestControllerAdvice` won't see them?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-m-002",
+    "category": "technical",
+    "topic": "JPA N+1 Queries and Fetch Strategies",
+    "skills": [
+      "Spring Boot",
+      "Query Optimization"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "A Spring Data JPA endpoint returns 50 `Author` records along with their `books`, and Hibernate SQL logs show 51 `SELECT` statements firing. How do you fix it without causing duplicate rows or breaking pagination?",
+    "reference_answer": "This is the N+1 select problem triggered by accessing a lazy collection (`author.getBooks()`) once per parent row. For unpaginated queries, use `JOIN FETCH` in JPQL (with `DISTINCT` if needed) or `@EntityGraph` to load parent and children in one query. When pagination (`Pageable`) is required, avoid `JOIN FETCH` on collections—Hibernate warns `HHH90003004` and paginates in memory—and instead use a two-step query (fetch page of IDs first, then fetch entities with `JOIN FETCH`), `@BatchSize`, or a projection DTO.",
+    "expected_key_points": [
+      "Identifies 1 parent query + N lazy-collection queries from Hibernate SQL logs",
+      "Uses `JOIN FETCH` or `@EntityGraph` for non-paginated fetches",
+      "Calls out the in-memory pagination trap (`HHH90003004`) when combining `JOIN FETCH` collections with `Pageable`"
+    ],
+    "common_misconceptions": [
+      "Switching `@OneToMany` to `FetchType.EAGER` globally (it often keeps N+1 queries alive via secondary selects)",
+      "Using `JOIN FETCH` on a collection with `LIMIT/OFFSET` pagination and expecting SQL-level paging"
+    ],
+    "follow_ups": [
+      "Why does `MultipleBagFetchException` occur when `JOIN FETCH`ing two `List` collections at once?",
+      "How does `hibernate.default_batch_fetch_size` reduce N+1 severity globally?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-m-003",
+    "category": "technical",
+    "topic": "Java Memory Model Happens-Before Guarantees",
+    "skills": [
+      "Java",
+      "Operating Systems"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "conceptual",
+    "question": "Under the Java Memory Model (JMM), why can one thread fail to observe a non-`volatile` flag written by another thread even on a modern CPU, and what establishes a happens-before relationship?",
+    "reference_answer": "Without a happens-before edge, the JIT compiler and CPU are legally allowed to reorder instructions and cache values in registers or CPU store buffers, so Thread B may spin forever seeing a stale value of a plain boolean flag written by Thread A. A happens-before relationship guarantees both memory visibility and ordering constraints between threads. Common edges include releasing a monitor lock (`synchronized`) before another thread acquires it, writing a `volatile` variable before another thread reads it, starting a thread before its `run()` executes, and completing a task before `join()` or `Future.get()` returns.",
+    "expected_key_points": [
+      "Explains compiler/CPU reordering and caching without synchronization",
+      "Defines happens-before as guaranteeing visibility and ordering",
+      "Lists key edges: `volatile` write→read, lock unlock→lock, `start()`, `join()`/`Future.get()`"
+    ],
+    "common_misconceptions": [
+      "Assuming writes to simple `boolean` fields become immediately visible to all threads on x86/ARM",
+      "Thinking adding `Thread.sleep()` creates a formal happens-before visibility guarantee"
+    ],
+    "follow_ups": [
+      "How does `volatile` establish visibility for other non-volatile fields written before the volatile write?",
+      "Why does double-checked locking for a lazy singleton require the field to be `volatile`?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-m-004",
+    "category": "technical",
+    "topic": "Spring Boot Auto-Configuration Internals",
+    "skills": [
+      "Spring Boot",
+      "Java"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "conceptual",
+    "question": "How does Spring Boot decide whether to auto-configure beans like `DataSource` or `ObjectMapper` at startup, and how do you inspect why a particular configuration did or did not activate?",
+    "reference_answer": "Spring Boot reads candidate auto-configuration classes from `META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports` (Boot 3+; previously `spring.factories`). Each candidate is guarded by conditional annotations such as `@ConditionalOnClass`, `@ConditionalOnMissingBean`, and `@ConditionalOnProperty`, so user-defined beans naturally override Boot defaults. To inspect every positive and negative match decision during startup, run with `--debug` (or `debug=true`) to print the Condition Evaluation Report, or expose the `/actuator/conditions` endpoint.",
+    "expected_key_points": [
+      "Identifies `AutoConfiguration.imports` discovery mechanism",
+      "Explains `@ConditionalOnClass` / `@ConditionalOnMissingBean` / `@ConditionalOnProperty`",
+      "Mentions `--debug` Condition Evaluation Report or `/actuator/conditions`"
+    ],
+    "common_misconceptions": [
+      "Believing Spring Boot scans the entire classpath of every JAR blindly at startup",
+      "Defining a custom bean without realizing `@ConditionalOnMissingBean` only backs off if your bean registers before the auto-configuration evaluates"
+    ],
+    "follow_ups": [
+      "How do you exclude a single auto-configuration class without disabling all of Spring Boot?",
+      "Why does Spring Boot order auto-configuration classes with `@AutoConfiguration(before/after = ...)`?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-m-005",
+    "category": "technical",
+    "topic": "Sealed Classes and Exhaustive Pattern Matching",
+    "skills": [
+      "Java",
+      "Object-Oriented Programming"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "scenario",
+    "question": "You are modeling a payment state machine (`Pending`, `Authorized`, `Captured`, `Failed`, `Refunded`) in Java 21. How do `sealed` interfaces, `record`s, and pattern-matching `switch` make this safer than a traditional class hierarchy?",
+    "reference_answer": "Declare `public sealed interface PaymentState permits Pending, Authorized, Captured, Failed, Refunded {}` and implement each variant as a `record` holding only the data valid for that state (e.g., `Failed(String reason)` or `Captured(Instant capturedAt)`). A pattern-matching `switch` over `PaymentState` is then verified for exhaustiveness by the compiler without requiring a `default` branch. When a developer adds a new state like `Disputed`, every unhandled `switch` across the codebase becomes a compile-time error instead of a silent runtime bug.",
+    "expected_key_points": [
+      "Combines `sealed interface` with `permits` and `record` state variants",
+      "Highlights compiler-checked exhaustiveness in pattern-matching `switch` without `default`",
+      "Notes elimination of impossible nullable fields compared to one flat class"
+    ],
+    "common_misconceptions": [
+      "Adding a `default` branch to a sealed `switch`, defeating compile-time exhaustiveness checking",
+      "Confusing `sealed` with `final` (sealed allows a strictly controlled finite set of subtypes)"
+    ],
+    "follow_ups": [
+      "How do guarded patterns (`case Failed f when ...`) work in Java 21 `switch` expressions?",
+      "How does a `sealed` hierarchy compare to an `enum` when variants carry different payload shapes?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-m-006",
+    "category": "technical",
+    "topic": "Diagnosing Deadlocks with Thread Dumps",
+    "skills": [
+      "Java",
+      "Debugging"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "A Java service stops processing requests while CPU usage drops to near zero and the process stays alive. How do you confirm a deadlock using JVM diagnostics, and what design rules prevent it?",
+    "reference_answer": "Capture multiple thread dumps a few seconds apart using `jcmd <pid> Thread.print` (or `jstack <pid>` / `kill -3`). JVM thread dumps explicitly detect classic monitor/`ReentrantLock` deadlock cycles at the bottom, showing which threads are `BLOCKED` or `WAITING`, which lock each holds, and which lock it is waiting on. Prevent deadlocks by enforcing a strict global lock-acquisition ordering, keeping critical sections small, avoiding nested locks or calling external code while holding a lock, and using `tryLock(timeout)` with backoff where appropriate.",
+    "expected_key_points": [
+      "Uses `jcmd`/`jstack` thread dumps to inspect `BLOCKED` threads and deadlock cycle reports",
+      "Distinguishes deadlock (near-zero CPU) from live-lock/infinite loop (high CPU)",
+      "Recommends consistent global lock ordering and `tryLock` with timeouts"
+    ],
+    "common_misconceptions": [
+      "Restarting the pod immediately without capturing a thread dump first",
+      "Holding a synchronized lock while making a blocking HTTP or database call"
+    ],
+    "follow_ups": [
+      "What is the difference between a deadlock and a thread-pool starvation outage in a thread dump?",
+      "Why does taking 2–3 thread dumps spaced seconds apart help more than taking a single dump?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-m-007",
+    "category": "technical",
+    "topic": "Optimistic vs Pessimistic Locking in JPA",
+    "skills": [
+      "Spring Boot",
+      "Database Management Systems"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "scenario",
+    "question": "Two admins open the same product record in an e-commerce portal and hit Save seconds apart, silently overwriting each other's changes. How do you prevent lost updates with JPA locking, and when would you pick pessimistic locking instead?",
+    "reference_answer": "Add a `@Version` column (integer or timestamp) to the JPA entity to enable optimistic locking. Hibernate includes `WHERE version = ?` in the `UPDATE` and throws `OptimisticLockException` (or Spring's `ObjectOptimisticLockingFailureException`) when another transaction modified the row first, letting the API return `409 Conflict` or prompt the user to refresh. Choose pessimistic locking (`LockModeType.PESSIMISTIC_WRITE`, translating to `SELECT ... FOR UPDATE`) only for short, high-contention transactions—like deducting scarce inventory—where retries are expensive and you can bound lock wait timeouts.",
+    "expected_key_points": [
+      "Explains `@Version` optimistic locking and lost-update prevention",
+      "Handles `OptimisticLockException` via 409 Conflict / retry strategy",
+      "Contrasts low-contention optimistic locking vs short high-contention `PESSIMISTIC_WRITE`"
+    ],
+    "common_misconceptions": [
+      "Manually comparing timestamps in application code instead of atomic `WHERE version = ?`",
+      "Holding a `PESSIMISTIC_WRITE` DB row lock across user think-time between HTTP GET and PUT"
+    ],
+    "follow_ups": [
+      "Why doesn't optimistic locking inside a single DB transaction stop lost updates across two separate HTTP requests unless the version is sent from the client?",
+      "What happens to throughput if you use `PESSIMISTIC_WRITE` on a very hot global counter row?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-h-001",
+    "category": "technical",
+    "topic": "ClassLoader Delegation and Plugin Isolation",
+    "skills": [
+      "Java",
+      "Software Engineering"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "A Java host platform needs to load customer plugins dynamically where Plugin A depends on Jackson 2.13 and Plugin B depends on Jackson 2.17 without version clashes. How do Java ClassLoaders enable this, and what pitfalls arise?",
+    "reference_answer": "A class's runtime identity in the JVM is defined by the pair `(ClassLoader, fully qualified class name)`, so separate `URLClassLoader` instances per plugin can hold different versions of Jackson simultaneously. Standard parent-first delegation loads shared host APIs from the parent while preventing conflicts—but if the host itself exposes Jackson, you must use child-first (parent-last) delegation for plugin dependencies while keeping shared contract interfaces parent-loaded. Pitfalls include `ClassCastException` when the same class name crosses loader boundaries, and `Metaspace` memory leaks if static caches, `ThreadLocal`s, or JDBC drivers retain references to an unloaded plugin's ClassLoader.",
+    "expected_key_points": [
+      "Identifies class identity as `(ClassLoader, binary name)`",
+      "Contrasts parent-first vs child-first delegation to isolate conflicting dependency versions",
+      "Highlights `ClassCastException` boundaries and `Metaspace` leaks on plugin unload"
+    ],
+    "common_misconceptions": [
+      "Assuming two classes with the same fully qualified name loaded by different ClassLoaders are type-compatible",
+      "Forgetting that a single leaked `ThreadLocal` or shutdown hook keeps the entire plugin ClassLoader from garbage collecting"
+    ],
+    "follow_ups": [
+      "Why do `Thread.currentThread().getContextClassLoader()` bugs show up in plugin frameworks?",
+      "How does the Java Platform Module System (JPMS) differ from ClassLoader-based isolation?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-h-002",
+    "category": "technical",
+    "topic": "False Sharing and Cache-Line Padding",
+    "skills": [
+      "Java",
+      "Computer Architecture"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "A high-frequency Java counter service updates two completely independent `volatile long` fields from two threads running on separate CPU cores, yet throughput degrades dramatically compared to single-threaded updates. What is happening?",
+    "reference_answer": "Even though the two `volatile long` fields are logically independent, they likely sit adjacent in memory on the same 64-byte CPU cache line. Every write by Core 1 invalidates the entire cache line in Core 2's L1/L2 cache (MESI coherence traffic), forcing constant cache misses known as false sharing. Mitigate it by separating hot contended fields across cache lines using `@jdk.internal.vm.annotation.Contended` (with `-XX:-RestrictContended`), manual padding fields, or thread-local striping like `LongAdder` / `Striped64`, which spreads contention across padded cells.",
+    "expected_key_points": [
+      "Diagnoses false sharing caused by adjacent hot fields sharing a 64-byte cache line",
+      "Mentions cache-coherence invalidation traffic between CPU cores",
+      "Suggests `LongAdder`, padding, or `@Contended` as mitigations"
+    ],
+    "common_misconceptions": [
+      "Assuming two independent variables cannot contend just because no lock is shared",
+      "Putting `@Contended` on millions of tiny domain objects and bloating heap memory"
+    ],
+    "follow_ups": [
+      "How does `LongAdder` achieve higher write throughput than `AtomicLong` under heavy contention?",
+      "How would you confirm cache-line bouncing using JMH + `perf` hardware counters?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-h-003",
+    "category": "technical",
+    "topic": "JVM Container Awareness and Cgroup Limits",
+    "skills": [
+      "Java",
+      "Docker"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "A Java 17 service runs in a Docker/Kubernetes container limited to 2 vCPUs and 2GB RAM on a 64-core, 256GB host node. Why might it either OOMKill or mis-size its thread pools, and how should you configure it?",
+    "reference_answer": "Modern JVMs respect cgroup memory and CPU limits by default (`UseContainerSupport`), but misconfigurations happen when people set explicit `-Xmx` too close to the 2GB container limit—leaving insufficient room for Metaspace, thread stacks, code cache, direct buffers, and GC overhead. Prefer `-XX:MaxRAMPercentage=70.0` (tuned to workload) over blindly copying `-Xmx` values, monitor actual native memory with Native Memory Tracking (`-XX:NativeMemoryTracking=summary`), and inspect CPU throttling because fractional Kubernetes CPU limits (e.g., `500m` or `1500m`) affect `Runtime.availableProcessors()` and sizing of GC and `ForkJoinPool` threads.",
+    "expected_key_points": [
+      "Explains heap vs non-heap memory (Metaspace, stacks, direct buffers, GC) inside the container limit",
+      "Uses `-XX:MaxRAMPercentage` instead of setting `-Xmx` equal to container RAM",
+      "Notes CPU limit impact on `availableProcessors()`, GC threads, and common pools"
+    ],
+    "common_misconceptions": [
+      "Setting `-Xmx2g` on a 2GB container expecting the entire JVM to stay under 2GB",
+      "Ignoring Linux cgroup CFS throttling when CPU limits are set below burst needs"
+    ],
+    "follow_ups": [
+      "Why might Kubernetes show exit code 137 even when the JVM heap never hits `OutOfMemoryError`?",
+      "What trade-offs come with omitting Kubernetes CPU limits vs setting them for latency-sensitive Java pods?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-h-004",
+    "category": "technical",
+    "topic": "JIT Compilation, Warmup, and Deoptimization",
+    "skills": [
+      "Java",
+      "System Design"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "conceptual",
+    "question": "A brand-new Java microservice pod exhibits 80ms p99 latency right after deployment, then settles to 6ms after 3 minutes—and occasionally spikes again after a rare feature flag toggles. Why does the JVM behave this way?",
+    "reference_answer": "The HotSpot JVM starts executing bytecode interpreted or with fast tier-1 (C1) compilation, then promotes hot methods to aggressive tier-4 (C2) optimized machine code after enough invocations—explaining why cold pods are slower during warmup. C2 relies on optimistic speculative assumptions based on observed runtime profiles, such as a call site being monomorphic or a branch never being taken. When a rare code path or feature flag violates that assumption, the JVM performs a deoptimization back to interpreted mode, causing a brief latency spike before recompiling with updated profiles.",
+    "expected_key_points": [
+      "Explains tiered compilation (interpreter → C1 → C2) driving warmup latency",
+      "Describes speculative profiling optimizations (inlining, monomorphic call sites)",
+      "Connects rare-branch execution to deoptimization and recompilation spikes"
+    ],
+    "common_misconceptions": [
+      "Assuming Java bytecode runs interpreted forever or hits peak speed on the very first request",
+      "Forgetting warmup periods when benchmarking Java methods or deploying new pods directly to 100% traffic"
+    ],
+    "follow_ups": [
+      "How can readiness probes or warmup requests smooth out tail latency during rolling deployments?",
+      "What is the difference between a megamorphic call site and a monomorphic call site for JIT inlining?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-h-005",
+    "category": "technical",
+    "topic": "Spring `open-in-view` and Connection Pool Exhaustion",
+    "skills": [
+      "Spring Boot",
+      "Database Management Systems"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "A Spring Boot API with HikariCP (`maximum-pool-size=20`) starts timing out with `Connection is not available` whenever an external payment gateway slows down, even though its SQL queries take only 5ms. What Spring Boot default can cause this?",
+    "reference_answer": "By default, Spring Boot enables `spring.jpa.open-in-view=true` (OSIV), which binds a Hibernate `Session` and often holds a database connection open for the entire HTTP request—including JSON serialization and slow external HTTP calls performed in or after the service layer. Similarly, calling external APIs inside an `@Transactional` method keeps a scarce JDBC connection pinned for seconds while waiting on network I/O. Disable `open-in-view` (`spring.jpa.open-in-view=false`), move external HTTP calls outside `@Transactional` boundaries, keep transactions short and purely DB-focused, and load all needed data into DTOs before returning from the service layer.",
+    "expected_key_points": [
+      "Identifies `spring.jpa.open-in-view=true` and long `@Transactional` blocks holding DB connections during external I/O",
+      "Explains how 20 slow requests saturate HikariCP even when SQL itself is 5ms",
+      "Recommends disabling OSIV, mapping to DTOs, and keeping remote calls outside transactions"
+    ],
+    "common_misconceptions": [
+      "Blindly raising HikariCP pool size to 200 to mask connection-holding bugs (which often overloads the DB)",
+      "Assuming Hibernate only checks out a JDBC connection during the exact millisecond a query runs"
+    ],
+    "follow_ups": [
+      "What exception surfaces immediately in poorly structured controllers when you set `open-in-view=false`?",
+      "How do HikariCP's `leak-detection-threshold` metrics help catch long-held connections?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-h-006",
+    "category": "technical",
+    "topic": "`ForkJoinPool` Common Pool Starvation",
+    "skills": [
+      "Java",
+      "Operating Systems"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "A Java service uses `.parallelStream()` and `CompletableFuture.supplyAsync(...)` (without a custom executor) to call blocking REST APIs. Suddenly unrelated endpoints using parallel streams slow to a crawl. Why?",
+    "reference_answer": "Both `.parallelStream()` and the two-argument-less `CompletableFuture.supplyAsync(supplier)` default to the JVM-wide `ForkJoinPool.commonPool()`, which is sized for CPU-bound work (`availableProcessors() - 1`). Blocking those few worker threads on network or database I/O starves every other unrelated caller sharing the common pool across the entire application. Keep the common pool strictly for short, CPU-bound tasks and pass a dedicated bounded `ExecutorService` (or Java 21 virtual threads) for blocking I/O operations.",
+    "expected_key_points": [
+      "Identifies shared JVM-wide `ForkJoinPool.commonPool()` sized to CPU cores",
+      "Explains how blocking I/O starves unrelated parallel streams and futures",
+      "Recommends dedicated I/O executors or virtual threads for blocking work"
+    ],
+    "common_misconceptions": [
+      "Assuming `CompletableFuture.supplyAsync()` runs on an unbounded auto-scaling I/O thread pool",
+      "Using `.parallelStream()` inside web services for JDBC or HTTP calls"
+    ],
+    "follow_ups": [
+      "How does `ForkJoinPool`'s work-stealing algorithm benefit recursive divide-and-conquer CPU tasks?",
+      "Why do single-core containers sometimes report `commonPool` parallelism of 1?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-h-007",
+    "category": "technical",
+    "topic": "Idempotent Restartable Spring Batch Jobs",
+    "skills": [
+      "Spring Boot",
+      "Database Management Systems"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "You run a nightly Spring Batch job processing 5 million billing records. At record 3.2 million, the pod crashes. How do you design the job so restarting it resumes safely without double-billing customers?",
+    "reference_answer": "Leverage chunk-oriented processing with Spring Batch's `JobRepository` metadata tables so committed chunks are checkpointed transactionally in the database. Make every reader deterministically ordered (e.g., sorted by primary key) and ensure the writer/processor is idempotent—using unique business keys, upsert statements, or an idempotency ledger table so replaying an in-flight chunk at the crash boundary never creates duplicate charges. Configure skip/retry policies for transient record-level errors and isolate dead-letter records for inspection rather than aborting the entire batch.",
+    "expected_key_points": [
+      "Uses chunk-oriented transactions backed by `JobRepository` checkpoints",
+      "Requires deterministic reader ordering and restartable state",
+      "Designs idempotent writes (unique constraints/upserts) to survive replay of the uncommitted chunk",
+      "Adds bounded retry/skip policies for poisoned records"
+    ],
+    "common_misconceptions": [
+      "Storing batch progress only in in-memory variables, losing state on pod restart",
+      "Calling external payment APIs without idempotency keys inside a chunk transaction that can roll back"
+    ],
+    "follow_ups": [
+      "How do you handle a chunk where the database commits successfully but the job metadata update fails?",
+      "When would you partition a Spring Batch job across multiple pods instead of scaling chunk size?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-h-008",
+    "category": "technical",
+    "topic": "Backpressure in Project Reactor / Reactive Streams",
+    "skills": [
+      "Java",
+      "Spring Boot"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "In a Spring WebFlux service using Project Reactor, a fast upstream Kafka consumer pushes events into a `Flux` faster than a downstream database writer can persist them. How does Reactive Streams backpressure work, and where do teams accidentally break it?",
+    "reference_answer": "Reactive Streams uses pull-based demand signaling (`Subscription.request(n)`): downstream subscribers explicitly tell upstream publishers how many items they are ready to handle, so fast producers slow down instead of flooding memory. Teams accidentally break backpressure by inserting unbounded buffers (`onBackpressureBuffer()` with no cap), calling `.block()` on Netty event-loop threads, or using hot publishers like `Sinks.many().multicast()` that outpace slow subscribers without an explicit overflow strategy. Fix it by wiring bounded prefetch/concurrency (`flatMap(fn, maxConcurrency)`), choosing drop/error/bounded-buffer policies deliberately, and offloading blocking drivers onto `Schedulers.boundedElastic()`.",
+    "expected_key_points": [
+      "Explains `request(n)` pull-based demand signaling",
+      "Identifies common anti-patterns: unbounded buffers, `.block()` on event loop, hot sinks without overflow control",
+      "Uses bounded `flatMap` concurrency and `Schedulers.boundedElastic()` for unavoidable blocking calls"
+    ],
+    "common_misconceptions": [
+      "Thinking simply switching from Spring MVC to WebFlux automatically makes blocking JDBC calls non-blocking",
+      "Using `.onBackpressureBuffer()` with default unbounded capacity and turning load spikes into OOM crashes"
+    ],
+    "follow_ups": [
+      "What happens if you call `.block()` on a Netty event-loop thread under heavy load?",
+      "How does `onBackpressureDrop` vs `onBackpressureLatest` behave for real-time telemetry streams?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-h-009",
+    "category": "technical",
+    "topic": "Off-Heap Direct Buffers and Memory Safety",
+    "skills": [
+      "Java",
+      "Operating Systems"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "A Netty-based Java proxy processes large payloads using direct `ByteBuffer`s to avoid GC pauses, but native memory climbs until Kubernetes kills the pod. Why can direct buffers leak, and how do you manage them safely?",
+    "reference_answer": "Direct buffers (`ByteBuffer.allocateDirect` or Netty pooled `ByteBuf`) live off-heap outside the Java GC heap, so `-Xmx` does not cap them—only `-XX:MaxDirectMemorySize` bounds JDK direct allocations. While JDK `ByteBuffer` relies on `Cleaner` references tied to GC (which may lag when heap usage is low), Netty uses explicit reference counting (`retain()` / `release()`). Failing to release a `ByteBuf` on an error path leaks native memory until OOMKill; track leaks with Netty's `ResourceLeakDetector` (`PARANOID` in tests), always release in `finally` (or use try-with-resources with the Java 22 Foreign Function & Memory `Arena` API for new off-heap code).",
+    "expected_key_points": [
+      "Explains off-heap allocation outside `-Xmx` and bounded by `-XX:MaxDirectMemorySize`",
+      "Distinguishes GC-triggered `Cleaner` reclamation vs Netty manual reference counting (`release()`)",
+      "Mentions `ResourceLeakDetector`, `finally` cleanup, and Java's `Arena` / FFM API"
+    ],
+    "common_misconceptions": [
+      "Expecting lowering `-Xmx` to reduce off-heap direct buffer consumption",
+      "Forgetting to release `ByteBuf` objects along exception/early-return code paths"
+    ],
+    "follow_ups": [
+      "Why might triggering a full GC reclaim leaked-looking JDK direct `ByteBuffer`s?",
+      "How does the Foreign Function & Memory API's confined `Arena` improve safety over `sun.misc.Unsafe`?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-h-010",
+    "category": "technical",
+    "topic": "Tracing Context Propagation Across Async Executors",
+    "skills": [
+      "Spring Boot",
+      "Monitoring and Logging"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "Your Spring Boot service logs `traceId` and `userId` via SLF4J MDC, but every time work is handed to an `@Async` executor or `CompletableFuture`, those fields disappear or belong to a different request. Why, and how do you fix it?",
+    "reference_answer": "SLF4J MDC is backed by `ThreadLocal`, so its map is bound to the servlet worker thread and does not travel automatically when work jumps to a pooled executor thread—and reused pool threads can retain stale MDC values from earlier tasks. In Spring, attach a `TaskDecorator` to your `ThreadPoolTaskExecutor` that snapshots `MDC.getCopyOfContextMap()` on the submitting thread, restores it inside `run()`, and always clears/restores the previous map in a `finally` block. For OpenTelemetry or Micrometer Tracing across reactive and async pipelines, use `ContextSnapshot` / `ContextExecutors` wrappers so trace spans stay connected end to end.",
+    "expected_key_points": [
+      "Explains MDC relies on `ThreadLocal` and fails across pooled async boundaries",
+      "Uses `TaskDecorator` to capture, set, and `finally`-clear MDC maps safely",
+      "Mentions Micrometer `ContextSnapshot` / OpenTelemetry wrappers for broader context propagation"
+    ],
+    "common_misconceptions": [
+      "Setting MDC values on pooled worker threads without clearing them in `finally` (leaking tenant/trace IDs across requests)",
+      "Assuming `InheritableThreadLocal` works reliably with pre-warmed thread pools"
+    ],
+    "follow_ups": [
+      "Why does `InheritableThreadLocal` fail when threads are reused inside a thread pool?",
+      "How does `traceparent` HTTP header propagation differ from in-process MDC propagation?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-h-011",
+    "category": "technical",
+    "topic": "Spring AOP Proxy Limitations Beyond `@Transactional`",
+    "skills": [
+      "Spring Boot",
+      "Java"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "A developer adds `@Async`, `@Cacheable`, and `@Retryable` annotations to `private` and `final` methods on a Spring bean, and none of the annotations appear to do anything at runtime. Why?",
+    "reference_answer": "Spring AOP applies cross-cutting annotations by wrapping the bean in a dynamic proxy (JDK dynamic proxy for interfaces or CGLIB subclass proxy for classes) and intercepting calls entering through that proxy. `private` methods cannot be overridden or intercepted by CGLIB subclasses, and `final` methods/classes cannot be overridden by CGLIB either—so the proxy silently skips the advice and calls the raw method directly. Make annotated methods `public` (or non-final package-private where supported) and ensure calls cross the proxy boundary; if you genuinely need interception on private methods or self-invocations, use compile-time or load-time AspectJ weaving.",
+    "expected_key_points": [
+      "Explains proxy-based interception (JDK dynamic proxies vs CGLIB subclasses)",
+      "Identifies why `private` and `final` methods bypass CGLIB interception",
+      "Recommends proper visibility/bean separation, or AspectJ weaving as the alternative"
+    ],
+    "common_misconceptions": [
+      "Assuming Spring rewrites bytecode inside every annotated method at compile time",
+      "Thinking JDK dynamic proxies can intercept methods not declared on the bean's interface"
+    ],
+    "follow_ups": [
+      "How do JDK dynamic proxies differ from CGLIB proxies in Spring Boot?",
+      "What happens if you combine `@Async` and `@Transactional` on the same method?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-h-012",
+    "category": "technical",
+    "topic": "Fast Startup for Kubernetes and Serverless Java",
+    "skills": [
+      "Java",
+      "Kubernetes"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Your Spring Boot microservice takes 12 seconds to start on Kubernetes, slowing autoscaling spikes and blue-green rollouts. Compare AppCDS/AOT optimizations, CRaC, and GraalVM native images to address startup time.",
+    "reference_answer": "Class Data Sharing (AppCDS) and Spring AOT processing keep full JVM runtime ergonomics and C2 peak throughput while trimming startup and memory moderately by pre-computing metadata and sharing archived class structures. CRaC (Coordinated Restore at Checkpoint) snapshots a warmed-up JVM process to disk so new pods restore in milliseconds, though it requires checkpoint-aware lifecycle hooks and careful handling of open sockets, randomness, and secrets. GraalVM native images produce tiny, sub-second-starting binaries ideal for serverless functions, but add long build times, stricter reflection/proxy configuration, and lower peak throughput without PGO.",
+    "expected_key_points": [
+      "Compares AppCDS/Spring AOT, CRaC snapshots, and GraalVM Native Image trade-offs",
+      "Weighs startup speed vs build time, reflection config, and peak C2 throughput",
+      "Mentions CRaC caveat around open sockets, DB connections, and fresh randomness on restore"
+    ],
+    "common_misconceptions": [
+      "Assuming GraalVM Native Image always outperforms a warmed-up HotSpot JVM in steady-state throughput",
+      "Forgetting to audit reflection/dynamic proxy usage when migrating a Spring app to native image"
+    ],
+    "follow_ups": [
+      "Why does Spring AOT generate bean-registration code at build time instead of relying solely on runtime classpath scanning?",
+      "What security risk occurs if a CRaC checkpoint image accidentally captures a PRNG seed or user secret?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-java-h-013",
+    "category": "technical",
+    "topic": "Java Deserialization Gadget Chains and Filtering",
+    "skills": [
+      "Java",
+      "Web Security"
+    ],
+    "roles": [
+      "Java Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "A legacy Java service accepts `ObjectInputStream` payloads over an internal queue and a security audit flags it as vulnerable to gadget-chain RCE. Why can `readObject()` execute code before you even cast the result, and how do you remediate it?",
+    "reference_answer": "During `ObjectInputStream.readObject()`, Java instantiates arbitrary classes named in the stream and invokes their `readObject()` / `readResolve()` hooks before the caller ever receives or casts the returned object. Attackers chain benign classes already present on the classpath ('gadgets') to trigger arbitrary code execution during deserialization alone. The best remediation is replacing Java native serialization completely with schema-validated data formats like JSON or Protobuf; if native serialization cannot be removed immediately, enforce a strict allowlist using `ObjectInputFilter` (JEP 290/415) globally or per stream.",
+    "expected_key_points": [
+      "Explains that `readObject()` runs class-loading and hook methods before any type cast happens",
+      "Describes gadget chains built from existing classpath libraries",
+      "Recommends replacing with JSON/Protobuf, with `ObjectInputFilter` allowlists as defense-in-depth"
+    ],
+    "common_misconceptions": [
+      "Thinking casting `(ExpectedType) ois.readObject()` or wrapping in `try/catch (ClassCastException)` stops the exploit",
+      "Using a denylist of known bad classes instead of a strict allowlist"
+    ],
+    "follow_ups": [
+      "Why is an allowlist much safer than a denylist in `ObjectInputFilter`?",
+      "What extra protection does the `maxdepth` and `maxrefs` limit in `ObjectInputFilter` provide?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  }
+]

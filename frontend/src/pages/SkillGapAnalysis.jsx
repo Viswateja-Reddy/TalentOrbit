@@ -296,6 +296,11 @@ export default function SkillGapAnalysis() {
                     Practice weak skills
                   </Button>
                 </Link>
+                <Link to={`${ROUTES.MOCK_INTERVIEWS_CREATE}?mode=skill_gap&analysis_id=${encodeURIComponent(analysis.analysis_id)}`}>
+                  <Button type="button" variant="outline">
+                    Interview weak skills
+                  </Button>
+                </Link>
                 <Link to={`${ROUTES.ROADMAP}?analysisId=${encodeURIComponent(analysis.analysis_id)}`}>
                   <Button type="button">
                     <Sparkles className="h-4 w-4" aria-hidden="true" />

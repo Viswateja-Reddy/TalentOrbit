@@ -10,6 +10,14 @@ import AssessmentSession from '../pages/AssessmentSession.jsx'
 import AssessmentResults from '../pages/AssessmentResults.jsx'
 import AssessmentHistory from '../pages/AssessmentHistory.jsx'
 import AssessmentAnalytics from '../pages/AssessmentAnalytics.jsx'
+import MockInterviews from '../pages/MockInterviews.jsx'
+import CreateInterview from '../pages/CreateInterview.jsx'
+import InterviewSession from '../pages/InterviewSession.jsx'
+import InterviewReport from '../pages/InterviewReport.jsx'
+import InterviewHistory from '../pages/InterviewHistory.jsx'
+import InterviewAnalytics from '../pages/InterviewAnalytics.jsx'
+import SavedQuestions from '../pages/SavedQuestions.jsx'
+import RecruitmentSimulations from '../pages/RecruitmentSimulations.jsx'
 import Login from '../pages/Login.jsx'
 import NotFound from '../pages/NotFound.jsx'
 import Profile from '../pages/Profile.jsx'
@@ -137,6 +145,70 @@ export default function AppRoutes() {
         element={
           <ProtectedRoute>
             <AssessmentResults />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path={ROUTES.MOCK_INTERVIEWS}
+        element={
+          <ProtectedRoute>
+            <MockInterviews />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path={ROUTES.MOCK_INTERVIEWS_CREATE}
+        element={
+          <ProtectedRoute>
+            <CreateInterview />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path={ROUTES.MOCK_INTERVIEWS_HISTORY}
+        element={
+          <ProtectedRoute>
+            <InterviewHistory />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path={ROUTES.MOCK_INTERVIEWS_ANALYTICS}
+        element={
+          <ProtectedRoute>
+            <InterviewAnalytics />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path={ROUTES.MOCK_INTERVIEWS_SAVED}
+        element={
+          <ProtectedRoute>
+            <SavedQuestions />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path={ROUTES.MOCK_INTERVIEWS_SIMULATIONS}
+        element={
+          <ProtectedRoute>
+            <RecruitmentSimulations />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path={ROUTES.MOCK_INTERVIEWS_SESSION}
+        element={
+          <ProtectedRoute>
+            <InterviewSession />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path={ROUTES.MOCK_INTERVIEWS_REPORT}
+        element={
+          <ProtectedRoute>
+            <InterviewReport />
           </ProtectedRoute>
         }
       />

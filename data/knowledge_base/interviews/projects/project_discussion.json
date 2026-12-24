@@ -1,0 +1,3483 @@
+[
+  {
+    "question_id": "iq-proj10-001",
+    "category": "project",
+    "topic": "Problem Definition",
+    "skills": [
+      "Problem Framing",
+      "Requirements Gathering",
+      "Communication"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "Walk me through the core problem your most recent project was built to solve and who experienced that problem most acutely.",
+    "reference_answer": "Guide the candidate to state the user pain point in plain terms, identify the primary user persona, describe how the problem was handled before the project, and summarize why a new solution was warranted.",
+    "expected_key_points": [
+      "Clearly defines the real-world pain point without jargon",
+      "Identifies a specific target user or stakeholder group",
+      "Explains the prior workflow or gap",
+      "Connects the project scope directly to that gap"
+    ],
+    "common_misconceptions": [
+      "Jumping straight into listing tech stacks before stating the problem",
+      "Describing the solution as the problem statement"
+    ],
+    "follow_ups": [
+      "How did you validate that users actually cared about this problem before building?",
+      "Which part of the original problem did you intentionally leave out of scope?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-002",
+    "category": "project",
+    "topic": "Problem Definition",
+    "skills": [
+      "Product Thinking",
+      "Success Metrics",
+      "Scoping"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "How did you define success for this project at the start, and what concrete signals told you it was working?",
+    "reference_answer": "Look for a concise goal followed by measurable or observable criteria—such as reduced task time, fewer errors, user adoption, or reliable completion of core flows—rather than vague statements about finishing features.",
+    "expected_key_points": [
+      "Establishes explicit success criteria early on",
+      "Uses concrete, verifiable indicators rather than vague impressions",
+      "Distinguishes output (features built) from outcome (value delivered)"
+    ],
+    "common_misconceptions": [
+      "Treating 'deployed on time' as the only measure of success",
+      "Inventing metrics after the project ended with no baseline"
+    ],
+    "follow_ups": [
+      "What baseline did you compare those signals against?",
+      "Did your definition of success change once you started testing with users?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-003",
+    "category": "project",
+    "topic": "Problem Definition",
+    "skills": [
+      "Stakeholder Management",
+      "Requirements Analysis"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "In one of your projects, who were the main stakeholders, and how did you gather their initial requirements?",
+    "reference_answer": "A strong answer identifies who owned or used the system, explains the method used to collect needs (interviews, tickets, course rubrics, observation), and describes how requirements were documented for clarity.",
+    "expected_key_points": [
+      "Names distinct stakeholder groups and their needs",
+      "Describes a structured way requirements were captured",
+      "Shows effort to avoid ambiguous or assumed requirements"
+    ],
+    "common_misconceptions": [
+      "Assuming everyone wanted the same thing without asking",
+      "Skipping documentation and relying entirely on memory"
+    ],
+    "follow_ups": [
+      "How did you handle conflicting requests between two stakeholders?",
+      "Which requirement turned out to be misunderstood later?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-004",
+    "category": "project",
+    "topic": "Problem Definition",
+    "skills": [
+      "Scoping",
+      "Prioritization",
+      "Agile"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Tell me about a project where the initial idea was broader than what you could realistically build. How did you narrow it down to a viable first version?",
+    "reference_answer": "Expect a structured breakdown: constraints (time, team size, tooling), method used to separate must-have from nice-to-have features, what was cut or deferred, and how the smaller version still solved the core problem.",
+    "expected_key_points": [
+      "Explicitly identifies time, resource, or technical constraints",
+      "Explains a rationale for prioritizing core user value",
+      "Names specific features deferred without losing coherence",
+      "Notes how the MVP remained usable end-to-end"
+    ],
+    "common_misconceptions": [
+      "Cutting quality or core validation instead of scope",
+      "Keeping every feature half-finished rather than shipping a focused version"
+    ],
+    "follow_ups": [
+      "If you had two extra weeks, which deferred feature would you build first and why?",
+      "How did you communicate the reduced scope to teammates or reviewers?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-005",
+    "category": "project",
+    "topic": "Problem Definition",
+    "skills": [
+      "Ambiguity Resolution",
+      "Domain Modeling"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Describe a project where the problem statement started out vague or open-ended. What steps did you take to turn it into actionable engineering tasks?",
+    "reference_answer": "Look for iterative clarification: asking targeted questions, sketching user flows or data contracts, building a small proof of concept, and breaking the refined scope into testable milestones.",
+    "expected_key_points": [
+      "Breaks ambiguity down into explicit assumptions and open questions",
+      "Uses concrete artifacts like flows, schemas, or prototypes",
+      "Translates high-level goals into discrete, verifiable tasks"
+    ],
+    "common_misconceptions": [
+      "Coding immediately to figure out requirements solely through trial and error",
+      "Waiting passively until someone else writes a complete specification"
+    ],
+    "follow_ups": [
+      "Which assumption turned out to be wrong and how did you adjust?",
+      "How did you keep track of changing requirements during execution?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-006",
+    "category": "project",
+    "topic": "Problem Definition",
+    "skills": [
+      "Systems Thinking",
+      "Risk Analysis",
+      "Product Strategy"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "Looking back at a project you completed, what is the biggest mismatch between the problem you thought you were solving and the real problem that emerged during implementation or use?",
+    "reference_answer": "A mature answer traces the original assumption, identifies the moment evidence contradicted it, explains the root cause of the misunderstanding, and describes how the design or problem framing pivoted in response.",
+    "expected_key_points": [
+      "Demonstrates honest self-reflection on flawed early assumptions",
+      "Pinpoints the specific evidence or feedback that revealed the mismatch",
+      "Explains the impact on design decisions or deliverables",
+      "Articulates a repeatable lesson for framing future projects"
+    ],
+    "common_misconceptions": [
+      "Claiming the initial specification was flawless from day one",
+      "Blaming users or teammates instead of examining the discovery process"
+    ],
+    "follow_ups": [
+      "What early signal could have surfaced that mismatch sooner?",
+      "How has that experience changed the way you kick off new projects today?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-007",
+    "category": "project",
+    "topic": "Problem Definition",
+    "skills": [
+      "Constraint Analysis",
+      "Non-Functional Requirements"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "In a complex project you built, which non-functional requirements—such as reliability, latency, privacy, or maintainability—shaped the problem definition most heavily, and why?",
+    "reference_answer": "Guide the candidate to distinguish functional features from non-functional constraints, quantify or specify the target constraint where applicable, and show how it directly altered design boundaries.",
+    "expected_key_points": [
+      "Clearly distinguishes non-functional constraints from feature lists",
+      "Explains why the chosen constraint mattered to the domain",
+      "Connects the constraint to concrete architectural or scope decisions",
+      "Notes trade-offs introduced by prioritizing that constraint"
+    ],
+    "common_misconceptions": [
+      "Treating non-functional requirements as an afterthought before launch",
+      "Listing generic buzzwords like 'fast and secure' without context"
+    ],
+    "follow_ups": [
+      "Which non-functional requirement did you consciously relax to meet your timeline?",
+      "How did you verify whether the finished project actually met that requirement?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-008",
+    "category": "project",
+    "topic": "Technology Selection",
+    "skills": [
+      "Stack Evaluation",
+      "Backend",
+      "Frontend"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "Pick the primary language or framework from one of your projects. Why did you choose it over at least one realistic alternative?",
+    "reference_answer": "Expect a brief summary of the project's needs, a comparison between the chosen tool and one credible alternative along relevant axes (ecosystem, team familiarity, typing, performance), and why the choice fit.",
+    "expected_key_points": [
+      "Names a genuine alternative rather than an unrelated tool",
+      "Evaluates options against the project's specific needs",
+      "Balances technical fit with practical team or learning constraints"
+    ],
+    "common_misconceptions": [
+      "Saying 'it was the only one I knew' without evaluating fit",
+      "Picking a tool purely because it is trending online"
+    ],
+    "follow_ups": [
+      "What is one weakness of that language or framework that you ran into during the project?",
+      "Would you still pick it if you were starting the same project today?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-009",
+    "category": "project",
+    "topic": "Technology Selection",
+    "skills": [
+      "Dependency Management",
+      "Library Evaluation"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "Tell me about a third-party library or package you relied on in a project. What made it the right fit instead of building that functionality yourself?",
+    "reference_answer": "Look for reasoning around buy-vs-build: maintenance effort, correctness/security risks of rolling custom code, documentation quality, community activity, and license or bundle compatibility.",
+    "expected_key_points": [
+      "Weighs implementation time and edge-case risk against dependency cost",
+      "Checks practical health signals like docs, updates, or compatibility",
+      "Explains the specific problem the library solved in the project"
+    ],
+    "common_misconceptions": [
+      "Adding heavy libraries for trivial utilities without checking weight",
+      "Reinventing complex cryptographic or parsing logic from scratch"
+    ],
+    "follow_ups": [
+      "Did that library impose any awkward constraints on your code?",
+      "What would make you decide to replace or remove that dependency?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-010",
+    "category": "project",
+    "topic": "Technology Selection",
+    "skills": [
+      "Tooling",
+      "Developer Experience"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "Which development tools—such as build tools, linters, formatters, or local environments—made the biggest difference in one of your projects, and why did you adopt them?",
+    "reference_answer": "A clear answer names specific tooling, explains the friction or bug class it reduced, and notes how it supported consistency across commits or team members.",
+    "expected_key_points": [
+      "Connects each tool to a concrete workflow friction",
+      "Distinguishes essential quality tools from personal preference",
+      "Mentions how tooling improved consistency or feedback speed"
+    ],
+    "common_misconceptions": [
+      "Listing an IDE and terminal without explaining workflow decisions",
+      "Configuring complex tooling that slowed down a small project"
+    ],
+    "follow_ups": [
+      "How did you enforce those checks so teammates actually used them?",
+      "Did any tool cause configuration overhead that outweighed its benefit?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-011",
+    "category": "project",
+    "topic": "Technology Selection",
+    "skills": [
+      "Architecture Evaluation",
+      "Cloud & Hosting"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Describe a technology choice in a project where cost, hosting limits, or deployment simplicity strongly influenced what you picked.",
+    "reference_answer": "Expect the candidate to identify the constraint (free tier, budget, ops bandwidth, cold starts), compare at least two viable options, and explain what they gained or sacrificed under that constraint.",
+    "expected_key_points": [
+      "Grounds the choice in real operational or budget constraints",
+      "Compares operational overhead across options",
+      "Identifies any lock-in or scaling limitations accepted"
+    ],
+    "common_misconceptions": [
+      "Choosing enterprise infrastructure for a tiny prototype with no justification",
+      "Ignoring operational maintenance costs when comparing tools"
+    ],
+    "follow_ups": [
+      "At what traffic or usage level would that hosting choice stop making sense?",
+      "How hard would it be to migrate off that platform later?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-012",
+    "category": "project",
+    "topic": "Technology Selection",
+    "skills": [
+      "Decision Making",
+      "Technical Debt",
+      "Adaptation"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Have you ever chosen a technology for a project and later realized it was the wrong fit? Walk me through what signaled the mismatch and what you did about it.",
+    "reference_answer": "Look for a factual sequence: why the tool looked right initially, concrete symptoms of friction or failure, evaluation of switching cost versus working around it, and the final decision.",
+    "expected_key_points": [
+      "Explains the original rationale fairly without hindsight bias",
+      "Cites specific symptoms that revealed the mismatch",
+      "Weighs migration cost against continuing with the current choice",
+      "Captures lessons for evaluating tools earlier next time"
+    ],
+    "common_misconceptions": [
+      "Claiming every technology decision worked out perfectly",
+      "Switching frameworks mid-project without analyzing switching cost"
+    ],
+    "follow_ups": [
+      "How did you reduce disruption while migrating or working around it?",
+      "What proof-of-concept check would have caught the issue before committing?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-013",
+    "category": "project",
+    "topic": "Technology Selection",
+    "skills": [
+      "Technology Strategy",
+      "API Design",
+      "Protocols"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Full-Stack Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "When designing communication between components in one of your projects—such as REST, GraphQL, RPC, WebSockets, or queues—why did you select that protocol over the others?",
+    "reference_answer": "Guide the candidate to discuss data access patterns, real-time vs request-response needs, caching, client complexity, error handling, and operational overhead.",
+    "expected_key_points": [
+      "Matches protocol characteristics to concrete interaction patterns",
+      "Explains trade-offs like payload flexibility vs caching or complexity",
+      "Addresses failure handling or schema evolution implications",
+      "Avoids treating one protocol as universally superior"
+    ],
+    "common_misconceptions": [
+      "Defaulting to microservices or GraphQL without a clear client or scaling need",
+      "Confusing transport choices with business logic boundaries"
+    ],
+    "follow_ups": [
+      "How did that choice affect debugging and observability?",
+      "What payload or latency edge case challenged your initial contract?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-014",
+    "category": "project",
+    "topic": "Technology Selection",
+    "skills": [
+      "Build vs Buy",
+      "Maintainability",
+      "Risk Assessment"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "Walk me through a project decision where you evaluated building a custom component versus adopting a managed service or open-source platform. What criteria tipped the scale?",
+    "reference_answer": "A strong response lays out structured evaluation criteria: core differentiation, security/compliance burden, total cost of ownership, customization needs, vendor lock-in, and long-term maintenance.",
+    "expected_key_points": [
+      "Frames the decision around core vs non-core capability",
+      "Considers total lifecycle cost, not just initial build time",
+      "Evaluates lock-in, extensibility, and exit strategy",
+      "Links the decision back to team skills and roadmap"
+    ],
+    "common_misconceptions": [
+      "Focusing only on initial coding hours while ignoring upkeep",
+      "Refusing managed services solely out of a desire to build everything"
+    ],
+    "follow_ups": [
+      "If you built an abstraction layer around the chosen service, how much did it help?",
+      "What external change would reverse your decision today?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-015",
+    "category": "project",
+    "topic": "Architecture",
+    "skills": [
+      "System Architecture",
+      "Layering",
+      "Code Organization"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "Draw a mental diagram of one of your projects for me: what are its major components and how does a typical user request flow from start to finish?",
+    "reference_answer": "Look for a clean top-to-bottom walkthrough: client/UI, routing/API layer, business logic, data/external services, and the response path, keeping responsibilities distinct.",
+    "expected_key_points": [
+      "Presents components in a logical end-to-end request order",
+      "Clearly states the responsibility of each major layer",
+      "Mentions where validation, logic, and persistence live"
+    ],
+    "common_misconceptions": [
+      "Mixing file names and folder paths with no conceptual flow",
+      "Skipping error or persistence steps entirely"
+    ],
+    "follow_ups": [
+      "Where in that flow does authentication or input validation happen?",
+      "Which component changed the most as the project grew?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-016",
+    "category": "project",
+    "topic": "Architecture",
+    "skills": [
+      "Modularity",
+      "Separation of Concerns"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "How did you organize the folders, modules, or services in your project so that new features were easy to locate and modify?",
+    "reference_answer": "Expect an explanation of the grouping strategy (by feature, by layer, or hybrid), naming conventions, and one example of how that structure helped isolate a change.",
+    "expected_key_points": [
+      "Articulates a deliberate organizing principle",
+      "Explains how the structure separates UI, logic, and data access",
+      "Provides a concrete example of adding or updating a feature"
+    ],
+    "common_misconceptions": [
+      "Dumping all logic into one or two giant controller/script files",
+      "Over-engineering dozens of tiny folders with no clear boundary"
+    ],
+    "follow_ups": [
+      "If a new teammate joined tomorrow, which folder would confuse them first?",
+      "Where did you notice coupling creeping in despite your layout?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-017",
+    "category": "project",
+    "topic": "Architecture",
+    "skills": [
+      "State Management",
+      "Frontend Architecture"
+    ],
+    "roles": [
+      "Frontend Developer",
+      "Full-Stack Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "In a project with a user interface, how did you decide what state belonged locally in a component, what belonged in shared state, and what stayed on the server?",
+    "reference_answer": "Look for deliberate state boundaries: ephemeral UI state kept local, cross-view session/preferences shared cleanly, and authoritative domain data synchronized with the server to avoid drift.",
+    "expected_key_points": [
+      "Categorizes state by ownership and lifetime",
+      "Explains how stale data or duplicate sources of truth were avoided",
+      "Describes how loading and error states were represented"
+    ],
+    "common_misconceptions": [
+      "Putting every single input value into global state",
+      "Duplicating server data in multiple unsynchronized client stores"
+    ],
+    "follow_ups": [
+      "What bug did you encounter from state getting out of sync?",
+      "How did you handle resetting state on logout or route changes?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-018",
+    "category": "project",
+    "topic": "Architecture",
+    "skills": [
+      "Event-Driven Design",
+      "Async Processing",
+      "Backend"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Full-Stack Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "In one of your projects, did you separate synchronous user-facing work from asynchronous background work? Explain how you drew that boundary and handled failures.",
+    "reference_answer": "A strong answer identifies slow or retryable tasks (emails, file processing, webhooks), explains the mechanism used (queues, workers, cron, async tasks), and covers status tracking and retries.",
+    "expected_key_points": [
+      "Explains why specific work should not block the main request path",
+      "Describes how jobs are triggered, tracked, and retried",
+      "Addresses idempotency or partial failure cases"
+    ],
+    "common_misconceptions": [
+      "Running long external calls inline inside an HTTP request handler",
+      "Fire-and-forget background tasks with zero error visibility"
+    ],
+    "follow_ups": [
+      "What happens if a background task crashes halfway through?",
+      "How does the user know when the asynchronous work is finished?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-019",
+    "category": "project",
+    "topic": "Architecture",
+    "skills": [
+      "API Contracts",
+      "Integration",
+      "Error Handling"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "How did you design the interfaces or contracts between major parts of your project—such as frontend and backend, or your service and an external API?",
+    "reference_answer": "Expect discussion of request/response shapes, status codes or error envelopes, validation at boundaries, versioning or type sharing, and how breaking changes were managed.",
+    "expected_key_points": [
+      "Defines clear input/output shapes and error formats",
+      "Validates data strictly at trust boundaries",
+      "Explains how both sides stayed aligned as contracts evolved"
+    ],
+    "common_misconceptions": [
+      "Returning inconsistent ad-hoc JSON shapes per endpoint",
+      "Assuming external APIs always return expected fields without guards"
+    ],
+    "follow_ups": [
+      "How did you isolate your code from changes in an external API?",
+      "Describe a contract mismatch bug and how you fixed it."
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-020",
+    "category": "project",
+    "topic": "Architecture",
+    "skills": [
+      "System Design",
+      "Coupling & Cohesion",
+      "Evolution"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "If you had to split one major component of your project into independently deployable services—or merge over-split services back together—where would you draw the boundary and why?",
+    "reference_answer": "Look for domain-driven boundaries based on data ownership, change frequency, scaling profile, and failure isolation, balanced against distributed-system overhead (latency, transactions, debugging).",
+    "expected_key_points": [
+      "Uses cohesion, data ownership, and scaling profiles to justify boundaries",
+      "Accounts for distributed-systems costs like network failure and consistency",
+      "Avoids splitting along purely technical or arbitrary lines",
+      "Explains how shared data or cross-boundary workflows would be handled"
+    ],
+    "common_misconceptions": [
+      "Assuming microservices are automatically cleaner than a modular monolith",
+      "Sharing a single mutable database table directly across independent services"
+    ],
+    "follow_ups": [
+      "How would you handle transactions that previously lived inside one process?",
+      "What monitoring would you need to add once that boundary crosses a network?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-021",
+    "category": "project",
+    "topic": "Architecture",
+    "skills": [
+      "Resilience",
+      "Fault Tolerance",
+      "Distributed Systems"
+    ],
+    "roles": [
+      "Backend Developer",
+      "DevOps Engineer",
+      "Cloud Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "Identify the single biggest point of failure in one of your project architectures. How does the system behave when it goes down, and how would you harden it?",
+    "reference_answer": "Guide the candidate to trace failure propagation (timeouts, cascading retries, blocked threads), explain any existing graceful degradation, and propose targeted mitigations with trade-offs.",
+    "expected_key_points": [
+      "Pinpoints a real single point of failure in the dependency graph",
+      "Traces the downstream user and system impact of that failure",
+      "Proposes practical mitigations (timeouts, circuit breakers, replicas, fallbacks)",
+      "Notes cost or complexity trade-offs of hardening"
+    ],
+    "common_misconceptions": [
+      "Claiming cloud-hosted apps cannot go down",
+      "Adding infinite retries without backoff or idempotency"
+    ],
+    "follow_ups": [
+      "How would you test that failure mode safely before it happens in production?",
+      "Which degraded experience is still acceptable to users during an outage?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-022",
+    "category": "project",
+    "topic": "Individual Contribution",
+    "skills": [
+      "Ownership",
+      "Collaboration",
+      "Communication"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "In a team project on your portfolio, which exact modules or features did you personally own from design through delivery?",
+    "reference_answer": "Look for clear use of 'I' vs 'we': distinct deliverables owned end-to-end, how they connected to teammates' work, and honesty about parts handled by others.",
+    "expected_key_points": [
+      "Clearly separates personal work from team accomplishments",
+      "Names specific features, modules, or artifacts owned",
+      "Explains how those pieces integrated with teammates' contributions"
+    ],
+    "common_misconceptions": [
+      "Using 'we' for the entire answer so individual ownership is unclear",
+      "Taking credit for work designed and implemented by peers"
+    ],
+    "follow_ups": [
+      "Which part of your owned module required the closest coordination with a teammate?",
+      "What was the hardest handoff between your code and someone else's?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-023",
+    "category": "project",
+    "topic": "Individual Contribution",
+    "skills": [
+      "Code Review",
+      "Collaboration",
+      "Quality"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "How did you handle day-to-day collaboration—such as Git branching, pull requests, and code reviews—in a group project you worked on?",
+    "reference_answer": "Expect a concrete workflow: branch naming, PR sizing, review expectations, resolving merge conflicts, and an example of feedback given or received that improved the code.",
+    "expected_key_points": [
+      "Describes a consistent version-control and review workflow",
+      "Shows openness to receiving and acting on review feedback",
+      "Explains how integration conflicts were minimized"
+    ],
+    "common_misconceptions": [
+      "Committing everything directly to main in a multi-person project",
+      "Treating code review as a rubber-stamp approval"
+    ],
+    "follow_ups": [
+      "Tell me about a piece of review feedback you disagreed with and how you resolved it.",
+      "How did you keep pull requests small enough to review effectively?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-024",
+    "category": "project",
+    "topic": "Individual Contribution",
+    "skills": [
+      "Documentation",
+      "Knowledge Sharing"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "What documentation or onboarding material did you personally write for your project, and who benefited from it?",
+    "reference_answer": "A strong answer covers practical artifacts like README setup steps, API docs, architecture notes, environment templates, or decision logs, focused on helping someone run or extend the project.",
+    "expected_key_points": [
+      "Points to concrete documentation artifacts created",
+      "Focuses on reproducibility and clarity for readers",
+      "Mentions how feedback revealed missing or confusing instructions"
+    ],
+    "common_misconceptions": [
+      "Assuming clean code eliminates all need for setup or usage docs",
+      "Writing documentation only after forgetting how the project works"
+    ],
+    "follow_ups": [
+      "If someone cloned your repo today, what step is most likely to trip them up?",
+      "How did you keep documentation from going stale as code changed?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-025",
+    "category": "project",
+    "topic": "Individual Contribution",
+    "skills": [
+      "Technical Leadership",
+      "Mentoring",
+      "Decision Making"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Tell me about a moment in a project where your specific decision or intervention unblocked the rest of the team.",
+    "reference_answer": "Look for a concrete blocker (integration deadlock, unclear contract, flaky build, scope stall), the analysis the candidate did, the action they took, and how the team progressed afterward.",
+    "expected_key_points": [
+      "Clearly describes the blocker and its impact on the team",
+      "Explains the specific action taken by the candidate",
+      "Connects the intervention to measurable team progress",
+      "Credits teammates appropriately for following through"
+    ],
+    "common_misconceptions": [
+      "Describing a generic team status update instead of a technical unblock",
+      "Taking over a teammate's task entirely instead of unblocking them"
+    ],
+    "follow_ups": [
+      "What would have happened if you had not stepped in at that point?",
+      "How did you avoid becoming a bottleneck for similar issues afterward?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-026",
+    "category": "project",
+    "topic": "Individual Contribution",
+    "skills": [
+      "Accountability",
+      "Learning from Mistakes"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Describe a mistake you personally made in a project—a bad assumption, broken commit, or missed edge case—and how you owned the fix.",
+    "reference_answer": "Expect candid accountability: what went wrong, how it was detected, how the immediate issue was resolved, and what safeguard (test, checklist, check) prevented a repeat.",
+    "expected_key_points": [
+      "Owns the mistake directly without shifting blame",
+      "Describes the fix and any communication with affected people",
+      "Institutes a concrete preventive measure afterward"
+    ],
+    "common_misconceptions": [
+      "Offering a disguised humblebrag like 'I cared too much about quality'",
+      "Skipping how the mistake was detected or prevented from recurring"
+    ],
+    "follow_ups": [
+      "How did you communicate the mistake to teammates or stakeholders?",
+      "Did that incident change your personal pre-merge checklist?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-027",
+    "category": "project",
+    "topic": "Individual Contribution",
+    "skills": [
+      "Conflict Resolution",
+      "Architecture Alignment"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "Walk me through a technical disagreement you had with a teammate on a project. How did you evaluate both options and reach a decision everyone could execute?",
+    "reference_answer": "Look for evidence-based resolution: restating the other viewpoint fairly, defining shared evaluation criteria, testing or prototyping where possible, and committing cleanly once decided.",
+    "expected_key_points": [
+      "Demonstrates respect and accurate framing of the opposing view",
+      "Uses objective criteria or small experiments rather than authority",
+      "Shows how the team aligned on execution afterward",
+      "Reflects on what the disagreement improved in the final design"
+    ],
+    "common_misconceptions": [
+      "Framing the story as 'I was right and they eventually agreed'",
+      "Avoiding disagreement and silently letting a flawed choice ship"
+    ],
+    "follow_ups": [
+      "What was the strongest argument against your own preferred approach?",
+      "Would you have committed wholeheartedly if the team chose the other option?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-028",
+    "category": "project",
+    "topic": "Individual Contribution",
+    "skills": [
+      "Ownership",
+      "Scope Recovery",
+      "Delivery"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "If I removed your contributions from a team project you worked on, what specific technical risks or gaps would have gone unsolved—and how did you make sure those areas remained maintainable after you stepped back?",
+    "reference_answer": "Guide the candidate to highlight unique high-impact ownership (designing a tricky subsystem, setting up reliability checks, integrating components) and explicitly discuss bus-factor reduction via docs, tests, or pairing.",
+    "expected_key_points": [
+      "Identifies high-leverage technical risks personally addressed",
+      "Explains concrete steps taken so others could maintain the work",
+      "Balances pride in ownership with humility about team effort"
+    ],
+    "common_misconceptions": [
+      "Claiming the entire project would fail because only they understood the code",
+      "Creating opaque personal abstractions nobody else could debug"
+    ],
+    "follow_ups": [
+      "Which part of your work did you intentionally pair on to share knowledge?",
+      "How did you verify a teammate could run or modify your module without you?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-029",
+    "category": "project",
+    "topic": "Database Decisions",
+    "skills": [
+      "Databases",
+      "SQL",
+      "NoSQL",
+      "Data Modeling"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Full-Stack Developer",
+      "Data Engineer"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "Why did you choose a relational database, a document store, or another storage option for your project?",
+    "reference_answer": "Look for alignment between data shape and access patterns: relationships/joins/transactions favoring SQL, flexible hierarchical documents or key-value access favoring NoSQL, and practical hosting considerations.",
+    "expected_key_points": [
+      "Connects storage model to data relationships and query patterns",
+      "Addresses consistency or transaction requirements",
+      "Compares against at least one alternate database paradigm"
+    ],
+    "common_misconceptions": [
+      "Picking NoSQL purely because it sounds modern or 'scales better'",
+      "Storing deeply relational data as unstructured JSON blobs with no justification"
+    ],
+    "follow_ups": [
+      "Which query in your project would be hardest in the alternative database?",
+      "Did your data model turn out more relational or flexible than expected?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-030",
+    "category": "project",
+    "topic": "Database Decisions",
+    "skills": [
+      "Schema Design",
+      "Normalization",
+      "SQL"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Full-Stack Developer",
+      "Data Engineer"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "Walk me through the core tables or collections in one of your projects and explain one important relationship between them.",
+    "reference_answer": "Expect a concise walkthrough of primary entities, key relationships (1:1, 1:N, M:N), constraints (primary/foreign keys, uniqueness), and why those relationships prevented inconsistent data.",
+    "expected_key_points": [
+      "Describes core entities and their cardinalities clearly",
+      "Mentions keys, constraints, or join tables appropriately",
+      "Explains how the schema reflects real domain rules"
+    ],
+    "common_misconceptions": [
+      "Describing only UI fields instead of persisted entities",
+      "Omitting constraints and assuming application code catches every duplicate"
+    ],
+    "follow_ups": [
+      "What happens to related records when a parent entity is deleted?",
+      "Which field did you realize later should have been unique or non-null?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-031",
+    "category": "project",
+    "topic": "Database Decisions",
+    "skills": [
+      "Indexing",
+      "Query Optimization",
+      "Databases"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Full-Stack Developer",
+      "Data Engineer"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Which queries ran most frequently in your project, and how did you design indexes or data access patterns to keep them fast?",
+    "reference_answer": "A strong answer identifies real filter/sort/join patterns, explains index selection (single or composite column order), and acknowledges the write-overhead and storage trade-offs of indexing.",
+    "expected_key_points": [
+      "Ties indexes directly to actual WHERE, JOIN, or ORDER BY patterns",
+      "Understands that indexes speed reads at a cost to writes and storage",
+      "Checks or mentions query plans/execution inspection"
+    ],
+    "common_misconceptions": [
+      "Adding an index to every column indiscriminately",
+      "Assuming small local datasets prove queries will stay fast at scale"
+    ],
+    "follow_ups": [
+      "Did you run into any query where an index was ignored or unhelpful?",
+      "How would you detect a newly introduced slow query after deployment?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-032",
+    "category": "project",
+    "topic": "Database Decisions",
+    "skills": [
+      "Schema Migrations",
+      "Reliability",
+      "DevOps"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Full-Stack Developer",
+      "Data Engineer"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "How did you manage schema changes and data migrations in your project without breaking existing data or other developers' environments?",
+    "reference_answer": "Look for versioned migration tooling, keeping migrations reproducible in Git, handling existing rows with defaults/backfills, and thinking about backward compatibility during rollouts.",
+    "expected_key_points": [
+      "Uses repeatable, version-controlled migration scripts",
+      "Addresses existing data backfills or nullability constraints",
+      "Considers rollout compatibility between old code and new schema"
+    ],
+    "common_misconceptions": [
+      "Editing database tables manually in a GUI with no migration history",
+      "Dropping or renaming columns in one step while active code still reads them"
+    ],
+    "follow_ups": [
+      "How would you roll back a migration that failed halfway through?",
+      "How did you seed realistic test data locally?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-033",
+    "category": "project",
+    "topic": "Database Decisions",
+    "skills": [
+      "Transactions",
+      "Concurrency",
+      "Data Integrity"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Full-Stack Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Tell me about an operation in your project where two steps had to succeed or fail together, or where two users could update the same record concurrently. How did you protect data integrity?",
+    "reference_answer": "Expect discussion of ACID transactions, atomic updates, unique constraints, optimistic/pessimistic locking, or idempotency keys depending on the scenario.",
+    "expected_key_points": [
+      "Recognizes partial-write and race-condition hazards",
+      "Applies database-level guarantees (transactions, constraints, locks)",
+      "Explains what happens when a conflict or rollback occurs"
+    ],
+    "common_misconceptions": [
+      "Checking uniqueness in application code before inserting without a DB constraint",
+      "Ignoring concurrent requests because local testing only runs one user"
+    ],
+    "follow_ups": [
+      "What isolation issue could still slip through with your current setup?",
+      "How did you surface a conflict error cleanly to the user?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-034",
+    "category": "project",
+    "topic": "Database Decisions",
+    "skills": [
+      "Denormalization",
+      "Caching",
+      "Read/Write Trade-offs"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Data Engineer",
+      "Full-Stack Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "Have you ever intentionally denormalized data or introduced a derived/cached store alongside your primary database? How did you justify it and keep data consistent?",
+    "reference_answer": "Look for clear read-performance justification, exact invalidation or sync strategy, acceptance of eventual consistency or staleness windows, and a plan to rebuild derived data if it drifts.",
+    "expected_key_points": [
+      "Explains why normalized live queries were insufficient",
+      "Details the synchronization or cache-invalidation strategy",
+      "Explicitly states the staleness/consistency trade-off",
+      "Covers recovery if the secondary store gets out of sync or wiped"
+    ],
+    "common_misconceptions": [
+      "Denormalizing preemptively without measuring query performance",
+      "Adding a cache with no TTL or invalidation plan"
+    ],
+    "follow_ups": [
+      "What is the worst consequence for a user if they see stale data for a minute?",
+      "How would you verify that cached values still match the source of truth?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-035",
+    "category": "project",
+    "topic": "Database Decisions",
+    "skills": [
+      "Data Modeling",
+      "Lifecycle",
+      "Compliance"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Data Engineer",
+      "Full-Stack Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "In one of your projects, how did you think about data lifecycle—soft vs hard deletes, audit history, archival, or backups—and what trade-offs did that create?",
+    "reference_answer": "Guide the candidate through retention needs, uniqueness interactions with soft deletes, query filtering discipline, storage growth over time, and verifying restore procedures for backups.",
+    "expected_key_points": [
+      "Distinguishes operational deletion from audit/recovery requirements",
+      "Understands pitfalls like unique constraints or leaked soft-deleted rows",
+      "Considers storage growth and archival paths",
+      "Treats backup restoration testing as distinct from backup creation"
+    ],
+    "common_misconceptions": [
+      "Adding an `is_deleted` flag without updating unique indexes or queries",
+      "Assuming automated cloud backups work without ever testing a restore"
+    ],
+    "follow_ups": [
+      "How does a soft-delete policy interact with a user's request to permanently erase their data?",
+      "What is the most critical table to back up first, and how much data loss could you tolerate?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-036",
+    "category": "project",
+    "topic": "Challenges",
+    "skills": [
+      "Problem Solving",
+      "Perseverance",
+      "Technical Execution"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "What was the single most frustrating technical hurdle you hit in a recent project, and what step finally got you past it?",
+    "reference_answer": "Look for a concise description of the obstacle, why it slowed progress, the systematic actions tried, and the specific insight or fix that resolved it.",
+    "expected_key_points": [
+      "Clearly describes the obstacle and its concrete symptoms",
+      "Walks through a methodical path from stuck to resolved",
+      "Explains the root insight rather than just saying 'I found a Stack Overflow fix'"
+    ],
+    "common_misconceptions": [
+      "Describing a trivial typo with no engineering reasoning",
+      "Jumping straight from 'it broke' to 'it worked' with no middle steps"
+    ],
+    "follow_ups": [
+      "How long were you blocked, and when would you ask for help sooner next time?",
+      "What sign in the error output pointed you to the real cause?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-037",
+    "category": "project",
+    "topic": "Challenges",
+    "skills": [
+      "Learning Agility",
+      "Self-Directed Learning"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "Tell me about a project where you had to learn an unfamiliar concept or tool under a tight deadline. How did you ramp up quickly without sacrificing quality?",
+    "reference_answer": "A strong answer shows targeted learning: reading official docs, isolating a minimal working example before integrating, focusing on core concepts first, and verifying understanding via small tests.",
+    "expected_key_points": [
+      "Uses a structured learning approach rather than random tutorials",
+      "Builds a minimal prototype to validate understanding early",
+      "Balances speed of learning with basic correctness checks"
+    ],
+    "common_misconceptions": [
+      "Copy-pasting large snippets from tutorials without understanding them",
+      "Spending almost the entire deadline watching courses before writing code"
+    ],
+    "follow_ups": [
+      "Which misconception about the new tool slowed you down the most?",
+      "How did you verify that your integration followed safe defaults?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-038",
+    "category": "project",
+    "topic": "Challenges",
+    "skills": [
+      "Integration",
+      "API Debugging",
+      "Edge Cases"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Describe a challenge involving integrating two systems or libraries that did not behave nicely together. How did you bridge the gap?",
+    "reference_answer": "Expect identification of the exact mismatch (auth format, version conflict, data encoding, CORS, async timing), how it was isolated, and the clean adapter or configuration that solved it.",
+    "expected_key_points": [
+      "Pinpoints the exact interface or behavioral mismatch",
+      "Shows methodical isolation using minimal reproduction or inspection",
+      "Designs a clean bridge rather than fragile hacks"
+    ],
+    "common_misconceptions": [
+      "Blindly downgrading packages until errors disappear without understanding why",
+      "Scattering special-case workarounds across unrelated files"
+    ],
+    "follow_ups": [
+      "How did you document that workaround so future changes wouldn't break it?",
+      "Did you add a test covering the boundary between the two systems?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-039",
+    "category": "project",
+    "topic": "Challenges",
+    "skills": [
+      "Data Quality",
+      "Edge Cases",
+      "Robustness"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Tell me about a time messy, unexpected, or incomplete real-world input broke a project you assumed was working. How did you harden it?",
+    "reference_answer": "Look for concrete examples (nulls, unicode, duplicate uploads, timezone drift, huge payloads), immediate containment, validation rules introduced, and defensive habits adopted afterward.",
+    "expected_key_points": [
+      "Identifies the realistic input edge case that slipped past happy-path testing",
+      "Implements validation and clear user-facing error handling",
+      "Broadens testing to cover similar boundary classes"
+    ],
+    "common_misconceptions": [
+      "Assuming users will only enter clean English ASCII values in the expected order",
+      "Silently swallowing malformed input and saving corrupted state"
+    ],
+    "follow_ups": [
+      "Where did you place the validation—client, server, database, or all three?",
+      "What other edge case did that discovery immediately prompt you to check?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-040",
+    "category": "project",
+    "topic": "Challenges",
+    "skills": [
+      "Time Management",
+      "Prioritization",
+      "Delivery"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Walk me through a project that fell behind schedule midway through. How did you diagnose why it slipped and recover?",
+    "reference_answer": "A mature answer identifies the real bottleneck (underestimated integration, scope creep, blocker), re-estimates remaining work honestly, cuts/defers low-value items, and communicates clearly.",
+    "expected_key_points": [
+      "Diagnoses the cause of slippage without making excuses",
+      "Re-plans transparently based on remaining critical path",
+      "Protects core functionality and verification rather than shipping broken code"
+    ],
+    "common_misconceptions": [
+      "Working silently without updating teammates until the deadline passed",
+      "Skipping all testing at the end as the primary way to 'catch up'"
+    ],
+    "follow_ups": [
+      "Which task turned out to take much longer than estimated and why?",
+      "How do you estimate similar tasks differently now?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-041",
+    "category": "project",
+    "topic": "Challenges",
+    "skills": [
+      "Systems Thinking",
+      "Root Cause Analysis"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "Tell me about a project challenge where the first two solutions you tried failed. How did you decide to pivot instead of pushing harder on a failing approach?",
+    "reference_answer": "Look for structured hypothesis testing, recognizing sunk-cost bias, defining clear stop criteria for an experiment, and synthesizing what failed attempts revealed to pick a viable third option.",
+    "expected_key_points": [
+      "Explains what each failed attempt taught about the problem",
+      "Recognizes sunk-cost fallacy and pivots based on evidence",
+      "Uses a tighter validation check for the third approach"
+    ],
+    "common_misconceptions": [
+      "Repeating slight variations of the same broken approach indefinitely",
+      "Framing failed attempts as wasted time rather than diagnostic signals"
+    ],
+    "follow_ups": [
+      "What signal convinced you to abandon your second approach?",
+      "Looking back, could you have structured the experiment to eliminate two options at once?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-042",
+    "category": "project",
+    "topic": "Challenges",
+    "skills": [
+      "Constraint Engineering",
+      "Resource Optimization"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "Describe a hard technical constraint in a project—memory limit, API rate limit, strict latency budget, or offline requirement—that forced you to rethink your entire design.",
+    "reference_answer": "Expect quantification of the constraint, explanation of why the naive design violated it, the redesigned architecture or algorithm, and proof that the new design stayed within bounds.",
+    "expected_key_points": [
+      "Quantifies the hard constraint and its failure mode",
+      "Explains the structural change required to satisfy it",
+      "Measures or verifies compliance under realistic stress",
+      "Discusses trade-offs introduced by the constrained design"
+    ],
+    "common_misconceptions": [
+      "Treating hard limits as minor tweaks at the end",
+      "Claiming optimization worked without measuring before and after"
+    ],
+    "follow_ups": [
+      "How close to the limit did your final solution operate during peak load?",
+      "What would break first if that constraint tightened by another factor of two?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-043",
+    "category": "project",
+    "topic": "Debugging",
+    "skills": [
+      "Debugging",
+      "Troubleshooting",
+      "Fundamentals"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "Walk me through your step-by-step approach when a feature in your project stops working unexpectedly.",
+    "reference_answer": "Look for a disciplined loop: reproduce reliably, check recent changes and error output, isolate the failing layer, form a hypothesis, verify the fix, and check for regressions.",
+    "expected_key_points": [
+      "Starts with reliable reproduction and reading actual error evidence",
+      "Uses systematic narrowing (bisecting layers or commits)",
+      "Verifies the root cause rather than masking symptoms"
+    ],
+    "common_misconceptions": [
+      "Making random code edits hoping the error vanishes",
+      "Ignoring stack traces and immediately restarting the server"
+    ],
+    "follow_ups": [
+      "What is the first tool or log you check when a bug happens locally?",
+      "How do you decide whether to revert a change versus debug forward?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-044",
+    "category": "project",
+    "topic": "Debugging",
+    "skills": [
+      "Logging",
+      "Observability",
+      "Debugging"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "Describe a bug in one of your projects where reading the stack trace or logs immediately gave you the clue—or failed to—and how you improved your logging afterward.",
+    "reference_answer": "A strong answer highlights what information makes logs actionable (context IDs, input shape, layer, error cause) and how excessive or vague logging slows diagnosis.",
+    "expected_key_points": [
+      "Distinguishes actionable contextual logs from noisy print statements",
+      "Demonstrates careful reading of error messages and traces",
+      "Shows intent to avoid logging sensitive data"
+    ],
+    "common_misconceptions": [
+      "Swallowing exceptions with empty catch blocks",
+      "Logging passwords, tokens, or raw personal data while debugging"
+    ],
+    "follow_ups": [
+      "What single extra field in your logs would have cut debugging time in half?",
+      "How did you clean up temporary debug statements before merging?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-045",
+    "category": "project",
+    "topic": "Debugging",
+    "skills": [
+      "Intermittent Bugs",
+      "Reproducibility",
+      "Debugging"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Tell me about a 'works on my machine' bug where code behaved differently across environments—such as local dev versus deployment or another teammate's laptop.",
+    "reference_answer": "Expect identification of environment drift (OS paths, case sensitivity, Node/Python versions, missing env vars, Docker differences, browser caching) and a lasting reproducibility fix.",
+    "expected_key_points": [
+      "Identifies the exact environmental difference causing failure",
+      "Compares config, runtime versions, and dependencies systematically",
+      "Adds a safeguard (lockfile, env validation, container, CI check) to prevent drift"
+    ],
+    "common_misconceptions": [
+      "Blaming the hosting provider without comparing runtime environments",
+      "Fixing it manually on one machine without codifying the setup"
+    ],
+    "follow_ups": [
+      "How do you validate required environment variables at startup now?",
+      "Which mismatch took you the longest to notice?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-046",
+    "category": "project",
+    "topic": "Debugging",
+    "skills": [
+      "Async Debugging",
+      "Concurrency",
+      "Race Conditions"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Frontend Developer",
+      "Full-Stack Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Have you ever tracked down a bug caused by timing, asynchronous execution, or state updating in the wrong order? How did you reproduce and fix it?",
+    "reference_answer": "Look for clear reasoning about event loops, overlapping requests, stale closures, or concurrent writes, how the race was made reproducible, and why the fix guarantees ordering or cancellation.",
+    "expected_key_points": [
+      "Explains the exact interleaving of events that caused the bad state",
+      "Shows how the timing bug was reliably reproduced or confirmed",
+      "Fixes the ordering contract rather than adding arbitrary sleeps"
+    ],
+    "common_misconceptions": [
+      "Using `setTimeout` or `sleep` to 'fix' a race condition",
+      "Assuming async calls always finish in the order they were fired"
+    ],
+    "follow_ups": [
+      "Could that same race still happen on a slower network or under higher load?",
+      "What automated check could catch a regression here?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-047",
+    "category": "project",
+    "topic": "Debugging",
+    "skills": [
+      "Browser DevTools",
+      "Network Debugging",
+      "Full-Stack"
+    ],
+    "roles": [
+      "Frontend Developer",
+      "Full-Stack Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Describe a tricky end-to-end bug between frontend and backend where you had to trace a request across the network boundary to find the root cause.",
+    "reference_answer": "Expect concrete use of inspection tools (Network tab, curl/Postman, server logs, payloads, headers, CORS, status codes) to determine whether the fault lived in request creation, transport, or server handling.",
+    "expected_key_points": [
+      "Splits the problem cleanly at the network boundary",
+      "Inspects actual headers, status codes, and serialized payloads",
+      "Fixes both the root cause and any misleading error feedback"
+    ],
+    "common_misconceptions": [
+      "Assuming the backend is broken before checking what the client sent",
+      "Ignoring HTTP status codes and relying only on UI symptoms"
+    ],
+    "follow_ups": [
+      "How did you verify the server's behavior independently of the UI?",
+      "Did the frontend display a helpful error while the bug existed?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-048",
+    "category": "project",
+    "topic": "Debugging",
+    "skills": [
+      "Production Debugging",
+      "Incident Response",
+      "Observability"
+    ],
+    "roles": [
+      "Backend Developer",
+      "DevOps Engineer",
+      "SRE",
+      "Full-Stack Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "Tell me about the hardest bug you diagnosed after code was already deployed or handed to real users, especially without being able to attach a local debugger.",
+    "reference_answer": "Guide the candidate through triage priority (stop bleeding vs root cause), signals used (metrics, traces, structured logs, correlation IDs, reproduction with sanitized data), and post-incident hardening.",
+    "expected_key_points": [
+      "Prioritizes restoring service or minimizing user impact first",
+      "Uses indirect evidence systematically without attaching to live data carelessly",
+      "Isolates root cause through hypothesis elimination",
+      "Captures follow-up monitoring or tests to detect recurrence early"
+    ],
+    "common_misconceptions": [
+      "Editing code directly on a live server without version control",
+      "Jumping to root-cause speculation before confirming user impact"
+    ],
+    "follow_ups": [
+      "How would you distinguish a bad deploy from a downstream outage in the first five minutes?",
+      "What metric or alert would have warned you before users reported it?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-049",
+    "category": "project",
+    "topic": "Debugging",
+    "skills": [
+      "Memory Leaks",
+      "Performance Debugging",
+      "Profiling"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "Describe a subtle bug involving resource exhaustion—such as growing memory usage, unclosed connections, or runaway CPU—and the diagnostic evidence that revealed it.",
+    "reference_answer": "Look for trend observation over time, profiling or instrumentation tools (heap snapshots, pool stats, profilers), pinpointing the retained reference or unclosed handle, and verifying stability afterward.",
+    "expected_key_points": [
+      "Distinguishes gradual resource exhaustion from one-time spikes",
+      "Relies on profiling/metrics evidence rather than guessing",
+      "Identifies the lifecycle leak (listeners, connections, caches, loops)",
+      "Verifies the fix under sustained load or repeated runs"
+    ],
+    "common_misconceptions": [
+      "Assuming garbage collection prevents all memory leaks",
+      "Increasing container memory/CPU limits indefinitely instead of fixing the leak"
+    ],
+    "follow_ups": [
+      "Why did short local tests fail to expose that leak?",
+      "What lifecycle pattern or context manager now guards that resource?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-050",
+    "category": "project",
+    "topic": "Testing",
+    "skills": [
+      "Testing Strategy",
+      "Unit Testing",
+      "QA"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "How did you test your most recent project before calling it done, and which kinds of bugs did your testing catch?",
+    "reference_answer": "Look for a mix of automated and manual checks appropriate to the project's scope, specific behaviors verified, and honest mention of a bug caught before submission or release.",
+    "expected_key_points": [
+      "Covers core happy paths plus negative/boundary cases",
+      "Distinguishes manual verification from repeatable automated tests",
+      "Mentions a concrete bug or regression caught by testing"
+    ],
+    "common_misconceptions": [
+      "Testing only the single happy path once in the browser",
+      "Writing no tests because 'the project was small' without acknowledging risk"
+    ],
+    "follow_ups": [
+      "Which part of the project remained untested and felt riskiest?",
+      "If you could add just three automated tests right now, what would they cover?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-051",
+    "category": "project",
+    "topic": "Testing",
+    "skills": [
+      "Unit Testing",
+      "Test Design",
+      "Maintainability"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "Pick one function or module from a project you built. What unit test cases would you write to be confident it works reliably?",
+    "reference_answer": "Expect structured test thinking: standard input, empty/null/zero boundaries, invalid inputs or errors, and state invariants—without testing private implementation details.",
+    "expected_key_points": [
+      "Covers normal, boundary, and error inputs systematically",
+      "Focuses assertions on observable behavior and outcomes",
+      "Keeps tests independent and repeatable"
+    ],
+    "common_misconceptions": [
+      "Writing tests that assert internal helper calls instead of outputs",
+      "Testing only the exact hardcoded values used during development"
+    ],
+    "follow_ups": [
+      "How would you avoid repeating setup logic across those test cases?",
+      "What change in behavior should cause a test to fail—and what refactor should not?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-052",
+    "category": "project",
+    "topic": "Testing",
+    "skills": [
+      "Integration Testing",
+      "Mocking",
+      "API Testing"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Full-Stack Developer",
+      "QA Engineer"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "In one of your projects, how did you decide what to mock in your tests versus what to run against real components like a test database or local service?",
+    "reference_answer": "Look for balanced judgment: mocking slow/paid/non-deterministic external dependencies while keeping core boundaries (queries, serialization, middleware) exercised with real or faithful substitutes.",
+    "expected_key_points": [
+      "Explains the risk of over-mocking (tests pass while real integration breaks)",
+      "Mocks external flaky or costly boundaries cleanly",
+      "Uses isolated test state so tests don't leak across runs"
+    ],
+    "common_misconceptions": [
+      "Mocking the database so completely that broken SQL still passes CI",
+      "Calling live production third-party APIs inside routine unit tests"
+    ],
+    "follow_ups": [
+      "Have you ever had a mocked test pass while the real integration failed?",
+      "How do you keep mocks from drifting out of sync with real responses?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-053",
+    "category": "project",
+    "topic": "Testing",
+    "skills": [
+      "Test Pyramid",
+      "E2E Testing",
+      "Reliability"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Describe a time your tests became flaky, slow, or annoying to maintain in a project. How did you address it?",
+    "reference_answer": "A strong answer identifies the root cause of flakiness (shared state, timers, network calls, brittle selectors, order dependency), describes fixing it properly, and explains keeping the suite trustworthy.",
+    "expected_key_points": [
+      "Diagnoses why tests failed nondeterministically or ran slowly",
+      "Eliminates shared mutable state and fixed sleep waits",
+      "Protects developer trust in the test suite"
+    ],
+    "common_misconceptions": [
+      "Re-running failing CI checks until they turn green",
+      "Deleting flaky tests covering critical paths instead of stabilizing them"
+    ],
+    "follow_ups": [
+      "How did you choose which user journeys actually deserved end-to-end tests?",
+      "What convention keeps new tests deterministic?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-054",
+    "category": "project",
+    "topic": "Testing",
+    "skills": [
+      "CI/CD",
+      "Automation",
+      "Quality Gates"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "How did you integrate automated checks—tests, linting, type checking, or builds—into your project workflow so regressions were caught before merging?",
+    "reference_answer": "Expect explanation of where checks run (pre-commit, pull request CI), how fast feedback is, what blocks merges, and how failures are communicated to developers.",
+    "expected_key_points": [
+      "Automates repeatable checks rather than relying on memory",
+      "Runs fast feedback checks early in the PR lifecycle",
+      "Uses checks to protect the main branch from broken builds"
+    ],
+    "common_misconceptions": [
+      "Only running tests occasionally on a single developer's laptop",
+      "Configuring CI jobs that nobody reads or can safely ignore"
+    ],
+    "follow_ups": [
+      "Which check caught the most real bugs in your workflow?",
+      "How did you balance CI thoroughness with fast turnaround time?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-055",
+    "category": "project",
+    "topic": "Testing",
+    "skills": [
+      "Contract Testing",
+      "Regression Strategy",
+      "Risk-Based Testing"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Full-Stack Developer",
+      "QA Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "Imagine returning to a project you built with very little test coverage, and you must safely refactor a critical core flow. How would you build confidence before changing code?",
+    "reference_answer": "Look for characterization tests: mapping critical business invariants, capturing current input/output behavior at high-level boundaries, running dual checks or feature flags, and refactoring in small verifiable steps.",
+    "expected_key_points": [
+      "Locks down existing behavior with characterization or golden tests first",
+      "Prioritizes highest-risk and highest-value paths",
+      "Refactors incrementally rather than doing a big-bang rewrite",
+      "Plans safe verification or rollback after the change"
+    ],
+    "common_misconceptions": [
+      "Rewriting the entire module immediately without baseline tests",
+      "Starting by chasing 100% line coverage on trivial getter/setter code"
+    ],
+    "follow_ups": [
+      "How would you tell whether a failing characterization test represents a real bug or an intentional behavior change?",
+      "When would you stop adding legacy tests and start refactoring?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-056",
+    "category": "project",
+    "topic": "Testing",
+    "skills": [
+      "Testing AI/Data",
+      "Evaluation",
+      "Non-Determinism"
+    ],
+    "roles": [
+      "AI/ML Engineer",
+      "Data Scientist",
+      "Backend Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "How do you approach testing a project component whose output isn't strictly deterministic—such as a search ranking, recommendation, ML model, or LLM-powered workflow?",
+    "reference_answer": "Guide the candidate beyond exact string matching: evaluation datasets, thresholded quality metrics, schema/format assertions, regression comparisons against baselines, and guardrails for harmful/invalid outputs.",
+    "expected_key_points": [
+      "Separates deterministic contract checks from probabilistic quality metrics",
+      "Uses curated evaluation sets covering edge and adversarial cases",
+      "Tracks regressions relative to a baseline version",
+      "Adds runtime validation or fallback guardrails"
+    ],
+    "common_misconceptions": [
+      "Asserting exact text equality on probabilistic outputs",
+      "Spot-checking two manual prompts and declaring the feature ready"
+    ],
+    "follow_ups": [
+      "How do you prevent test data leakage or overfitting to your evaluation set?",
+      "What fallback triggers when an output fails structural validation?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-057",
+    "category": "project",
+    "topic": "Design Trade-offs",
+    "skills": [
+      "Trade-off Analysis",
+      "Simplicity",
+      "Pragmatism"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "Share one place in a project where you deliberately chose the simpler approach over a cleverer or more complex one. What made that the right call?",
+    "reference_answer": "Look for explicit recognition of both options, why simplicity mattered (readability, speed, lower bug surface), and what condition would trigger moving to the complex option later.",
+    "expected_key_points": [
+      "Weighs maintenance cost and readability alongside technical elegance",
+      "Clearly explains what was sacrificed by keeping it simple",
+      "Identifies a realistic trigger for revisiting the choice"
+    ],
+    "common_misconceptions": [
+      "Choosing complexity just to showcase a pattern on a resume",
+      "Unable to name any downside to the chosen approach"
+    ],
+    "follow_ups": [
+      "Did that simpler choice ever limit you later in the project?",
+      "How do you recognize when 'simple' crosses into 'too naive'?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-058",
+    "category": "project",
+    "topic": "Design Trade-offs",
+    "skills": [
+      "Time vs Quality",
+      "MVP",
+      "Engineering Judgment"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "In a deadline-driven project, tell me about a shortcut you intentionally took—a bit of technical debt—and why it was acceptable at the time.",
+    "reference_answer": "Expect honesty about the shortcut, explicit containment (isolated area, documented TODO), assessment of risk (not security or data loss), and a plan for how or when it would be paid down.",
+    "expected_key_points": [
+      "Consciously accepts low-risk debt rather than accidentally cutting corners",
+      "Contains the shortcut so it doesn't corrupt the wider codebase",
+      "Explains the exact conditions under which it must be repaid"
+    ],
+    "common_misconceptions": [
+      "Taking security or data-integrity shortcuts and calling them MVP choices",
+      "Claiming no compromises were ever made on a tight deadline"
+    ],
+    "follow_ups": [
+      "If you forgot to repay that shortcut for a year, what would break first?",
+      "How did you make sure teammates knew it was temporary?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-059",
+    "category": "project",
+    "topic": "Design Trade-offs",
+    "skills": [
+      "Consistency",
+      "Availability",
+      "Latency"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Full-Stack Developer",
+      "Distributed Systems"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Walk me through a trade-off you made between freshness/accuracy of data and speed or responsiveness in one of your projects.",
+    "reference_answer": "Look for concrete examples (caching, debouncing, optimistic UI, batch jobs, approximate counts), user experience impact of stale reads, and how accuracy was eventually reconciled.",
+    "expected_key_points": [
+      "Connects the trade-off directly to user experience and system load",
+      "Defines how stale or approximate data could get",
+      "Explains how reconciliation or invalidation happens"
+    ],
+    "common_misconceptions": [
+      "Assuming every single screen requires strongly consistent live aggregation",
+      "Using optimistic UI with no rollback when the server rejects the change"
+    ],
+    "follow_ups": [
+      "Where in the same application would you refuse to accept stale data?",
+      "How does the UI behave if a background refresh fails?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-060",
+    "category": "project",
+    "topic": "Design Trade-offs",
+    "skills": [
+      "UX vs Engineering",
+      "Accessibility",
+      "Complexity"
+    ],
+    "roles": [
+      "Frontend Developer",
+      "Full-Stack Developer",
+      "Product Engineer"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Tell me about a design decision where what was easiest to build conflicted with what was best for the user. How did you strike the balance?",
+    "reference_answer": "Expect empathy for the user journey (forms, pagination, instant search, inline errors, accessibility) balanced against engineering effort, arriving at a pragmatic middle ground.",
+    "expected_key_points": [
+      "Articulates both the user friction and the engineering cost",
+      "Proposes a practical compromise rather than an all-or-nothing choice",
+      "Validates that the final flow still solves the user's task cleanly"
+    ],
+    "common_misconceptions": [
+      "Dismissing user confusion as 'user error'",
+      "Building extreme polish for a rarely used edge flow before core usability"
+    ],
+    "follow_ups": [
+      "How did feedback from someone testing the UI influence your compromise?",
+      "What small UX improvement gave the biggest return for minimal code?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-061",
+    "category": "project",
+    "topic": "Design Trade-offs",
+    "skills": [
+      "Abstraction",
+      "Flexibility",
+      "YAGNI"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Describe a place in your project where you had to decide between hardcoding something simple for today or building a flexible, reusable abstraction.",
+    "reference_answer": "A strong response weighs real variation already present against speculative future needs, naming the cost of premature abstraction (indirection, debugging friction) vs duplication.",
+    "expected_key_points": [
+      "Grounds abstraction decisions in actual repeated use cases",
+      "Recognizes readability and cognitive cost of over-abstraction",
+      "Shows how a clean seam allows refactoring later if needed"
+    ],
+    "common_misconceptions": [
+      "Building a plugin engine or generic factory for a single concrete case",
+      "Copy-pasting non-trivial business rules across five files with no shared source"
+    ],
+    "follow_ups": [
+      "Did you ever regret either abstracting too early or duplicating too long?",
+      "What signal tells you it is finally time to extract a shared helper?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-062",
+    "category": "project",
+    "topic": "Design Trade-offs",
+    "skills": [
+      "Security vs Usability",
+      "Authentication",
+      "Product Design"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "Discuss a trade-off you navigated between security/safety and user convenience in a project—such as session lifetime, rate limits, permissions, or validation strictness.",
+    "reference_answer": "Guide the candidate to identify the concrete threat, the friction imposed on legitimate users, the chosen middle ground (e.g., short-lived access + refresh token, progressive throttling), and residual risk.",
+    "expected_key_points": [
+      "Ties security controls to realistic threats rather than arbitrary rules",
+      "Evaluates friction on legitimate users honestly",
+      "Uses layered controls to reduce friction without dropping protection",
+      "Explicitly states the residual risk accepted"
+    ],
+    "common_misconceptions": [
+      "Removing auth checks or validation simply because they made demos easier",
+      "Adding painful UX friction that provides minimal real security gain"
+    ],
+    "follow_ups": [
+      "How would that balance change if the application handled sensitive financial or medical data?",
+      "What monitoring helps you notice when a control is blocking legitimate users?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-063",
+    "category": "project",
+    "topic": "Design Trade-offs",
+    "skills": [
+      "Cost vs Reliability",
+      "Architecture",
+      "Operations"
+    ],
+    "roles": [
+      "Backend Developer",
+      "DevOps Engineer",
+      "Cloud Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "If you had to cut the operating cost of one of your projects in half—or double its reliability guarantees—which design trade-offs would you change first and why?",
+    "reference_answer": "Look for cost/reliability drivers (compute sizing, always-on vs serverless, redundancy, caching, storage tiering, logging volume) and explicit statements of what gets traded away in each direction.",
+    "expected_key_points": [
+      "Identifies the true dominant cost or failure drivers instead of guessing",
+      "Quantifies the trade-off between spend, complexity, and availability",
+      "Protects core critical paths first",
+      "Distinguishes reversible optimizations from structural redesigns"
+    ],
+    "common_misconceptions": [
+      "Treating cost reduction and maximum reliability as free simultaneous wins",
+      "Cutting observability or backups first to save a tiny amount of money"
+    ],
+    "follow_ups": [
+      "Which single metric would tell you immediately if a cost optimization hurt users?",
+      "At what point does over-provisioning cost less than engineering time spent optimizing?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-064",
+    "category": "project",
+    "topic": "Scalability",
+    "skills": [
+      "Scalability",
+      "Bottlenecks",
+      "Architecture"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "If ten times as many users showed up to your project tomorrow, what is the very first component you expect would struggle, and why?",
+    "reference_answer": "Look for an honest bottleneck diagnosis across the stack (database connections, single-threaded server, memory, third-party API quota, large asset delivery) rather than vague 'the server' answers.",
+    "expected_key_points": [
+      "Identifies a specific, plausible bottleneck based on the actual architecture",
+      "Explains the mechanism by which it would degrade",
+      "Differentiates symptoms users see from underlying resource limits"
+    ],
+    "common_misconceptions": [
+      "Saying 'I would just deploy to the cloud and it auto-scales'",
+      "Guessing randomly without tracing the actual request path"
+    ],
+    "follow_ups": [
+      "How would you confirm that is truly the first bottleneck before rewriting it?",
+      "What quick mitigation buys you time while you work on a lasting fix?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-065",
+    "category": "project",
+    "topic": "Scalability",
+    "skills": [
+      "Statelessness",
+      "Horizontal Scaling",
+      "Backend"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Full-Stack Developer",
+      "Cloud Engineer"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "If you needed to run multiple instances of your backend behind a load balancer, what in your current project would break or need to move?",
+    "reference_answer": "Expect identification of server-local state: in-memory sessions, local uploaded files, in-process caches, cron jobs running on every node, or WebSocket rooms—and externalizing them cleanly.",
+    "expected_key_points": [
+      "Identifies stateful assumptions tied to a single process or disk",
+      "Proposes appropriate external stores (DB, Redis, object storage)",
+      "Recognizes duplicate scheduled-task hazards"
+    ],
+    "common_misconceptions": [
+      "Assuming running two containers automatically scales a stateful app",
+      "Forgetting local file uploads disappear or diverge across instances"
+    ],
+    "follow_ups": [
+      "How would sticky sessions compare to fully stateless sessions for your app?",
+      "What happens to an in-memory rate limiter when traffic splits across three servers?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-066",
+    "category": "project",
+    "topic": "Scalability",
+    "skills": [
+      "Pagination",
+      "Data Access",
+      "API Design"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Frontend Developer",
+      "Full-Stack Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "As your project's dataset grows from hundreds to millions of records, which endpoints, queries, or UI views would stop working well, and how would you redesign them?",
+    "reference_answer": "Look for unbounded list queries, missing pagination (offset vs cursor), expensive full-table counts, N+1 fetches, and client-side rendering/filtering of huge lists.",
+    "expected_key_points": [
+      "Spots unbounded reads on both backend and frontend",
+      "Explains practical pagination trade-offs (offset vs cursor)",
+      "Addresses large-list UX like virtualization, search, or filtering"
+    ],
+    "common_misconceptions": [
+      "Fetching all rows into memory and slicing them in application code",
+      "Using deep OFFSET pagination on huge tables without understanding scan cost"
+    ],
+    "follow_ups": [
+      "Why can cursor-based pagination drift less than offset pagination on active feeds?",
+      "How would you handle sorting or jumping to arbitrary pages with cursors?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-067",
+    "category": "project",
+    "topic": "Scalability",
+    "skills": [
+      "Rate Limiting",
+      "Backpressure",
+      "Reliability"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Full-Stack Developer",
+      "DevOps Engineer"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "How would your project handle a sudden traffic spike or a single abusive client hammering one expensive endpoint?",
+    "reference_answer": "Expect discussion of protection layers: rate limiting/throttling, request timeouts, payload size caps, queues/backpressure for heavy work, caching read-heavy responses, and graceful 429/503 responses.",
+    "expected_key_points": [
+      "Separates legitimate burst handling from abusive client protection",
+      "Protects expensive downstream dependencies like DBs or paid APIs",
+      "Returns clear client signals instead of crashing all requests"
+    ],
+    "common_misconceptions": [
+      "Letting one slow endpoint starve all threads for healthy endpoints",
+      "Relying only on client-side button disabling to stop abuse"
+    ],
+    "follow_ups": [
+      "What key would you rate-limit by (IP, user ID, API key), and what are the pitfalls of each?",
+      "How would you communicate retry timing back to callers?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-068",
+    "category": "project",
+    "topic": "Scalability",
+    "skills": [
+      "Load Testing",
+      "Capacity Planning",
+      "Metrics"
+    ],
+    "roles": [
+      "Backend Developer",
+      "DevOps Engineer",
+      "QA Engineer"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "How would you design a realistic load test for one of your projects to learn its true capacity instead of guessing?",
+    "reference_answer": "A strong answer defines representative user flows, realistic data sizes, gradual ramp-up, key latency percentiles (p95/p99), error rate, and resource metrics (CPU, memory, DB pool) during the run.",
+    "expected_key_points": [
+      "Models realistic read/write mixes and data volumes",
+      "Tracks tail latency (p95/p99) and error rates, not just average latency",
+      "Monitors server and database saturation points alongside throughput"
+    ],
+    "common_misconceptions": [
+      "Benchmarking only the trivial health-check endpoint with an empty database",
+      "Running load tests directly against a live production database"
+    ],
+    "follow_ups": [
+      "What is the difference between finding steady-state throughput and testing a sudden spike?",
+      "How would you avoid the load generator itself becoming the bottleneck?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-069",
+    "category": "project",
+    "topic": "Scalability",
+    "skills": [
+      "Database Scaling",
+      "Sharding",
+      "Read Replicas"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Data Engineer",
+      "Cloud Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "Walk me through the progression you would take to scale your project's database tier as reads and writes climb—starting with the simplest steps and moving to structural changes.",
+    "reference_answer": "Expect a disciplined ladder: query/index tuning and connection pooling, caching hot reads, vertical scaling, read replicas (handling lag), partitioning/archiving, and sharding only as a last resort.",
+    "expected_key_points": [
+      "Starts with low-complexity optimizations before distributed splitting",
+      "Separates read-heavy scaling from write-heavy scaling strategies",
+      "Accounts for replica lag and cross-shard complexity",
+      "Matches each step to the actual measured bottleneck"
+    ],
+    "common_misconceptions": [
+      "Jumping straight to multi-region database sharding before checking indexes",
+      "Assuming read replicas solve write contention"
+    ],
+    "follow_ups": [
+      "Which workflow in your project breaks if a user reads from a lagging replica right after writing?",
+      "How would you choose a shard key to avoid hot partitions?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-070",
+    "category": "project",
+    "topic": "Scalability",
+    "skills": [
+      "Multi-Tenancy",
+      "Queue Partitioning",
+      "System Design"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Cloud Engineer",
+      "Full-Stack Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "If your project grew to serve many independent teams or organizations with uneven traffic patterns, how would you prevent one heavy customer from degrading everyone else's experience?",
+    "reference_answer": "Guide the candidate through noisy-neighbor isolation: per-tenant quotas and rate limits, fair queueing/priority lanes, tenant-scoped caching/indexing, and when to offer dedicated tiers.",
+    "expected_key_points": [
+      "Recognizes the noisy-neighbor problem across compute, DB, and queues",
+      "Applies per-tenant limits and fair scheduling",
+      "Preserves strict data isolation alongside performance isolation",
+      "Balances shared-resource efficiency with isolation guarantees"
+    ],
+    "common_misconceptions": [
+      "Assuming global average capacity protects small tenants from one huge burst",
+      "Creating a separate server per tiny user without accounting for ops cost"
+    ],
+    "follow_ups": [
+      "How would you detect a noisy neighbor early through telemetry?",
+      "What happens when a single tenant legitimately pays for burst capacity?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-071",
+    "category": "project",
+    "topic": "Performance",
+    "skills": [
+      "Performance Profiling",
+      "Optimization",
+      "Fundamentals"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "Tell me about one performance bottleneck you noticed in a project and what you changed to make it noticeably faster.",
+    "reference_answer": "Look for symptom, root cause identification (big payload, repeated query, unnecessary re-render, slow loop), targeted fix, and how improvement was verified (timing, profiler, user perception).",
+    "expected_key_points": [
+      "Identifies a specific measurable slowdown",
+      "Matches the fix directly to the root cause",
+      "Confirms the improvement afterward rather than assuming it worked"
+    ],
+    "common_misconceptions": [
+      "Optimizing cold helper code that takes 0.1% of runtime",
+      "Claiming 'I made it much faster' with no way to verify the change"
+    ],
+    "follow_ups": [
+      "Did the optimization make the code harder to read or maintain?",
+      "How did you verify output correctness stayed identical after optimizing?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-072",
+    "category": "project",
+    "topic": "Performance",
+    "skills": [
+      "Frontend Performance",
+      "Web Vitals",
+      "Caching"
+    ],
+    "roles": [
+      "Frontend Developer",
+      "Full-Stack Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "For a web or client-facing project you built, what steps did you take to keep initial page load and user interactions feeling snappy?",
+    "reference_answer": "Expect practical techniques: trimming/splitting bundles, optimizing images and assets, avoiding blocking requests, memoizing expensive renders, debouncing search input, and HTTP caching headers.",
+    "expected_key_points": [
+      "Covers both initial load and runtime interaction responsiveness",
+      "Ties techniques to actual user-visible delays",
+      "Uses browser dev tools or Lighthouse-style checks to verify"
+    ],
+    "common_misconceptions": [
+      "Compressing nothing and shipping multi-megabyte raw assets",
+      "Wrapping every trivial component in memoization without measuring"
+    ],
+    "follow_ups": [
+      "Which single asset or API call contributed the most to load time?",
+      "How does your UI behave on a slow mobile network?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-073",
+    "category": "project",
+    "topic": "Performance",
+    "skills": [
+      "N+1 Queries",
+      "ORM",
+      "Database Performance"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Full-Stack Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Have you ever uncovered redundant or inefficient data fetching—such as N+1 queries, over-fetching columns, or repeated API calls? How did you detect and eliminate it?",
+    "reference_answer": "Look for concrete inspection (SQL logging, ORM debug, Network tab), replacing loops of queries with joins/batching/eager loading, projecting only needed fields, and verifying query counts dropped.",
+    "expected_key_points": [
+      "Recognizes N+1 and over-fetching patterns clearly",
+      "Explains how query/call counts were observed",
+      "Applies batching, joins, or projection while watching payload size"
+    ],
+    "common_misconceptions": [
+      "Blindly eager-loading every nested relation on every endpoint",
+      "Assuming an ORM always generates optimal SQL automatically"
+    ],
+    "follow_ups": [
+      "What trade-off did you watch for when replacing many small queries with one large join?",
+      "How could you catch a new N+1 query automatically in tests or review?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-074",
+    "category": "project",
+    "topic": "Performance",
+    "skills": [
+      "Caching",
+      "HTTP Caching",
+      "Redis"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Full-Stack Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Describe where caching did—or would—deliver the biggest performance win in one of your projects, and explain how you would keep stale data under control.",
+    "reference_answer": "A strong answer targets expensive, frequently repeated, read-mostly work; picks the right layer (browser, CDN, app memory, Redis); defines TTL/invalidation; and considers cache-miss storms.",
+    "expected_key_points": [
+      "Chooses the caching layer that matches sharing scope and latency",
+      "Defines explicit expiration or invalidation triggers",
+      "Handles cold cache or miss fallback gracefully"
+    ],
+    "common_misconceptions": [
+      "Caching user-private data in a shared cache without user-scoped keys",
+      "Caching everything globally with no clear invalidation story"
+    ],
+    "follow_ups": [
+      "What would happen if your cache went down completely during peak traffic?",
+      "Which endpoint in your project should definitely not be cached?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-075",
+    "category": "project",
+    "topic": "Performance",
+    "skills": [
+      "Latency",
+      "Tail Latency",
+      "Concurrency"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Full-Stack Developer",
+      "SRE"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "If an endpoint in your project has a fast average response time but occasional slow requests (high p95 or p99 latency), how would you investigate and address those tail spikes?",
+    "reference_answer": "Guide the candidate past averages: distributed/step timing breakdown, correlating spikes with GC pauses, lock contention, connection pool exhaustion, cold starts, or noisy external calls, and targeted mitigations.",
+    "expected_key_points": [
+      "Explains why averages hide user-visible tail latency",
+      "Breaks request duration down across app, DB, queue, and external hops",
+      "Investigates resource contention, pools, and external variance",
+      "Proposes bounded timeouts or hedging/async decoupling carefully"
+    ],
+    "common_misconceptions": [
+      "Concluding an endpoint is healthy purely because mean latency looks low",
+      "Adding parallelism everywhere without noticing downstream pool exhaustion"
+    ],
+    "follow_ups": [
+      "How do retries from clients amplify tail latency into an outage?",
+      "What instrumentation would you add first if you only had simple request logs today?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-076",
+    "category": "project",
+    "topic": "Performance",
+    "skills": [
+      "Algorithmic Complexity",
+      "Memory",
+      "Streaming"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "Describe a data-processing or computation path in one of your projects that would slow down drastically or run out of memory on large inputs, and how you would redesign it.",
+    "reference_answer": "Look for complexity analysis (time and memory), recognizing eager full-dataset loading, and switching to streaming/chunking, batching, indexing/hash lookups, or incremental aggregation.",
+    "expected_key_points": [
+      "Identifies the true asymptotic or memory bottleneck",
+      "Replaces eager in-memory processing with streaming, chunking, or better data structures",
+      "Considers backpressure and partial-failure recovery for large jobs"
+    ],
+    "common_misconceptions": [
+      "Upgrading server RAM repeatedly to hide an O(n^2) loop or full-file read",
+      "Streaming input while still accumulating every result in an unbounded list"
+    ],
+    "follow_ups": [
+      "What happens if a chunked processing job fails 80% of the way through?",
+      "How would you benchmark the redesigned path without generating huge files manually?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-077",
+    "category": "project",
+    "topic": "Deployment",
+    "skills": [
+      "Deployment",
+      "Environment Config",
+      "Web Hosting"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "Walk me through the exact steps it takes to deploy one of your projects from your local branch to a live URL or runnable environment.",
+    "reference_answer": "Expect a clear sequence: build/bundle step, environment variables/secrets configuration, dependency installation, database migration (if any), process startup, and basic post-deploy smoke verification.",
+    "expected_key_points": [
+      "Covers build, configuration, startup, and verification end-to-end",
+      "Keeps environment-specific values out of hardcoded source code",
+      "Includes at least a quick smoke test after deployment"
+    ],
+    "common_misconceptions": [
+      "Hardcoding localhost URLs or production API keys in source files",
+      "Deploying without verifying core user flows on the live instance"
+    ],
+    "follow_ups": [
+      "Which manual step in that deployment is easiest to forget?",
+      "How long does it take to deploy a one-line bug fix?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-078",
+    "category": "project",
+    "topic": "Deployment",
+    "skills": [
+      "Containers",
+      "Docker",
+      "Reproducibility"
+    ],
+    "roles": [
+      "Backend Developer",
+      "DevOps Engineer",
+      "Full-Stack Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "Did you use containers, virtual environments, or lockfiles in your project? Explain how that helped you deploy or share the app consistently.",
+    "reference_answer": "Look for practical understanding of isolating dependencies and runtimes, reproducible builds via lockfiles/pinned versions, and keeping image/build sizes reasonable.",
+    "expected_key_points": [
+      "Connects isolation tooling to repeatable builds across machines",
+      "Understands the role of pinned versions and lockfiles",
+      "Distinguishes dev dependencies from runtime requirements"
+    ],
+    "common_misconceptions": [
+      "Using floating `:latest` tags everywhere with no pinned lockfile",
+      "Running an app locally inside a container while committing secrets into the image"
+    ],
+    "follow_ups": [
+      "What slows down your build or container image creation the most?",
+      "How do you keep local configuration separate from production settings?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-079",
+    "category": "project",
+    "topic": "Deployment",
+    "skills": [
+      "CI/CD",
+      "Release Automation",
+      "DevOps"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "If you automated your project's build and deployment pipeline, describe the stages you set up and what happens when a stage fails.",
+    "reference_answer": "A strong answer lays out sequential gates (install, lint/typecheck, test, build, deploy, smoke check), artifact reuse, secret injection from the CI platform, and fail-fast behavior blocking bad releases.",
+    "expected_key_points": [
+      "Sequences quality gates before deployment",
+      "Fails fast so broken commits never overwrite the live app",
+      "Handles credentials through platform secret stores"
+    ],
+    "common_misconceptions": [
+      "Running tests after deployment finishes",
+      "Storing deployment keys directly inside workflow YAML files"
+    ],
+    "follow_ups": [
+      "How do you handle promoting a build from staging to production?",
+      "What notification or visibility tells the team a deploy failed?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-080",
+    "category": "project",
+    "topic": "Deployment",
+    "skills": [
+      "Rollback",
+      "Release Safety",
+      "Operations"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Imagine you deployed a new version of your project and discovered a serious bug five minutes later. How would you roll it back safely?",
+    "reference_answer": "Expect distinction between reverting application code and reverting schema/data changes, knowing what artifacts remain available, and validating health after rollback.",
+    "expected_key_points": [
+      "Distinguishes stateless code rollback from stateful database rollback",
+      "Identifies concrete rollback steps using platform or Git history",
+      "Includes verification after reverting and follow-up root-cause analysis"
+    ],
+    "common_misconceptions": [
+      "Assuming `git revert` automatically undoes destructive database migrations",
+      "Fixing forward frantically in production instead of reverting a bad deploy"
+    ],
+    "follow_ups": [
+      "How does keeping database changes backward-compatible make rollback far safer?",
+      "What monitoring signal would make you pull the trigger on a rollback?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-081",
+    "category": "project",
+    "topic": "Deployment",
+    "skills": [
+      "Zero-Downtime Deployment",
+      "Migrations",
+      "Reliability"
+    ],
+    "roles": [
+      "Backend Developer",
+      "DevOps Engineer",
+      "Cloud Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "How would you deploy a breaking change—such as renaming a database column or changing an API payload—in your project without causing downtime or breaking active clients?",
+    "reference_answer": "Look for expand-and-contract (parallel change) discipline: add the new shape alongside the old, dual-write/backfill, switch readers gradually, verify traffic moved off the old shape, then remove it in a later release.",
+    "expected_key_points": [
+      "Uses phased expand-and-contract rollouts instead of one big switch",
+      "Accounts for old and new app versions running simultaneously",
+      "Separates schema addition from destructive cleanup",
+      "Verifies zero remaining callers before removing legacy fields"
+    ],
+    "common_misconceptions": [
+      "Stopping the app, renaming the column, and hoping mobile/browser caches refresh",
+      "Combining code cutover and destructive migration in one irreversible step"
+    ],
+    "follow_ups": [
+      "How would you detect cached frontend clients still calling the old API shape?",
+      "What cleanup discipline prevents old compatibility fields from living forever?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-082",
+    "category": "project",
+    "topic": "Deployment",
+    "skills": [
+      "Observability",
+      "Health Checks",
+      "Production Readiness"
+    ],
+    "roles": [
+      "Backend Developer",
+      "DevOps Engineer",
+      "SRE"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "Before trusting one of your projects with continuous real-world traffic, what production-readiness gaps—health checks, structured logs, alerts, graceful shutdown—would you tighten up first?",
+    "reference_answer": "Guide the candidate to prioritize high-signal operational basics: liveness vs readiness checks, structured error tracking, actionable alerts tied to user symptoms, and graceful shutdown draining in-flight requests.",
+    "expected_key_points": [
+      "Differentiates liveness (process alive) from readiness (can serve traffic)",
+      "Prioritizes actionable alerts over noisy alert fatigue",
+      "Addresses graceful shutdown so deploys don't drop active requests",
+      "Links readiness choices to the project's actual dependencies"
+    ],
+    "common_misconceptions": [
+      "Checking database health inside a naive liveness probe that triggers restart loops",
+      "Logging everything locally to a container filesystem that vanishes on restart"
+    ],
+    "follow_ups": [
+      "Which two alerts would you wake someone up for, versus sending to a passive digest?",
+      "What happens to an in-flight write request when your process receives SIGTERM?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-083",
+    "category": "project",
+    "topic": "Security Fundamentals",
+    "skills": [
+      "Authentication",
+      "Authorization",
+      "Web Security"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "In a project with user accounts or protected actions, explain how you handled authentication versus authorization.",
+    "reference_answer": "Look for clear distinction between verifying identity (authn) and verifying permission to access a specific resource or action (authz), enforced on the server side.",
+    "expected_key_points": [
+      "Correctly differentiates authentication from authorization",
+      "Enforces permission checks on the backend, not just hidden UI buttons",
+      "Covers safe credential handling (hashing, never plaintext)"
+    ],
+    "common_misconceptions": [
+      "Treating 'logged in' as sufficient permission to access any record ID",
+      "Storing plaintext passwords or trusting client-supplied role flags"
+    ],
+    "follow_ups": [
+      "How do you prevent one logged-in user from viewing another user's record by changing an ID in the URL?",
+      "Where are session tokens stored and what risk comes with that choice?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-084",
+    "category": "project",
+    "topic": "Security Fundamentals",
+    "skills": [
+      "Secrets Management",
+      "Git Hygiene",
+      "Security"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "How did you keep API keys, database passwords, and other secrets out of your source code and Git history in your projects?",
+    "reference_answer": "Expect environment variables loaded outside version control, `.gitignore` rules, safe `.env.example` templates, and knowing that leaked keys must be rotated immediately—not just deleted in a later commit.",
+    "expected_key_points": [
+      "Keeps real secrets out of repositories and frontend bundles",
+      "Provides safe placeholder templates for setup",
+      "Understands that committing a secret requires immediate rotation"
+    ],
+    "common_misconceptions": [
+      "Thinking deleting a secret in the next commit removes it from Git history",
+      "Putting private server API keys into `VITE_`/`NEXT_PUBLIC_` client env vars"
+    ],
+    "follow_ups": [
+      "What would you do in the first ten minutes if you accidentally pushed a live API key?",
+      "How do you distinguish public client config from true secrets?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-085",
+    "category": "project",
+    "topic": "Security Fundamentals",
+    "skills": [
+      "Input Validation",
+      "Injection Prevention",
+      "OWASP"
+    ],
+    "roles": [
+      "Backend Developer",
+      "Full-Stack Developer",
+      "Security Engineer"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Pick one user input flow in your project and explain how you protected it against common web vulnerabilities like injection or cross-site scripting (XSS).",
+    "reference_answer": "A strong answer names the exact attack vector for that input, explains defensive controls (parameterized queries, schema validation, output encoding/sanitization, avoiding dangerous HTML sinks), and treats client validation as UX only.",
+    "expected_key_points": [
+      "Identifies relevant attack surfaces (SQLi, XSS, path traversal, command injection)",
+      "Uses parameterized APIs or safe escaping rather than brittle blacklists",
+      "Treats server-side validation as authoritative"
+    ],
+    "common_misconceptions": [
+      "Using string concatenation for SQL queries after stripping a few keywords",
+      "Relying only on HTML form validation to block malicious input"
+    ],
+    "follow_ups": [
+      "What makes allowlist validation safer than denylist filtering?",
+      "If you had to render user-submitted markdown or rich text, how would you keep it safe?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-086",
+    "category": "project",
+    "topic": "Security Fundamentals",
+    "skills": [
+      "API Security",
+      "CORS",
+      "Session Security"
+    ],
+    "roles": [
+      "Frontend Developer",
+      "Backend Developer",
+      "Full-Stack Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "How did you configure cross-origin access (CORS), cookies, or token expiration in one of your projects—and why did you avoid overly permissive defaults?",
+    "reference_answer": "Look for clear reasoning: explicit allowed origins instead of wildcard with credentials, `HttpOnly`/`Secure`/`SameSite` flags on cookies (or short-lived tokens + safe refresh), and CSRF awareness.",
+    "expected_key_points": [
+      "Understands CORS is a browser policy, not server-side authorization",
+      "Avoids wildcard origins when sending credentials",
+      "Balances session lifetime with logout/revocation needs"
+    ],
+    "common_misconceptions": [
+      "Setting `Access-Control-Allow-Origin: *` everywhere just to silence browser errors",
+      "Assuming CORS protects your API from curl or script attackers"
+    ],
+    "follow_ups": [
+      "How would an attacker exploit an overly permissive CORS setup with cookies?",
+      "How does your logout flow handle an already-issued token?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-087",
+    "category": "project",
+    "topic": "Security Fundamentals",
+    "skills": [
+      "Threat Modeling",
+      "Least Privilege",
+      "Security Architecture"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "If a security reviewer tried to break one of your projects for an hour, what are the top two realistic vulnerabilities or abuse paths they would probe first?",
+    "reference_answer": "Guide the candidate to think like an attacker against their actual architecture: IDOR/broken access control, file upload abuse, webhook spoofing, cost amplification/rate limits, SSRF, or dependency CVEs.",
+    "expected_key_points": [
+      "Names project-specific attack surfaces rather than generic textbook definitions",
+      "Traces concrete impact of each abuse path",
+      "Proposes layered mitigations aligned with least privilege",
+      "Prioritizes by likelihood and business impact"
+    ],
+    "common_misconceptions": [
+      "Claiming a small portfolio project has no security risks",
+      "Focusing exclusively on exotic cryptography attacks while ignoring access control"
+    ],
+    "follow_ups": [
+      "Which of those two risks would be cheapest to fix right now?",
+      "How would you detect if someone was actively probing that endpoint?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-088",
+    "category": "project",
+    "topic": "Security Fundamentals",
+    "skills": [
+      "Supply Chain Security",
+      "Least Privilege",
+      "Data Protection"
+    ],
+    "roles": [
+      "Backend Developer",
+      "DevOps Engineer",
+      "Security Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "Beyond fixing your own code bugs, how do you think about dependency risk, least-privilege service permissions, and sensitive data exposure in a project you ship?",
+    "reference_answer": "Expect layered hygiene: auditing/updating dependencies, minimal database/cloud IAM permissions per service, encrypting data in transit and at rest, and masking sensitive fields in logs and API responses.",
+    "expected_key_points": [
+      "Addresses supply-chain risks from third-party packages",
+      "Applies least privilege to runtime credentials and IAM roles",
+      "Limits sensitive data exposure in responses, exports, and logs",
+      "Recognizes security as ongoing hygiene rather than a one-time step"
+    ],
+    "common_misconceptions": [
+      "Giving an application root/admin database credentials in production",
+      "Returning entire raw database user objects (including hashes/internal flags) to the client"
+    ],
+    "follow_ups": [
+      "How would you prioritize twenty dependency vulnerability warnings if you could only fix three today?",
+      "What breaks if a service account only has read/write access to the tables it needs?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-089",
+    "category": "project",
+    "topic": "Limitations",
+    "skills": [
+      "Self-Awareness",
+      "Technical Honesty",
+      "Evaluation"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "Be candid with me: what is one notable limitation or rough edge in your favorite project right now?",
+    "reference_answer": "Look for honest, specific awareness of a real limitation (missing edge-case support, limited scale, basic UI accessibility, thin test coverage, manual ops) paired with calm understanding of why it exists.",
+    "expected_key_points": [
+      "Names a genuine technical or product limitation clearly",
+      "Explains the practical boundary where the project stops working well",
+      "Avoids fake flaws or defensiveness"
+    ],
+    "common_misconceptions": [
+      "Claiming the project has no meaningful limitations",
+      "Pointing out a tiny cosmetic typo to dodge real technical gaps"
+    ],
+    "follow_ups": [
+      "What impact does that limitation have on real users today?",
+      "How would someone notice if they bumped into that limit?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-090",
+    "category": "project",
+    "topic": "Limitations",
+    "skills": [
+      "Scope Awareness",
+      "Assumptions",
+      "Documentation"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "What assumptions did you build into one of your projects—about users, data volume, browsers, or environment—that wouldn't hold everywhere?",
+    "reference_answer": "Expect clear articulation of baked-in assumptions (single timezone, English-only text, reliable internet, desktop screen width, trusted user base) and where they would break first.",
+    "expected_key_points": [
+      "Surfaces hidden assumptions explicitly",
+      "Explains concrete failure symptoms if an assumption is violated",
+      "Shows awareness of documenting known boundaries"
+    ],
+    "common_misconceptions": [
+      "Assuming local developer conditions apply to all users",
+      "Treating hardcoded regional or format assumptions as universal"
+    ],
+    "follow_ups": [
+      "Which single assumption would be hardest to unwind later?",
+      "Have you noted these assumptions anywhere in your README?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-091",
+    "category": "project",
+    "topic": "Limitations",
+    "skills": [
+      "Edge Cases",
+      "Error Handling",
+      "Honesty"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "If I tried to break your project with unusual workflows—concurrent edits, offline drops, huge files, or odd inputs—which scenario would expose a weakness first?",
+    "reference_answer": "A strong answer walks through the fragile workflow accurately, traces what the current code actually does, and distinguishes minor UX glitches from data-loss or security failures.",
+    "expected_key_points": [
+      "Pinpoints a realistic failure mode in the actual implementation",
+      "Traces the system behavior honestly rather than guessing",
+      "Assesses severity accurately (cosmetic vs data integrity)"
+    ],
+    "common_misconceptions": [
+      "Claiming edge cases were all solved without having tested them",
+      "Minimizing data-corruption flaws as minor edge cases"
+    ],
+    "follow_ups": [
+      "What minimal guard would prevent the worst damage in that scenario?",
+      "How did you prioritize which edge cases mattered most during the build?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-092",
+    "category": "project",
+    "topic": "Limitations",
+    "skills": [
+      "Accessibility",
+      "Inclusivity",
+      "Frontend Quality"
+    ],
+    "roles": [
+      "Frontend Developer",
+      "Full-Stack Developer",
+      "UX Engineer"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "In a user-facing project you built, how well does it hold up for keyboard navigation, screen readers, small screens, or slow devices—and where does it fall short?",
+    "reference_answer": "Look for honest assessment of semantic HTML, focus management, contrast, responsive layout, and low-end performance, identifying concrete gaps rather than claiming blanket compliance.",
+    "expected_key_points": [
+      "Evaluates concrete accessibility and device constraints honestly",
+      "Distinguishes cosmetic responsiveness from genuine usability",
+      "Names specific high-impact improvements"
+    ],
+    "common_misconceptions": [
+      "Assuming responsive CSS grids automatically make an app accessible",
+      "Using clickable divs everywhere with no keyboard or focus handling"
+    ],
+    "follow_ups": [
+      "How did you test the app without a mouse or on a smaller viewport?",
+      "Which single accessibility fix would help the most users?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-093",
+    "category": "project",
+    "topic": "Limitations",
+    "skills": [
+      "Observability",
+      "Operational Blind Spots"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "If your project were running quietly for a month with real users, what important question about its health or usage could you NOT answer with your current setup?",
+    "reference_answer": "Guide the candidate to identify blind spots across errors, latency percentiles, user drop-off, cost drivers, data drift, or security events—showing they understand what it takes to operate software beyond launch.",
+    "expected_key_points": [
+      "Identifies specific observability or analytics blind spots",
+      "Connects missing signals to concrete operational risks",
+      "Proposes minimal, high-value instrumentation to close the gap"
+    ],
+    "common_misconceptions": [
+      "Assuming 'no user emailed me' means everything is healthy",
+      "Listing generic dashboard tools without saying what question they answer"
+    ],
+    "follow_ups": [
+      "Which single metric would you instrument first to reduce that blind spot?",
+      "How would you avoid collecting unnecessary personal data while adding telemetry?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-094",
+    "category": "project",
+    "topic": "Limitations",
+    "skills": [
+      "Architectural Debt",
+      "Maintainability",
+      "Evaluation"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "Which technical limitation in one of your projects was acceptable for a portfolio or v1 build, but would become a serious liability if a team of ten engineers had to maintain it?",
+    "reference_answer": "Look for team-scale maintainability insights: missing boundaries/contracts, sparse automated tests, fragile deploy scripts, tribal knowledge, inconsistent error patterns, or tight database coupling.",
+    "expected_key_points": [
+      "Shifts lens from solo shipping speed to multi-engineer maintainability",
+      "Explains how specific gaps slow down team onboarding and safe changes",
+      "Separates harmless quirks from systemic bottlenecks"
+    ],
+    "common_misconceptions": [
+      "Listing only scale/traffic limits while ignoring developer-workflow limits",
+      "Treating code style nitpicks as major architectural liabilities"
+    ],
+    "follow_ups": [
+      "What guardrail would you introduce first before onboarding ten engineers?",
+      "How would you stop new code from worsening that debt while migrating?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-095",
+    "category": "project",
+    "topic": "Future Improvements",
+    "skills": [
+      "Iteration",
+      "Prioritization",
+      "Product Thinking"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "If you had one extra week to work on your most recent project, what is the single highest-impact improvement you would make, and why that one first?",
+    "reference_answer": "Expect a focused, realistic one-week scope (not a massive rewrite), tied directly to user value, reliability, or a known gap—with a clear reason why it beats competing ideas.",
+    "expected_key_points": [
+      "Proposes a realistic improvement sized for one week",
+      "Prioritizes based on real user or reliability impact",
+      "Explains what makes it more urgent than alternative features"
+    ],
+    "common_misconceptions": [
+      "Listing a giant six-month roadmap of trendy features",
+      "Picking a shiny refactor with no clear benefit to users or stability"
+    ],
+    "follow_ups": [
+      "How would you measure whether that one-week improvement actually helped?",
+      "What would you intentionally leave untouched during that week?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-096",
+    "category": "project",
+    "topic": "Future Improvements",
+    "skills": [
+      "Refactoring",
+      "Code Quality",
+      "Learning"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "easy",
+    "question_type": "project",
+    "question": "Knowing what you know now, what is one part of your project's codebase you would structure differently if you started fresh tomorrow?",
+    "reference_answer": "Look for specific structural hindsight: cleaner module boundaries, earlier input schemas, simpler state flow, consistent error handling, or better separation between logic and I/O.",
+    "expected_key_points": [
+      "Points to a concrete module or pattern rather than 'everything'",
+      "Explains the pain the old structure caused",
+      "Connects the better structure to what was learned during the build"
+    ],
+    "common_misconceptions": [
+      "Saying 'I wouldn't change anything' about an earlier project",
+      "Wanting to rewrite in a different trendy language with no structural reason"
+    ],
+    "follow_ups": [
+      "How much of that improvement could you apply incrementally without rewriting from scratch?",
+      "Have you already applied that lesson to a newer project?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-097",
+    "category": "project",
+    "topic": "Future Improvements",
+    "skills": [
+      "Roadmap",
+      "Value vs Effort",
+      "Product Strategy"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "Outline a realistic next phase for one of your projects—say three improvements—and explain how you would sequence them by value, risk, and dependencies.",
+    "reference_answer": "A strong answer presents a coherent sequence where foundational prerequisites (data model, tests, reliability, feedback) support higher-level features, avoiding arbitrary wish lists.",
+    "expected_key_points": [
+      "Balances feature improvements with technical/operational foundations",
+      "Orders items logically based on dependencies and risk",
+      "Articulates clear value-vs-effort reasoning"
+    ],
+    "common_misconceptions": [
+      "Proposing flashy AI or microservice additions before fixing core bugs",
+      "Listing three unrelated features with no sequencing rationale"
+    ],
+    "follow_ups": [
+      "Which of the three items carries the highest uncertainty, and how would you de-risk it?",
+      "What user feedback would reorder that sequence?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-098",
+    "category": "project",
+    "topic": "Future Improvements",
+    "skills": [
+      "Reliability",
+      "Hardening",
+      "Engineering Maturity"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "medium",
+    "question_type": "project",
+    "question": "What engineering investments—beyond new user features—would turn one of your projects from a working prototype into something you would feel proud operating long-term?",
+    "reference_answer": "Expect balanced coverage of operational pillars: targeted automated tests, CI checks, error monitoring, backups/migrations discipline, security review, and clear runbooks.",
+    "expected_key_points": [
+      "Identifies non-feature investments essential for long-term stability",
+      "Prioritizes highest-risk areas for the specific project",
+      "Connects each investment to reduced maintenance pain"
+    ],
+    "common_misconceptions": [
+      "Equating 'production-ready' purely with adding more UI polish or features",
+      "Proposing heavyweight enterprise tooling disproportionate to the app"
+    ],
+    "follow_ups": [
+      "Which single investment gives the fastest peace of mind?",
+      "How would you keep adding features while funding those reliability tasks?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-099",
+    "category": "project",
+    "topic": "Future Improvements",
+    "skills": [
+      "Architecture Evolution",
+      "Extensibility",
+      "Design"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "Imagine your project's core product requirement evolved dramatically—for example, supporting collaborative real-time editing, multi-region usage, or a completely new client app. How would your architecture adapt?",
+    "reference_answer": "Look for honest assessment of which existing layers hold up, which tightly coupled parts need redesigning (state sync, API contracts, data model, auth), and an incremental migration path.",
+    "expected_key_points": [
+      "Correctly identifies which parts survive vs need redesigning",
+      "Highlights core architectural challenges of the evolved requirement",
+      "Sketches a pragmatic incremental evolution rather than a magic switch"
+    ],
+    "common_misconceptions": [
+      "Assuming the existing architecture can absorb major paradigm shifts unchanged",
+      "Ignoring data-migration or backward-compatibility challenges"
+    ],
+    "follow_ups": [
+      "What small seam could you introduce early that makes that evolution easier?",
+      "Which part of the evolved requirement introduces the hardest failure mode?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  },
+  {
+    "question_id": "iq-proj10-100",
+    "category": "project",
+    "topic": "Future Improvements",
+    "skills": [
+      "Data-Driven Iteration",
+      "Experimentation",
+      "Product Thinking"
+    ],
+    "roles": [
+      "All Roles"
+    ],
+    "difficulty": "hard",
+    "question_type": "project",
+    "question": "How would you validate that a major future improvement to your project is truly helping users before committing to maintaining it forever?",
+    "reference_answer": "Guide the candidate through hypothesis framing, small-audience rollout or prototype testing, clear success and guardrail metrics, and criteria for iterating on or rolling back the change.",
+    "expected_key_points": [
+      "Frames future work as a testable hypothesis rather than guaranteed win",
+      "Defines both primary success metrics and negative guardrail metrics",
+      "Uses staged rollouts, flags, or small trials to limit blast radius",
+      "Commits to removing or iterating on ideas that don't deliver value"
+    ],
+    "common_misconceptions": [
+      "Launching major features to 100% of users with no measurement",
+      "Tracking only vanity clicks without checking retention, errors, or task completion"
+    ],
+    "follow_ups": [
+      "What negative signal would convince you to turn off the new feature?",
+      "How would you gather qualitative context alongside quantitative metrics?"
+    ],
+    "estimated_seconds": 150,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.0"
+  }
+]

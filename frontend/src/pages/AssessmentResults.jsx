@@ -146,6 +146,12 @@ export default function AssessmentResults() {
               </button>
             )}
             <Link
+              to={`${ROUTES.MOCK_INTERVIEWS_CREATE}?mode=assessment&assessment_id=${encodeURIComponent(id)}`}
+              className="rounded-xl border border-[var(--to-border)] bg-[var(--to-surface)] px-3.5 py-2 text-sm font-medium text-[var(--to-text)] hover:bg-[var(--to-surface-elevated)]"
+            >
+              Explain weak concepts in interview
+            </Link>
+            <Link
               to={ROUTES.SKILL_GAP}
               className="rounded-xl border border-[var(--to-border)] bg-[var(--to-surface)] px-3.5 py-2 text-sm font-medium text-[var(--to-text)] hover:bg-[var(--to-surface-elevated)]"
             >

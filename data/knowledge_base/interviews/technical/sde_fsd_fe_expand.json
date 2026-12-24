@@ -1,0 +1,2351 @@
+[
+  {
+    "question_id": "iq-t101-sde-h-001",
+    "category": "technical",
+    "topic": "Lock-Free Data Structures and ABA Problem",
+    "skills": ["Concurrency", "Data Structures"],
+    "roles": ["Software Development Engineer"],
+    "difficulty": "hard",
+    "question_type": "conceptual",
+    "question": "In a lock-free stack implemented with compare-and-swap (CAS), how does the ABA problem arise, and what mechanisms prevent it from corrupting the data structure?",
+    "reference_answer": "The ABA problem occurs when thread T1 reads head pointer A, gets preempted, and during that pause other threads pop A, pop B, and push A back onto the stack (often via memory reuse). When T1 resumes, its CAS sees the head is still A and succeeds, even though the list structure underneath has changed and B may have been freed or popped. Common mitigations include tagged/versioned pointers (double-width CAS pairing a pointer with a monotonic counter), hazard pointers, or epoch-based memory reclamation to ensure a node cannot be reused while another thread still holds a reference to it.",
+    "expected_key_points": [
+      "Walks through the exact thread interleaving where head changes A -> B -> A",
+      "Explains why CAS checks value equality rather than history of mutations",
+      "Describes tagged pointers or version counters with double-width CAS",
+      "Mentions safe memory reclamation such as hazard pointers or epoch-based reclamation"
+    ],
+    "common_misconceptions": [
+      "Believing lock-free CAS automatically guarantees freedom from subtle interleaving bugs and memory corruption",
+      "Assuming garbage-collected languages completely eliminate every logical variant of the ABA problem"
+    ],
+    "follow_ups": [
+      "What performance trade-offs exist between hazard pointers and epoch-based reclamation under high read contention?",
+      "How does memory ordering (acquire-release vs sequentially consistent) interact with CAS loops on ARM versus x86?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sde-h-002",
+    "category": "technical",
+    "topic": "Two-Phase Commit vs Saga Pattern",
+    "skills": ["Distributed Systems", "Software Architecture"],
+    "roles": ["Software Development Engineer"],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "When coordinating a multi-service purchase workflow across inventory, billing, and shipping, how do two-phase commit (2PC) and the saga pattern differ in failure handling, isolation, and availability?",
+    "reference_answer": "Two-phase commit aims for atomic commit across participants using a prepare phase and a commit phase, locking resources until the coordinator decides, which sacrifices availability and blocks if the coordinator crashes mid-protocol. Sagas break the workflow into local transactions connected by events or an orchestrator, releasing locks immediately and relying on compensating transactions to undo prior steps on failure. Because sagas lack isolation, concurrent requests can observe intermediate states, so engineers must design idempotent steps, semantic locks, or commutative compensations.",
+    "expected_key_points": [
+      "Contrasts blocking resource locks in 2PC with non-blocking local commits in sagas",
+      "Explains the coordinator single-point-of-failure/indoubt window in 2PC",
+      "Highlights compensating transactions and lack of isolation (dirty reads) in sagas",
+      "Mentions idempotency and orchestration vs choreography trade-offs"
+    ],
+    "common_misconceptions": [
+      "Thinking a compensating transaction always restores exact prior state like a database rollback",
+      "Assuming sagas give full ACID isolation without explicit application-level safeguards"
+    ],
+    "follow_ups": [
+      "How would you handle a compensating transaction itself failing permanently in a payment refund step?",
+      "In what narrow scenarios is 2PC still preferred over a saga?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sde-h-003",
+    "category": "technical",
+    "topic": "Bloom Filters and False Positive Tuning",
+    "skills": ["Data Structures", "System Design"],
+    "roles": ["Software Development Engineer"],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "A storage engine wants to avoid unnecessary disk reads for missing keys by placing a Bloom filter in front of each immutable SSTable. How do you size the filter for a target false-positive rate, and what happens when you need deletions?",
+    "reference_answer": "Given an expected number of keys n and desired false-positive probability p, the optimal bit array size scales linearly with n and logarithmically with 1/p (roughly 10 bits per key for ~1% FP rate), and the optimal number of hash functions is k ≈ (m/n) ln 2. Standard Bloom filters never produce false negatives, so a zero bit proves the key is absent, while a hit triggers a disk lookup that may rarely be wasted. Because bits are shared across keys, standard filters cannot safely clear bits on delete; systems either rely on tombstones in immutable LSM trees, use counting Bloom filters, or adopt cuckoo filters to support deletion.",
+    "expected_key_points": [
+      "Explains zero false negatives and tunable false-positive probability",
+      "Relates bit array size m, item count n, and hash count k qualitatively or quantitatively",
+      "Explains why clearing bits breaks other keys in a standard Bloom filter",
+      "Suggests counting Bloom filters, cuckoo filters, or LSM tombstones for deletes"
+    ],
+    "common_misconceptions": [
+      "Assuming adding more hash functions always reduces false positives regardless of bit array size",
+      "Thinking a Bloom filter can be resized in place without rebuilding from the source keys"
+    ],
+    "follow_ups": [
+      "How does Kirsch-Mitzenmacher double hashing reduce CPU cost for generating k hash indices?",
+      "Why do some LSM engines allocate more bits per key to smaller recent SSTable levels than older bottom levels?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sde-h-004",
+    "category": "technical",
+    "topic": "MVCC and Snapshot Isolation Anomalies",
+    "skills": ["Databases", "Concurrency"],
+    "roles": ["Software Development Engineer"],
+    "difficulty": "hard",
+    "question_type": "conceptual",
+    "question": "How does Multi-Version Concurrency Control (MVCC) enable non-blocking reads under Snapshot Isolation, and why can two concurrent transactions still produce a write skew anomaly?",
+    "reference_answer": "MVCC keeps multiple timestamped versions of each row so readers inspect a consistent snapshot taken at transaction start without acquiring shared locks that block writers. Snapshot Isolation prevents dirty reads, non-repeatable reads, and lost updates on the same row via first-committer-wins conflict checks. However, write skew occurs when two transactions read an overlapping premise, then modify disjoint rows—such as two on-call doctors both seeing 2 doctors on shift and each marking themselves off duty—leaving an invariant violated even though no single row conflicted.",
+    "expected_key_points": [
+      "Explains row versioning and snapshot visibility rules enabling readers not to block writers",
+      "Defines write skew with disjoint writes violating a shared invariant",
+      "Notes why first-committer-wins fails to detect disjoint row updates",
+      "Identifies fixes: Serializable Snapshot Isolation (SSI), SELECT FOR UPDATE, or materialized conflict rows"
+    ],
+    "common_misconceptions": [
+      "Equating Snapshot Isolation with full Serializability",
+      "Assuming old row versions are automatically free with no vacuuming or garbage-collection cost"
+    ],
+    "follow_ups": [
+      "How does a long-running analytical query degrade MVCC storage and write throughput in PostgreSQL?",
+      "How does Serializable Snapshot Isolation detect dangerous dependency cycles without heavy read locking?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sde-h-005",
+    "category": "technical",
+    "topic": "False Sharing and CPU Cache Line Contention",
+    "skills": ["Performance Engineering", "Operating Systems"],
+    "roles": ["Software Development Engineer"],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "A multi-threaded counter benchmark runs slower on 8 cores than on 1 core even though each thread increments its own separate element in a shared integer array. What is the likely cause and how do you fix it?",
+    "reference_answer": "The slowdown is almost certainly false sharing: adjacent array elements live on the same CPU cache line (typically 64 bytes), so every write by one core invalidates the entire cache line in the other cores' L1/L2 caches via the cache coherence protocol (e.g., MESI). Even though threads access logically independent variables, the hardware ping-pongs ownership of the line across cores, causing constant cache misses and bus traffic. Fixes include padding each counter to its own cache line (e.g., alignas(64)), storing thread-local accumulators and summing them once at the end, or sharding counters with wide stride.",
+    "expected_key_points": [
+      "Identifies false sharing on shared 64-byte cache lines",
+      "Explains cache coherence invalidations (MESI/MOESI) bouncing the line between cores",
+      "Proposes padding/alignment or thread-local aggregation",
+      "Notes profiling signals like high cache-line invalidation or L1 miss rates via perf"
+    ],
+    "common_misconceptions": [
+      "Assuming independent variables in an array can never contend across threads without locks",
+      "Blaming mutex contention when the code actually uses lock-free or independent array slots"
+    ],
+    "follow_ups": [
+      "When does padding every struct to 64 bytes backfire on single-threaded throughput or memory footprint?",
+      "Which hardware performance counters would you inspect to confirm false sharing on Linux?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sde-h-006",
+    "category": "technical",
+    "topic": "LSM-Tree vs B-Tree Storage Engines",
+    "skills": ["Databases", "System Design"],
+    "roles": ["Software Development Engineer"],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Compare Log-Structured Merge-trees (LSM-trees) and B+-trees in terms of write amplification, read amplification, space amplification, and workload suitability.",
+    "reference_answer": "B+-trees perform in-place random page updates, delivering predictable low read amplification and fast point/range lookups, but incur higher random I/O and write amplification on heavy insert workloads as pages split and rewrite full 4-16 KB blocks. LSM-trees buffer writes in memory (memtable) and flush them sequentially into immutable sorted SSTables, turning random writes into sequential I/O with strong compression and lower write latency. However, LSM reads may consult multiple SSTables and compaction merges data in the background, creating trade-offs between read amplification, compaction CPU/I/O spikes, and space amplification.",
+    "expected_key_points": [
+      "Compares sequential append-only writes in LSM vs in-place page updates in B+-trees",
+      "Discusses the RUM conjecture trade-offs (read, update/write, and space amplification)",
+      "Explains compaction strategies (size-tiered vs leveled) and their tail-latency impact",
+      "Maps workloads to engines (write-heavy time-series/logging vs balanced OLTP read/range)"
+    ],
+    "common_misconceptions": [
+      "Assuming LSM-trees always have lower total write amplification than B+-trees regardless of compaction",
+      "Ignoring the role of Bloom filters and fence pointers in keeping LSM point reads fast"
+    ],
+    "follow_ups": [
+      "How do size-tiered and leveled compaction differ in space amplification and write amplification?",
+      "Why can deleting millions of rows in an LSM-tree temporarily slow down range scans?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sde-h-007",
+    "category": "technical",
+    "topic": "Vector Clocks and Conflict Detection",
+    "skills": ["Distributed Systems", "Algorithms"],
+    "roles": ["Software Development Engineer"],
+    "difficulty": "hard",
+    "question_type": "conceptual",
+    "question": "Why are wall-clock timestamps insufficient for ordering events in a leaderless replicated store, and how do vector clocks distinguish causal ordering from concurrent conflicts?",
+    "reference_answer": "Physical clocks drift and can jump backward due to NTP corrections, so last-write-wins based on wall-clock time can silently drop causally newer updates. A vector clock assigns each node or client an entry in a map of logical counters; a write increments its own counter and carries the observed vector. Comparing two vectors reveals causality if every entry in A is less than or equal to B (with at least one strictly less), whereas incomparable vectors—where A exceeds B on one entry and B exceeds A on another—prove concurrent writes that must be preserved as siblings for resolution.",
+    "expected_key_points": [
+      "Explains NTP clock skew and why LWW silently loses updates",
+      "Defines vector clock comparison rules for happens-before vs concurrency",
+      "Highlights that vector clocks detect conflicts rather than automatically resolving them",
+      "Notes vector growth with client count and mitigation via server-side IDs or pruning/CRDTs"
+    ],
+    "common_misconceptions": [
+      "Assuming vector clocks synchronize physical time across nodes",
+      "Confusing Lamport timestamps (which cannot detect concurrency) with vector clocks"
+    ],
+    "follow_ups": [
+      "Why can Lamport timestamps tell you A might have happened before B, but not whether A and B are concurrent?",
+      "How do dotted version vectors improve on classic vector clocks in systems like Riak?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sde-h-008",
+    "category": "technical",
+    "topic": "Backpressure and Load Shedding in Pipelines",
+    "skills": ["Distributed Systems", "Resilience"],
+    "roles": ["Software Development Engineer"],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "An ingestion service sits between bursty producers and a slower downstream database. During traffic spikes, memory grows until pods OOM-kill and retry storms amplify the outage. How do you design end-to-end backpressure and load shedding?",
+    "reference_answer": "First, replace unbounded queues with bounded buffers so memory is capped and overload becomes visible immediately. Propagate backpressure upstream via non-blocking signals (e.g., reactive demand tokens, TCP window pressure, or HTTP 429/503 with Retry-After) while isolating slow tenants using per-tenant limits or bulkheads. At the edge, apply priority-based load shedding (e.g., LIFO or CoDel queue delay thresholds) and fail fast rather than serving requests that will time out downstream, paired with client exponential backoff, jitter, and retry budgets to stop retry storms.",
+    "expected_key_points": [
+      "Replaces unbounded queues with bounded queues to prevent OOM cascades",
+      "Differentiates cooperative backpressure from proactive load shedding at the edge",
+      "Addresses retry amplification with jittered exponential backoff and retry budgets",
+      "Mentions deadline propagation and LIFO/CoDel to keep latency bounded under overload"
+    ],
+    "common_misconceptions": [
+      "Increasing queue sizes indefinitely as a fix for a chronically slower consumer",
+      "Applying aggressive retries on 503 responses without jitter or a circuit breaker"
+    ],
+    "follow_ups": [
+      "Why can processing a bounded queue in LIFO order improve goodput during transient overload compared to FIFO?",
+      "How do you choose between rejecting requests synchronously vs buffering them in a durable log like Kafka?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sde-h-009",
+    "category": "technical",
+    "topic": "Memory-Mapped I/O and Page Fault Costs",
+    "skills": ["Operating Systems", "Performance Engineering"],
+    "roles": ["Software Development Engineer"],
+    "difficulty": "hard",
+    "question_type": "conceptual",
+    "question": "What are the trade-offs of using `mmap` versus explicit `read`/`write` syscalls when building a high-throughput storage engine?",
+    "reference_answer": "Memory-mapped I/O (`mmap`) avoids copying data between the kernel page cache and a user-space buffer and removes per-read syscall overhead once pages are resident. However, a cold page fault blocks the calling thread silently inside the kernel while triggering disk I/O, making async scheduling, error handling (SIGBUS on I/O error or truncated files), and tail latency much harder to control than explicit `pread`/`pwrite` or `io_uring`. TLB shootdowns across threads on `munmap` or file resizing and opaque OS eviction policies also push many modern databases toward explicit buffered or Direct I/O (`O_DIRECT`).",
+    "expected_key_points": [
+      "Explains zero-copy access to the kernel page cache vs user-space buffer copies",
+      "Highlights hidden blocking page faults and unpredictable tail latency",
+      "Mentions difficult error handling (SIGBUS) and TLB shootdown overhead",
+      "Contrasts with explicit pread/pwrite, O_DIRECT, or io_uring for predictable control"
+    ],
+    "common_misconceptions": [
+      "Assuming mmap completely bypasses the OS page cache or disk I/O",
+      "Thinking mmap is always faster than explicit read/write for every access pattern including sequential cold scans"
+    ],
+    "follow_ups": [
+      "Why do engines using `mmap` struggle to enforce strict memory limits inside containers?",
+      "How does `O_DIRECT` affect write alignment and buffer management?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sde-h-010",
+    "category": "technical",
+    "topic": "Hot Shard Mitigation and Adaptive Key Splitting",
+    "skills": ["Distributed Systems", "System Design"],
+    "roles": ["Software Development Engineer"],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "A sharded key-value service scales horizontally across 64 nodes, yet one celebrity account causes a single shard to hit 100% CPU while the other 63 sit mostly idle. How would you detect and mitigate this hot key problem?",
+    "reference_answer": "Even with consistent hashing, a single heavily accessed key maps to one primary shard. For read-heavy hot keys, you can absorb traffic with a bounded local in-process cache or replicated read-through edge caches with short TTLs and jittered refresh to avoid stampedes. For write-heavy hot keys (such as counters or timelines), split the logical key into salted sub-keys (`key#0..k`) spread across shards and aggregate asynchronously or on read. Combine this with lightweight heavy-hitter detection (e.g., Count-Min Sketch or Space-Saving) so only genuinely hot keys pay the overhead of splitting or local caching.",
+    "expected_key_points": [
+      "Distinguishes read-hot mitigation (local/replicated caching) from write-hot mitigation (key salting/sharding)",
+      "Addresses cache stampedes with single-flight coalescing or jittered TTLs",
+      "Describes sub-linear heavy-hitter detection to identify hot keys dynamically",
+      "Notes trade-offs such as read fan-out and eventual consistency when aggregating salted writes"
+    ],
+    "common_misconceptions": [
+      "Assuming switching to a better hash function solves skew on a single popular key",
+      "Adding more physical shards without changing how a single key is routed"
+    ],
+    "follow_ups": [
+      "How would you safely decrease the salt factor back down after the viral spike subsides?",
+      "What consistency guarantees are lost if you serve a hot key from per-pod in-memory caches?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sde-h-011",
+    "category": "technical",
+    "topic": "Exact vs Approximate Cardinality Estimation (HyperLogLog)",
+    "skills": ["Algorithms", "System Design"],
+    "roles": ["Software Development Engineer"],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "You need to report unique daily active users across billions of events in near real time with under 2% error and only a few kilobytes of memory per metric. How does HyperLogLog achieve this, and what are its limitations?",
+    "reference_answer": "HyperLogLog hashes each element uniformly and tracks the maximum number of leading zero bits seen; seeing k leading zeros roughly suggests 2^k distinct items have been processed. To tame variance from a single lucky hash, it partitions the hash space into m registers (buckets) using the first p bits, records the max run of zeros in each register, and combines them with a harmonic mean plus bias corrections. Because registers only track the element-wise maximum, HyperLogLog sketches are mergeable across shards in O(m) time and memory, though they cannot return individual items, support deletions directly, or match exact counts when exact billing accuracy is required.",
+    "expected_key_points": [
+      "Explains the leading-zeros probabilistic intuition for uniform hashes",
+      "Describes bucketing into m registers and harmonic mean aggregation to cut variance",
+      "Highlights constant memory (e.g., ~12 KB for ~0.8% standard error) and commutativity/mergeability",
+      "Calls out limitations: approximate only, no deletions, no membership testing"
+    ],
+    "common_misconceptions": [
+      "Using an arithmetic mean of registers, which is severely skewed by outliers",
+      "Believing two HyperLogLogs can be subtracted directly to compute exact set difference accurately"
+    ],
+    "follow_ups": [
+      "How does HyperLogLog behave for very small cardinalities, and why does it switch to linear counting?",
+      "How can you estimate the intersection size of two HLLs using inclusion-exclusion, and when does error explode?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-e-001",
+    "category": "technical",
+    "topic": "HTML Form Submission: GET vs POST",
+    "skills": ["HTTP", "Web Development"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "When building a web form, how do you decide between using HTTP GET and HTTP POST, and what happens to the form data in each case?",
+    "reference_answer": "GET appends form data to the URL as a query string, making the result bookmarkable, cacheable, and shareable—ideal for idempotent reads like search filters. POST places form data in the HTTP request body rather than the URL, keeping it out of browser history and server access logs for query strings, and should be used for state-changing actions like creating records, logging in, or uploading files. Note that POST alone does not encrypt data; HTTPS is required for confidentiality in transit.",
+    "expected_key_points": [
+      "Distinguishes query string placement (GET) vs request body placement (POST)",
+      "Links GET to idempotent, bookmarkable lookups and POST to mutations/submissions",
+      "Notes URL length limits and exposure in browser history/logs for GET",
+      "Clarifies that HTTPS—not POST—provides encryption in transit"
+    ],
+    "common_misconceptions": [
+      "Thinking POST encrypts sensitive data automatically without HTTPS",
+      "Using GET for destructive actions like deleting a record, which link prefetchers or crawlers can trigger"
+    ],
+    "follow_ups": [
+      "Why do web apps often redirect after a successful POST (Post/Redirect/Get pattern)?",
+      "How does `enctype=\"multipart/form-data\"` change how a POST body is encoded?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-e-002",
+    "category": "technical",
+    "topic": "JSON Serialization and Data Type Pitfalls",
+    "skills": ["APIs", "Full Stack Development"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "Which common backend data types lose fidelity when serialized to JSON for a frontend client, and how do you represent them safely?",
+    "reference_answer": "JSON natively supports only strings, numbers, booleans, null, arrays, and objects, so types like Dates, decimals/money, 64-bit integers, Sets, Maps, and binary blobs require explicit conventions. Dates should be serialized as ISO 8601 UTC strings, large 64-bit IDs as strings to avoid JavaScript's IEEE 754 `Number.MAX_SAFE_INTEGER` precision loss, and currency as integer minor units (e.g., cents) or decimal strings. Binary payloads are typically Base64-encoded or served via separate file endpoints.",
+    "expected_key_points": [
+      "Notes JSON's limited set of native primitive and container types",
+      "Mentions JavaScript 53-bit safe integer precision loss for 64-bit IDs",
+      "Recommends ISO 8601 UTC strings for timestamps and minor units/strings for money",
+      "Notes Base64 or separate URLs for binary data"
+    ],
+    "common_misconceptions": [
+      "Assuming `JSON.parse` automatically revives date strings back into `Date` objects",
+      "Sending monetary amounts as floating-point numbers and expecting exact arithmetic"
+    ],
+    "follow_ups": [
+      "Why should timestamps stored in a database usually be normalized to UTC rather than local server time?",
+      "How can runtime schema validation (e.g., Zod) protect a frontend from unexpected JSON payloads?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-e-003",
+    "category": "technical",
+    "topic": "Cookie Attributes: HttpOnly, Secure, and SameSite",
+    "skills": ["Web Security", "Authentication"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "What specific threats do the `HttpOnly`, `Secure`, and `SameSite` cookie attributes mitigate in a web application?",
+    "reference_answer": "`HttpOnly` prevents client-side JavaScript from reading the cookie via `document.cookie`, limiting session token theft if an XSS vulnerability occurs. `Secure` instructs the browser to send the cookie only over HTTPS connections, preventing interception over plaintext HTTP. `SameSite` (`Lax` or `Strict`) controls whether the browser attaches the cookie to cross-site requests, reducing Cross-Site Request Forgery (CSRF) risk.",
+    "expected_key_points": [
+      "Links HttpOnly to blocking `document.cookie` access during XSS",
+      "Links Secure to HTTPS-only transmission",
+      "Links SameSite (`Lax`/`Strict`) to CSRF defense",
+      "Explains briefly the UX difference between `Strict` and `Lax` on top-level navigation"
+    ],
+    "common_misconceptions": [
+      "Assuming `HttpOnly` prevents an XSS attacker from making authenticated `fetch()` requests from the victim's browser",
+      "Thinking `SameSite=None` is valid without the `Secure` attribute in modern browsers"
+    ],
+    "follow_ups": [
+      "When would you choose `SameSite=Lax` over `SameSite=Strict` for a consumer web app?",
+      "Why should sensitive cookie paths and domains be scoped as narrowly as possible?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-e-004",
+    "category": "technical",
+    "topic": "Database Primary Keys and Foreign Keys",
+    "skills": ["SQL", "Databases"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "Why do relational databases enforce primary keys and foreign keys at the schema level instead of relying solely on application code?",
+    "reference_answer": "A primary key uniquely identifies each row and implicitly creates a uniqueness index with NOT NULL enforcement, preventing duplicate records. A foreign key guarantees referential integrity so child rows cannot reference non-existent parent rows—even when multiple services, batch scripts, or manual SQL updates write to the database concurrently. Enforcing these constraints in the database acts as a final safety net against race conditions and application bugs.",
+    "expected_key_points": [
+      "Defines uniqueness and NOT NULL guarantees of primary keys",
+      "Explains referential integrity enforced by foreign keys",
+      "Notes protection across multiple apps, workers, and concurrent requests",
+      "Mentions `ON DELETE CASCADE` vs `RESTRICT`/`SET NULL` behavior briefly"
+    ],
+    "common_misconceptions": [
+      "Assuming checking existence in application code before inserting is free from race conditions",
+      "Thinking creating a foreign key always automatically indexes the referencing column in every database (PostgreSQL does not)"
+    ],
+    "follow_ups": [
+      "What trade-offs come with using `ON DELETE CASCADE` on a core table like `users`?",
+      "Why might a team choose UUIDs vs auto-increment integers for public-facing resource IDs?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-e-005",
+    "category": "technical",
+    "topic": "HTTP Caching Headers Basics",
+    "skills": ["HTTP", "Caching"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "How do `Cache-Control` and `ETag` work together to speed up repeated browser requests for the same asset or API response?",
+    "reference_answer": "`Cache-Control` tells the browser and intermediary CDNs whether a response may be cached and for how long (e.g., `max-age=3600`, `public`, `private`, or `no-cache`). Once the cached entry is considered stale, the browser can send the stored `ETag` value in an `If-None-Match` header so the server can reply with a lightweight `304 Not Modified` instead of resending the entire payload if nothing changed. This balances fast local reuse with up-to-date content.",
+    "expected_key_points": [
+      "Explains freshness control via `Cache-Control` directives (`max-age`, `public`/`private`)",
+      "Explains conditional revalidation using `ETag` and `If-None-Match`",
+      "Mentions the `304 Not Modified` response saving bandwidth",
+      "Distinguishes `no-cache` (must revalidate) from `no-store` (do not store at all)"
+    ],
+    "common_misconceptions": [
+      "Confusing `Cache-Control: no-cache` with disabling caching completely (that is `no-store`)",
+      "Marking personalized API responses containing user data as `public`, allowing shared CDNs to cache them"
+    ],
+    "follow_ups": [
+      "Why do frontend bundlers add content hashes to filenames like `app.a3f91c.js`?",
+      "What is the difference between a strong and weak `ETag`?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-e-006",
+    "category": "technical",
+    "topic": "URL Structure: Path Params vs Query Params",
+    "skills": ["REST API", "API Design"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "In RESTful API design, when should an input be passed as a path parameter, a query parameter, or inside the request body?",
+    "reference_answer": "Path parameters identify a specific resource in a hierarchy, such as `/users/42/orders/108`. Query parameters handle optional filtering, sorting, searching, and pagination over a collection, such as `/orders?status=shipped&limit=20`. The request body carries structured payload data for creating or updating resources (POST, PUT, PATCH), especially when fields are complex or sensitive.",
+    "expected_key_points": [
+      "Uses path parameters for required resource identity",
+      "Uses query parameters for optional filtering, sorting, and pagination",
+      "Uses request body for creation/update payloads",
+      "Notes keeping sensitive tokens/passwords out of URLs because URLs are logged"
+    ],
+    "common_misconceptions": [
+      "Placing secrets or API keys in query strings instead of headers or bodies",
+      "Putting request bodies on GET requests, which many proxies and libraries drop"
+    ],
+    "follow_ups": [
+      "How should an API respond when a client sends an unknown query parameter?",
+      "When would you use `PATCH` instead of `PUT` for updating a user profile?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-e-007",
+    "category": "technical",
+    "topic": "Middleware Pipeline in Web Frameworks",
+    "skills": ["Backend Development", "Web Development"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "What role does middleware play in a web server framework like Express or FastAPI, and why does the order in which middleware is registered matter?",
+    "reference_answer": "Middleware functions intercept incoming HTTP requests and outgoing responses in a sequential pipeline to handle cross-cutting concerns such as logging, request parsing, authentication, rate limiting, and error handling. Each layer can inspect or modify the request, short-circuit with an early response (e.g., 401 Unauthorized), or call `next()` to pass control onward. Order is critical because downstream handlers depend on upstream work—for example, route handlers need body parsing to run first, and error-handling middleware must typically be registered after routes to catch thrown errors.",
+    "expected_key_points": [
+      "Describes the request/response pipeline and `next()` chaining model",
+      "Gives practical cross-cutting examples (auth, logging, CORS, body parsing)",
+      "Explains short-circuiting requests early on auth or validation failure",
+      "Notes why registration order affects behavior (e.g., error handler placement)"
+    ],
+    "common_misconceptions": [
+      "Forgetting to call `next()` or return a response, causing requests to hang indefinitely",
+      "Registering CORS or authentication middleware after the routes it is meant to protect"
+    ],
+    "follow_ups": [
+      "How do you pass a correlation/request ID through middleware so every log line includes it?",
+      "What happens if an asynchronous middleware throws a rejected promise without being awaited or caught?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-e-008",
+    "category": "technical",
+    "topic": "Password Hashing vs Encryption",
+    "skills": ["Web Security", "Authentication"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "Why should user passwords be stored using a slow salted hash instead of symmetric encryption or fast hashes like SHA-256?",
+    "reference_answer": "Symmetric encryption is reversible, so if an attacker steals both the database and the encryption key, every user password is exposed in plaintext. Hashing is one-way, so login verifies a password by hashing the input and comparing digests. Password hashes must also be salted (unique random salt per user to block rainbow tables) and intentionally slow/memory-hard (using Argon2id, bcrypt, or scrypt) because GPUs can test billions of fast SHA-256 guesses per second.",
+    "expected_key_points": [
+      "Distinguishes reversible encryption from one-way hashing",
+      "Explains unique per-user salts to defeat rainbow tables and identical-hash detection",
+      "Explains why work-factor/memory-hard algorithms (Argon2id, bcrypt, scrypt) resist brute force",
+      "Notes comparing digests in constant time"
+    ],
+    "common_misconceptions": [
+      "Thinking a single fast SHA-256 hash with a global pepper is enough for user passwords",
+      "Storing encrypted passwords so support staff can 'email the user their forgotten password'"
+    ],
+    "follow_ups": [
+      "How do you safely upgrade existing users from an older bcrypt cost factor to Argon2id without forcing password resets?",
+      "Why are password reset links designed with short expiration times and single-use tokens?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-e-009",
+    "category": "technical",
+    "topic": "Database Indexes Basics and Trade-Offs",
+    "skills": ["SQL", "Databases"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "How does adding a B-tree index speed up a SQL query, and why shouldn't you put an index on every column of a table?",
+    "reference_answer": "A B-tree index stores sorted references to table rows, allowing the database to locate matching values in O(log n) steps instead of scanning every row sequentially. However, every index consumes extra disk space and RAM, and must be updated whenever rows are inserted, deleted, or modified on indexed columns. Over-indexing slows down write throughput and adds maintenance overhead for queries that never use those indexes.",
+    "expected_key_points": [
+      "Explains avoiding full table scans via sorted B-tree lookup",
+      "Mentions storage and memory footprint costs",
+      "Explains slower INSERT/UPDATE/DELETE operations due to index maintenance",
+      "Notes selectivity—indexes on low-cardinality booleans rarely help as much as high-cardinality columns"
+    ],
+    "common_misconceptions": [
+      "Assuming an index always speeds up queries even on tiny tables or non-selective predicates",
+      "Thinking a composite index on `(a, b)` speeds up a lookup filtering only on `b`"
+    ],
+    "follow_ups": [
+      "How would you check whether PostgreSQL or MySQL is actually using your new index?",
+      "Why does column order matter in a composite index `(tenant_id, created_at)`?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-e-010",
+    "category": "technical",
+    "topic": "Soft Deletes vs Hard Deletes",
+    "skills": ["Databases", "Full Stack Development"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "easy",
+    "question_type": "scenario",
+    "question": "When building a user-facing app, what are the trade-offs between hard-deleting a row (`DELETE FROM`) and soft-deleting it with a `deleted_at` column?",
+    "reference_answer": "Soft deletes set a timestamp like `deleted_at` instead of removing the row, making accidental deletion recovery, audit trails, and historical analytics straightforward. However, they complicate every query (requiring `WHERE deleted_at IS NULL`), break naive unique constraints (e.g., re-registering the same email), and keep potentially sensitive data around longer than privacy regulations like GDPR allow. Hard deletes keep tables lean and guarantee removal, often paired with explicit archive tables or anonymization when history is required.",
+    "expected_key_points": [
+      "Weighs easy undo/auditability vs query complexity and bloat",
+      "Highlights unique-constraint collisions when a deleted email is reused",
+      "Mentions privacy/compliance obligations requiring real erasure or anonymization",
+      "Notes partial indexes (`WHERE deleted_at IS NULL`) to mitigate query overhead"
+    ],
+    "common_misconceptions": [
+      "Thinking setting `deleted_at` satisfies a user's right-to-be-forgotten deletion request",
+      "Forgetting to filter out soft-deleted rows in secondary joins, reports, or search indexes"
+    ],
+    "follow_ups": [
+      "How would you enforce unique email addresses only among active (non-deleted) users in SQL?",
+      "What happens to foreign-key child rows when a parent record is soft-deleted?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-e-011",
+    "category": "technical",
+    "topic": "Debugging a 500 Error Across Frontend and Backend",
+    "skills": ["Debugging", "Full Stack Development"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "easy",
+    "question_type": "debugging",
+    "question": "A user clicks 'Save Profile' and the UI shows a generic failure toast while the browser Network tab reports HTTP 500. Walk through your step-by-step approach to locate the root cause.",
+    "reference_answer": "Start in the browser DevTools Network tab by inspecting the failing request's URL, method, headers, payload, and response body (checking for a request ID or validation hint). Next, search backend server logs around the timestamp or using that request ID to read the exact stack trace and exception message. Confirm whether the fault is bad input assumptions, an auth/config mismatch, or a database constraint error, reproduce it locally or in staging, fix the root cause, and add a regression test plus clearer user-facing error handling if appropriate.",
+    "expected_key_points": [
+      "Inspects the Network tab for exact request payload, headers, and response metadata",
+      "Correlates the client failure with backend logs/stack traces via request ID or timestamp",
+      "Avoids guessing blindly—reproduces the failing case systematically",
+      "Verifies the fix with a regression test and ensures stack traces are not leaked to users"
+    ],
+    "common_misconceptions": [
+      "Assuming a 500 error can only be fixed by changing frontend code",
+      "Returning raw database errors or stack traces directly in production HTTP responses"
+    ],
+    "follow_ups": [
+      "What information should you log on the server for every unexpected 500 error?",
+      "How does returning a 400/422 instead of 500 change monitoring alerts and client retry logic?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-e-012",
+    "category": "technical",
+    "topic": "Static Asset Serving and CDN Benefits",
+    "skills": ["CDN", "Web Development"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "Why do production web applications typically serve JavaScript bundles, CSS, and images from a CDN rather than directly from the Node/Python API server?",
+    "reference_answer": "A CDN caches static assets at geographically distributed edge locations close to users, cutting round-trip latency and speeding up page loads. Offloading static file delivery frees the application server's CPU, memory, and connection pool to focus on dynamic API requests and database work. CDNs also handle TLS termination, compression (Brotli/Gzip), and sudden traffic spikes far more cost-effectively than scaling app servers.",
+    "expected_key_points": [
+      "Explains geographic edge caching reducing latency",
+      "Highlights reduced load on origin application servers",
+      "Mentions built-in compression, HTTP/2 or HTTP/3, and DDoS absorption",
+      "Notes pairing immutable cache headers with content-hashed filenames"
+    ],
+    "common_misconceptions": [
+      "Believing CDNs can only serve images and cannot accelerate APIs or HTML",
+      "Forgetting to invalidate or version filenames when deploying updated assets, causing users to receive stale JS/CSS"
+    ],
+    "follow_ups": [
+      "How does deploying a new frontend bundle with hashed asset names avoid serving stale JavaScript?",
+      "What is a cache hit ratio, and why does it matter for CDN cost and origin health?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-e-013",
+    "category": "technical",
+    "topic": "API Versioning Strategies",
+    "skills": ["API Design", "REST API"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "When changing an API response in a way that could break existing frontend or mobile clients, what strategies can you use to version or evolve the API safely?",
+    "reference_answer": "Whenever possible, prefer additive, backward-compatible changes—adding new optional fields rather than renaming or removing existing ones. When a breaking change is unavoidable, common versioning schemes include URL path versioning (`/v2/orders`), custom request headers (`Accept` / `API-Version`), or query parameters. Regardless of scheme, keep old versions running during a clear deprecation window, monitor client traffic on legacy endpoints, and communicate migration timelines before sunsetting.",
+    "expected_key_points": [
+      "Prefers non-breaking additive changes first",
+      "Describes URL path vs header-based versioning trade-offs",
+      "Mentions deprecation windows and measuring traffic on older versions",
+      "Notes that mobile apps update slowly compared to web frontends"
+    ],
+    "common_misconceptions": [
+      "Assuming all clients refresh simultaneously the moment a backend deployment completes",
+      "Creating a brand-new `/v2` API for every tiny optional field addition"
+    ],
+    "follow_ups": [
+      "How does versioning differ when your only consumer is a single-page app in the same monorepo?",
+      "What response headers can signal to consumers that an endpoint is deprecated?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-e-014",
+    "category": "technical",
+    "topic": "Unit, Integration, and End-to-End Testing Balance",
+    "skills": ["Testing", "Full Stack Development"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "In a full-stack web application, what does each layer of testing—unit, integration, and end-to-end—catch best, and why shouldn't a suite rely solely on E2E tests?",
+    "reference_answer": "Unit tests verify pure functions, validators, and isolated component logic quickly and deterministically. Integration tests exercise real boundaries—such as API routes talking to a test database or React components rendering with mocked network responses—catching contract mismatches that unit tests miss. End-to-end tests drive a real browser through critical user journeys like signup or checkout, giving high confidence at the cost of slower runtimes, flakiness, and harder debugging, which is why teams keep them focused on core flows.",
+    "expected_key_points": [
+      "Clearly differentiates speed, scope, and realism across unit, integration, and E2E tests",
+      "Explains why E2E-only suites become slow, brittle, and expensive to maintain",
+      "Gives concrete examples of bugs each layer catches best",
+      "Notes balancing coverage across critical user paths"
+    ],
+    "common_misconceptions": [
+      "Believing 100% unit test coverage guarantees the frontend and backend work together properly",
+      "Mocking the entire database or HTTP layer in tests meant to verify SQL queries or API integration"
+    ],
+    "follow_ups": [
+      "How would you handle test data isolation so parallel integration tests don't step on each other?",
+      "When is a contract test between frontend and backend useful?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-m-001",
+    "category": "technical",
+    "topic": "Background Job Queues and Retry Design",
+    "skills": ["Backend Development", "Messaging"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "medium",
+    "question_type": "architecture",
+    "question": "When a user signs up, your API must send a welcome email, generate a PDF starter kit, and notify Slack. Why should those tasks move to a background job queue, and what properties should the workers have?",
+    "reference_answer": "Executing slow, flaky third-party calls inline blocks the HTTP response, ties up API workers, and risks failing the entire signup if Slack or SMTP is briefly down. Moving them to a durable background queue (e.g., Redis/BullMQ, Celery, or SQS) lets the API commit the user record and return quickly while workers process tasks asynchronously. Workers should be idempotent (since queues provide at-least-once delivery), use exponential backoff with jitter for transient errors, enforce timeouts, and route permanently failing jobs to a dead-letter queue for inspection.",
+    "expected_key_points": [
+      "Decouples HTTP latency and availability from slow external integrations",
+      "Designs idempotent job handlers for at-least-once delivery",
+      "Applies bounded retries with exponential backoff and a dead-letter queue (DLQ)",
+      "Passes minimal immutable identifiers (e.g., `user_id`) instead of huge mutable payloads"
+    ],
+    "common_misconceptions": [
+      "Running fire-and-forget async promises inside the HTTP server process without durable persistence",
+      "Assuming a background job executes strictly once even during worker crashes or network blips"
+    ],
+    "follow_ups": [
+      "How do you show real-time progress in the UI for a long-running PDF generation job?",
+      "What happens if the database transaction commits the user, but enqueuing the job fails right afterward?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-m-002",
+    "category": "technical",
+    "topic": "JWT Refresh Token Rotation and Revocation",
+    "skills": ["Authentication", "Web Security"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "medium",
+    "question_type": "scenario",
+    "question": "Short-lived JWT access tokens are easy to verify without a database hit, but users expect to stay logged in for weeks. How do you design refresh token rotation and handle immediate logout or compromised tokens?",
+    "reference_answer": "Issue a short-lived access token (e.g., 5-15 minutes) alongside a long-lived opaque refresh token stored in an `HttpOnly`, `Secure` cookie and hashed in the database. Each time the client calls `/refresh`, validate and revoke the old refresh token, issuing a brand-new access and refresh token pair (rotation). Track token families so that if an already-used refresh token is presented again—indicating possible theft—you immediately revoke the entire family and force re-authentication; on logout, delete the refresh token record server-side.",
+    "expected_key_points": [
+      "Combines short-lived stateless access tokens with revocable server-stored refresh tokens",
+      "Stores refresh tokens hashed server-side and in `HttpOnly`, `Secure` cookies",
+      "Explains rotation and reuse detection (revoking the entire token family)",
+      "Addresses silent refresh race conditions when multiple browser tabs hit 401 simultaneously"
+    ],
+    "common_misconceptions": [
+      "Storing long-lived refresh tokens in `localStorage` where any XSS payload can exfiltrate them",
+      "Assuming a stateless JWT can be revoked instantaneously without a denylist, short TTL, or version check"
+    ],
+    "follow_ups": [
+      "How do you prevent two parallel API requests with an expired access token from triggering duplicate rotations that trip reuse detection?",
+      "If a user is banned immediately, how do you stop their still-valid 10-minute JWT from accessing sensitive endpoints?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-m-003",
+    "category": "technical",
+    "topic": "GraphQL vs REST Trade-Offs",
+    "skills": ["API Design", "Web Architecture"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "medium",
+    "question_type": "conceptual",
+    "question": "What concrete problems does GraphQL solve compared to REST, and what new operational or security challenges does it introduce?",
+    "reference_answer": "GraphQL gives clients a strongly typed schema and lets them fetch nested, related data in a single round trip, reducing over-fetching and under-fetching across diverse clients like mobile and web. In exchange, it complicates HTTP caching (since most queries are POST requests returning 200 OK), pushes N+1 query risk onto resolvers (requiring batching tools like DataLoader), and opens denial-of-service vectors through deeply nested or expensive queries. Teams adopting GraphQL need query depth/complexity limits, persisted queries, and careful resolver-level authorization.",
+    "expected_key_points": [
+      "Highlights solving over-fetching/under-fetching and strong typed schema introspection",
+      "Explains loss of straightforward HTTP/CDN caching semantics",
+      "Addresses resolver N+1 issues and batching via DataLoader",
+      "Mentions query depth/complexity limiting and persisted queries for security"
+    ],
+    "common_misconceptions": [
+      "Assuming GraphQL eliminates backend performance tuning or automatically batches database calls",
+      "Checking authorization only at the top-level query instead of every sensitive field/edge"
+    ],
+    "follow_ups": [
+      "How does DataLoader deduplicate and batch database queries within a single GraphQL request?",
+      "Why do many public-facing APIs still prefer REST over GraphQL for third-party developers?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-m-004",
+    "category": "technical",
+    "topic": "Search Bar Debouncing, Caching, and Backend Indexing",
+    "skills": ["Full Stack Development", "Performance Engineering"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "medium",
+    "question_type": "scenario",
+    "question": "An autocomplete search input queries your backend on every keystroke and is hammering PostgreSQL with slow `ILIKE '%term%'` queries. How do you fix this end-to-end?",
+    "reference_answer": "On the frontend, debounce keystrokes (e.g., 200-300 ms), enforce a minimum query length, cancel obsolete in-flight requests with `AbortController`, and cache recent query results briefly. On the backend, replace unindexed leading-wildcard `ILIKE '%term%'` scans with a proper search index—such as PostgreSQL `pg_trgm` GIN indexes, full-text `tsvector`, or a dedicated engine like OpenSearch/Meilisearch—and enforce a small `LIMIT` plus rate limiting. Together, client request reduction and indexed server lookup keep latency predictable under load.",
+    "expected_key_points": [
+      "Combines frontend debouncing, min length, and aborting stale requests",
+      "Explains why `ILIKE '%term%'` cannot use a standard B-tree index",
+      "Recommends trigram GIN index, full-text search, or a dedicated search engine",
+      "Caps response size (`LIMIT`) and adds short-TTL caching for popular prefixes"
+    ],
+    "common_misconceptions": [
+      "Assuming a standard B-tree index accelerates leading-wildcard substring queries (`%foo%`)",
+      "Debouncing on the client without cancelling slow responses that might still arrive out of order"
+    ],
+    "follow_ups": [
+      "When would PostgreSQL full-text search stop being enough and justify adopting a dedicated search engine?",
+      "How do you handle typo tolerance and relevance ranking in search results?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-m-005",
+    "category": "technical",
+    "topic": "Database Connection Pooling Under Serverless Load",
+    "skills": ["Databases", "Serverless"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "After moving a Next.js API to serverless functions, traffic spikes cause PostgreSQL to reject requests with 'too many connections'. Why does this happen and how do you solve it?",
+    "reference_answer": "Traditional servers share a fixed pool of persistent DB connections across many concurrent requests, whereas serverless functions spin up hundreds of isolated instances that each open their own connection pool. Under a spike, total connections quickly exceed PostgreSQL's `max_connections` limit, exhausting memory and causing connection errors. Mitigations include routing traffic through an external connection pooler (such as PgBouncer in transaction mode or RDS Proxy), keeping per-instance pool size tiny (often 1), or using HTTP-based serverless database drivers.",
+    "expected_key_points": [
+      "Explains why horizontal serverless scaling multiplies open DB connections",
+      "Identifies Postgres connection memory/process overhead and `max_connections` exhaustion",
+      "Recommends external poolers (PgBouncer/RDS Proxy) in transaction pooling mode",
+      "Notes reusing connections across warm invocations and setting per-instance pool sizes small"
+    ],
+    "common_misconceptions": [
+      "Simply raising PostgreSQL `max_connections` into the thousands without memory and CPU contention trade-offs",
+      "Assuming transaction-mode pooling supports session-level state like prepared statements or `SET` variables without extra care"
+    ],
+    "follow_ups": [
+      "What features break when switching PgBouncer from session pooling to transaction pooling?",
+      "How does keeping database connections open during slow external API calls worsen pool exhaustion?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-m-006",
+    "category": "technical",
+    "topic": "Content Security Policy (CSP) Deployment",
+    "skills": ["Web Security", "Full Stack Development"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "medium",
+    "question_type": "scenario",
+    "question": "How does a Content Security Policy (CSP) reduce XSS impact, and how would you roll it out on a mature web app without accidentally breaking production scripts and styles?",
+    "reference_answer": "A CSP instructs the browser which origins and execution mechanisms are permitted for scripts, styles, images, frames, and network connections—blocking injected inline scripts or unauthorized data exfiltration even if an XSS flaw exists. To deploy safely on an existing app, start in `Content-Security-Policy-Report-Only` mode with a reporting endpoint to observe every legitimate asset, analytics tag, and third-party script. Replace broad `'unsafe-inline'` rules using cryptographic per-request nonces or hashes, tighten directives incrementally (`script-src`, `connect-src`, `frame-ancestors`), and only then switch to enforcement mode.",
+    "expected_key_points": [
+      "Explains restricting allowed origins and blocking arbitrary inline script execution",
+      "Uses `Report-Only` mode and violation reporting before enforcing",
+      "Recommends nonces or SHA hashes rather than `'unsafe-inline'` or `'unsafe-eval'`",
+      "Mentions `frame-ancestors` for clickjacking protection and `connect-src` for limiting exfiltration"
+    ],
+    "common_misconceptions": [
+      "Believing CSP replaces proper output escaping and input sanitization",
+      "Whitelisting a giant shared CDN domain (`https://cdn.example.com`) without realizing attackers can host scripts there too"
+    ],
+    "follow_ups": [
+      "Why does caching static HTML conflict with per-request CSP nonces?",
+      "How does `'strict-dynamic'` simplify CSP management when scripts dynamically load sub-scripts?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-m-007",
+    "category": "technical",
+    "topic": "CSRF Defenses in Cookie-Authenticated Apps",
+    "skills": ["Web Security", "Authentication"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "medium",
+    "question_type": "conceptual",
+    "question": "Why are cookie-authenticated web applications vulnerable to Cross-Site Request Forgery (CSRF), and how do you defend against it in depth?",
+    "reference_answer": "Browsers automatically attach matching cookies to requests targeting a domain, even when the request originates from a malicious third-party website—allowing an attacker to trigger authenticated state-changing actions like transfers or password changes. Defense in depth combines `SameSite=Lax` or `Strict` cookies, anti-CSRF tokens (synchronizer token pattern or signed double-submit cookie) validated on unsafe HTTP methods, and verifying the `Origin`/`Referer` headers on the server. Crucially, state-changing actions must never run on GET requests.",
+    "expected_key_points": [
+      "Explains automatic browser attachment of cookies on cross-origin requests",
+      "Combines `SameSite` attributes with anti-CSRF tokens on state-changing requests",
+      "Mentions validating `Origin`/`Referer` headers as an additional layer",
+      "Notes why sending tokens in `Authorization` headers avoids ambient cookie CSRF"
+    ],
+    "common_misconceptions": [
+      "Assuming CORS headers alone block simple form-POST CSRF attacks (the request still reaches the server)",
+      "Relying on `SameSite=Lax` while performing destructive mutations via GET endpoints"
+    ],
+    "follow_ups": [
+      "How does the double-submit cookie pattern work when the backend doesn't store session state for CSRF tokens?",
+      "Why does checking `Content-Type: application/json` reduce CSRF risk on traditional HTML forms?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-m-008",
+    "category": "technical",
+    "topic": "Server-Side Validation and Error Contracts",
+    "skills": ["API Design", "Full Stack Development"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "medium",
+    "question_type": "architecture",
+    "question": "How would you design a consistent validation and error-response contract between a backend API and a React frontend so complex forms display accurate field-level messages?",
+    "reference_answer": "Define a structured error envelope—such as RFC 9457 Problem Details or `{ code, message, fieldErrors, requestId }`—using stable machine-readable error codes rather than parsing brittle English strings. Validate payloads on the server with a declarative schema (e.g., Zod, Pydantic, Bean Validation) returning `400` or `422` with a map of field paths to messages, and optionally share validation schemas across a TypeScript monorepo for fast UX feedback. Map `fieldErrors` directly onto form inputs on the client while keeping unexpected errors behind a generic message containing the `requestId`.",
+    "expected_key_points": [
+      "Establishes a standardized JSON error format with stable error codes and `fieldErrors`",
+      "Uses `400`/`422` for validation failures with path-specific details (including nested arrays)",
+      "Separates client-friendly messages from internal diagnostic context (`requestId`)",
+      "Handles non-field domain errors (e.g., `409 Conflict` duplicate email) cleanly"
+    ],
+    "common_misconceptions": [
+      "Having the frontend match regexes against raw backend error message strings",
+      "Returning HTTP 200 OK with `{ error: '...' }` for validation failures"
+    ],
+    "follow_ups": [
+      "How do you handle localization (i18n) of validation error messages across frontend and backend?",
+      "What risks come from trusting a shared monorepo schema without still validating on the server?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-m-009",
+    "category": "technical",
+    "topic": "Feature Flags and Safe Progressive Rollouts",
+    "skills": ["Full Stack Development", "DevOps"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "medium",
+    "question_type": "scenario",
+    "question": "You need to ship a major checkout redesign while minimizing customer risk. How do feature flags support progressive rollout, and what hygiene keeps them from becoming technical debt?",
+    "reference_answer": "Decouple deployment from release by wrapping the new checkout behind a runtime flag evaluated server-side or via a bootstrapped config sent to the client to avoid layout flicker. Start with internal staff, ramp deterministically by hashed user/org ID (1% -> 10% -> 50% -> 100%), and attach a kill switch wired to error-rate and conversion metrics so you can roll back instantly without redeploying. Maintain hygiene by assigning an owner and expiration date to every flag, keeping flag logic in minimal branches, and removing dead flags promptly after full rollout.",
+    "expected_key_points": [
+      "Separates code deployment from feature exposure with deterministic percentage bucketing",
+      "Addresses UI flicker by resolving flags on the server/initial payload",
+      "Supports instant kill-switch rollback tied to telemetry",
+      "Includes flag lifecycle cleanup (owners, expiry dates, deleting old branches)"
+    ],
+    "common_misconceptions": [
+      "Evaluating a flag independently with `Math.random()`, causing users to bounce between old and new UIs",
+      "Never deleting completed flags, turning codebases into untestable combinatorial branches"
+    ],
+    "follow_ups": [
+      "How should you test both the 'on' and 'off' code paths in CI?",
+      "What security mistakes occur if a client-side feature flag gates an unreleased backend capability without server enforcement?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-m-010",
+    "category": "technical",
+    "topic": "Streaming Large File Exports Without Exhausting Memory",
+    "skills": ["Backend Development", "Performance Engineering"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "An endpoint that exports 500,000 database rows as a CSV crashes the API container with out-of-memory errors whenever two admins click 'Export' at once. How do you redesign it?",
+    "reference_answer": "The current handler buffers the entire query result and formatted CSV string in memory before writing the response. Instead, stream rows from the database in batches using a server-side cursor or keyset pagination, transform each chunk to CSV on the fly, and pipe it directly into the HTTP response with proper backpressure and `Content-Disposition: attachment` headers. For very large or slow exports, offload generation to a background worker that streams to object storage (e.g., S3) and notifies the user with a short-lived pre-signed download link.",
+    "expected_key_points": [
+      "Identifies in-memory buffering of the full result set as the OOM root cause",
+      "Replaces full fetch with database cursor/keyset streaming piped to the HTTP response",
+      "Respects stream backpressure so slow clients don't balloon memory",
+      "Suggests async worker + object storage pre-signed URL for huge exports"
+    ],
+    "common_misconceptions": [
+      "Adding `LIMIT`/`OFFSET` inside a loop without noticing deep offsets scan and slow down or shift rows",
+      "Simply doubling container RAM instead of streaming with bounded memory"
+    ],
+    "follow_ups": [
+      "Why is CSV formula injection a security risk when exporting user-supplied text fields?",
+      "How do you handle a database error halfway through a streaming HTTP 200 response?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-m-011",
+    "category": "technical",
+    "topic": "Server-State Caching and Invalidation on the Client",
+    "skills": ["React.js", "Caching"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "medium",
+    "question_type": "conceptual",
+    "question": "Why do libraries like TanStack Query or SWR treat server data differently from client UI state, and how do `staleTime`, cache invalidation, and mutations interact?",
+    "reference_answer": "Server state is asynchronous, shared, and potentially out of date the moment it arrives—unlike local UI state such as whether a modal is open. Query libraries cache responses keyed by request parameters, deduplicate concurrent fetches, and distinguish fresh data (`staleTime`, avoiding redundant refetches) from inactive cache retention (`gcTime`). After a mutation succeeds, the app either invalidates affected query keys to trigger a background refetch or updates the cache directly with the server's returned record so the UI stays consistent.",
+    "expected_key_points": [
+      "Separates asynchronous remote cache state from synchronous local UI state",
+      "Explains request deduplication and `staleTime` vs garbage-collection time",
+      "Describes targeted query-key invalidation or direct cache patching after mutations",
+      "Notes background refetching on window focus or reconnect"
+    ],
+    "common_misconceptions": [
+      "Copying every API response into a global Redux/Context store and manually wiring loading/error flags everywhere",
+      "Confusing `staleTime: 0` (always eligible to refetch) with deleting cached data immediately"
+    ],
+    "follow_ups": [
+      "How do you design query keys so invalidating a single project also refreshes its filtered lists?",
+      "When is direct cache updating better than invalidating and refetching?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-m-012",
+    "category": "technical",
+    "topic": "Role-Based vs Attribute-Based Access Control (RBAC vs ABAC)",
+    "skills": ["Authentication", "Web Security"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "medium",
+    "question_type": "architecture",
+    "question": "A B2B SaaS app starts with `admin` and `member` roles, but customers now ask for rules like 'editors can edit only documents inside their department during business hours.' How do RBAC and ABAC compare here?",
+    "reference_answer": "Role-Based Access Control (RBAC) maps permissions to named roles and is simple to audit and administer, but suffers from role explosion when permissions depend on resource ownership, hierarchy, or context. Attribute-Based Access Control (ABAC) evaluates policies against attributes of the subject (department, role), resource (owner, tenant, status), action, and environment (time, IP). Most practical apps use a hybrid: RBAC for coarse capabilities and centralized policy checks (or ownership predicates) enforced in the backend and database query layer to prevent IDOR bugs.",
+    "expected_key_points": [
+      "Contrasts role-centric RBAC with policy/attribute-centric ABAC",
+      "Explains role explosion when modeling per-resource or contextual rules",
+      "Emphasizes server-side centralized policy enforcement to prevent IDOR",
+      "Proposes a practical hybrid model (RBAC + ownership/tenant predicates)"
+    ],
+    "common_misconceptions": [
+      "Hiding an Edit button in the frontend and assuming the backend route is now protected",
+      "Scattering ad-hoc `if (user.role === ...)` checks inconsistently across dozens of controllers"
+    ],
+    "follow_ups": [
+      "How do you prevent Insecure Direct Object Reference (IDOR) vulnerabilities on `/documents/:id`?",
+      "How would you test authorization policies cleanly across every role and ownership combination?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-m-013",
+    "category": "technical",
+    "topic": "End-to-End Request Tracing and Structured Logging",
+    "skills": ["Observability", "Full Stack Development"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "Customers report intermittent slow checkouts lasting 6 seconds, but average API latency looks healthy. How do you instrument the frontend and backend to pinpoint where those 6 seconds are spent?",
+    "reference_answer": "Add distributed tracing (e.g., OpenTelemetry) propagating a W3C `traceparent` header from the browser fetch through the API gateway, backend services, SQL queries, and third-party payment calls. Pair traces with structured JSON logs containing the same `trace_id`, route, tenant ID, and outcome, and track latency percentiles (p95/p99) instead of averages, which hide slow outliers. Inspecting a slow trace waterfall immediately reveals whether the stall lives in DNS/TLS, JS execution, lock contention, an external API timeout, or a slow SQL query.",
+    "expected_key_points": [
+      "Propagates correlation/trace IDs from browser to backend and downstream calls",
+      "Uses structured JSON logs and spans instead of unstructured console output",
+      "Focuses on p95/p99 percentiles rather than misleading averages",
+      "Reads a trace waterfall to isolate network, DB, or third-party stalls"
+    ],
+    "common_misconceptions": [
+      "Relying solely on mean latency to conclude users aren't experiencing slow checkouts",
+      "Logging sensitive PII or raw payment tokens inside traces and structured logs"
+    ],
+    "follow_ups": [
+      "Why do you usually sample traces in high-traffic systems while keeping 100% of error or slow traces (tail-based sampling)?",
+      "How do you handle CORS `Access-Control-Allow-Headers` when sending custom trace headers from the browser?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-h-001",
+    "category": "technical",
+    "topic": "Offline-First Sync and Conflict Resolution",
+    "skills": ["Full Stack Development", "Distributed Systems"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "You are building a field-service web app where technicians edit job checklists offline for hours and reconnect intermittently. How do you design reliable local storage, sync, and conflict resolution?",
+    "reference_answer": "Persist application state and an ordered mutation outbox in IndexedDB so edits survive reloads and offline periods, attaching a client-generated UUID and base version/timestamp to each operation for idempotent replay. On reconnect, push pending mutations in sequence and pull server deltas using a monotonic sync cursor rather than re-downloading the entire dataset. Handle conflicts explicitly based on data semantics: use field-level merging or last-write-wins for harmless metadata, CRDTs/append-only logs for collaborative notes, and surface a manual merge UI for critical fields like pricing or compliance sign-offs.",
+    "expected_key_points": [
+      "Uses IndexedDB plus a durable mutation outbox for offline persistence",
+      "Ensures idempotent replay via client-generated UUIDs and version/delta cursors",
+      "Matches conflict-resolution strategy to domain semantics (LWW vs field merge vs manual UI vs CRDT)",
+      "Addresses auth token expiration and partial batch failures during sync"
+    ],
+    "common_misconceptions": [
+      "Using `localStorage` for large structured offline data and synchronous queues",
+      "Assuming blind last-write-wins based on client device clocks is safe for critical edits"
+    ],
+    "follow_ups": [
+      "What happens if a technician edits a checklist item that an admin deleted on the server while they were offline?",
+      "How do you prevent browser storage eviction from wiping unsynced mutations?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-h-002",
+    "category": "technical",
+    "topic": "Collaborative Rich-Text Editing: OT vs CRDTs",
+    "skills": ["Web Architecture", "Distributed Systems"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Compare Operational Transformation (OT) and Conflict-free Replicated Data Types (CRDTs) for building a real-time multi-user document editor in the browser.",
+    "reference_answer": "OT transforms incoming concurrent operations against previously applied operations so every client converges, typically relying on a central authoritative server to assign a total order and keep transformation rules tractable (as in Google Docs). CRDTs encode mathematically commutative, associative, and idempotent structures—each character gets a unique causal ID—allowing replicas to merge edits in any order peer-to-peer or offline without a central coordinator. However, CRDTs carry higher memory/metadata overhead and tombstone growth, so teams must implement compact encoding, snapshot compaction, and explicit undo/redo handling for local user intent.",
+    "expected_key_points": [
+      "Explains OT's reliance on a central ordering server and tricky transform functions",
+      "Explains CRDTs' strong eventual consistency without a central coordinator",
+      "Highlights metadata/tombstone storage costs and snapshot compaction in CRDTs",
+      "Mentions local-user undo/redo complexity and presence/cursor sync"
+    ],
+    "common_misconceptions": [
+      "Believing CRDTs automatically guarantee semantically sensible edits (e.g., two people fixing the same typo differently)",
+      "Assuming simple character-level diff/patch over WebSockets converges reliably under latency"
+    ],
+    "follow_ups": [
+      "How do libraries like Yjs or Automerge reduce memory overhead from tombstones?",
+      "Why do live cursors and selection highlights use ephemeral awareness channels rather than the persistent CRDT log?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-h-003",
+    "category": "technical",
+    "topic": "Double-Submit and Payment Idempotency End-to-End",
+    "skills": ["Full Stack Development", "API Design"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "A user clicks 'Pay $299', loses Wi-Fi before the response arrives, and clicks 'Pay' again after reconnecting. How do you guarantee they are never charged twice while keeping the UI state accurate?",
+    "reference_answer": "Generate an idempotency key on the client for the checkout intent (persisted across retries of that same attempt, regenerated only when cart contents change) and send it in a request header. On the backend, persist the idempotency key alongside a unique constraint inside the same database transaction as the order record, locking or rejecting duplicate in-flight keys with `409 Conflict` and replaying the stored outcome once complete. Pass that same idempotency key through to the payment processor, reconcile uncertain states via webhooks/polling, and disable the submit button purely as a UX courtesy—not as the correctness guarantee.",
+    "expected_key_points": [
+      "Creates and reuses a client idempotency key scoped to the payment attempt",
+      "Enforces uniqueness atomically in the database and handles in-flight duplicates",
+      "Forwards the idempotency key to the upstream payment gateway",
+      "Handles ambiguous timeouts via webhooks/status polling rather than blind new charges"
+    ],
+    "common_misconceptions": [
+      "Relying solely on disabling the Pay button in React to stop double charges",
+      "Generating a fresh idempotency key inside the retry loop instead of reusing the original one"
+    ],
+    "follow_ups": [
+      "What should the server return if a client reuses the same idempotency key with a different cart total?",
+      "How long should idempotency keys be retained in the database?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-h-004",
+    "category": "technical",
+    "topic": "React Server Components Security and Boundary Leaks",
+    "skills": ["React.js", "Web Security"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "In frameworks using React Server Components (RSC), what architectural risks arise at the boundary between server and client components, and how do you prevent leaking secrets or over-exposing data?",
+    "reference_answer": "Server Components run exclusively on the server and can access databases and secrets directly, while props passed across the `'use client'` boundary are serialized into the HTML/RSC flight payload sent to the browser. Developers can accidentally leak sensitive fields (password hashes, internal flags, API keys) by passing whole ORM objects into client components, or expose unauthorized mutations through Server Actions that forget to re-verify authentication and authorization—since Server Actions are public HTTP endpoints. Mitigations include explicit Data Transfer Objects (DTOs), `server-only` import guards, taint/lint rules, and treating every Server Action like a public API route with schema validation and authz checks.",
+    "expected_key_points": [
+      "Explains serialization of props across the server-to-client boundary into network payloads",
+      "Warns against passing full database models to client components",
+      "Treats Server Actions as public HTTP endpoints requiring auth, authz, and validation",
+      "Recommends `server-only` guards and explicit DTO mapping"
+    ],
+    "common_misconceptions": [
+      "Assuming Server Actions are private functions that cannot be invoked directly via crafted HTTP requests",
+      "Believing closure-captured variables in Server Actions are invisible or un-tamperable without encryption/verification"
+    ],
+    "follow_ups": [
+      "How does placing `'use client'` too high in the component tree impact bundle size and data fetching?",
+      "Why shouldn't you rely on a layout-level auth check alone to protect nested Server Components or Actions?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-h-005",
+    "category": "technical",
+    "topic": "Cache Stampede and Personalized Edge Caching",
+    "skills": ["Caching", "Web Architecture"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "A viral homepage hits your CDN/Redis cache every second. When the 60-second TTL expires, 2,000 concurrent requests miss simultaneously and crush the primary database—and last week an improper cache key leaked one user's banner to another. How do you fix both issues?",
+    "reference_answer": "To stop the cache stampede (thundering herd), combine request coalescing (single-flight locking so only one caller recomputes the key while others wait or receive a stale value), `stale-while-revalidate` caching, and jittered TTLs or probabilistic early expiration so keys don't expire synchronously. To prevent cross-user data leakage, never put personalized responses in shared public caches without keying on identity, or better yet, cache only the shared public shell at the CDN edge (`public`) and fetch or stream personalized fragments separately with `private, no-store` headers and strict `Vary` configuration.",
+    "expected_key_points": [
+      "Addresses thundering herd via single-flight coalescing, SWR, and jittered TTLs",
+      "Separates shared cacheable public content from personalized private data",
+      "Enforces `Cache-Control: private` / `no-store` for user-specific payloads",
+      "Explains careful `Vary` header usage and avoiding accidental session-cookie caching on CDNs"
+    ],
+    "common_misconceptions": [
+      "Using `Vary: Cookie` on a CDN for a page with unique cookies, which silently drops hit rate to near 0%",
+      "Assuming a longer TTL alone prevents a stampede once that entry eventually expires"
+    ],
+    "follow_ups": [
+      "How does probabilistic early expiration (XFetch) refresh hot keys without a blocking distributed lock?",
+      "What happens if the single-flight recomputation crashes or stalls while hundreds of requests wait?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-h-006",
+    "category": "technical",
+    "topic": "Scaling WebSockets Across Multiple Backend Instances",
+    "skills": ["Web Architecture", "Distributed Systems"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Your single-node WebSocket chat server works great locally, but fails when scaled to 10 pods behind a load balancer because users connected to Pod A never receive messages from Pod B. How do you architect horizontal scaling?",
+    "reference_answer": "WebSocket connections are stateful TCP sockets pinned to whichever pod accepted the handshake, so in-memory room maps do not span pods. Introduce a pub/sub backplane (e.g., Redis Pub/Sub, NATS, or Kafka) so when Pod B receives a message for room X, it publishes to channel X and every pod with local subscribers forwards it to those sockets. Add heartbeats (ping/pong) for dead-connection cleanup, plan for graceful drain on pod restarts with jittered client reconnects (to avoid reconnect storms), and assign a persistent message ID so reconnecting clients can fetch missed messages from the database.",
+    "expected_key_points": [
+      "Explains stateful socket pinning and why in-memory room registries break across pods",
+      "Introduces a pub/sub fan-out layer (Redis/NATS) across gateway nodes",
+      "Addresses reconnect storms with jittered exponential backoff and gap-recovery cursors",
+      "Mentions draining connections cleanly during deployments and load-balancer idle timeouts"
+    ],
+    "common_misconceptions": [
+      "Thinking sticky sessions alone solve cross-pod message delivery between two users in the same room",
+      "Treating Redis Pub/Sub as a durable message store that replays missed messages after a client disconnects"
+    ],
+    "follow_ups": [
+      "When would you shard pub/sub channels or switch to NATS/Kafka instead of a single Redis instance?",
+      "How do you handle authorization changes (e.g., removing a user from a channel) on already-open WebSocket connections?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-h-007",
+    "category": "technical",
+    "topic": "SSRF Prevention in User-Provided URL Features",
+    "skills": ["Web Security", "Backend Development"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "Your app lets users paste an image URL to generate a link preview thumbnail. How can attackers abuse this feature via Server-Side Request Forgery (SSRF), and how do you lock it down?",
+    "reference_answer": "An attacker can supply URLs targeting internal services (`http://127.0.0.1:8080/admin`), private RFC 1918 networks, or cloud instance metadata endpoints (`http://169.254.169.254/latest/meta-data/`) to steal credentials or probe internal infrastructure. Naive string checks fail against DNS rebinding, IPv6-mapped IPv4 addresses, decimal/hex IP encodings, and HTTP 302 redirects to internal IPs. Defend in depth: allow only `http`/`https`, resolve DNS once and verify the actual connected IP is globally routable (blocking loopback, link-local, and private ranges), disable or re-validate every redirect hop, enforce strict timeouts and response-size caps, and isolate the fetcher in a locked-down egress sandbox or proxy with IMDSv2 enforced.",
+    "expected_key_points": [
+      "Explains cloud metadata/internal service pivoting risks",
+      "Calls out bypasses: redirects, DNS rebinding, alternate IP encodings, IPv6-mapped IPv4",
+      "Validates the resolved IP at connection time and disables unvalidated redirects",
+      "Applies defense in depth: egress firewall/proxy, IMDSv2, size/timeout caps, content-type validation"
+    ],
+    "common_misconceptions": [
+      "Blocking only the literal strings `localhost` and `127.0.0.1` via regex",
+      "Checking DNS resolution separately before calling `fetch()`, leaving a DNS rebinding TOCTOU window"
+    ],
+    "follow_ups": [
+      "Why does checking the `Content-Type` header alone not guarantee the downloaded bytes are a safe image?",
+      "How does an outbound proxy with strict egress rules simplify SSRF defense across microservices?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-h-008",
+    "category": "technical",
+    "topic": "Resumable Multipart File Uploads",
+    "skills": ["Full Stack Development", "Cloud Storage"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Users need to upload 5 GB video files over unreliable cellular networks without restarting from zero on a drop or overloading your API servers. How do you design resumable multipart uploads end-to-end?",
+    "reference_answer": "Have the API authorize the upload, create an object-storage multipart upload session (e.g., S3 Multipart Upload or tus protocol), and persist the upload record with `upload_id` and expected chunk metadata in the database. The client splits the file into fixed-size chunks (e.g., 5-16 MB), requests short-lived pre-signed URLs for each part, uploads chunks directly to object storage with limited concurrency and retries, and stores completed part ETags locally (e.g., IndexedDB) for resumability. Once all parts finish, the client calls a finalize endpoint that validates the part list, completes the multipart assembly, records integrity checksums, and triggers asynchronous virus scanning/transcoding; lifecycle rules abort abandoned incomplete uploads.",
+    "expected_key_points": [
+      "Bypasses the API server data plane using pre-signed multipart upload URLs",
+      "Persists part numbers/ETags so interrupted uploads resume from missing chunks",
+      "Adds integrity verification, file-type validation, and async post-processing",
+      "Includes lifecycle cleanup rules for abandoned multipart uploads to avoid hidden storage bills"
+    ],
+    "common_misconceptions": [
+      "Proxying multi-gigabyte video uploads directly through Node/Python API pods",
+      "Forgetting to configure object-storage abort policies for failed multipart uploads (which silently accrue storage costs)"
+    ],
+    "follow_ups": [
+      "How do you handle a pre-signed chunk URL expiring while a user is temporarily offline?",
+      "How can you deduplicate or verify integrity across chunks before assembling the final object?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-h-009",
+    "category": "technical",
+    "topic": "Session Fixation and Concurrent Multi-Tab Auth Sync",
+    "skills": ["Authentication", "Web Security"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "Users with 6 open browser tabs get randomly signed out mid-work when their access token expires, and a security audit flagged session fixation during login. What is happening in both cases and how do you fix them?",
+    "reference_answer": "Random logouts happen when multiple tabs simultaneously detect an expired access token and send the same rotating refresh token; the first succeeds and rotates it, while the remaining tabs hit reuse detection, causing the server to revoke the entire token family. Fix this by coordinating refresh across tabs via `BroadcastChannel` or Web Locks (`navigator.locks`) so only one tab refreshes, plus a brief server-side grace window for identical in-flight refresh retries. Session fixation occurs when a pre-login session ID stays unchanged after authentication, letting an attacker who planted that ID hijack the logged-in session; fix it by regenerating a brand-new session identifier on every login or privilege elevation.",
+    "expected_key_points": [
+      "Diagnoses multi-tab refresh race tripping reuse detection",
+      "Coordinates refreshes across tabs using `navigator.locks` or `BroadcastChannel`",
+      "Considers a short server-side grace window without weakening theft detection",
+      "Fixes session fixation by rotating the session ID upon login and privilege changes"
+    ],
+    "common_misconceptions": [
+      "Disabling refresh token rotation completely as a workaround for multi-tab races",
+      "Assuming clearing only client state on logout invalidates the server-side session token"
+    ],
+    "follow_ups": [
+      "How should signing out in one tab propagate immediately to the other five open tabs?",
+      "What happens if two tabs call `/refresh` in different browsers or devices under the same user account?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-h-010",
+    "category": "technical",
+    "topic": "Dual-Write Consistency Between Database and Search Index",
+    "skills": ["Databases", "Distributed Systems"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Your full-stack marketplace stores listings in PostgreSQL and indexes them in Elasticsearch for fast filtering. Updating both directly in the API handler occasionally leaves deleted or edited listings stuck out of sync. How do you fix this reliably?",
+    "reference_answer": "Direct dual writes fail whenever one system succeeds and the other crashes, times out, or reorders concurrent updates—leading to permanent drift. Decouple indexing from the request path using either the transactional outbox pattern (recording an index event in the same Postgres transaction as the listing write) or Change Data Capture (Debezium tailing the Postgres WAL) feeding a message broker. Consumers index idempotently using the listing's monotonic version/updated timestamp so stale out-of-order events cannot overwrite newer documents, backed by periodic reconciliation checks.",
+    "expected_key_points": [
+      "Explains why application-level dual writes suffer partial failures and reordering races",
+      "Uses transactional outbox or WAL-based CDC to guarantee reliable event capture",
+      "Applies optimistic version checks when writing to Elasticsearch to handle out-of-order delivery",
+      "Includes soft/tombstone deletes and periodic drift reconciliation"
+    ],
+    "common_misconceptions": [
+      "Assuming wrapping a Postgres commit and an HTTP call to Elasticsearch in a `try/catch` achieves atomicity",
+      "Ignoring the user-facing UX gap of eventual consistency right after a user edits their own listing"
+    ],
+    "follow_ups": [
+      "How do you preserve 'read-your-own-writes' UX right after a seller updates a listing price?",
+      "How would you perform a zero-downtime full reindex into a new Elasticsearch mapping?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-h-011",
+    "category": "technical",
+    "topic": "End-to-End Type Safety Without Tight Coupling",
+    "skills": ["TypeScript", "API Design"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "How do you maintain strong type safety between a backend service and multiple frontend clients (web and mobile) without creating brittle lockstep deployments?",
+    "reference_answer": "Use a contract-first schema as the single source of truth—such as OpenAPI, GraphQL SDL, or Protobuf—rather than importing raw backend internal types directly across repositories. Generate client types and runtime validators from that contract during CI, and run compatibility checks (e.g., `oasdiff` / `buf breaking`) so accidental breaking changes fail before merge. Pair compile-time types with lightweight runtime boundary validation on responses or external inputs so unexpected API drift fails loudly with telemetry instead of silently producing `undefined` crashes in production.",
+    "expected_key_points": [
+      "Prefers explicit API contracts (OpenAPI/Protobuf/GraphQL) over sharing internal DB types",
+      "Separates compile-time TypeScript erasure from runtime validation at network boundaries",
+      "Uses automated breaking-change detection in CI for independent deployments",
+      "Notes when tRPC fits tightly coupled single-team apps vs OpenAPI for polyglot/external clients"
+    ],
+    "common_misconceptions": [
+      "Thinking TypeScript interfaces validate JSON payloads coming over the network at runtime",
+      "Sharing ORM entity types directly with the frontend, coupling UI code to database schema refactors"
+    ],
+    "follow_ups": [
+      "How would you handle unknown enum values sent by a newer backend to an older deployed mobile app?",
+      "What trade-offs make tRPC less suitable than OpenAPI once you add a native iOS client or public API?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-h-012",
+    "category": "technical",
+    "topic": "Database Query Plan Regression After Data Growth",
+    "skills": ["SQL", "Performance Engineering"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "A dashboard query that ran in 15 ms at launch suddenly spikes to 8 seconds once a customer grows to 2 million rows, even though no code changed and indexes exist. How do you diagnose and resolve it?",
+    "reference_answer": "Run `EXPLAIN (ANALYZE, BUFFERS)` on the slow query with the real customer parameters to compare estimated vs actual row counts and pinpoint whether the planner switched from an index scan to a sequential scan, disk-spilling sort, or nested-loop blowup. Common causes include stale table statistics (`ANALYZE`), skewed multi-tenant data distributions where a generic plan performs poorly for a giant tenant, non-sargable predicates wrapping indexed columns in functions, or missing composite/covering indexes matching both filter and `ORDER BY`. Fix the root cause with targeted composite/partial indexes, query rewrites, updated statistics, or pre-aggregated rollups for heavy dashboards.",
+    "expected_key_points": [
+      "Uses `EXPLAIN (ANALYZE, BUFFERS)` comparing planner estimates vs actual rows and I/O",
+      "Identifies data skew, stale statistics, parameter sniffing/generic plans, or disk spills",
+      "Checks index column ordering for equality + range + sort alignment",
+      "Considers materialized views or summary tables for heavy analytical dashboards"
+    ],
+    "common_misconceptions": [
+      "Assuming an existing index on a single column will automatically keep every query fast at any scale",
+      "Testing query performance only on a tiny seeded dataset that fits entirely in RAM"
+    ],
+    "follow_ups": [
+      "How does parameter skew in prepared statements degrade performance for one giant tenant?",
+      "What is the trade-off between a covering index (`INCLUDE`) and an extra heap lookup?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-h-013",
+    "category": "technical",
+    "topic": "Zero-Downtime Full-Stack Deployment Skew",
+    "skills": ["Full Stack Development", "CI/CD"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "Right after every production deploy, users who already had the browser tab open experience broken dynamic imports (`ChunkLoadError`) and 400 errors against renamed API fields. How do you eliminate version-skew failures?",
+    "reference_answer": "Web deployments are never atomic: old JS tabs coexist with new servers for minutes or hours. Retain previous versioned static asset chunks on the CDN/object storage for a safe overlap window so open tabs can still lazy-load their original routes, and wrap dynamic imports with a graceful retry/prompt-to-reload handler when a new version is detected via a build-version header or endpoint. On the API side, use expand-and-contract evolution so new backend deployments remain backward-compatible with the immediately prior frontend bundle until old clients cycle out.",
+    "expected_key_points": [
+      "Recognizes non-atomic overlap between cached old client bundles and new backend/assets",
+      "Retains old hashed chunks on the CDN during a rollout overlap window",
+      "Detects version mismatches gracefully with a non-destructive refresh prompt",
+      "Applies expand-and-contract API compatibility across consecutive releases"
+    ],
+    "common_misconceptions": [
+      "Wiping the previous deploy's static chunk directory immediately on release",
+      "Forcing a hard browser reload automatically mid-form submission without warning users"
+    ],
+    "follow_ups": [
+      "How do skew-protection cookies or immutable deployment URLs solve this in serverless platforms?",
+      "How should a Service Worker update lifecycle avoid trapping users on a broken older bundle?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fsd-h-014",
+    "category": "technical",
+    "topic": "GDPR Right to Erasure Across Distributed Stores",
+    "skills": ["Web Architecture", "Security"],
+    "roles": ["Full Stack Developer"],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "A user requests permanent account deletion, but their personal data lives in PostgreSQL, object storage, search indexes, analytics events, backups, and third-party SaaS tools. How do you architect reliable deletion across all of them?",
+    "reference_answer": "Model deletion as an idempotent, auditable asynchronous workflow orchestrated from a central deletion ledger storing only a pseudonymous request ID and completion status per downstream sink. Immediately revoke active sessions, delete or anonymize PII in primary databases (preserving immutable accounting records without personal identifiers where legally required), emit deletion events to purge search indexes, S3 objects, caches, and third-party processors via their APIs, and verify completion. For immutable backups and long-term logs, enforce strict retention TTLs and use crypto-shredding (deleting a per-user encryption key) or track tombstones so a future backup restore automatically re-applies deletions before traffic resumes.",
+    "expected_key_points": [
+      "Uses a tracked, idempotent async orchestration workflow across all data stores",
+      "Handles legal retention conflicts via anonymization rather than keeping raw PII",
+      "Addresses immutable backups through retention windows, crypto-shredding, or restore replay",
+      "Immediately revokes auth tokens and records minimal non-PII audit proof"
+    ],
+    "common_misconceptions": [
+      "Setting `is_deleted = true` in the `users` table and assuming downstream stores are handled",
+      "Overlooking backup restores silently resurrecting previously deleted user accounts"
+    ],
+    "follow_ups": [
+      "How would you handle a downstream vendor API returning repeated 5xx errors during a deletion workflow?",
+      "What makes crypto-shredding tricky if a user's PII was previously copied into unencrypted analytics fields?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-e-001",
+    "category": "technical",
+    "topic": "CSS Box Model and `box-sizing`",
+    "skills": ["CSS"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "How does `box-sizing: border-box` change the way an element's width and height are calculated compared to the default `content-box`, and why do most CSS resets enable it?",
+    "reference_answer": "Under the default `content-box`, declared `width` and `height` apply only to the inner content area, so padding and borders are added on top and increase the element's total rendered size. With `border-box`, declared `width` and `height` include the content, padding, and border together (margins remain outside). Most resets apply `border-box` globally because layouts become far more predictable—a column set to `width: 50%` with padding stays exactly 50% wide without overflowing its container.",
+    "expected_key_points": [
+      "Clearly distinguishes `content-box` vs `border-box` size calculation",
+      "Notes margins are always excluded from both models",
+      "Explains why percentage/grid sizing breaks unexpectedly under `content-box` with padding",
+      "Mentions setting `box-sizing: border-box` in a global reset"
+    ],
+    "common_misconceptions": [
+      "Thinking `border-box` includes `margin` inside the element's declared `width`",
+      "Assuming `box-sizing` is inherited by child elements automatically without `box-sizing: inherit`"
+    ],
+    "follow_ups": [
+      "Why do margins between adjacent vertical block elements sometimes collapse?",
+      "How does `outline` differ from `border` with respect to layout space?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-e-002",
+    "category": "technical",
+    "topic": "JavaScript `==` vs `===` and Truthiness",
+    "skills": ["JavaScript"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "What is the difference between `==` and `===` in JavaScript, and what subtle bugs occur when relying on truthy/falsy checks in UI code?",
+    "reference_answer": "Strict equality (`===`) compares both type and value with no coercion, while loose equality (`==`) performs implicit type coercion rules that can yield surprising results like `'' == 0` or `'0' == false` being true. In UI code, relying on simple truthiness (`if (count)`) treats legitimate values like `0` or `''` as missing, causing React to accidentally render a literal `0` with `{count && <Badge />}` or hide valid zero-dollar prices. Use `===` by default and explicit checks like `value != null` or `items.length > 0` when rendering.",
+    "expected_key_points": [
+      "Explains strict equality vs implicit coercion in loose equality",
+      "Lists JavaScript falsy values (`0`, `''`, `null`, `undefined`, `NaN`, `false`)",
+      "Calls out the common React `{count && <Component />}` rendering bug when `count === 0`",
+      "Recommends explicit nullish checks (`??`, `!= null`) and boolean coercion"
+    ],
+    "common_misconceptions": [
+      "Assuming `[]` or `{}` are falsy because they are empty",
+      "Thinking `NaN === NaN` evaluates to `true`"
+    ],
+    "follow_ups": [
+      "How does the nullish coalescing operator (`??`) differ from logical OR (`||`) when providing defaults?",
+      "Why does `typeof null` return `'object'` in JavaScript?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-e-003",
+    "category": "technical",
+    "topic": "React `useEffect` Dependency Array Basics",
+    "skills": ["React.js"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "easy",
+    "question_type": "debugging",
+    "question": "A React component has a `useEffect` that fetches data and updates state, but it keeps firing in an infinite loop. What usually causes this, and how do you fix it?",
+    "reference_answer": "An infinite loop happens when an effect updates a piece of state that is listed in its own dependency array, or depends on an object/array/function recreated on every render so `Object.is` always sees a 'new' reference. Fix it by ensuring effects only list actual reactive inputs, avoiding unconditional state updates of values the effect also depends on, moving static constants outside the component, or deriving values during render instead of storing them in an effect. Never suppress the ESLint exhaustive-deps rule blindly, as that hides stale-value bugs.",
+    "expected_key_points": [
+      "Identifies unstable object/array/function references or self-updating state deps",
+      "Explains React's shallow `Object.is` dependency comparison",
+      "Suggests deriving state during render or stabilizing references appropriately",
+      "Warns against disabling `react-hooks/exhaustive-deps` blindly"
+    ],
+    "common_misconceptions": [
+      "Thinking `useEffect(() => ..., [])` guarantees zero re-runs in React Strict Mode development",
+      "Using `useEffect` to compute derived values from props instead of computing them inline during render"
+    ],
+    "follow_ups": [
+      "Why does React 18+ Strict Mode intentionally mount, unmount, and remount effects in development?",
+      "What happens if you omit a cleanup function on a `setInterval` created inside `useEffect`?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-e-004",
+    "category": "technical",
+    "topic": "Responsive Images with `srcset` and `sizes`",
+    "skills": ["HTML", "Performance Engineering"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "Why should you use `srcset` and `sizes` on `<img>` elements instead of serving a single high-resolution hero image to every device?",
+    "reference_answer": "Serving a 2400px desktop image to a small mobile screen wastes bandwidth, slows down Largest Contentful Paint (LCP), and forces the browser to spend memory decoding pixels it never displays. `srcset` provides multiple image resolutions and their intrinsic widths, while `sizes` tells the browser how wide the image will render at different viewport breakpoints so it can pick the smallest suitable candidate before layout finishes. Always pair images with explicit `width`/`height` attributes (or `aspect-ratio`) to reserve space and prevent layout shifts.",
+    "expected_key_points": [
+      "Reduces payload size, LCP time, and decoding memory on mobile devices",
+      "Explains how `srcset` lists available files and `sizes` declares rendered slot width",
+      "Mentions `width`/`height` attributes to prevent CLS",
+      "Notes `loading=\"lazy\"` should be avoided on above-the-fold LCP hero images"
+    ],
+    "common_misconceptions": [
+      "Putting `loading=\"lazy\"` on the main above-the-fold hero image, which actually delays LCP",
+      "Assuming CSS `max-width: 100%` reduces how many bytes the browser downloads"
+    ],
+    "follow_ups": [
+      "When would you use the `<picture>` element instead of a plain `<img>` with `srcset`?",
+      "What is the benefit of modern formats like AVIF or WebP with graceful fallbacks?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-e-005",
+    "category": "technical",
+    "topic": "CSS Positioning: `relative`, `absolute`, `fixed`, and `sticky`",
+    "skills": ["CSS"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "How do `relative`, `absolute`, `fixed`, and `sticky` positioning differ in document flow and containing block behavior?",
+    "reference_answer": "`relative` keeps the element in normal document flow while offsetting it visually and establishing a containing block for positioned descendants. `absolute` removes the element from flow and positions it relative to its nearest positioned ancestor (or the initial containing block). `fixed` removes it from flow and pins it to the viewport (unless an ancestor creates a containing block via `transform`/`filter`), whereas `sticky` stays in flow until scroll crosses its threshold offset, at which point it sticks within its scrolling container.",
+    "expected_key_points": [
+      "Distinguishes in-flow (`relative`, `sticky`) from out-of-flow (`absolute`, `fixed`)",
+      "Identifies the containing block for each positioning mode",
+      "Notes that `transform` or `filter` on an ancestor traps `fixed` elements",
+      "Notes that `overflow: hidden` on an ancestor breaks `position: sticky`"
+    ],
+    "common_misconceptions": [
+      "Assuming `position: absolute` always positions relative to the parent element even if the parent is `static`",
+      "Thinking `z-index` works on default `position: static` elements outside flex/grid items"
+    ],
+    "follow_ups": [
+      "Why might a sticky table header refuse to stick inside a card wrapper?",
+      "What is a CSS stacking context, and why can `z-index: 9999` still appear behind another element?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-e-006",
+    "category": "technical",
+    "topic": "JavaScript `Promise.all` vs `Promise.allSettled`",
+    "skills": ["JavaScript"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "When firing multiple independent API requests in parallel from the browser, how do `Promise.all` and `Promise.allSettled` behave differently if one request fails?",
+    "reference_answer": "`Promise.all` fails fast: as soon as any single promise rejects, the returned promise rejects with that error and you lose direct access to the successful responses. `Promise.allSettled` waits for every promise to either fulfill or reject and returns an array of `{ status, value | reason }` descriptors, letting the UI render partial results alongside a targeted retry for the failed widget. Choose `Promise.all` when every response is required together, and `Promise.allSettled` for independent dashboard sections.",
+    "expected_key_points": [
+      "Contrasts fail-fast rejection (`Promise.all`) with waiting for every outcome (`Promise.allSettled`)",
+      "Explains inspecting `{ status: 'fulfilled' | 'rejected' }` entries",
+      "Connects choice to all-or-nothing vs partial UI rendering",
+      "Notes that rejected `Promise.all` does not automatically cancel the other still-running HTTP requests"
+    ],
+    "common_misconceptions": [
+      "Thinking `Promise.all` aborts the remaining underlying `fetch()` calls when one rejects",
+      "Using sequential `await` calls inside a loop when requests are independent and could run in parallel"
+    ],
+    "follow_ups": [
+      "How would you use `Promise.race` to implement a client-side request timeout?",
+      "How do you cancel the remaining in-flight `fetch()` requests if one fails in `Promise.all`?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-e-007",
+    "category": "technical",
+    "topic": "Color Contrast, Focus Rings, and Keyboard Navigation",
+    "skills": ["Accessibility", "CSS"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "What are the most important keyboard and visual accessibility checks when reviewing a custom button or form component?",
+    "reference_answer": "Interactive elements should be reachable via `Tab` in a logical DOM order, activatable with `Enter`/`Space`, and show a clear visible focus indicator (`:focus-visible`) rather than suppressing outlines with `outline: none`. Color contrast must meet WCAG AA minimums (4.5:1 for normal text, 3:1 for large text and UI boundaries), and state changes cannot be communicated by color alone (e.g., pair red error borders with icons and text). Prefer native `<button>` elements over clickable `<div>` elements so semantics and keyboard behavior come free.",
+    "expected_key_points": [
+      "Preserves visible focus states using `:focus-visible` instead of removing outlines",
+      "Checks WCAG AA contrast ratios and avoids color-only indicators",
+      "Uses native semantic elements (`<button>`, `<a>`, `<label>`) for built-in keyboard support",
+      "Verifies logical tab order without misusing positive `tabindex` values"
+    ],
+    "common_misconceptions": [
+      "Applying `outline: none` globally without supplying an accessible replacement focus style",
+      "Attaching `onClick` to a `<div>` and thinking it behaves like a `<button>` for keyboard and screen-reader users"
+    ],
+    "follow_ups": [
+      "How does `:focus-visible` improve UX compared to styling `:focus` directly?",
+      "Why is using `tabindex=\"2\"` or other positive values generally discouraged?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-m-001",
+    "category": "technical",
+    "topic": "React Error Boundaries and Recovery UX",
+    "skills": ["React.js", "Frontend Architecture"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "medium",
+    "question_type": "scenario",
+    "question": "A bug inside one chart widget crashes the entire React dashboard to a blank white screen. How do Error Boundaries isolate this failure, and what errors do they *not* catch?",
+    "reference_answer": "Error Boundaries are class components implementing `getDerivedStateFromError` and `componentDidCatch` that catch exceptions thrown during rendering, lifecycle methods, and constructors inside their subtree, rendering a fallback UI instead of unmounting the whole app. Wrapping independent widgets (sidebar, chart, feed) isolates blast radius and lets users reset the failing boundary or report it to telemetry. However, Error Boundaries do not catch errors inside event handlers, asynchronous callbacks (`setTimeout`, promises), SSR errors, or errors thrown inside the boundary itself—those need `try/catch` or explicit state handling.",
+    "expected_key_points": [
+      "Explains subtree blast-radius isolation and fallback UI recovery",
+      "Mentions `getDerivedStateFromError` and `componentDidCatch` (or `react-error-boundary`)",
+      "Lists what Error Boundaries miss: event handlers, async callbacks, SSR, self-errors",
+      "Logs caught errors and component stacks to error tracking (e.g., Sentry)"
+    ],
+    "common_misconceptions": [
+      "Expecting an Error Boundary to catch a rejected promise inside an `onClick` handler",
+      "Placing only one Error Boundary at the very root so any widget crash blanks the entire screen"
+    ],
+    "follow_ups": [
+      "How do you reset an Error Boundary cleanly when the user switches routes or retries?",
+      "How can you surface an async fetch error inside an Error Boundary if your data layer prefers it?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-m-002",
+    "category": "technical",
+    "topic": "CSS Stacking Contexts and `z-index` Debugging",
+    "skills": ["CSS", "Debugging"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "A dropdown menu has `z-index: 9999`, yet it still renders behind a sibling header card that only has `z-index: 2`. What causes this and how do you fix it cleanly?",
+    "reference_answer": "A `z-index` value only competes with siblings inside the same CSS stacking context. If the dropdown sits inside an ancestor that created a lower stacking context—via `position` + `z-index`, `opacity < 1`, `transform`, `filter`, `isolation: isolate`, or `will-change`—no `z-index` on the dropdown can ever lift it above a sibling context outside that ancestor. Fix it by locating the ancestor creating the unintended stacking context, raising/reordering contexts properly, using `isolation: isolate` deliberately for local layering, or rendering floating overlays through a Portal / native `<dialog>` / Popover API into the top layer.",
+    "expected_key_points": [
+      "Explains that `z-index` is scoped to the nearest stacking context, not globally",
+      "Names non-obvious stacking-context triggers (`transform`, `opacity < 1`, `filter`, `isolation`)",
+      "Proposes fixing the ancestor context or rendering overlays via Portals / Popover top layer",
+      "Recommends a clean z-index scale/token system instead of escalating `9999` values"
+    ],
+    "common_misconceptions": [
+      "Assuming a larger `z-index` always beats a smaller `z-index` anywhere in the DOM tree",
+      "Not realizing `opacity: 0.99` or `transform: translateZ(0)` silently creates a new stacking context"
+    ],
+    "follow_ups": [
+      "How does the browser's HTML top layer (used by `<dialog>.showModal()` and Popover API) bypass `z-index` battles completely?",
+      "What DevTools workflow helps you quickly find which ancestor created a stacking context?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-m-003",
+    "category": "technical",
+    "topic": "React Context Performance Pitfalls",
+    "skills": ["React.js", "Performance Engineering"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "Putting user profile, theme, and sidebar state in a single React `AppContext` causes every table row and button in the app to re-render whenever the sidebar toggles. How do you fix this?",
+    "reference_answer": "React Context notifies every consumer component whenever the provider's `value` reference changes, regardless of which slice of the object that consumer reads. Fix it by splitting unrelated concerns into separate contexts (e.g., `ThemeContext`, `AuthContext`, `SidebarContext`), separating state from stable dispatch/updater functions, memoizing provider value objects with `useMemo`, and pushing volatile state closer to the subtree that uses it. For high-frequency or slice-selected shared state, use an external store with selectors (e.g., Zustand) so only components subscribing to the changed slice re-render.",
+    "expected_key_points": [
+      "Explains why any context value change re-renders all consumers of that context",
+      "Splits monolithic context by update frequency and concern",
+      "Separates state and dispatch contexts and memoizes `value`",
+      "Uses selector-based stores (e.g., Zustand) when fine-grained subscriptions are needed"
+    ],
+    "common_misconceptions": [
+      "Wrapping a context consumer in `React.memo` and expecting it to ignore changes in a context it calls `useContext` on",
+      "Passing a fresh inline object literal `value={{ a, b }}` inside a parent that re-renders frequently"
+    ],
+    "follow_ups": [
+      "Why does passing `children` as a prop prevent a wrapper provider from re-rendering unrelated descendants when only its own local state changes?",
+      "When is React Context completely fine without any external state library?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-m-004",
+    "category": "technical",
+    "topic": "Discriminated Unions for Async UI States",
+    "skills": ["TypeScript", "React.js"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "medium",
+    "question_type": "conceptual",
+    "question": "Why is modeling async request state as a TypeScript discriminated union better than separate `isLoading`, `error`, and `data` booleans/fields?",
+    "reference_answer": "Separate optional fields allow impossible combinations—such as `isLoading: true`, `error: Error`, and stale `data` all set simultaneously—forcing defensive conditional checks throughout JSX. A discriminated union (`{ status: 'idle' } | { status: 'loading' } | { status: 'success'; data: T } | { status: 'error'; error: E }`) makes invalid states unrepresentable and lets TypeScript narrow exact available fields inside a `switch` statement. Adding exhaustiveness checking with `never` ensures new states (like `'retrying'`) trigger compile errors wherever UI handling is missing.",
+    "expected_key_points": [
+      "Eliminates impossible boolean combinations across `loading`/`error`/`data`",
+      "Enables automatic TypeScript narrowing via the shared discriminant field",
+      "Uses exhaustiveness checking (`const _: never = state`) for safe refactors",
+      "Improves readability and reduces runtime null checks in render code"
+    ],
+    "common_misconceptions": [
+      "Thinking you still need non-null assertions (`data!`) after checking `state.status === 'success'`",
+      "Forgetting that background refetching while keeping old data visible benefits from explicit modeling (e.g., `isRefreshing`)"
+    ],
+    "follow_ups": [
+      "How would you represent 'showing cached data while a background refresh is running' cleanly with a union?",
+      "How does this pattern pair with `useReducer` for complex multi-step forms?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-m-005",
+    "category": "technical",
+    "topic": "Web Storage Options: `localStorage`, `sessionStorage`, and `IndexedDB`",
+    "skills": ["JavaScript", "Web Development"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "medium",
+    "question_type": "conceptual",
+    "question": "Compare `localStorage`, `sessionStorage`, and `IndexedDB` in terms of persistence, capacity, API ergonomics, and performance impact on the main thread.",
+    "reference_answer": "`localStorage` persists across tabs and browser restarts (~5 MB), while `sessionStorage` is isolated per tab/origin session (~5 MB); both are string-only and **synchronous**, meaning large reads/writes block the main UI thread. `IndexedDB` is an asynchronous, transactional object database offering far higher storage quotas, structured cloning of binary/complex data, and indexes—better suited for offline caches or large datasets. None of these three are safe places for sensitive session tokens because any script running under XSS can read them.",
+    "expected_key_points": [
+      "Compares scope/persistence (`localStorage` vs per-tab `sessionStorage` vs `IndexedDB`)",
+      "Highlights synchronous main-thread blocking of Web Storage vs async `IndexedDB`",
+      "Notes storage quotas and string-only vs structured/indexed data",
+      "Calls out XSS exposure for storing secrets in any JS-accessible storage"
+    ],
+    "common_misconceptions": [
+      "Assuming `sessionStorage` is shared across two tabs opened to the same URL",
+      "Storing multi-megabyte JSON blobs in `localStorage` without realizing `JSON.stringify` + synchronous writes stall rendering"
+    ],
+    "follow_ups": [
+      "How can one tab react when another tab modifies a key in `localStorage`?",
+      "Why do apps often wrap `localStorage` access in `try/catch` blocks?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-m-006",
+    "category": "technical",
+    "topic": "Responsive Typography and Container Queries",
+    "skills": ["CSS", "Frontend Architecture"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "medium",
+    "question_type": "architecture",
+    "question": "When building a reusable card component placed inside both a narrow sidebar and a wide main feed, why are CSS Container Queries (`@container`) better than viewport media queries (`@media`)?",
+    "reference_answer": "Viewport media queries only inspect the overall browser window width, forcing a card component to know where it sits on the page or receive brittle layout variant props. By marking a parent wrapper with `container-type: inline-size`, `@container` rules adapt the card's layout based on the space actually available to its container, making the component truly portable across sidebars, modals, and grids. Pair container queries with fluid typography via `clamp()` to scale font sizes smoothly without choppy breakpoints.",
+    "expected_key_points": [
+      "Contrasts viewport-dependent `@media` with parent-dependent `@container` queries",
+      "Explains defining containment via `container-type: inline-size`",
+      "Highlights true component portability inside grids, sidebars, and modals",
+      "Notes pairing with `clamp()` and container query units (`cqi`) for fluid scaling"
+    ],
+    "common_misconceptions": [
+      "Attempting to query an element's *own* size with `@container` instead of an ancestor container",
+      "Using `container-type: size` unnecessarily, which can collapse height unless explicitly sized"
+    ],
+    "follow_ups": [
+      "How do CSS container query units like `cqi` help scale headings proportionally inside a card?",
+      "When do viewport `@media` queries still make more sense than `@container` queries?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-m-007",
+    "category": "technical",
+    "topic": "Interaction to Next Paint (INP) Debugging",
+    "skills": ["Performance Engineering", "JavaScript"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "A dashboard feels sluggish when users click filters or type in inputs, and field telemetry shows a poor Interaction to Next Paint (INP) of 600 ms. How do you break down and improve INP?",
+    "reference_answer": "INP measures the full latency from user interaction to the next painted frame across three phases: input delay (main thread already busy), processing duration (event handlers/JS execution), and presentation delay (style, layout, paint). Record a Chrome DevTools Performance trace and look for long tasks (>50 ms) blocking the main thread. Mitigations include keeping event handlers lightweight, deferring non-urgent re-renders with `startTransition` or yielding via `scheduler.yield()` / `setTimeout`, reducing expensive DOM size and layout thrashing, and offloading heavy filtering/parsing to Web Workers.",
+    "expected_key_points": [
+      "Breaks INP into input delay, processing time, and presentation delay",
+      "Uses DevTools Performance flamecharts and Long Animation Frames API to find bottlenecks",
+      "Applies `startTransition`, debouncing, yielding, or Web Workers for heavy computation",
+      "Avoids forced synchronous layouts (interleaved DOM reads and writes)"
+    ],
+    "common_misconceptions": [
+      "Optimizing initial bundle download time alone and expecting INP during clicks to automatically improve",
+      "Confusing First Input Delay (FID, first interaction only) with INP (all interactions across the page lifetime)"
+    ],
+    "follow_ups": [
+      "Why can reading `element.offsetHeight` immediately after mutating a CSS class trigger layout thrashing?",
+      "How does React's `useTransition` keep an input field responsive while filtering a large list?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-m-008",
+    "category": "technical",
+    "topic": "Tree-Shaking and Side Effects in JS Bundles",
+    "skills": ["Build Tools", "Performance Engineering"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "You imported only one tiny helper function from a utility package, yet your production bundle grew by 250 KB. Why did tree-shaking fail and how do you fix it?",
+    "reference_answer": "Tree-shaking relies on static ES module `import`/`export` syntax and knowing whether unused modules contain side effects (like modifying globals, importing CSS, or running initialization code). It fails when a package ships CommonJS (`require`/`module.exports`), omits `\"sideEffects\": false` in `package.json`, re-exports heavy modules through a barrel `index.ts` that runs top-level code, or wraps dynamic property lookups. Confirm the culprit with a bundle analyzer, switch to ES module or subpath imports, fix `sideEffects` metadata where accurate, and avoid barrel files that pull in unrelated modules.",
+    "expected_key_points": [
+      "Requires static ESM imports/exports (CommonJS blocks reliable tree-shaking)",
+      "Explains the role of `\"sideEffects\": false` in `package.json`",
+      "Calls out barrel-file imports and top-level initialization preventing dead-code elimination",
+      "Uses bundle analyzers (`rollup-plugin-visualizer`, `webpack-bundle-analyzer`) to verify"
+    ],
+    "common_misconceptions": [
+      "Assuming marking `\"sideEffects\": false` is safe when the package imports CSS stylesheets (CSS can get dropped!)",
+      "Assuming named imports `{ helper } from 'pkg'` automatically discard unused code regardless of module format"
+    ],
+    "follow_ups": [
+      "How should you declare `sideEffects` in `package.json` if a package contains both pure JS and `.css` files?",
+      "Why can `import * as Icons from 'icon-lib'` defeat tree-shaking when icons are looked up dynamically by string name?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-h-001",
+    "category": "technical",
+    "topic": "React Hydration Mismatches and Streaming SSR",
+    "skills": ["React.js", "Performance Engineering"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "In a server-rendered React app, users briefly see a flash of broken UI and the console logs hydration mismatch warnings on timestamps and feature flags. What causes hydration mismatches, and how does selective hydration affect recovery?",
+    "reference_answer": "Hydration attaches React event listeners and state to server-generated HTML by assuming the client's first render produces the exact same DOM tree. Mismatches occur when initial output depends on client-only or non-deterministic inputs—like `Date.now()`, local timezone formatting, `Math.random()`, `window.innerWidth`, or browser extensions mutating the DOM—forcing React to discard subtrees and re-render on the client, hurting performance and UX. Fix them by keeping initial output deterministic (pass locale/timezone or initial flags from the server), deferring client-only reads into `useEffect` (with a matching placeholder), or using `suppressHydrationWarning` strictly for unavoidable tiny text like live timestamps; with React 18+ Suspense boundaries, selective hydration isolates work so mismatches don't block unrelated interactive sections.",
+    "expected_key_points": [
+      "Explains deterministic parity requirement between SSR HTML and initial client render",
+      "Identifies common triggers: timezones, `Math.random()`, `window`/`localStorage`, invalid nested HTML",
+      "Fixes via server-passed initial state or two-pass `useEffect` mounting for client-only UI",
+      "Explains selective hydration with `<Suspense>` isolating hydration priority and failures"
+    ],
+    "common_misconceptions": [
+      "Sprinkling `suppressHydrationWarning` everywhere instead of fixing actual DOM structural mismatches",
+      "Forgetting that invalid HTML nesting (like a `<div>` inside a `<p>`) causes browsers to rewrite the DOM before React hydrates"
+    ],
+    "follow_ups": [
+      "Why does rendering `<p><div>Hi</div></p>` cause a hydration error even with identical JS on server and client?",
+      "How does React 18 prioritize hydrating a `<Suspense>` boundary that a user clicks before hydration finishes?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-h-002",
+    "category": "technical",
+    "topic": "Design System Architecture and Accessible Primitives",
+    "skills": ["Frontend Architecture", "Accessibility"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "You are architecting a shared UI component library consumed by 8 product teams. How do you balance strict visual consistency, full keyboard/ARIA accessibility, and team flexibility without creating brittle megacomponents?",
+    "reference_answer": "Build the system in layers: semantic design tokens (colors, spacing, typography via CSS custom properties for theming/dark mode), headless accessible primitives (like Radix UI or React Aria managing focus, ARIA roles, roving tabindex, and keyboard patterns), and thin styled compound components on top. Prefer composition (`<Select><Select.Trigger /><Select.Menu /></Select>`) over boolean-prop explosions (`hasLeftIconWithBadgeAndTooltip`), document contracts and accessibility guarantees with Storybook/automated tests, and enforce strict semantic versioning with codemods when deprecating APIs.",
+    "expected_key_points": [
+      "Separates design tokens, headless behavior/a11y primitives, and styled presentation",
+      "Prefers compound component composition over mega-components with dozens of props",
+      "Uses CSS custom properties for runtime theming without JS re-renders",
+      "Supports adoption via automated a11y tests, clear docs, and semver/codemods"
+    ],
+    "common_misconceptions": [
+      "Coding complex ARIA widgets (combobox, menu, tooltip) from scratch with ad-hoc event handlers",
+      "Baking product-specific business logic or API calls inside core design-system primitives"
+    ],
+    "follow_ups": [
+      "When should a component support both controlled and uncontrolled usage patterns?",
+      "How do you measure design-system adoption and prevent teams from copying and forking components?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-h-003",
+    "category": "technical",
+    "topic": "Web Workers and Off-Main-Thread Compute",
+    "skills": ["JavaScript", "Performance Engineering"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "A browser-based CSV analytics tool parses a 100 MB file and runs aggregations, freezing scrolling and animations for 5 seconds. How do you move this work off the main thread cleanly?",
+    "reference_answer": "Move streaming parsing and aggregation into a dedicated Web Worker so the main thread remains free for 60 fps input and rendering. Avoid expensive serialization overhead by transferring ownership of binary buffers (`ArrayBuffer` in `postMessage` transfer lists) instead of cloning massive JSON objects back and forth, and post batched progress/summary updates rather than per-row messages. For ultra-high-frequency shared data, `SharedArrayBuffer` with `Atomics` can share memory directly (requiring COOP/COEP cross-origin isolation headers), and you should support cancellation tokens so switching files aborts stale worker runs.",
+    "expected_key_points": [
+      "Offloads CPU-heavy parsing and aggregation to a dedicated Web Worker",
+      "Minimizes `postMessage` overhead using Transferable objects (`ArrayBuffer`) and batched results",
+      "Notes `SharedArrayBuffer` requires cross-origin isolation (`COOP`/`COEP`)",
+      "Includes cancellation and graceful error propagation back to the UI"
+    ],
+    "common_misconceptions": [
+      "Sending 500,000 individual `postMessage` calls (one per row), making IPC overhead slower than running on the main thread",
+      "Assuming a Web Worker can manipulate the DOM directly"
+    ],
+    "follow_ups": [
+      "How does the structured clone algorithm differ from transferable objects in `postMessage`?",
+      "What complications do `COOP`/`COEP` headers introduce for embedded third-party iframes or images?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-h-004",
+    "category": "technical",
+    "topic": "Service Worker Caching Strategies and Safe Updates",
+    "skills": ["Web Architecture", "Performance Engineering"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "How would you design Service Worker caching strategies for a Progressive Web App (PWA) so it loads reliably offline without accidentally trapping users on a broken older release?",
+    "reference_answer": "Match caching strategies to asset volatility: use cache-first for immutable content-hashed JS/CSS/fonts, network-first (with cache fallback) for HTML navigation documents, and stale-while-revalidate for non-critical API/reference data—while never caching sensitive authenticated mutations or PII responses blindly. Version cache names, purge obsolete caches inside the `activate` event, and let a newly installed worker wait politely until old tabs close or the user clicks an explicit 'Update available' toast (calling `skipWaiting` + reload cleanly). Always keep a kill-switch deployment path (a no-op Service Worker that unregisters and clears caches) in case a bad worker ships.",
+    "expected_key_points": [
+      "Applies cache-first, network-first, and SWR appropriately per resource type",
+      "Avoids stale HTML pointing to deleted hashed JS chunks",
+      "Manages update lifecycle (`waiting` -> user prompt -> `skipWaiting`) and cleans old caches",
+      "Plans an emergency kill-switch / unregister procedure"
+    ],
+    "common_misconceptions": [
+      "Calling `skipWaiting()` and `clients.claim()` unconditionally while old tabs are mid-session, causing JS/asset mismatches",
+      "Putting `Cache-Control: max-age=31536000` on `sw.js` itself, blocking browsers from ever checking for updates"
+    ],
+    "follow_ups": [
+      "Why must the `sw.js` script itself be served with `no-cache` or short TTL?",
+      "How does Background Sync handle offline form submissions once connectivity returns?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-h-005",
+    "category": "technical",
+    "topic": "DOM-Based XSS and Safe Rich HTML Rendering",
+    "skills": ["Web Security", "DOM"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "A product requirement asks you to render user-authored Markdown/HTML comments and support custom redirect URLs (`?next=...`). What client-side XSS and open-redirect vectors exist, and how do you eliminate them?",
+    "reference_answer": "Unsafe HTML injection via `dangerouslySetInnerHTML`, `innerHTML`, or unvalidated links (`javascript:alert(1)`) allows attackers to execute arbitrary scripts in the victim's origin, stealing tokens or acting on their behalf. Sanitize any user HTML with a maintained allowlist sanitizer like DOMPurify (configured strictly against inline handlers, `<script>`, `<svg>` payloads, and unsafe attributes) and validate dynamic `href`/`src` URLs to permit only `http:`, `https:`, or relative paths—blocking `javascript:` and `data:` schemes. For `?next=` redirects, allow only relative same-origin paths (rejecting `//evil.com`) and enforce a strict Content Security Policy as defense in depth.",
+    "expected_key_points": [
+      "Calls out `innerHTML`/`dangerouslySetInnerHTML`, `javascript:` URLs, and protocol-relative open redirects (`//evil.com`)",
+      "Uses a hardened allowlist HTML sanitizer (DOMPurify) instead of regex stripping",
+      "Validates URL protocols with the `URL` constructor before assigning to `href` or navigating",
+      "Layers a strict CSP as defense in depth"
+    ],
+    "common_misconceptions": [
+      "Trying to sanitize untrusted HTML using custom regexes removing `<script>` tags",
+      "Checking `next.startsWith('/')` without blocking `//attacker.example` or `\\attacker.example`"
+    ],
+    "follow_ups": [
+      "How do Trusted Types help enforce safe DOM sinks across a large frontend codebase?",
+      "Why is `rel=\"noopener noreferrer\"` useful on external `target=\"_blank\"` links (and what do modern browsers default to)?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-h-006",
+    "category": "technical",
+    "topic": "Complex Multi-Tab Keyboard Grid & Combobox Accessibility",
+    "skills": ["Accessibility", "React.js"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "How do you implement full keyboard navigation and screen-reader support for a searchable autocomplete combobox or interactive data grid containing hundreds of cells?",
+    "reference_answer": "An interactive widget with hundreds of cells should not dump every cell into the linear `Tab` order; instead, use a single `Tab` stop with roving `tabIndex` (only the active cell has `tabIndex={0}`, others `-1`) or `aria-activedescendant` so arrow keys move focus predictably inside the widget. For a combobox, follow the WAI-ARIA Authoring Practices pattern: connect the input to the listbox via `role=\"combobox\"`, `aria-expanded`, `aria-controls`, and `aria-activedescendant`, support `ArrowDown`/`ArrowUp`/`Enter`/`Escape`, and announce result counts or updates via a polite `aria-live` region without stealing focus from the text input.",
+    "expected_key_points": [
+      "Uses roving `tabIndex` or `aria-activedescendant` to avoid hundreds of Tab stops",
+      "Implements complete ARIA combobox/grid roles, states, and keyboard shortcuts",
+      "Uses polite `aria-live` regions for dynamic result counts without disrupting typing",
+      "Tests with actual screen readers (NVDA/VoiceOver) rather than automated linters alone"
+    ],
+    "common_misconceptions": [
+      "Adding `aria-label` or `role=\"combobox\"` without implementing matching keyboard interaction",
+      "Moving real DOM focus into the dropdown menu on every keystroke, breaking typing inside the input"
+    ],
+    "follow_ups": [
+      "What happens to roving `tabIndex` and screen-reader announcements when a grid is virtualized and active rows unmount on scroll?",
+      "When should an `aria-live` region use `polite` versus `assertive`?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-h-007",
+    "category": "technical",
+    "topic": "Advanced TypeScript Mapped and Conditional Types",
+    "skills": ["TypeScript"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "hard",
+    "question_type": "conceptual",
+    "question": "How do mapped types, conditional types, and `infer` help type-safe frontend APIs—and when does excessive type-level cleverness hurt a team?",
+    "reference_answer": "Mapped types transform every property of an existing type systematically (e.g., turning a DTO into form-error maps or readonly snapshots), while conditional types (`T extends U ? X : Y`) and `infer` extract nested types such as unwrapping a Promise return value or building strongly typed event-handler maps. Used judiciously in library utilities and design-system props, they prevent duplication and keep types synchronized automatically. However, deeply recursive or opaque type gymnastics slow down `tsc`/IDE autocomplete, emit unreadable error messages, and raise onboarding friction—so complex types should stay isolated behind simple public signatures.",
+    "expected_key_points": [
+      "Gives practical UI examples of mapped types, conditional types, and `infer`",
+      "Mentions distributive behavior of conditional types over unions",
+      "Balances DRY safety against IDE latency and incomprehensible compiler errors",
+      "Keeps complex utility types behind clean, well-named public interfaces"
+    ],
+    "common_misconceptions": [
+      "Forgetting that `T extends U ? ... : ...` distributes over union types unless wrapped in tuples `[T] extends [U]`",
+      "Using `any` to silence a tricky type error instead of narrowing with `unknown`"
+    ],
+    "follow_ups": [
+      "How do template literal types help enforce strict design-system token or route names?",
+      "Why do TypeScript teams sometimes hit 'Type instantiation is excessively deep' on recursive types?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-h-008",
+    "category": "technical",
+    "topic": "Internationalization (i18n), Pluralization, and RTL Layouts",
+    "skills": ["Frontend Architecture", "CSS"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "When preparing a web application for global launch across English, Arabic, Japanese, and German, what frontend architecture choices prevent brittle translation and layout bugs?",
+    "reference_answer": "Avoid concatenating translated string fragments; instead use ICU MessageFormat (for grammatical gender, parameters, and language-specific plural rules via `Intl.PluralRules`) and native `Intl.DateTimeFormat`/`Intl.NumberFormat` APIs rather than hardcoded formats. Build CSS layouts with **logical properties** (`margin-inline-start`, `padding-inline`, `text-align: start`) instead of physical `left`/`right`, so flipping `<html dir=\"rtl\">` mirrors spacing, alignment, and icons automatically. Design flexible containers that tolerate 30-50% text expansion (German) and load locale bundles lazily with font fallbacks to avoid bloating every user's download.",
+    "expected_key_points": [
+      "Uses ICU MessageFormat and `Intl` APIs instead of string concatenation or hardcoded plural logic",
+      "Adopts CSS logical properties for seamless LTR/RTL mirroring",
+      "Plans UI flexibility for text expansion and locale-specific fonts/line-heights",
+      "Code-splits translation dictionaries per active locale"
+    ],
+    "common_misconceptions": [
+      "Handling pluralization with `count === 1 ? 'item' : 'items'` (many languages have 3 to 6 plural forms)",
+      "Hardcoding `margin-left` / `padding-right` and maintaining a giant duplicate RTL stylesheet"
+    ],
+    "follow_ups": [
+      "Which UI icons (such as arrows vs clocks or checkmarks) should mirror in RTL mode, and which should not?",
+      "How do you handle bidirectional (bidi) text when an Arabic sentence embeds an English URL or price?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-h-009",
+    "category": "technical",
+    "topic": "60 fps Animations and Compositor-Only Properties",
+    "skills": ["CSS", "Performance Engineering"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "A slide-out drawer animation stutters badly on mid-range Android phones because it animates `width` and `left`. Why does this drop frames and how do you rewrite it for smooth 60 fps motion?",
+    "reference_answer": "Animating layout-triggering properties like `width`, `height`, `top`, or `left` forces the browser to recalculate layout geometry, repaint pixels, and re-composite every single frame—often exceeding the 16.6 ms frame budget on mobile CPUs. Rewrite the animation to use compositor-only properties (`transform: translateX(...)` and `opacity`), which run on the GPU compositor thread without triggering layout or paint. Respect `prefers-reduced-motion: reduce`, apply `will-change: transform` sparingly only while animating so you don't bloat GPU layer memory, and use `FLIP` (First, Last, Invert, Play) when transitioning element dimensions.",
+    "expected_key_points": [
+      "Connects `width`/`left` animations to expensive layout + paint recalculations every frame",
+      "Rewrites motion using compositor-only `transform` and `opacity`",
+      "Explains the FLIP technique for apparent size/position transitions",
+      "Respects `prefers-reduced-motion` and uses `will-change` cautiously"
+    ],
+    "common_misconceptions": [
+      "Putting `will-change: transform` on hundreds of list items permanently, exhausting GPU memory",
+      "Thinking CSS transitions automatically run off the main thread regardless of which property is animated"
+    ],
+    "follow_ups": [
+      "How does the FLIP animation technique smoothly animate a card expanding into a full modal?",
+      "Why can animating `filter: blur()` or large `box-shadow` values still cause jank even without layout recalculation?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-h-010",
+    "category": "technical",
+    "topic": "React Concurrent Rendering and Tearing Bugs",
+    "skills": ["React.js", "JavaScript"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "hard",
+    "question_type": "conceptual",
+    "question": "What is 'tearing' in React concurrent rendering, and how does `useSyncExternalStore` solve it when integrating an external mutable store?",
+    "reference_answer": "Because concurrent rendering can pause work midway through rendering a tree and yield to the browser, an external mutable store (like a global store or browser resize event) might change between rendering Component A and Component B in the same pass. That leaves the UI displaying two inconsistent values from different points in time—known as tearing. `useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot)` forces React to detect snapshot changes during render and synchronously fall back to a consistent re-render, guaranteeing every component in the commit reads the same snapshot while also handling SSR cleanly.",
+    "expected_key_points": [
+      "Explains how interruptible concurrent rendering creates inconsistent snapshots across components",
+      "Defines `useSyncExternalStore` (`subscribe`, `getSnapshot`, `getServerSnapshot`)",
+      "Notes `getSnapshot` must return a stable cached reference when underlying data hasn't changed",
+      "Connects `getServerSnapshot` to hydration consistency during SSR"
+    ],
+    "common_misconceptions": [
+      "Returning a brand-new object literal `{ a: store.a }` on every `getSnapshot` call, causing an infinite render loop",
+      "Assuming standard `useState` + `useEffect` subscriptions prevent tearing under `useTransition`"
+    ],
+    "follow_ups": [
+      "How do libraries like Redux Toolkit or Zustand use `useSyncExternalStore` under the hood?",
+      "Why does `useDeferredValue` help keep rendering responsive without tearing React-managed state?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-h-011",
+    "category": "technical",
+    "topic": "Large-Scale CSS Architecture and Specificity Wars",
+    "skills": ["CSS", "Frontend Architecture"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "On a 200-component React app worked on by 30 engineers, global CSS overrides and `!important` declarations keep breaking unrelated pages. How would you architect styling to stay maintainable and fast?",
+    "reference_answer": "Eliminate unintended global leakage by scoping styles per component—using CSS Modules, utility-first CSS (Tailwind), or zero-runtime build-time solutions—so class names and rules don't collide across teams. Use native CSS `@layer` (`@layer reset, tokens, base, components, utilities;`) to enforce deterministic cascade precedence regardless of bundler import order, avoiding specificity wars and `!important` hacks. Combine with design tokens as CSS variables and automated stylelint/visual-regression checks in CI, preferring zero-runtime CSS over heavy runtime CSS-in-JS in performance-critical or RSC apps.",
+    "expected_key_points": [
+      "Uses scoped styling (CSS Modules, Tailwind, or zero-runtime extraction) to avoid collisions",
+      "Applies native CSS Cascade Layers (`@layer`) to control precedence cleanly",
+      "Weighs runtime CSS-in-JS overhead (bundle + style recalculation + RSC incompatibility) vs zero-runtime CSS",
+      "Enforces consistency with design tokens and visual regression tests"
+    ],
+    "common_misconceptions": [
+      "Solving cascade bugs by stacking extra ID selectors or `!important` flags",
+      "Thinking CSS-in-JS libraries always inject zero runtime overhead on every re-render"
+    ],
+    "follow_ups": [
+      "How does `@layer` interact with unlayered styles and `!important` declarations?",
+      "What migration strategy lets a team move incrementally from legacy global SCSS to CSS Modules or Tailwind without a big-bang rewrite?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-h-012",
+    "category": "technical",
+    "topic": "Browser Critical Rendering Path and LCP Optimization",
+    "skills": ["Performance Engineering", "HTML"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "An e-commerce product page has a 4.8-second Largest Contentful Paint (LCP) on 4G mobile even though the server responds with HTML in 150 ms. Walk through how you optimize the critical rendering path.",
+    "reference_answer": "With fast TTFB, a slow LCP usually stems from resource load delay, resource load duration, or render delay on the main product image or headline. Inspect the DevTools waterfall and LCP breakdown: ensure the hero image URL is discoverable directly in initial HTML (not injected late by client JS), add `fetchpriority=\"high\"` and remove `loading=\"lazy\"`, serve appropriately sized AVIF/WebP via `srcset`, and inline or preload critical CSS and web fonts (`font-display: swap` / `optional`). Eliminate render-blocking third-party scripts in `<head>` by deferring them, and trim client JS hydration work blocking first paint.",
+    "expected_key_points": [
+      "Breaks LCP into TTFB, resource load delay, load duration, and element render delay",
+      "Makes the LCP image discoverable in initial HTML with `fetchpriority=\"high\"` (no lazy load)",
+      "Addresses render-blocking CSS/JS and web-font invisible text (FOIT)",
+      "Validates improvements with both lab traces (Lighthouse/DevTools) and real-user metrics (RUM)"
+    ],
+    "common_misconceptions": [
+      "Setting `loading=\"lazy\"` on the hero product image assuming it speeds up the page",
+      "Optimizing only synthetic desktop Lighthouse scores while ignoring real 4G mobile CrUX/RUM data"
+    ],
+    "follow_ups": [
+      "When can `<link rel=\"preload\">` actually hurt performance if overused?",
+      "Why can switching from CSR to SSR/streaming still show a slow LCP if the hero image is loaded via CSS `background-image`?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-h-013",
+    "category": "technical",
+    "topic": "Drag-and-Drop Architecture and Accessible Reordering",
+    "skills": ["DOM", "Accessibility"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "You need to build a Kanban board with smooth drag-and-drop across columns on mouse, touch, and keyboard. Why do teams often avoid raw HTML5 Drag-and-Drop, and how do you architect a reliable solution?",
+    "reference_answer": "The native HTML5 Drag-and-Drop API has inconsistent touch support, clunky drag-preview rendering, limited control over auto-scrolling containers, and poor built-in accessibility. Instead, architect around Pointer Events (unifying mouse, touch, and pen) or a library like `dnd-kit` using GPU-accelerated `transform` translations during drag, collision detection algorithms against cached bounding rects, and smooth edge auto-scrolling. For accessibility, pair pointer dragging with a keyboard alternative (`Space` to pick up, arrows to move across items/columns, `Space`/`Enter` to drop, `Escape` to cancel) and `aria-live` status announcements.",
+    "expected_key_points": [
+      "Explains limitations of native HTML5 Drag-and-Drop (touch, previews, a11y, scroll control)",
+      "Uses Pointer Events and compositor `transform` overlays with collision detection",
+      "Implements full keyboard pick-up/move/drop/cancel flow with `aria-live` announcements",
+      "Avoids recalculating layout geometry on every `pointermove` frame"
+    ],
+    "common_misconceptions": [
+      "Assuming mouse drag handlers (`mousedown`/`mousemove`) automatically work smoothly on mobile touch screens",
+      "Mutating the DOM list order directly on every pixel move without respecting touch scroll vs drag intent (activation threshold)"
+    ],
+    "follow_ups": [
+      "How do you distinguish an intentional drag from a vertical scroll gesture on touch screens?",
+      "How should optimistic column reordering behave if the backend rejects a move (e.g., invalid workflow transition)?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-fe-h-014",
+    "category": "technical",
+    "topic": "Frontend Observability, Source Maps, and RUM",
+    "skills": ["Observability", "Build Tools"],
+    "roles": ["Frontend Developer"],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "Production users hit minified crashes like `TypeError: Cannot read properties of undefined (reading 'x') at a.b (main.8f3c.js:1:48219)` that never reproduce locally. How do you set up frontend error observability safely without leaking source code?",
+    "reference_answer": "Configure your CI build to generate hidden source maps (`hidden-source-map`), upload them directly to your error-tracking service (e.g., Sentry/Datadog) keyed by an exact release version and debug ID, and **delete or withhold** `.map` files from the public CDN so proprietary source code isn't exposed. Initialize error capture early to catch both `window.onerror` and `unhandledrejection` events, attach user-safe breadcrumbs (route, feature flags, release SHA, redacted API trace IDs), and pair crash reporting with Real User Monitoring (Web Vitals) while filtering noise from browser extensions and third-party scripts.",
+    "expected_key_points": [
+      "Uses hidden source maps uploaded privately in CI keyed by release/debug ID",
+      "Does not serve `.map` files publicly on the production CDN",
+      "Captures `unhandledrejection`, Error Boundary crashes, and structured breadcrumbs",
+      "Filters third-party/extension noise and avoids capturing PII in payloads or session replays"
+    ],
+    "common_misconceptions": [
+      "Publishing source maps directly to the public CDN next to minified JS bundles",
+      "Assuming a single minified stack trace without release tagging or breadcrumbs is enough to debug"
+    ],
+    "follow_ups": [
+      "How do you link a frontend API error event directly to the matching backend distributed trace?",
+      "What privacy controls must be configured before enabling session replay in production?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  }
+]

@@ -1,0 +1,3262 @@
+[
+  {
+    "question_id": "iq-t101-sec-e-001",
+    "category": "technical",
+    "topic": "Hashing vs Encryption for Passwords",
+    "skills": [
+      "Cryptography",
+      "Cybersecurity Fundamentals"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "Why should user passwords be stored using salted cryptographic hashing rather than reversible encryption?",
+    "reference_answer": "Password verification only requires checking whether a submitted value matches a stored secret, so reversibility is unnecessary and introduces extra risk if the encryption key is exposed. Salted password hashes ensure identical passwords produce distinct digests and make offline guessing significantly more costly.",
+    "expected_key_points": [
+      "Distinguishes one-way hashing from reversible encryption",
+      "Explains why per-user random salts prevent identical hashes",
+      "Notes key-management risk avoided by not storing decryptable passwords"
+    ],
+    "common_misconceptions": [
+      "Believing Base64 encoding or fast general-purpose hashes are sufficient for password storage"
+    ],
+    "follow_ups": [
+      "Why are memory-hard password hashing functions preferred over fast checksums?",
+      "How does adding a pepper differ from a per-user salt?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-e-002",
+    "category": "technical",
+    "topic": "Multi-Factor Authentication Methods",
+    "skills": [
+      "Cybersecurity Fundamentals"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "What distinguishes a true multi-factor authentication setup from simply asking a user two different passwords, and how do common second factors compare in phishing resistance?",
+    "reference_answer": "True multi-factor authentication combines credentials from distinct factor categories: knowledge, possession, and inherence. Two passwords only repeat the knowledge factor, whereas hardware-backed cryptographic authenticators offer stronger resistance to phishing and relay risks than SMS codes or simple push prompts.",
+    "expected_key_points": [
+      "Defines the three authentication factor categories",
+      "Explains why two passwords remain single-factor",
+      "Contrasts phishing-resistant authenticators with SMS or push approvals"
+    ],
+    "common_misconceptions": [
+      "Assuming SMS one-time codes provide equal security to hardware security keys"
+    ],
+    "follow_ups": [
+      "How can number-matching reduce accidental push-notification approvals?",
+      "Why is a well-protected account recovery flow critical when deploying MFA?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-e-003",
+    "category": "technical",
+    "topic": "Stateful vs Stateless Firewalls",
+    "skills": [
+      "Network Security",
+      "Computer Networks"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "How does a stateful firewall differ from a stateless packet-filtering firewall when evaluating return traffic?",
+    "reference_answer": "A stateless firewall inspects each packet independently against static rules, requiring broader allow rules for ephemeral return ports. A stateful firewall tracks active connection state so it can automatically permit legitimate return traffic belonging to an established session while dropping unsolicited packets.",
+    "expected_key_points": [
+      "Explains per-packet rule evaluation vs connection-state tracking",
+      "Notes reduced rule surface for return traffic",
+      "Mentions state-table resource overhead as a trade-off"
+    ],
+    "common_misconceptions": [
+      "Assuming stateful inspection replaces application-layer validation or encryption"
+    ],
+    "follow_ups": [
+      "In what high-throughput scenarios are stateless ACLs still preferred?",
+      "What operational risks arise if a firewall state table fills up?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-e-004",
+    "category": "technical",
+    "topic": "IDS vs IPS Deployment Modes",
+    "skills": [
+      "Network Security",
+      "SIEM"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "When comparing an Intrusion Detection System (IDS) and an Intrusion Prevention System (IPS), how do their deployment placement and operational risks differ?",
+    "reference_answer": "An IDS typically operates out-of-band on mirrored traffic to alert analysts without altering packets, minimizing availability risk. An IPS sits inline in the network path so it can drop suspicious traffic automatically, which improves response speed but means misconfigured rules or hardware failures can disrupt legitimate services.",
+    "expected_key_points": [
+      "Contrasts out-of-band monitoring with inline blocking",
+      "Links inline placement to latency and outage risk",
+      "Explains why mature tuning matters before enabling blocking mode"
+    ],
+    "common_misconceptions": [
+      "Believing IPS completely eliminates the need for analyst monitoring and alerting"
+    ],
+    "follow_ups": [
+      "What is the trade-off between fail-open and fail-closed IPS behavior?",
+      "Why do teams often run a new rule in detect-only mode before blocking?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-e-005",
+    "category": "technical",
+    "topic": "Defense in Depth Layered Security",
+    "skills": [
+      "Cybersecurity Fundamentals"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "What is the principle of defense in depth, and how does it protect an organization when a single security control fails?",
+    "reference_answer": "Defense in depth layers independent preventive, detective, and corrective controls across identity, network, endpoint, application, and data boundaries. If one layer is misconfigured or bypassed, adjacent controls still limit scope, slow progression, and generate visibility for responders.",
+    "expected_key_points": [
+      "Describes overlapping independent control layers",
+      "Includes preventive, detective, and recovery controls",
+      "Explains resilience against single-point control failure"
+    ],
+    "common_misconceptions": [
+      "Treating duplicate tools of the same type as true layered defense"
+    ],
+    "follow_ups": [
+      "How do you avoid excessive operational friction when adding security layers?",
+      "Give an example of pairing identity controls with logging controls."
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-e-006",
+    "category": "technical",
+    "topic": "TLS Certificate Chain of Trust",
+    "skills": [
+      "Cryptography",
+      "Network Security"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "How does a web browser verify that a server's TLS certificate is trustworthy during a normal HTTPS connection?",
+    "reference_answer": "The browser validates the leaf certificate's signature up through intermediate certificates to a root Certificate Authority installed in its trusted root store. It also checks the validity period, hostname match, and certificate revocation status before trusting the server identity.",
+    "expected_key_points": [
+      "Explains leaf, intermediate, and root CA chain validation",
+      "Mentions hostname matching and expiration checks",
+      "Notes revocation checking mechanisms"
+    ],
+    "common_misconceptions": [
+      "Assuming a valid padlock icon proves the website operator is benign rather than only proving identity and transport encryption"
+    ],
+    "follow_ups": [
+      "Why do organizations use intermediate CAs instead of signing directly with a root CA?",
+      "What causes certificate errors even when the certificate itself has not expired?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-e-007",
+    "category": "technical",
+    "topic": "Cross-Site Scripting Prevention Basics",
+    "skills": [
+      "Web Security"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "What are the primary defensive controls used to prevent untrusted user input from executing as scripts in a web browser?",
+    "reference_answer": "The cornerstone defense is context-aware output encoding so untrusted data is rendered strictly as text rather than executable markup. Pairing this with modern auto-escaping frameworks, strict input validation where appropriate, and a restrictive Content Security Policy provides layered protection.",
+    "expected_key_points": [
+      "Highlights context-aware output encoding",
+      "Mentions framework auto-escaping and safe DOM APIs",
+      "Notes Content Security Policy as defense in depth"
+    ],
+    "common_misconceptions": [
+      "Relying solely on keyword blocklists or input filtering without output encoding"
+    ],
+    "follow_ups": [
+      "Why does encoding for HTML body differ from encoding for a JavaScript string context?",
+      "How does the HttpOnly cookie flag limit impact if script injection still occurs?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-e-008",
+    "category": "technical",
+    "topic": "Cross-Site Request Forgery Defenses",
+    "skills": [
+      "Web Security"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "Why can cookie-based web sessions be vulnerable to unintended cross-site requests, and how do teams defend against them?",
+    "reference_answer": "Browsers automatically attach session cookies to matching-domain requests, even when initiated from another origin. Defenses include unpredictable anti-CSRF tokens validated on state-changing requests, setting the SameSite cookie attribute appropriately, and verifying Origin or Referer headers.",
+    "expected_key_points": [
+      "Explains automatic browser cookie attachment",
+      "Identifies per-session or per-request anti-CSRF tokens",
+      "Mentions SameSite cookie attributes as browser-side defense"
+    ],
+    "common_misconceptions": [
+      "Assuming HTTPS alone prevents cross-site request forgery"
+    ],
+    "follow_ups": [
+      "How do SameSite=Lax and SameSite=Strict behave differently for top-level navigation?",
+      "Why should state-changing actions avoid using HTTP GET?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-e-009",
+    "category": "technical",
+    "topic": "Security Logging vs Application Logging",
+    "skills": [
+      "SIEM",
+      "Technical Documentation"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "How do security audit logs differ from general application debug logs in purpose and content?",
+    "reference_answer": "Application debug logs help engineers troubleshoot performance and software bugs, often focusing on stack traces or internal state. Security audit logs record who performed what action, on which resource, when, and with what outcome, while avoiding sensitive secrets like passwords or tokens.",
+    "expected_key_points": [
+      "Captures identity, action, resource, timestamp, and outcome",
+      "Contrasts troubleshooting focus with accountability and detection focus",
+      "Warns against logging credentials or sensitive personal data"
+    ],
+    "common_misconceptions": [
+      "Assuming verbose debug logging automatically satisfies security monitoring needs"
+    ],
+    "follow_ups": [
+      "Why should timestamps be normalized to UTC across distributed systems?",
+      "What structured format makes automated log parsing most reliable?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-e-010",
+    "category": "technical",
+    "topic": "Patch Management Prioritization Basics",
+    "skills": [
+      "Cybersecurity Fundamentals",
+      "Operating Systems"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "easy",
+    "question_type": "scenario",
+    "question": "When an IT team cannot patch every discovered software flaw immediately, what factors should guide patch prioritization?",
+    "reference_answer": "Prioritization should combine technical severity with real-world exposure, known active exploitation status, and the business criticality of the affected asset. Temporary compensating controls such as network restrictions can reduce risk until maintenance windows allow validated patching.",
+    "expected_key_points": [
+      "Balances severity with internet exposure and asset criticality",
+      "Considers known exploitation status",
+      "Recommends compensating controls when patching is delayed"
+    ],
+    "common_misconceptions": [
+      "Sorting remediation queues purely by raw severity score without asset context"
+    ],
+    "follow_ups": [
+      "Why is rollback planning essential before deploying patches to production?",
+      "How does an accurate asset inventory improve patch management?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-e-011",
+    "category": "technical",
+    "topic": "Data Classification and Handling Tiers",
+    "skills": [
+      "Cybersecurity Fundamentals",
+      "Technical Documentation"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "Why do organizations assign classification labels such as public, internal, confidential, and restricted to their data?",
+    "reference_answer": "Classification aligns security investment with business impact by specifying appropriate encryption, access, retention, and sharing rules for each tier. Without clear labels, teams either under-protect sensitive records or apply costly controls uniformly to low-risk data.",
+    "expected_key_points": [
+      "Connects data sensitivity to proportionate security controls",
+      "Guides access, encryption, and retention policies",
+      "Avoids both under-protection and unnecessary operational friction"
+    ],
+    "common_misconceptions": [
+      "Treating classification as a one-time checkbox rather than an ongoing lifecycle practice"
+    ],
+    "follow_ups": [
+      "Who should own the classification decision for a new dataset?",
+      "How do handling rules change when data moves into backups or logs?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-e-012",
+    "category": "technical",
+    "topic": "Linux File Permissions and SUID Risk",
+    "skills": [
+      "Linux",
+      "Operating Systems"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "In Linux, how do basic owner-group-other permissions interact with the setuid bit, and why should analysts audit setuid binaries?",
+    "reference_answer": "Standard permission bits control read, write, and execute rights for the owner, group, and others, while the setuid bit allows an executable to run with the file owner's privileges. Auditing unexpected or unnecessary setuid binaries helps enforce least privilege and reduce local privilege-escalation risk.",
+    "expected_key_points": [
+      "Explains owner, group, and other permission scopes",
+      "Defines setuid execution under file-owner privileges",
+      "Links unnecessary setuid binaries to least-privilege violations"
+    ],
+    "common_misconceptions": [
+      "Assuming execute permission alone is safe regardless of ownership and special bits"
+    ],
+    "follow_ups": [
+      "How do POSIX capabilities offer finer-grained privilege than setuid?",
+      "Why is monitoring changes to system binary directories important?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-e-013",
+    "category": "technical",
+    "topic": "VPN Split Tunneling vs Full Tunneling",
+    "skills": [
+      "Network Security",
+      "Computer Networks"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "What is the security and performance trade-off between full-tunnel and split-tunnel corporate VPN configurations?",
+    "reference_answer": "Full tunneling routes all remote endpoint traffic through the corporate gateway, giving centralized inspection and consistent policy enforcement at the cost of higher bandwidth load and latency. Split tunneling sends only corporate-bound traffic over the VPN to improve performance, but requires strong endpoint protections for direct internet traffic.",
+    "expected_key_points": [
+      "Contrasts traffic routing in full vs split tunneling",
+      "Notes visibility and centralized inspection advantages of full tunnel",
+      "Mentions bandwidth efficiency and endpoint-control requirements of split tunnel"
+    ],
+    "common_misconceptions": [
+      "Assuming a VPN automatically secures traffic once it leaves the corporate exit gateway"
+    ],
+    "follow_ups": [
+      "How do cloud-delivered web gateways reduce the downside of split tunneling?",
+      "Which remote roles are better suited for full tunneling?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-e-014",
+    "category": "technical",
+    "topic": "Table-Top Exercises and Security Awareness",
+    "skills": [
+      "Cybersecurity Fundamentals",
+      "Technical Documentation"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "What value do discussion-based tabletop exercises provide that written incident response playbooks alone cannot?",
+    "reference_answer": "Tabletop exercises test whether teams understand their roles, escalation paths, and communication channels under realistic decision pressure without disrupting production systems. They surface ambiguous handoffs, missing contact lists, and policy bottlenecks before a real incident occurs.",
+    "expected_key_points": [
+      "Validates human coordination and decision-making",
+      "Identifies gaps in playbooks, permissions, and escalation paths",
+      "Provides safe practice without production disruption"
+    ],
+    "common_misconceptions": [
+      "Treating a tabletop exercise as a pass/fail test of individuals rather than a process check"
+    ],
+    "follow_ups": [
+      "Which non-technical stakeholders should participate in a tabletop exercise?",
+      "How should findings from an exercise be tracked to completion?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-m-001",
+    "category": "technical",
+    "topic": "Log Retention and Tamper-Evident Storage",
+    "skills": [
+      "SIEM",
+      "Cybersecurity Fundamentals"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "medium",
+    "question_type": "architecture",
+    "question": "How should an organization design log retention and integrity protections so historical records remain trustworthy during an investigation?",
+    "reference_answer": "Security logs should be forwarded promptly off the originating host into a segregated, append-only or immutable storage tier with strict access separation from system administrators. Applying retention tiers balanced between hot search and cold archival storage, alongside cryptographic integrity checks, protects evidence without excessive cost.",
+    "expected_key_points": [
+      "Separates log storage privileges from source-host administration",
+      "Uses immutable or append-only storage with integrity verification",
+      "Balances hot search availability against cold archival cost"
+    ],
+    "common_misconceptions": [
+      "Relying solely on local disk logs on endpoints or servers for long-term forensic integrity"
+    ],
+    "follow_ups": [
+      "How do compliance mandates influence retention windows?",
+      "What alerts should trigger if a critical host suddenly stops sending logs?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-m-002",
+    "category": "technical",
+    "topic": "Email Authentication SPF DKIM DMARC",
+    "skills": [
+      "Network Security",
+      "Computer Networks"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "medium",
+    "question_type": "conceptual",
+    "question": "How do SPF, DKIM, and DMARC work together to reduce domain spoofing in corporate email?",
+    "reference_answer": "SPF verifies that a sending IP is authorized by the domain's DNS record, while DKIM attaches a cryptographic signature verifying message integrity and sending domain. DMARC builds on both by checking identifier alignment with the visible From header and instructing receivers whether to monitor, quarantine, or reject failing mail.",
+    "expected_key_points": [
+      "Defines SPF sender-IP validation and DKIM cryptographic signing",
+      "Explains DMARC header alignment and policy enforcement",
+      "Notes aggregate reporting for safe phased rollout"
+    ],
+    "common_misconceptions": [
+      "Assuming enabling SPF and DKIM alone blocks spoofed messages without an enforcing DMARC policy"
+    ],
+    "follow_ups": [
+      "Why do organizations usually start DMARC in monitor-only mode before moving to reject?",
+      "How can mailing-list forwarding break SPF while DKIM may still pass?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-m-003",
+    "category": "technical",
+    "topic": "Web Application Firewall Tuning",
+    "skills": [
+      "Web Security",
+      "Network Security"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "medium",
+    "question_type": "scenario",
+    "question": "After deploying a Web Application Firewall in front of a production API, several legitimate JSON requests are blocked. How do you tune the rules safely?",
+    "reference_answer": "Start by analyzing the blocked request context to distinguish genuine application behavior from malformed inputs, then create the narrowest possible exception scoped to the specific path, parameter, and rule rather than disabling whole rule categories. Re-validate changes in detection mode before returning to blocking and document the exception for periodic review.",
+    "expected_key_points": [
+      "Diagnoses root cause before adding exclusions",
+      "Scopes exceptions narrowly by endpoint and parameter",
+      "Tracks and periodically reviews WAF exceptions"
+    ],
+    "common_misconceptions": [
+      "Disabling entire managed rule sets globally to resolve a single false positive"
+    ],
+    "follow_ups": [
+      "Why should a WAF complement rather than replace secure application coding?",
+      "How does an OpenAPI schema assist with positive-security validation?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-m-004",
+    "category": "technical",
+    "topic": "Session Management and Cookie Security Flags",
+    "skills": [
+      "Web Security",
+      "Cybersecurity Fundamentals"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "A web application review shows that session IDs remain unchanged after login and cookies lack protective attributes. What risks does this create and how do you fix them?",
+    "reference_answer": "Reusing a pre-login session identifier enables session fixation, while missing Secure, HttpOnly, and SameSite flags expose cookies to cleartext transmission, client-side script access, and cross-site request risks. Regenerating session identifiers upon authentication, enforcing server-side timeouts, and setting strict cookie attributes resolve these weaknesses.",
+    "expected_key_points": [
+      "Requires session-ID regeneration on login and privilege change",
+      "Applies Secure, HttpOnly, and SameSite cookie attributes",
+      "Implements idle and absolute session expiration server-side"
+    ],
+    "common_misconceptions": [
+      "Thinking client-side logout that only deletes the cookie invalidates the session on the server"
+    ],
+    "follow_ups": [
+      "What are the trade-offs between server-side opaque sessions and stateless JWTs for immediate revocation?",
+      "Why should session tokens never be passed in URL query strings?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-m-005",
+    "category": "technical",
+    "topic": "Endpoint Telemetry Collection Trade-offs",
+    "skills": [
+      "Operating Systems",
+      "SIEM"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "medium",
+    "question_type": "architecture",
+    "question": "When configuring endpoint monitoring agents across developer laptops and production servers, how do you balance detection visibility against performance and cost?",
+    "reference_answer": "Prioritize high-signal event categories such as process execution, network connections, and privilege changes while filtering repetitive benign system noise at the source. Use distinct collection profiles for high-churn developer workloads versus tightly scoped production servers, and monitor CPU, memory, and ingestion volume continuously.",
+    "expected_key_points": [
+      "Focuses on high-signal telemetry categories",
+      "Applies role-appropriate filtering for servers vs workstations",
+      "Monitors host performance and ingestion cost"
+    ],
+    "common_misconceptions": [
+      "Enabling maximum verbosity for every event category on every host"
+    ],
+    "follow_ups": [
+      "How do you ensure filtering rules do not accidentally blind critical detections?",
+      "Why is testing agent updates on a canary group important?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-m-006",
+    "category": "technical",
+    "topic": "Threat Intelligence Feed Validation",
+    "skills": [
+      "SIEM",
+      "Cybersecurity Fundamentals"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "medium",
+    "question_type": "scenario",
+    "question": "An external threat intelligence feed produces hundreds of alerts matching stale shared cloud IP addresses. How should the team improve feed quality?",
+    "reference_answer": "Evaluate feeds by timeliness, relevance to the organization's tech stack, and historical true-positive rate rather than raw indicator volume. Implement expiration windows for ephemeral indicators, prioritize behavioral context over static IPs, and require correlation with additional signals before paging analysts.",
+    "expected_key_points": [
+      "Applies aging and TTL policies to volatile indicators",
+      "Measures feed precision and relevance over volume",
+      "Combines indicator matches with behavioral context"
+    ],
+    "common_misconceptions": [
+      "Treating any indicator match from a commercial feed as a confirmed incident"
+    ],
+    "follow_ups": [
+      "Why do domain and IP indicators generally decay faster than behavioral detections?",
+      "How does internal incident feedback improve future intelligence curation?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-m-007",
+    "category": "technical",
+    "topic": "Container Image Hardening Principles",
+    "skills": [
+      "Linux",
+      "Cybersecurity Fundamentals"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "medium",
+    "question_type": "architecture",
+    "question": "What defensive steps should an engineering team take to harden container images before deploying them to production?",
+    "reference_answer": "Use minimal verified base images without unnecessary shells or build tools, run processes as a non-root user, and mount filesystems read-only where possible. Integrate automated image scanning and signing into CI/CD pipelines so only trusted, patched artifacts reach production clusters.",
+    "expected_key_points": [
+      "Uses minimal base images and multi-stage builds",
+      "Enforces non-root execution and reduced privileges",
+      "Verifies image provenance via signing and vulnerability scanning"
+    ],
+    "common_misconceptions": [
+      "Assuming containers provide the same strong isolation boundary as full virtual machines by default"
+    ],
+    "follow_ups": [
+      "Why should secrets never be baked into container image layers?",
+      "How do runtime policies complement static image scanning?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-m-008",
+    "category": "technical",
+    "topic": "SSH Key Management and Hardening",
+    "skills": [
+      "Linux",
+      "Network Security"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "medium",
+    "question_type": "scenario",
+    "question": "A growing team shares a single SSH private key to administer Linux servers. What risks does that pose and how would you modernize access?",
+    "reference_answer": "Shared keys eliminate individual accountability, prevent clean offboarding, and widen the impact of any single laptop compromise. Move to per-user keys or short-lived SSH certificates issued via identity-aware SSO, disable direct root and password logins, and route administrative access through audited bastions or session managers.",
+    "expected_key_points": [
+      "Highlights loss of attribution and offboarding difficulty",
+      "Recommends short-lived SSH certificates or per-user managed keys",
+      "Disables password and direct root login with centralized session logging"
+    ],
+    "common_misconceptions": [
+      "Believing disabling password login alone makes unmanaged static SSH keys safe"
+    ],
+    "follow_ups": [
+      "What operational advantages do SSH certificates have over static authorized_keys files?",
+      "How do you handle emergency break-glass access when the identity provider is down?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-m-009",
+    "category": "technical",
+    "topic": "Cloud Security Posture Monitoring",
+    "skills": [
+      "Cybersecurity Fundamentals",
+      "Python"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "medium",
+    "question_type": "architecture",
+    "question": "How can continuous cloud configuration auditing prevent misconfigurations such as publicly exposed storage buckets from persisting undetected?",
+    "reference_answer": "Continuous posture monitoring evaluates cloud API state against baseline policies to flag drift such as overly permissive storage policies, unused credentials, or open management ports. Pairing automated detection with preventive guardrails at deployment time and clear resource ownership speeds remediation before exposure causes harm.",
+    "expected_key_points": [
+      "Detects configuration drift via continuous policy-as-code checks",
+      "Combines preventive guardrails with detective monitoring",
+      "Requires asset tagging and ownership for timely remediation"
+    ],
+    "common_misconceptions": [
+      "Relying solely on annual manual audits in fast-changing cloud environments"
+    ],
+    "follow_ups": [
+      "When is automated remediation safe versus requiring human review?",
+      "How can you avoid alert overload when rolling out posture rules on legacy accounts?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-m-010",
+    "category": "technical",
+    "topic": "Backup Immutability and Recovery Testing",
+    "skills": [
+      "Cybersecurity Fundamentals",
+      "Operating Systems"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "medium",
+    "question_type": "scenario",
+    "question": "Why are standard online backups often insufficient for recovering from destructive incidents, and what properties define resilient backups?",
+    "reference_answer": "Online backups sharing production credentials or networks can be altered or deleted during the same incident that hits primary systems. Resilient backups isolate administrative credentials, use immutable or offline copies, encrypt stored data, and undergo scheduled full restore drills to verify recovery time objectives.",
+    "expected_key_points": [
+      "Separates backup credentials and control planes from production",
+      "Uses immutable or air-gapped retention copies",
+      "Validates recoverability through regular restore testing"
+    ],
+    "common_misconceptions": [
+      "Assuming a green backup-job completion message proves data can be restored cleanly"
+    ],
+    "follow_ups": [
+      "How do RPO and RTO shape backup frequency and architecture?",
+      "Why should identity systems and encryption keys be prioritized during recovery drills?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-m-011",
+    "category": "technical",
+    "topic": "Alert Enrichment and Context Automation",
+    "skills": [
+      "SIEM",
+      "Python"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "medium",
+    "question_type": "architecture",
+    "question": "How does automated alert enrichment reduce triage time in a Security Operations Center without blindly auto-closing real threats?",
+    "reference_answer": "Enrichment scripts query asset inventories, identity directories, recent authentication history, and threat reputation sources to attach context directly to each alert before an analyst opens it. Analysts retain final judgment for ambiguous cases while repetitive lookups are removed, improving consistency and speed.",
+    "expected_key_points": [
+      "Aggregates asset, identity, and reputation context automatically",
+      "Keeps human review on ambiguous or high-impact alerts",
+      "Handles enrichment API failures gracefully without silently dropping alerts"
+    ],
+    "common_misconceptions": [
+      "Automating destructive containment actions before enrichment data is validated for accuracy"
+    ],
+    "follow_ups": [
+      "Which enrichment fields typically save SOC analysts the most time?",
+      "How should you handle stale asset-owner records in an automated workflow?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-h-001",
+    "category": "technical",
+    "topic": "Multi-Region SIEM Architecture and Cost Control",
+    "skills": [
+      "SIEM",
+      "Network Security"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Design a multi-region log aggregation architecture that satisfies regional data residency rules while still giving a global SOC centralized visibility and predictable storage costs.",
+    "reference_answer": "Keep raw verbose logs in region-locked storage tiers to satisfy residency requirements, while performing local normalization and edge filtering before forwarding only security-relevant summaries or federated queries to the central SOC view. Separate hot indexing from inexpensive object storage archives, and monitor ingestion spikes per source to control budget.",
+    "expected_key_points": [
+      "Respects data residency with regional raw-log retention",
+      "Uses federated search or filtered metadata forwarding for global visibility",
+      "Separates hot detection storage from cold archival tiers"
+    ],
+    "common_misconceptions": [
+      "Replicating all raw logs from every region into a single global hot index"
+    ],
+    "follow_ups": [
+      "How do you handle cross-region incident correlation when raw identifiers cannot leave a country?",
+      "What ingestion circuit-breakers prevent a noisy misconfigured app from exhausting SIEM budget?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-h-002",
+    "category": "technical",
+    "topic": "Identity Federation Security Architecture",
+    "skills": [
+      "Cybersecurity Fundamentals",
+      "Web Security"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "When unifying dozens of SaaS and internal applications behind a single identity provider using federation, what single-point risks emerge and how do you mitigate them?",
+    "reference_answer": "Centralizing authentication concentrates risk in the identity provider, where misconfigured trust policies or signing-key exposure affect every connected service. Mitigate this with phishing-resistant MFA, strict conditional access, monitored signing-key rotation, isolated emergency admin accounts, and comprehensive federation audit logs.",
+    "expected_key_points": [
+      "Recognizes the identity provider as a critical blast-radius boundary",
+      "Protects signing keys, trust configurations, and privileged accounts",
+      "Plans out-of-band break-glass access and continuous monitoring"
+    ],
+    "common_misconceptions": [
+      "Assuming SSO removes the need for per-application authorization checks"
+    ],
+    "follow_ups": [
+      "How do you verify that an application's automated deprovisioning works promptly?",
+      "What resilience design reduces outage impact if the primary IdP is unreachable?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-h-003",
+    "category": "technical",
+    "topic": "Encrypted Traffic Visibility and Privacy",
+    "skills": [
+      "Network Security",
+      "Cryptography"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Because most enterprise traffic is encrypted with TLS, how can security teams preserve defensive visibility without undermining user privacy or breaking application security?",
+    "reference_answer": "Balance selective TLS inspection on high-risk egress segments with explicit bypass policies for regulated categories such as healthcare or personal banking. Complement network inspection with endpoint telemetry, DNS logging, and encrypted-traffic metadata analysis so defenders maintain visibility even where decryption is inappropriate or technically pinned.",
+    "expected_key_points": [
+      "Balances selective inspection with privacy and compliance bypasses",
+      "Leverages endpoint telemetry and metadata where decryption is avoided",
+      "Protects inspection proxy keys as highly sensitive assets"
+    ],
+    "common_misconceptions": [
+      "Decrypting all corporate traffic indiscriminately without bypass rules or legal review"
+    ],
+    "follow_ups": [
+      "Why does certificate pinning break naive TLS inspection proxies?",
+      "What governance controls should oversee who can view decrypted traffic logs?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-h-004",
+    "category": "technical",
+    "topic": "Cryptographic Key Lifecycle and Rotation",
+    "skills": [
+      "Cryptography",
+      "Cybersecurity Fundamentals"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Walk through designing a zero-downtime cryptographic key rotation strategy for data-at-rest and service-to-service encryption across a distributed system.",
+    "reference_answer": "Tag encrypted records and tokens with key version identifiers so services can decrypt with older keys while encrypting new writes with the current active key. Use envelope encryption where rotating a root key re-wraps data encryption keys rather than rewriting massive datasets, and retire old keys only after all dependent artifacts expire or migrate.",
+    "expected_key_points": [
+      "Uses versioned keys to support overlapping valid windows",
+      "Applies envelope encryption for scalable data-at-rest rotation",
+      "Verifies consumer migration before revoking retired keys"
+    ],
+    "common_misconceptions": [
+      "Assuming rotating a master key automatically re-encrypts historical data stored in backups"
+    ],
+    "follow_ups": [
+      "How does an emergency compromise rotation differ from scheduled routine rotation?",
+      "What happens if a key is deleted while cold backups still depend on it?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-h-005",
+    "category": "technical",
+    "topic": "API Security Gateway and Rate Limiting Design",
+    "skills": [
+      "Web Security",
+      "Network Security"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "How would you architect an API gateway layer to protect backend microservices from abuse, credential stuffing, and excessive data exposure?",
+    "reference_answer": "Centralize authentication verification, schema validation, and tiered rate limiting keyed by client identity and endpoint sensitivity rather than IP address alone. Enforce strict response-size limits, uniform security headers, and structured access logging at the gateway while keeping fine-grained object-level authorization inside each microservice.",
+    "expected_key_points": [
+      "Applies identity-aware and endpoint-aware rate limiting",
+      "Validates request schemas and limits payload sizes at the edge",
+      "Keeps object-level authorization inside downstream services"
+    ],
+    "common_misconceptions": [
+      "Assuming gateway authentication alone prevents broken object-level authorization inside microservices"
+    ],
+    "follow_ups": [
+      "Why can IP-only rate limiting penalize legitimate users behind corporate NAT?",
+      "How do sliding-window counters compare to fixed-window rate limits?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-h-006",
+    "category": "technical",
+    "topic": "Digital Forensics Evidence Preservation at Scale",
+    "skills": [
+      "Operating Systems",
+      "Technical Documentation"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "During a multi-host cloud incident, how do you preserve forensic artifacts reliably before ephemeral containers or virtual machines are terminated?",
+    "reference_answer": "Automate snapshot creation and volatile-state capture into an isolated forensic account before replacing or terminating affected workloads. Record cryptographic hashes and chain-of-custody logs for every collected artifact, and ensure automated autoscaling policies do not destroy active evidence mid-investigation.",
+    "expected_key_points": [
+      "Captures volatile state and disk snapshots before termination",
+      "Isolates forensic storage with cryptographic integrity hashes",
+      "Maintains chain-of-custody documentation and pauses destructive autoscaling"
+    ],
+    "common_misconceptions": [
+      "Immediately rebuilding suspected hosts before capturing snapshots or logs"
+    ],
+    "follow_ups": [
+      "How do you balance rapid service containment with preserving forensic evidence?",
+      "Why is clock drift documentation critical when merging timelines from multiple cloud regions?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-h-007",
+    "category": "technical",
+    "topic": "SOC Alert Triage Metrics and Burnout Prevention",
+    "skills": [
+      "SIEM",
+      "Technical Documentation"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "Your SOC team meets its mean-time-to-acknowledge target, yet serious issues are still missed and analyst turnover is high. Which metrics and workflow changes would you introduce?",
+    "reference_answer": "Speed-only metrics reward closing tickets quickly rather than investigating thoroughly, driving alert fatigue and shallow triage. Shift focus toward signal-to-noise ratio, true-positive confirmation quality, escalation accuracy, and rule retirement schedules while empowering analysts to tune noisy detections continuously.",
+    "expected_key_points": [
+      "Identifies perverse incentives of speed-only acknowledgement metrics",
+      "Introduces precision, noise-reduction, and quality-review metrics",
+      "Establishes recurring tuning and detection-retirement workflows"
+    ],
+    "common_misconceptions": [
+      "Solving high alert queues solely by hiring more Tier-1 analysts without fixing noisy rules"
+    ],
+    "follow_ups": [
+      "How do you safely retire a detection rule that has not fired in six months?",
+      "What sample-based quality assurance process improves triage consistency?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-h-008",
+    "category": "technical",
+    "topic": "Security Architecture for Third-Party Integrations",
+    "skills": [
+      "Cybersecurity Fundamentals",
+      "Network Security"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "How would you design access, monitoring, and contractual guardrails when granting a third-party SaaS vendor integration access to sensitive internal systems?",
+    "reference_answer": "Enforce least-privilege scoped API tokens with short lifetimes or isolated connector roles rather than broad standing credentials. Route integration activity through audited accounts with baseline anomaly monitoring, verify vendor security posture periodically, and maintain a documented kill-switch procedure to revoke access quickly.",
+    "expected_key_points": [
+      "Scopes integration permissions narrowly with dedicated identities",
+      "Monitors third-party API activity against expected baselines",
+      "Maintains rapid revocation and offboarding procedures"
+    ],
+    "common_misconceptions": [
+      "Assuming a vendor's compliance certificate removes the need for technical boundary controls"
+    ],
+    "follow_ups": [
+      "How should access be reviewed when an integration's original project owner leaves?",
+      "What data-minimization steps reduce exposure before sending records to a vendor?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-h-009",
+    "category": "technical",
+    "topic": "Secrets Management in CI/CD Pipelines",
+    "skills": [
+      "Cybersecurity Fundamentals",
+      "Linux"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Design a CI/CD secrets-management approach that eliminates long-lived static cloud credentials stored in build repositories.",
+    "reference_answer": "Replace static keys with short-lived federated tokens issued per pipeline job via OIDC workload identity, scoped strictly to the target repository, branch, and environment. Store remaining application secrets in a dedicated vault with automated rotation, secret-scanning gates before merge, and strict masking in build logs.",
+    "expected_key_points": [
+      "Replaces static credentials with short-lived workload identity tokens",
+      "Scopes trust policies by repository, branch, and environment",
+      "Protects build logs and enforces pre-merge secret scanning"
+    ],
+    "common_misconceptions": [
+      "Believing base64-masked CI environment variables provide strong security without scoping or rotation"
+    ],
+    "follow_ups": [
+      "Why should pull requests from untrusted forks never receive production deployment credentials?",
+      "What response steps apply if a secret is accidentally committed and pushed?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-h-010",
+    "category": "technical",
+    "topic": "Microsegmentation Policy Governance",
+    "skills": [
+      "Network Security",
+      "Computer Networks"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Many microsegmentation projects stall due to broken applications and unmaintainable firewall rules. How do you roll out fine-grained segmentation sustainably?",
+    "reference_answer": "Start by mapping real application dependencies with passive flow telemetry before drafting allow rules, grouping workloads by dynamic identity labels rather than brittle IP addresses. Roll out policies in log-only mode per environment tier, tie rule updates to application deployment pipelines, and assign clear ownership to every exception.",
+    "expected_key_points": [
+      "Uses identity/label-based grouping instead of static IP lists",
+      "Observes flows and validates in monitor-only mode before enforcement",
+      "Embeds policy maintenance into normal CI/CD workflows"
+    ],
+    "common_misconceptions": [
+      "Applying strict deny-all rules across legacy production networks without dependency discovery"
+    ],
+    "follow_ups": [
+      "How do you handle shared infrastructure services like DNS and monitoring agents?",
+      "What telemetry helps troubleshoot a legitimate flow blocked by a new policy?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-h-011",
+    "category": "technical",
+    "topic": "Disaster Recovery vs Security Incident Recovery",
+    "skills": [
+      "Cybersecurity Fundamentals",
+      "Technical Documentation"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "Why does restoring a business from a severe security incident differ fundamentally from recovering from a natural disaster or hardware failure?",
+    "reference_answer": "In a hardware outage, teams can usually trust their identity system, backups, and standby environments immediately. During a security incident, restored assets must be treated as potentially untrusted until root cause is addressed, credentials and keys are rotated, and clean recovery environments are verified against known-good baselines.",
+    "expected_key_points": [
+      "Distinguishes untrusted post-incident environments from clean outage failovers",
+      "Prioritizes root-cause validation, credential rotation, and clean rebuilds",
+      "Sequences identity and core infrastructure restoration carefully"
+    ],
+    "common_misconceptions": [
+      "Immediately failing over to a synchronized warm standby without confirming it is unaffected"
+    ],
+    "follow_ups": [
+      "How do you decide when to rebuild from clean images versus attempting in-place cleanup?",
+      "Why is post-recovery heightened monitoring mandatory?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-h-012",
+    "category": "technical",
+    "topic": "Risk Acceptance and Exception Governance",
+    "skills": [
+      "Cybersecurity Fundamentals",
+      "Technical Documentation"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "When a product team requests a security exception to meet a critical launch deadline, how should a security team govern that risk acceptance formally?",
+    "reference_answer": "Require a documented exception specifying the exact scope, business justification, compensating controls, and measurable expiration date rather than open-ended waivers. Obtain sign-off from the accountable business risk owner, track the exception in a centralized register, and schedule automated review alerts before expiry.",
+    "expected_key_points": [
+      "Documents scope, compensating controls, and mandatory expiration date",
+      "Assigns approval authority to the accountable risk owner",
+      "Tracks exceptions centrally with follow-up remediation deadlines"
+    ],
+    "common_misconceptions": [
+      "Granting permanent undocumented exceptions or letting security sign off on business risk unilaterally"
+    ],
+    "follow_ups": [
+      "What criteria warrant escalating an exception request above the team level?",
+      "How do repeated exception requests signal a broader architectural problem?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-h-013",
+    "category": "technical",
+    "topic": "Hardware Security Modules vs Cloud KMS",
+    "skills": [
+      "Cryptography",
+      "Cybersecurity Fundamentals"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "How do you choose between a managed Cloud KMS and a dedicated Hardware Security Module (HSM) when designing cryptographic infrastructure?",
+    "reference_answer": "Managed Cloud KMS integrates seamlessly with cloud services, automates high availability, and lowers operational overhead for most workloads. Dedicated HSMs add higher assurance levels, strict single-tenant hardware isolation, and specialized cryptographic support when mandated by high-value PKI roots or strict regulatory frameworks.",
+    "expected_key_points": [
+      "Contrasts operational simplicity of KMS with single-tenant assurance of HSM",
+      "Considers regulatory compliance and throughput requirements",
+      "Notes key-backup and quorum-access complexity for dedicated HSMs"
+    ],
+    "common_misconceptions": [
+      "Selecting dedicated HSMs for every workload without accounting for operational complexity and recovery risk"
+    ],
+    "follow_ups": [
+      "What is a quorum or M-of-N administrative control in HSM management?",
+      "How can hybrid designs protect a root CA offline while using KMS for day-to-day workloads?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-sec-h-014",
+    "category": "technical",
+    "topic": "Purple Team Feedback Loop Design",
+    "skills": [
+      "SIEM",
+      "Technical Documentation"
+    ],
+    "roles": [
+      "Cybersecurity Analyst"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "How would you structure a collaborative purple team exercise so defensive detection and response capabilities measurably improve afterward?",
+    "reference_answer": "Pair authorized simulation leads with SOC defenders to test prioritized defensive scenarios transparently, observing whether expected telemetry is generated, alerts fire, and triage playbooks succeed. Convert every gap directly into owned engineering tickets for logging, detection rules, or hardening, and re-test after remediation to verify closure.",
+    "expected_key_points": [
+      "Emphasizes transparent collaboration focused on defensive readiness",
+      "Validates the full chain from telemetry collection through analyst triage",
+      "Tracks remediation tickets and re-tests to confirm improvement"
+    ],
+    "common_misconceptions": [
+      "Running periodic assessments without allocating engineering time to close identified gaps"
+    ],
+    "follow_ups": [
+      "How do you prioritize which defensive scenarios to test first?",
+      "Which baseline telemetry checks should be verified before starting an exercise?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-e-001",
+    "category": "technical",
+    "topic": "Polling vs Interrupt-Driven IO",
+    "skills": [
+      "Microcontrollers",
+      "Embedded C"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "When reading a slow peripheral such as a UART or button input on a microcontroller, how do polling and interrupt-driven I/O differ in CPU usage and responsiveness?",
+    "reference_answer": "Polling repeatedly checks a status register in a loop, which is simple and predictable for dedicated tasks or short waits but wastes CPU cycles and prevents low-power sleep. Interrupt-driven I/O lets the CPU sleep or execute other work until hardware signals an event, improving efficiency and responsiveness at the cost of extra concurrency care.",
+    "expected_key_points": [
+      "Contrasts busy-wait register checks with asynchronous hardware signaling",
+      "Notes CPU utilization and low-power sleep advantages of interrupts",
+      "Mentions race conditions and ISR complexity as trade-offs"
+    ],
+    "common_misconceptions": [
+      "Assuming interrupts are always faster than polling even for ultra-short, high-frequency events"
+    ],
+    "follow_ups": [
+      "When can polling actually outperform interrupts?",
+      "Why might high-rate peripherals switch to DMA instead of per-byte interrupts?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-e-002",
+    "category": "technical",
+    "topic": "Pull-Up and Pull-Down Resistors",
+    "skills": [
+      "Digital Electronics",
+      "Microcontrollers"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "What problem occurs when a digital GPIO input pin is left floating, and how do pull-up or pull-down resistors prevent it?",
+    "reference_answer": "A floating CMOS input has high impedance, so ambient electrical noise can make its voltage drift between logic thresholds, causing random reads and extra power draw. A pull-up or pull-down resistor weakly biases the pin to a known default logic level while still allowing a switch or external driver to override it cleanly.",
+    "expected_key_points": [
+      "Explains erratic logic levels on high-impedance floating inputs",
+      "Describes biasing to VDD (pull-up) or GND (pull-down)",
+      "Notes trade-off between resistor value, noise immunity, and current draw"
+    ],
+    "common_misconceptions": [
+      "Forgetting that a very small pull resistor increases current consumption when the button is pressed"
+    ],
+    "follow_ups": [
+      "Why do I2C buses require external pull-up resistors?",
+      "When would you choose an external pull-up over the microcontroller's internal pull-up?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-e-003",
+    "category": "technical",
+    "topic": "Const vs Static vs Extern in Embedded C",
+    "skills": [
+      "C",
+      "Embedded C"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "In embedded C, how do `const`, `static`, and `extern` affect memory placement, lifetime, and symbol visibility?",
+    "reference_answer": "`const` indicates read-only data so linkers typically place lookup tables in flash rather than consuming scarce RAM. `static` preserves variable lifetime across calls when local and restricts symbol linkage to the current translation unit when at file scope, while `extern` declares a symbol defined elsewhere so multiple files can share it.",
+    "expected_key_points": [
+      "Links `const` to flash placement and RAM savings",
+      "Distinguishes `static` lifetime extension vs internal linkage",
+      "Explains `extern` declaration without allocating new storage"
+    ],
+    "common_misconceptions": [
+      "Confusing a `const` pointer to mutable data with a pointer to `const` data"
+    ],
+    "follow_ups": [
+      "Why is `static` useful for reducing global namespace collisions in drivers?",
+      "Can `const` data ever end up copied into RAM depending on the microcontroller architecture?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-e-004",
+    "category": "technical",
+    "topic": "ADC Resolution and Sampling Basics",
+    "skills": [
+      "Digital Electronics",
+      "Microcontrollers"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "How do ADC bit resolution, reference voltage, and sampling rate jointly determine the accuracy of a digitized sensor signal?",
+    "reference_answer": "Bit resolution divides the reference voltage into discrete quantization steps, setting the smallest voltage change representable (LSB). The sampling rate must exceed twice the highest signal frequency component to avoid aliasing, while reference voltage stability directly affects absolute measurement accuracy.",
+    "expected_key_points": [
+      "Relates resolution and reference voltage to quantization step size",
+      "Explains the Nyquist minimum sampling criterion to avoid aliasing",
+      "Notes impact of reference drift and analog noise"
+    ],
+    "common_misconceptions": [
+      "Assuming a 16-bit ADC automatically guarantees 16 bits of noise-free accuracy"
+    ],
+    "follow_ups": [
+      "Why is an analog anti-aliasing filter placed before the ADC input?",
+      "How does oversampling and averaging help reduce random noise?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-e-005",
+    "category": "technical",
+    "topic": "PWM Duty Cycle and Frequency Trade-offs",
+    "skills": [
+      "Microcontrollers",
+      "Digital Electronics"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "When using Pulse Width Modulation (PWM) to drive an LED or DC motor, what are the distinct roles of duty cycle and carrier frequency?",
+    "reference_answer": "Duty cycle is the percentage of each period the signal stays high and controls the average power delivered to the load. Carrier frequency determines how fast pulses repeat; too low causes visible flicker or audible motor whine, while too high increases MOSFET switching losses and limits timer resolution.",
+    "expected_key_points": [
+      "Defines duty cycle as average power control",
+      "Explains carrier frequency effects like flicker or audible noise",
+      "Notes switching loss and timer-resolution trade-offs at high frequency"
+    ],
+    "common_misconceptions": [
+      "Believing PWM changes the instantaneous peak voltage of the GPIO pin"
+    ],
+    "follow_ups": [
+      "How do timer prescaler and auto-reload values constrain PWM frequency and resolution?",
+      "Why is a low-pass filter needed if you want PWM to act as a rough DAC?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-e-006",
+    "category": "technical",
+    "topic": "Memory Map Regions Flash RAM BSS Data",
+    "skills": [
+      "Embedded C",
+      "ARM Architecture"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "In a typical microcontroller firmware binary, what is stored in the `.text`, `.rodata`, `.data`, and `.bss` sections?",
+    "reference_answer": "`.text` holds executable machine instructions and `.rodata` holds read-only constants, both residing in non-volatile flash. `.data` contains initialized writable globals whose initial values are stored in flash and copied to RAM at startup, while `.bss` holds zero-initialized globals that only reserve RAM and are cleared before `main()`.",
+    "expected_key_points": [
+      "Maps `.text` and `.rodata` to flash memory",
+      "Explains `.data` startup copy from flash to RAM",
+      "Notes `.bss` consumes RAM without taking binary space in flash"
+    ],
+    "common_misconceptions": [
+      "Assuming large zero-initialized global arrays bloat the flash binary image size"
+    ],
+    "follow_ups": [
+      "Where is the interrupt vector table usually placed in an ARM Cortex-M memory map?",
+      "What tool lets you inspect section sizes after compilation?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-e-007",
+    "category": "technical",
+    "topic": "Fixed-Width Integer Types in C",
+    "skills": [
+      "C",
+      "Firmware Development"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "Why should embedded C firmware prefer fixed-width types like `uint32_t` and `int16_t` from `<stdint.h>` over plain `int` or `long`?",
+    "reference_answer": "The C standard allows `int` and `long` widths to vary across compilers and 8-bit, 16-bit, 32-bit, and 64-bit targets. Fixed-width types guarantee exact bit widths for hardware registers, wire protocols, and overflow-sensitive calculations, improving portability and preventing subtle bugs.",
+    "expected_key_points": [
+      "Explains platform-dependent sizes of `int` and `long`",
+      "Connects exact widths to hardware registers and binary protocols",
+      "Notes predictability of wraparound and memory layout"
+    ],
+    "common_misconceptions": [
+      "Assuming `unsigned int` is always 32 bits on every microcontroller"
+    ],
+    "follow_ups": [
+      "When might `uint_fast16_t` be preferable to `uint16_t`?",
+      "Why is `size_t` preferred for array lengths and memory sizes?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-e-008",
+    "category": "technical",
+    "topic": "Cooperative vs Preemptive RTOS Scheduling",
+    "skills": [
+      "RTOS",
+      "Firmware Development"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "How does cooperative task scheduling differ from preemptive scheduling in a real-time operating system?",
+    "reference_answer": "In cooperative scheduling, a running task keeps the CPU until it explicitly yields or blocks, reducing context-switch overhead and certain race conditions but risking missed deadlines if a task runs too long. In preemptive scheduling, the kernel interrupts lower-priority tasks immediately when a higher-priority task becomes ready, improving determinism while requiring synchronization primitives.",
+    "expected_key_points": [
+      "Contrasts voluntary yielding with priority-based preemption",
+      "Notes simpler shared-data handling in cooperative scheduling",
+      "Highlights better deadline responsiveness in preemptive scheduling"
+    ],
+    "common_misconceptions": [
+      "Assuming a preemptive RTOS eliminates the need to yield or block in idle loops"
+    ],
+    "follow_ups": [
+      "What happens in a preemptive RTOS when two ready tasks share the same highest priority?",
+      "Why do cooperative systems require less RAM for task synchronization?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-e-009",
+    "category": "technical",
+    "topic": "UART Baud Rate and Framing Errors",
+    "skills": [
+      "UART",
+      "Microcontrollers"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "easy",
+    "question_type": "debugging",
+    "question": "A microcontroller prints garbled characters over UART after switching clock sources. What are the most common causes of UART framing errors?",
+    "reference_answer": "Because UART has no shared clock line, both sides must agree on baud rate, data bits, parity, and stop bits within a few percent tolerance. Changing the system clock without recalculating the baud-rate divisor causes sampling drift across each frame, producing garbage bytes or framing errors.",
+    "expected_key_points": [
+      "Notes asynchronous clock dependency of UART",
+      "Checks baud-rate divisor after system clock changes",
+      "Verifies matching 8N1 settings and voltage/inversion levels"
+    ],
+    "common_misconceptions": [
+      "Assuming TX and RX lines automatically negotiate baud rate"
+    ],
+    "follow_ups": [
+      "Why are internal RC oscillators sometimes too inaccurate for high-speed UART across temperature?",
+      "How do you verify the actual baud rate on the wire?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-e-010",
+    "category": "technical",
+    "topic": "Logic Analyzer vs Oscilloscope Selection",
+    "skills": [
+      "Digital Electronics",
+      "Firmware Development"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "easy",
+    "question_type": "scenario",
+    "question": "When debugging an SPI sensor interface that fails intermittently, when would you reach for a logic analyzer versus an oscilloscope?",
+    "reference_answer": "A logic analyzer excels at capturing many digital channels over long windows and decoding protocol frames like SPI, I2C, or UART to inspect command sequencing. An oscilloscope reveals the actual analog waveform shape, voltage levels, overshoot, ringing, and rise times that digital logic analyzers hide.",
+    "expected_key_points": [
+      "Uses logic analyzer for multi-channel timing and protocol decoding",
+      "Uses oscilloscope for analog integrity, noise, and voltage levels",
+      "Combines both when protocol failures stem from marginal signals"
+    ],
+    "common_misconceptions": [
+      "Assuming a clean decoded packet on a logic analyzer guarantees healthy signal integrity"
+    ],
+    "follow_ups": [
+      "What analog symptoms suggest an I2C pull-up resistor value is too large?",
+      "Why does probe bandwidth matter when inspecting fast SPI clocks?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-m-001",
+    "category": "technical",
+    "topic": "I2C Clock Stretching and Bus Recovery",
+    "skills": [
+      "I2C",
+      "Firmware Development"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "An I2C sensor occasionally hangs with SDA held low after the microcontroller resets mid-transaction. Why does this happen and how should firmware recover the bus?",
+    "reference_answer": "If the controller resets mid-read, the peripheral can remain stuck mid-byte holding SDA low while waiting for remaining clock pulses. Firmware recovery temporarily reconfigures SCL as a GPIO, toggles up to nine clock pulses until SDA releases, sends a STOP condition, and resets the peripheral interface if the line remains stuck.",
+    "expected_key_points": [
+      "Explains peripheral waiting mid-transaction after controller reset",
+      "Describes clocking SCL as GPIO to release SDA",
+      "Issues STOP condition and supports hardware reset fallback"
+    ],
+    "common_misconceptions": [
+      "Assuming re-initializing the MCU's I2C register automatically clears a wedged slave device"
+    ],
+    "follow_ups": [
+      "What is I2C clock stretching and how should controller timeouts handle it?",
+      "Why does using an I2C bus timeout prevent permanent system lockups?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-m-002",
+    "category": "technical",
+    "topic": "CAN Bus Arbitration and Error Frames",
+    "skills": [
+      "CAN",
+      "Embedded C"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "medium",
+    "question_type": "conceptual",
+    "question": "How does CAN bus resolve collisions when two nodes start transmitting simultaneously without losing the winning message?",
+    "reference_answer": "CAN uses non-destructive bitwise arbitration where dominant zero bits override recessive one bits on the shared bus. While sending the arbitration ID, each node monitors the wire; if it transmits a recessive bit and reads dominant, it immediately backs off and becomes a receiver while the lower-ID higher-priority message continues uninterrupted.",
+    "expected_key_points": [
+      "Explains dominant (0) vs recessive (1) wired-AND behavior",
+      "Shows lower numeric ID wins arbitration without corruption",
+      "Notes automatic retransmission by the losing node"
+    ],
+    "common_misconceptions": [
+      "Thinking CAN collides and drops both packets like classic half-duplex Ethernet"
+    ],
+    "follow_ups": [
+      "What happens when a faulty CAN node exceeds its transmit error counter limit?",
+      "Why must both ends of a CAN bus have termination resistors?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-m-003",
+    "category": "technical",
+    "topic": "SPI Clock Polarity and Phase Modes",
+    "skills": [
+      "SPI",
+      "Microcontrollers"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "You bring up a new SPI flash chip, but reads return values shifted by one bit or always `0xFF`. How do CPOL and CPHA settings explain bit-shifted reads?",
+    "reference_answer": "CPOL defines whether the idle clock level is low or high, while CPHA defines whether data is sampled on the leading or trailing clock edge. A mismatch between controller and peripheral causes sampling during data transitions or off by half a cycle, yielding shifted or corrupted bytes.",
+    "expected_key_points": [
+      "Defines CPOL idle polarity and CPHA sampling edge",
+      "Links edge mismatch to off-by-one bit sampling errors",
+      "Checks chip-select timing and maximum clock frequency"
+    ],
+    "common_misconceptions": [
+      "Assuming SPI mode 0 is universal across all peripherals"
+    ],
+    "follow_ups": [
+      "What causes an SPI device to return all `0xFF` or `0x00` even with the right mode?",
+      "How does chip-select setup and hold time affect high-speed SPI?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-m-004",
+    "category": "technical",
+    "topic": "Linker Script Memory Layout and Sections",
+    "skills": [
+      "ARM Architecture",
+      "Firmware Development"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "medium",
+    "question_type": "architecture",
+    "question": "What role does a linker script play in embedded firmware builds, and when do engineers need to customize it?",
+    "reference_answer": "The linker script maps compiler output sections into exact physical flash and RAM address ranges, defines stack/heap boundaries, and exports symbols consumed by startup code. Engineers customize it when partitioning bootloaders and application slots, placing DMA buffers in non-cacheable RAM, or reserving persistent config sectors.",
+    "expected_key_points": [
+      "Maps sections to physical memory regions with exact origins and lengths",
+      "Exports boundary symbols for startup initialization",
+      "Supports custom partitions for bootloaders, DMA buffers, or persistent data"
+    ],
+    "common_misconceptions": [
+      "Assuming changing a header `#define` automatically moves code or buffers in the physical memory map"
+    ],
+    "follow_ups": [
+      "What is the difference between a section's VMA and LMA in a linker script?",
+      "How can linker assertions catch flash overflow at build time?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-m-005",
+    "category": "technical",
+    "topic": "RTOS Mutex vs Binary Semaphore",
+    "skills": [
+      "RTOS",
+      "Embedded C"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "medium",
+    "question_type": "conceptual",
+    "question": "Although both have two states, why should an RTOS mutex rather than a binary semaphore be used to protect a shared peripheral bus?",
+    "reference_answer": "A mutex enforces ownership so only the task that locked it can unlock it and typically supports priority inheritance to bound priority inversion. A binary semaphore has no ownership concept and is better suited for signaling events between an ISR and a task rather than guarding shared mutable resources.",
+    "expected_key_points": [
+      "Explains task ownership semantics of mutexes",
+      "Notes priority inheritance support for mutexes",
+      "Assigns binary semaphores to task/ISR event signaling"
+    ],
+    "common_misconceptions": [
+      "Attempting to take or give a mutex from inside an interrupt service routine"
+    ],
+    "follow_ups": [
+      "Why can recursive mutexes hide poor locking design?",
+      "What alternative avoids locking overhead when passing fixed data between tasks?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-m-006",
+    "category": "technical",
+    "topic": "Memory-Mapped Peripheral Register Access",
+    "skills": [
+      "Embedded C",
+      "ARM Architecture"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "What bugs arise when modifying a single bit inside a memory-mapped hardware register with read-modify-write in C, especially when shared with interrupts or write-1-to-clear bits?",
+    "reference_answer": "Read-modify-write is non-atomic, so an interrupt altering another bit in the same register between the read and write can have its update overwritten. Additionally, write-1-to-clear status registers can accidentally clear unrelated pending flags if written back with untouched 1 bits intact.",
+    "expected_key_points": [
+      "Identifies non-atomic read-modify-write race conditions",
+      "Explains accidental clearing of write-1-to-clear flags",
+      "Uses dedicated atomic set/clear registers or brief critical sections"
+    ],
+    "common_misconceptions": [
+      "Assuming marking a register pointer `volatile` makes read-modify-write operations atomic"
+    ],
+    "follow_ups": [
+      "Why do ARM GPIO peripherals often expose separate BSRR set/reset registers?",
+      "How do C bit-fields behave unpredictably across compilers for hardware registers?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-m-007",
+    "category": "technical",
+    "topic": "Fixed-Point Arithmetic vs Floating-Point",
+    "skills": [
+      "C",
+      "Microcontrollers"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "medium",
+    "question_type": "conceptual",
+    "question": "On a microcontroller without a hardware FPU, when is fixed-point arithmetic preferable to software floating-point, and what pitfalls must you guard against?",
+    "reference_answer": "Fixed-point uses native integer ALU instructions, delivering deterministic speed and lower code size for control loops and DSP filters on FPU-less cores. Engineers must track scaling factors carefully, prevent intermediate multiplication overflow using wider integer types, and manage rounding and saturation explicitly.",
+    "expected_key_points": [
+      "Explains integer ALU speed and flash savings without an FPU",
+      "Highlights overflow risk and need for wider intermediates",
+      "Mentions explicit scaling, rounding, and saturation"
+    ],
+    "common_misconceptions": [
+      "Assuming floating-point is impossible on FPU-less MCUs rather than just slower and larger"
+    ],
+    "follow_ups": [
+      "What is Q15 fixed-point format and how do you handle multiplication shifting?",
+      "When does software floating-point remain the better engineering choice?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-h-001",
+    "category": "technical",
+    "topic": "Memory Protection Unit Isolation Design",
+    "skills": [
+      "ARM Architecture",
+      "RTOS"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "How would you use an ARM Cortex-M Memory Protection Unit (MPU) to isolate untrusted or fault-prone firmware tasks without the overhead of a full MMU?",
+    "reference_answer": "Partition flash and RAM into aligned regions matching hardware MPU constraints, granting unprivileged tasks access strictly to their own stack, private data, and required peripherals while marking code execute-only or read-only. Place guard regions below task stacks to trap overflows immediately as MemManage faults rather than letting silent corruption propagate.",
+    "expected_key_points": [
+      "Configures least-privilege per-task MPU regions and unprivileged mode",
+      "Places stack guard regions to catch overflows deterministically",
+      "Accounts for region count limits and power-of-two alignment rules"
+    ],
+    "common_misconceptions": [
+      "Expecting an MPU to provide virtual memory address translation like an MMU"
+    ],
+    "follow_ups": [
+      "How does MPU reconfiguration affect RTOS context-switch latency?",
+      "Why is marking SRAM non-executable a useful hardening step?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-h-002",
+    "category": "technical",
+    "topic": "Embedded Linux Device Tree and Driver Binding",
+    "skills": [
+      "Embedded Linux",
+      "Firmware Development"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Explain how the Linux Device Tree decouples board-specific hardware descriptions from kernel driver code, and how driver probing uses it.",
+    "reference_answer": "The Device Tree describes hardware topology, register base addresses, interrupts, clocks, and pin muxing in a structured blob passed by the bootloader to the kernel. At boot, the kernel parses node `compatible` strings to match and probe platform drivers, allowing one driver binary to support many board revisions with different Device Tree files.",
+    "expected_key_points": [
+      "Separates board description data from reusable kernel driver logic",
+      "Explains `compatible` string matching during driver probe",
+      "Handles deferred probing when clock or regulator dependencies load later"
+    ],
+    "common_misconceptions": [
+      "Treating the Device Tree as executable driver code rather than hardware configuration metadata"
+    ],
+    "follow_ups": [
+      "How do Device Tree overlays help support modular expansion hats?",
+      "What common symptoms appear when a pinctrl or clock phandle is misconfigured?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-h-003",
+    "category": "technical",
+    "topic": "Multicore IPC and Shared Memory Barriers",
+    "skills": [
+      "ARM Architecture",
+      "Embedded C"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "In an asymmetric dual-core SoC (e.g., Cortex-A running Linux and Cortex-M running an RTOS), how do you make shared-memory inter-processor communication reliable?",
+    "reference_answer": "Reserve a non-cacheable shared region or explicitly clean and invalidate cache lines around buffer handoffs, paired with hardware mailbox/doorbell interrupts to avoid busy polling. Use memory barriers (`DMB`/`DSB`) when updating producer and consumer indices so writes to payload buffers become visible before the ready flag is observed.",
+    "expected_key_points": [
+      "Addresses cache coherency via non-cacheable regions or explicit maintenance",
+      "Uses memory barriers to enforce write visibility ordering",
+      "Pairs lock-free rings with hardware mailbox interrupts"
+    ],
+    "common_misconceptions": [
+      "Assuming marking a shared struct `volatile` prevents CPU reordering or stale cache lines across cores"
+    ],
+    "follow_ups": [
+      "How does the RPMsg framework simplify heterogeneous multicore messaging?",
+      "What recovery mechanism handles one core rebooting while the other stays running?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-h-004",
+    "category": "technical",
+    "topic": "Boot Time Optimization in Embedded Linux",
+    "skills": [
+      "Embedded Linux",
+      "Firmware Development"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "An embedded Linux appliance takes 18 seconds to become ready, but the product requires under 3 seconds. How would you systematically measure and reduce boot time?",
+    "reference_answer": "Instrument each boot stage—ROM, bootloader, kernel, init, and application—using timestamps before optimizing anything. Then trim unused drivers and bootloader delays, switch to faster kernel compression or XIP, defer non-critical services until after the primary UI/control loop starts, and minimize root filesystem I/O.",
+    "expected_key_points": [
+      "Profiles every stage separately before applying optimizations",
+      "Strips unnecessary drivers, debug consoles, and bootloader timeouts",
+      "Defers non-critical services to parallelize user-visible readiness"
+    ],
+    "common_misconceptions": [
+      "Focusing only on application code while ignoring multi-second bootloader delays and synchronous init dependencies"
+    ],
+    "follow_ups": [
+      "How does Falcon mode in U-Boot shorten kernel startup?",
+      "What trade-offs come with moving drivers from built-in to loadable modules?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-h-005",
+    "category": "technical",
+    "topic": "Safety-Critical Firmware Coding Standards",
+    "skills": [
+      "C",
+      "Firmware Development"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "When building firmware for automotive or medical safety domains, why do teams enforce strict C subsets such as MISRA C alongside static analysis and traceability?",
+    "reference_answer": "Standard C leaves many behaviors implementation-defined or undefined, which can trigger silent bugs under different optimizations or compilers. Safety subsets restrict error-prone constructs like dynamic allocation, unbounded recursion, and implicit conversions, while automated static analysis and requirement-to-test traceability provide verifiable evidence of compliance.",
+    "expected_key_points": [
+      "Avoids undefined/implementation-defined C behaviors",
+      "Restricts dynamic allocation and unbounded loops/recursion",
+      "Pairs static analysis with documented deviation tracking and traceability"
+    ],
+    "common_misconceptions": [
+      "Treating zero MISRA warnings as proof that firmware logic satisfies system safety requirements"
+    ],
+    "follow_ups": [
+      "How should teams manage justified deviations from a coding standard?",
+      "Why does compiler version qualification matter in safety-critical projects?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-h-006",
+    "category": "technical",
+    "topic": "Deterministic Memory Pool Allocators",
+    "skills": [
+      "C++",
+      "Embedded C"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Why is general-purpose `malloc`/`free` avoided in long-running real-time firmware, and how does a fixed-block memory pool allocator solve those problems?",
+    "reference_answer": "General-purpose heaps suffer from external fragmentation and non-deterministic allocation latency over months of uptime, risking unexpected out-of-memory failures. Fixed-block memory pools pre-allocate uniform slots at boot and manage them via an O(1) free list, guaranteeing bounded timing and eliminating external fragmentation.",
+    "expected_key_points": [
+      "Explains external fragmentation and variable latency of general heaps",
+      "Describes O(1) free-list allocation from fixed-size blocks",
+      "Notes internal fragmentation trade-off and pool sizing analysis"
+    ],
+    "common_misconceptions": [
+      "Assuming a system with abundant free total bytes cannot fail a `malloc` due to fragmentation"
+    ],
+    "follow_ups": [
+      "How do you handle pool exhaustion safely in a critical pipeline?",
+      "When might multiple tiered pool sizes make sense?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-h-007",
+    "category": "technical",
+    "topic": "High-Speed Signal Integrity and Termination",
+    "skills": [
+      "Digital Electronics",
+      "SPI"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "A high-speed SPI bus works reliably on a short bench jumper setup but exhibits occasional bit flips on a longer PCB trace. What signal-integrity issues should you investigate?",
+    "reference_answer": "Fast signal edge rates turn longer traces into transmission lines where impedance mismatches create reflections, overshoot, and ringing near logic thresholds. Check ground return continuity, add series source termination near the driver, shorten stubs, and lower drive strength or slew rate if supported by the MCU.",
+    "expected_key_points": [
+      "Recognizes edge-rate reflections and impedance mismatches",
+      "Inspects overshoot/ringing with a high-bandwidth oscilloscope",
+      "Applies series termination, solid ground returns, or lower drive strength"
+    ],
+    "common_misconceptions": [
+      "Assuming only clock frequency, rather than edge rise time, governs transmission-line behavior"
+    ],
+    "follow_ups": [
+      "Why do ground-plane splits underneath high-speed lines worsen crosstalk and EMI?",
+      "How can reducing GPIO drive strength sometimes improve reliability?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-h-008",
+    "category": "technical",
+    "topic": "Crash Telemetry and Core Dump Retention",
+    "skills": [
+      "Firmware Development",
+      "ARM Architecture"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Design a lightweight field crash-reporting mechanism for a headless microcontroller product with no attached debugger.",
+    "reference_answer": "On a fatal fault or assert, capture CPU registers, fault status words, firmware build ID, and a compact stack snapshot into a `.noinit` RAM section or reserved flash page before resetting. On the next healthy boot, validate the record CRC, upload it over the telemetry channel with rate limits, and symbolize addresses offline using the archived ELF file.",
+    "expected_key_points": [
+      "Persists compact fault context across resets with CRC validation",
+      "Includes exact firmware build ID for offline symbolization",
+      "Guards against infinite crash-upload boot loops"
+    ],
+    "common_misconceptions": [
+      "Attempting to run complex network uploads directly inside a fault handler"
+    ],
+    "follow_ups": [
+      "How do you prevent flash wear-out if a device repeatedly crashes?",
+      "Why must ELF symbol files be archived per released firmware version?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-h-009",
+    "category": "technical",
+    "topic": "Mixed-Criticality Architecture and Hypervisors",
+    "skills": [
+      "Embedded Linux",
+      "RTOS"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "How do embedded systems safely consolidate a rich UI running Linux alongside a strict real-time control loop on the same hardware platform?",
+    "reference_answer": "Use spatial and temporal partitioning via a lightweight Type-1 hypervisor or heterogeneous multicore SoC so the real-time OS owns dedicated CPU cores, timers, and peripherals while Linux runs isolated. Define narrow validated IPC channels and ensure Linux crashes or heavy loads cannot starve or corrupt the control domain.",
+    "expected_key_points": [
+      "Isolates CPU cores, memory, and peripherals between domains",
+      "Prevents memory-bandwidth or interrupt contention from harming determinism",
+      "Supports independent rebooting of the non-critical domain"
+    ],
+    "common_misconceptions": [
+      "Assuming a standard Linux user-space process with high priority matches isolated RTOS determinism"
+    ],
+    "follow_ups": [
+      "How does shared last-level cache contention undermine temporal isolation?",
+      "When is a separate safety MCU still preferable to consolidating on one SoC?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-h-010",
+    "category": "technical",
+    "topic": "Brownout Detection and Safe Shutdown Sequencing",
+    "skills": [
+      "Microcontrollers",
+      "Digital Electronics"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "When power begins drooping on a battery-powered or industrial controller, how do hardware brownout detection and firmware shutdown sequencing protect state and actuators?",
+    "reference_answer": "Configure an early power-fail warning threshold above the hard brownout reset voltage so firmware receives time while bulk capacitance holds up rails. On warning, immediately disable high-current peripherals and place actuators into a safe state, then flush minimal CRC-protected state before waiting cleanly for reset or recovery.",
+    "expected_key_points": [
+      "Uses early voltage warning above the hard reset threshold",
+      "Places physical outputs in safe state and sheds load immediately",
+      "Avoids starting slow flash erases without guaranteed hold-up energy"
+    ],
+    "common_misconceptions": [
+      "Waiting until the brownout reset fires to start saving state or shutting down actuators"
+    ],
+    "follow_ups": [
+      "How do you size bulk capacitors for a required graceful-shutdown window?",
+      "What causes repeated brownout-reboot oscillation under high startup inrush current?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-h-011",
+    "category": "technical",
+    "topic": "Cross-Compilation Reproducible Firmware Builds",
+    "skills": [
+      "Firmware Development",
+      "Embedded Linux"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "What practices ensure that an embedded firmware binary built today matches bit-for-bit if rebuilt on another machine years later?",
+    "reference_answer": "Pin exact compiler toolchain versions, SDK dependencies, and build scripts inside immutable container images. Eliminate non-deterministic inputs such as embedded timestamps, absolute host paths, and unsorted linker input lists, then verify build reproducibility by comparing output checksums across clean CI runs.",
+    "expected_key_points": [
+      "Pins toolchain, libraries, and build environment in containers",
+      "Removes timestamps, host paths, and non-deterministic ordering",
+      "Verifies identical SHA-256 outputs across independent builds"
+    ],
+    "common_misconceptions": [
+      "Assuming tagging source code in Git alone guarantees identical binary builds"
+    ],
+    "follow_ups": [
+      "How does `__DATE__` or `__TIME__` break binary reproducibility?",
+      "Why do reproducible builds strengthen supply-chain integrity verification?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-h-012",
+    "category": "technical",
+    "topic": "Real-Time Control Loop Jitter Mitigation",
+    "skills": [
+      "RTOS",
+      "Microcontrollers"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "debugging",
+    "question": "A 10 kHz motor-control loop meets its average execution time easily, yet exhibits occasional jitter that destabilizes current regulation. How do you diagnose and eliminate the jitter?",
+    "reference_answer": "Toggle a debug GPIO around the loop ISR and measure worst-case latency spread with an oscilloscope or hardware cycle counter rather than relying on averages. Eliminate sources of interference by giving the control ISR highest interrupt priority, minimizing flash wait states or placing hot code in tightly coupled RAM, and removing long critical sections elsewhere.",
+    "expected_key_points": [
+      "Measures worst-case timing spread rather than average execution time",
+      "Isolates control interrupt priority and eliminates blocking critical sections",
+      "Uses TCM/RAM placement or cache locking to reduce fetch variance"
+    ],
+    "common_misconceptions": [
+      "Assuming low average CPU load guarantees deterministic loop timing"
+    ],
+    "follow_ups": [
+      "How do flash erase/program operations introduce hidden stalls on single-bank MCUs?",
+      "What advantage does hardware-triggered ADC sampling provide over software-triggered reads?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-h-013",
+    "category": "technical",
+    "topic": "Hardware Abstraction Layer Portability Trade-offs",
+    "skills": [
+      "C++",
+      "Firmware Development"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "When designing a Hardware Abstraction Layer (HAL) to share application firmware across two different microcontroller families, how do you avoid leaky or overly slow abstractions?",
+    "reference_answer": "Abstract at the business-intent boundary (e.g., motor torque or storage record) rather than mirroring every register of one vendor's peripheral. Favor static compile-time dispatch or thin inline wrappers on resource-constrained targets, and keep unit-testable domain logic completely decoupled from vendor headers so it runs on host CI.",
+    "expected_key_points": [
+      "Designs interfaces around product capabilities instead of single-vendor registers",
+      "Balances portability with flash/cycle overhead using compile-time binding",
+      "Enables off-target host unit testing of core firmware logic"
+    ],
+    "common_misconceptions": [
+      "Assuming a generic lowest-common-denominator HAL exposes zero-cost access to specialized DMA or timer features"
+    ],
+    "follow_ups": [
+      "When are function-pointer vtables justified versus CMake-selected compile-time implementations?",
+      "How do you handle a hardware feature that exists on only one target SKU?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-emb-h-014",
+    "category": "technical",
+    "topic": "Post-Silicon Bring-Up and Fault Isolation",
+    "skills": [
+      "Microcontrollers",
+      "Digital Electronics"
+    ],
+    "roles": [
+      "Embedded Software Engineer"
+    ],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "A brand-new PCB revision arrives from fabrication and fails to run even a blinky firmware image. Walk through a disciplined hardware-software bring-up sequence.",
+    "reference_answer": "Before powering up, perform visual inspection and continuity checks for shorts on power rails, then apply current-limited power while verifying supply voltages and ripple. Confirm reset release, clock oscillation, and SWD/JTAG debug probe connectivity before loading a minimal image that tests each peripheral subsystem incrementally.",
+    "expected_key_points": [
+      "Checks shorts and uses current-limited power sequencing first",
+      "Validates rails, reset line, clocks, and debug interface before firmware",
+      "Brings up subsystems incrementally with known-good minimal test code"
+    ],
+    "common_misconceptions": [
+      "Flashing the full production application immediately onto an unverified first-revision board"
+    ],
+    "follow_ups": [
+      "What common schematic errors cause SWD/JTAG debuggers to fail to connect?",
+      "How do you separate a silicon boot-pin configuration issue from a dead oscillator?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-e-001",
+    "category": "technical",
+    "topic": "Analog vs Digital Sensor Interfacing",
+    "skills": [
+      "Sensor Interfacing",
+      "Embedded C"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "How does interfacing with an analog output sensor differ from using a digital I2C or SPI sensor in an IoT node?",
+    "reference_answer": "Analog sensors output a continuous voltage that must be conditioned and read by an ADC, making long wires susceptible to noise and requiring calibration curves in firmware. Digital sensors integrate signal conditioning and ADCs internally, sending structured calibrated data over serial buses with simpler wiring and better noise immunity.",
+    "expected_key_points": [
+      "Contrasts continuous voltage/ADC sampling with digital bus packets",
+      "Notes analog noise susceptibility and calibration needs",
+      "Highlights cost, power, and bus-sharing trade-offs"
+    ],
+    "common_misconceptions": [
+      "Assuming digital sensors are always lower power or faster to sample than simple analog sensors"
+    ],
+    "follow_ups": [
+      "What extra signal conditioning might a tiny analog bridge sensor need before an MCU ADC?",
+      "How does bus capacitance limit wire length on I2C sensors?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-e-002",
+    "category": "technical",
+    "topic": "ESP32 Deep Sleep vs Light Sleep",
+    "skills": [
+      "ESP32",
+      "Embedded C"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "On an ESP32 battery-powered node, how do light sleep and deep sleep differ in power draw, memory retention, and wake-up behavior?",
+    "reference_answer": "Light sleep pauses the CPU and clocks while preserving RAM state so execution resumes quickly where it left off, yielding moderate power savings. Deep sleep shuts down most domains including Wi-Fi and main SRAM, dropping current drastically, but waking behaves like a reboot with only small RTC memory preserved.",
+    "expected_key_points": [
+      "Contrasts RAM retention and resume behavior vs reboot from deep sleep",
+      "Notes drastically lower current draw in deep sleep",
+      "Mentions RTC memory and wake-source options"
+    ],
+    "common_misconceptions": [
+      "Expecting normal global variables in SRAM to survive an ESP32 deep sleep cycle"
+    ],
+    "follow_ups": [
+      "Why is Wi-Fi reconnection time often the biggest energy cost after deep sleep?",
+      "Which wake-up sources work in deep sleep?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-e-003",
+    "category": "technical",
+    "topic": "Arduino vs Bare-Metal vs RTOS Frameworks",
+    "skills": [
+      "Arduino",
+      "Embedded C"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "scenario",
+    "question": "How do you decide whether to build an IoT firmware project using Arduino, a vendor RTOS SDK, or bare-metal C?",
+    "reference_answer": "Arduino excels for rapid prototyping and proof-of-concept builds thanks to abundant libraries and simple setup. Vendor RTOS SDKs are preferred for connected production products needing concurrent networking, power management, and OTA support, while bare-metal C fits ultra-constrained cost-sensitive nodes with tight deterministic timing.",
+    "expected_key_points": [
+      "Matches Arduino to rapid prototyping and ecosystem speed",
+      "Matches RTOS SDK to production connectivity and multitasking",
+      "Matches bare-metal C to minimal footprint and deterministic timing"
+    ],
+    "common_misconceptions": [
+      "Assuming Arduino prototypes can be deployed unchanged to large production fleets without hardening"
+    ],
+    "follow_ups": [
+      "What hidden blocking calls in Arduino libraries can hurt responsiveness?",
+      "How does a vendor SDK simplify secure Wi-Fi and TLS integration?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-e-004",
+    "category": "technical",
+    "topic": "Raspberry Pi vs Microcontroller Role Selection",
+    "skills": [
+      "Raspberry Pi",
+      "ESP32"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "scenario",
+    "question": "When architecting a smart building system, which tasks belong on a Raspberry Pi-class gateway versus low-cost microcontroller sensor nodes?",
+    "reference_answer": "Microcontrollers are ideal for battery-powered sensing, deterministic PWM/IO control, and low-cost mass deployment with instant boot. A Raspberry Pi-class Linux device suits gateway aggregation, local databases, web dashboards, video processing, and complex networking where higher power draw and OS maintenance are acceptable.",
+    "expected_key_points": [
+      "Assigns low-power real-time sensing to microcontrollers",
+      "Assigns compute-heavy aggregation and rich OS services to Raspberry Pi",
+      "Notes boot time, power budget, and OS patching differences"
+    ],
+    "common_misconceptions": [
+      "Using a full Linux single-board computer to read a single battery-powered temperature sensor"
+    ],
+    "follow_ups": [
+      "How do sudden power cuts affect a Raspberry Pi differently from a microcontroller?",
+      "Why do many IoT architectures pair both tiers together?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-e-005",
+    "category": "technical",
+    "topic": "REST APIs vs Push Protocols for IoT Commands",
+    "skills": [
+      "REST APIs",
+      "MQTT"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "If a cloud backend needs to toggle a smart relay behind a home router immediately, why is a persistent push protocol usually preferred over periodic REST polling?",
+    "reference_answer": "Devices behind NAT cannot easily accept unsolicited inbound HTTP requests, so REST requires frequent polling that wastes bandwidth, battery, and server capacity while adding latency. A persistent outbound connection such as MQTT lets the broker push commands immediately over the existing session.",
+    "expected_key_points": [
+      "Explains NAT traversal constraint on inbound HTTP",
+      "Contrasts polling overhead and latency with persistent broker push",
+      "Notes keep-alive maintenance cost for persistent connections"
+    ],
+    "common_misconceptions": [
+      "Assuming REST APIs have no place in IoT architectures at all"
+    ],
+    "follow_ups": [
+      "Where do REST APIs remain a great fit in an IoT platform?",
+      "What happens to queued commands when a device is temporarily offline?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-e-006",
+    "category": "technical",
+    "topic": "Wi-Fi vs BLE vs LoRa Selection Criteria",
+    "skills": [
+      "Computer Networks",
+      "ESP32"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "How would you choose between Wi-Fi, Bluetooth Low Energy (BLE), and LoRa for a new connected sensor product?",
+    "reference_answer": "Wi-Fi delivers high throughput and direct IP connectivity where mains power and routers are available, but consumes high energy. BLE fits short-range, low-power phone-paired wearables and commissioning, while LoRa supports multi-kilometer links with tiny payloads and multi-year battery life.",
+    "expected_key_points": [
+      "Contrasts bandwidth, range, power, and infrastructure needs",
+      "Notes BLE advantage for smartphone onboarding and local control",
+      "Matches LoRa to sparse long-range telemetry"
+    ],
+    "common_misconceptions": [
+      "Assuming LoRa can transmit firmware blobs or audio at Wi-Fi-like speeds"
+    ],
+    "follow_ups": [
+      "Why do many Wi-Fi IoT products still include BLE for initial setup?",
+      "What regulatory factor limits how frequently a LoRa node may transmit?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-e-007",
+    "category": "technical",
+    "topic": "Sensor Calibration and Drift Basics",
+    "skills": [
+      "Sensor Interfacing",
+      "Python"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "Why can two identical IoT sensors placed side by side report slightly different readings, and how do offset/gain calibration and drift tracking address it?",
+    "reference_answer": "Manufacturing tolerances, temperature sensitivity, and aging introduce both zero-offset bias and slope-gain errors between sensors. Applying factory or field calibration coefficients against a known reference corrects initial error, while tracking long-term drift alerts operators when recalibration or replacement is due.",
+    "expected_key_points": [
+      "Distinguishes offset error, gain error, and time-based drift",
+      "Explains one-point vs two-point reference calibration",
+      "Mentions storing calibration constants per device safely"
+    ],
+    "common_misconceptions": [
+      "Assuming averaging multiple noisy samples eliminates systematic calibration bias"
+    ],
+    "follow_ups": [
+      "Should calibration coefficients be applied on the device or in the cloud pipeline?",
+      "Why is raw uncalibrated data useful to keep during early field trials?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-e-008",
+    "category": "technical",
+    "topic": "GPIO Voltage Level Shifting Safety",
+    "skills": [
+      "Sensor Interfacing",
+      "ESP32"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "debugging",
+    "question": "What happens if you connect a 5V sensor output directly to a 3.3V ESP32 or Raspberry Pi GPIO pin, and how do you interface them safely?",
+    "reference_answer": "Driving 5V directly into a non-5V-tolerant 3.3V input stresses ESD protection diodes and can permanently damage the pin or entire SoC. Use a resistor voltage divider for simple unidirectional signals or a dedicated level shifter matched to the bus speed and bidirectionality (such as MOSFET-based shifters for I2C).",
+    "expected_key_points": [
+      "Explains permanent damage risk to 3.3V non-tolerant inputs",
+      "Uses voltage dividers for slow unidirectional signals",
+      "Selects bidirectional level shifters for I2C or active buffers for fast SPI"
+    ],
+    "common_misconceptions": [
+      "Assuming a resistor divider always works reliably for high-speed bidirectional buses"
+    ],
+    "follow_ups": [
+      "Can a 3.3V output reliably trigger a 5V TTL vs CMOS logic input high?",
+      "Why must both boards share a common ground reference?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-e-009",
+    "category": "technical",
+    "topic": "MQTT Keep-Alive and Session Heartbeats",
+    "skills": [
+      "MQTT",
+      "Computer Networks"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "easy",
+    "question_type": "conceptual",
+    "question": "How does the MQTT keep-alive interval help a broker detect silently disconnected devices, and what trade-off guides choosing its value?",
+    "reference_answer": "When no packets are exchanged within the negotiated keep-alive interval, the client sends a lightweight PINGREQ and expects a PINGRESP so half-open TCP drops are detected cleanly. A short interval detects outages faster but consumes extra radio power and data, whereas a long interval saves battery at the cost of stale presence status.",
+    "expected_key_points": [
+      "Explains PINGREQ/PINGRESP heartbeat on idle connections",
+      "Detects half-open drops caused by NAT or cellular timeouts",
+      "Balances faster offline detection against battery and cellular data cost"
+    ],
+    "common_misconceptions": [
+      "Assuming TCP immediately notifies the broker whenever a remote IoT node loses power"
+    ],
+    "follow_ups": [
+      "Why should keep-alive stay shorter than the carrier's NAT idle timeout?",
+      "How does keep-alive relate to publishing a Last Will and Testament message?"
+    ],
+    "estimated_seconds": 90,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-m-001",
+    "category": "technical",
+    "topic": "Sensor Noise Filtering Techniques",
+    "skills": [
+      "Sensor Interfacing",
+      "Embedded C"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "An ultrasonic distance sensor on a tank monitor occasionally emits sudden outlier spikes. How would you filter noise on a microcontroller without adding excessive lag?",
+    "reference_answer": "A small rolling median filter strips isolated impulse spikes completely without pulling the output toward the bogus value like a simple moving average does. Combining median rejection with an exponential moving average (EMA) or rate-of-change clamp yields smooth, responsive tracking with minimal RAM and CPU cost.",
+    "expected_key_points": [
+      "Uses median filter to reject isolated outlier spikes",
+      "Applies exponential moving average for low-RAM smoothing",
+      "Balances smoothing strength against response lag"
+    ],
+    "common_misconceptions": [
+      "Assuming a wide simple moving average removes single huge spikes cleanly"
+    ],
+    "follow_ups": [
+      "When would you consider a complementary or simple 1D Kalman filter instead?",
+      "How should firmware handle a sustained series of out-of-range readings?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-m-002",
+    "category": "technical",
+    "topic": "NTP Clock Synchronization on Constrained Devices",
+    "skills": [
+      "Computer Networks",
+      "ESP32"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "debugging",
+    "question": "An ESP32 fails TLS certificate validation on boot and logs timestamps from 1970. Why does accurate wall-clock time matter, and how do you handle offline startups?",
+    "reference_answer": "Microcontrollers lack battery-backed RTCs, so wall-clock time resets on cold boot, breaking TLS certificate validity checks and producing misaligned telemetry timestamps. Sync via NTP over UDP once connectivity arrives, use an external RTC chip if offline TLS or accurate offline timestamps are mandatory, and track uptime via a monotonic clock.",
+    "expected_key_points": [
+      "Links missing wall-clock time to TLS validation failures",
+      "Uses NTP sync on connect and monotonic clocks for intervals",
+      "Considers hardware RTC or server-side timestamp fallback when offline"
+    ],
+    "common_misconceptions": [
+      "Computing sleep or retry durations using wall-clock time that can jump during NTP sync"
+    ],
+    "follow_ups": [
+      "Why is NTP itself unauthenticated by default and what risk does that introduce?",
+      "How should cloud ingestion tag buffered records lacking reliable device time?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-m-003",
+    "category": "technical",
+    "topic": "BLE GATT Profiles and Notifications",
+    "skills": [
+      "ESP32",
+      "Sensor Interfacing"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "conceptual",
+    "question": "In Bluetooth Low Energy (BLE), how are Services and Characteristics structured in GATT, and when should a sensor use Notifications instead of client polling?",
+    "reference_answer": "GATT organizes data hierarchically into Services containing typed Characteristics identified by UUIDs with read, write, notify, or indicate properties. Notifications let the peripheral push updates only when values change, avoiding wasted radio events from polling; Indications add application-level acknowledgments when delivery confirmation matters.",
+    "expected_key_points": [
+      "Explains GATT hierarchy of Services, Characteristics, and UUIDs",
+      "Prefers Notifications over read polling for battery efficiency",
+      "Distinguishes unacknowledged Notifications from acknowledged Indications"
+    ],
+    "common_misconceptions": [
+      "Ignoring BLE MTU size limits and sending oversized JSON strings in a single notification"
+    ],
+    "follow_ups": [
+      "How do connection interval and slave latency trade off throughput against battery life?",
+      "Why is pairing/bonding needed before exposing writable configuration characteristics?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-m-004",
+    "category": "technical",
+    "topic": "CoAP vs MQTT for Constrained Networks",
+    "skills": [
+      "MQTT",
+      "REST APIs"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "conceptual",
+    "question": "How does CoAP differ from MQTT in transport layer, interaction model, and ideal IoT deployment scenarios?",
+    "reference_answer": "CoAP runs over UDP using a compact REST-like request/response model with optional DTLS security and an Observe extension, keeping packet headers tiny on lossy low-power meshes. MQTT runs over TCP using a persistent brokered pub/sub model, simplifying fan-out, presence tracking, and firewall traversal for always-connected or intermittent IP devices.",
+    "expected_key_points": [
+      "Contrasts UDP REST-like CoAP with TCP pub/sub MQTT",
+      "Notes header overhead and DTLS vs TLS trade-offs",
+      "Matches CoAP to constrained meshes and MQTT to brokered cloud fleets"
+    ],
+    "common_misconceptions": [
+      "Assuming CoAP lacks reliability because it uses UDP"
+    ],
+    "follow_ups": [
+      "How do CoAP Confirmable and Non-confirmable messages work?",
+      "Why do gateways often translate CoAP inside a mesh to MQTT toward the cloud?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-m-005",
+    "category": "technical",
+    "topic": "Raspberry Pi SD Card Wear Mitigation",
+    "skills": [
+      "Raspberry Pi",
+      "Python"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "architecture",
+    "question": "Field-deployed Raspberry Pi gateways frequently fail due to corrupted or worn-out microSD cards. What architectural steps prevent SD card failures?",
+    "reference_answer": "Mount the root filesystem read-only with overlayfs so unexpected power losses cannot corrupt OS files, and move volatile logs or temp files into RAM-backed `tmpfs`. Batch writes before flushing to industrial high-endurance storage or eMMC/NVMe, and size power supplies properly to avoid brownout corruption.",
+    "expected_key_points": [
+      "Uses read-only root filesystem with overlayfs",
+      "Directs high-churn logs and temp files to `tmpfs`",
+      "Upgrades to industrial endurance storage or eMMC and stabilizes power"
+    ],
+    "common_misconceptions": [
+      "Thinking disabling swap alone solves continuous write-wear from verbose application logging"
+    ],
+    "follow_ups": [
+      "How do you handle persistent application state when the root OS is read-only?",
+      "What SQLite settings improve durability under sudden power loss?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-m-006",
+    "category": "technical",
+    "topic": "Idempotent Command Handling on Edge Devices",
+    "skills": [
+      "MQTT",
+      "REST APIs"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "scenario",
+    "question": "Over flaky cellular links, a cloud service retries a command to dispense water or toggle a lock, causing the device to execute it twice. How do you make device commands idempotent?",
+    "reference_answer": "Attach a unique command ID (and optional expiration timestamp) to every request, and have the device record recently processed IDs in persistent state so duplicates return the prior result without re-actuating. Prefer absolute desired states (e.g., `set_locked=true`) over relative toggles whenever practical.",
+    "expected_key_points": [
+      "Uses unique command IDs with bounded deduplication cache",
+      "Prefers absolute target state over relative toggle commands",
+      "Includes command TTL/expiry to drop stale delayed actions"
+    ],
+    "common_misconceptions": [
+      "Assuming MQTT QoS 1 prevents duplicate command execution on the device"
+    ],
+    "follow_ups": [
+      "How do you size the deduplication window on a device with limited flash?",
+      "Why should actuators acknowledge actual measured state rather than just command receipt?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-m-007",
+    "category": "technical",
+    "topic": "ESP32 Dual-Core Task Pinning",
+    "skills": [
+      "ESP32",
+      "Embedded C"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "architecture",
+    "question": "When building a responsive ESP32 product that runs both Wi-Fi/MQTT networking and time-sensitive sensor sampling, how should you partition work across its two CPU cores?",
+    "reference_answer": "Keep protocol-stack tasks such as Wi-Fi and Bluetooth on their default core while pinning deterministic sensor sampling, display rendering, or control loops to the second core. Communicate between cores exclusively through thread-safe queues or ring buffers to avoid race conditions and prevent heavy network bursts from causing sampling jitter.",
+    "expected_key_points": [
+      "Isolates wireless stack bursts from real-time application tasks",
+      "Uses thread-safe queues or ring buffers for inter-core data",
+      "Watches stack sizes and avoids triggering the task watchdog"
+    ],
+    "common_misconceptions": [
+      "Pinning a tight busy-loop to a core without yielding and starving the idle task watchdog"
+    ],
+    "follow_ups": [
+      "Why is calling heavy TLS formatting inside a high-priority sensor task risky?",
+      "How do you diagnose which core is experiencing watchdog resets?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-m-008",
+    "category": "technical",
+    "topic": "Cellular IoT LTE-M vs NB-IoT Trade-offs",
+    "skills": [
+      "Computer Networks",
+      "Sensor Interfacing"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "conceptual",
+    "question": "Compare LTE-M and NB-IoT for a fleet of remote utility meters versus mobile asset trackers.",
+    "reference_answer": "NB-IoT targets stationary, deep-indoor devices sending tiny infrequent payloads with maximum coverage and minimal modem cost, but has higher latency and limited handover support. LTE-M provides higher throughput, lower latency, and full mobility handovers across towers, making it better suited for moving trackers and larger firmware updates.",
+    "expected_key_points": [
+      "Matches NB-IoT to stationary deep-indoor low-bandwidth telemetry",
+      "Matches LTE-M to mobile tracking, lower latency, and OTA updates",
+      "Mentions power-saving modes like PSM and eDRX"
+    ],
+    "common_misconceptions": [
+      "Assuming NB-IoT and LTE-M have identical carrier coverage and roaming availability globally"
+    ],
+    "follow_ups": [
+      "How does Power Saving Mode (PSM) affect cloud-initiated downlink commands?",
+      "Why is multi-mode modem support often chosen for global deployments?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-m-009",
+    "category": "technical",
+    "topic": "Local LAN Fallback When Cloud Unreachable",
+    "skills": [
+      "MQTT",
+      "REST APIs"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "medium",
+    "question_type": "architecture",
+    "question": "A smart HVAC controller becomes unusable whenever the building's ISP goes down. How would you design local-first operation with seamless cloud resynchronization?",
+    "reference_answer": "Keep core scheduling, safety limits, and control loops executing autonomously on the edge device or local gateway rather than relying on cloud round-trips. Expose authenticated local LAN control (e.g., local API or broker) during outages, buffer telemetry locally, and reconcile state conflicts cleanly once WAN connectivity returns.",
+    "expected_key_points": [
+      "Executes critical automation and safety logic locally",
+      "Supports authenticated local control during WAN outages",
+      "Reconciles buffered telemetry and state changes on reconnect"
+    ],
+    "common_misconceptions": [
+      "Designing local fallback with zero authentication, creating an open LAN control risk"
+    ],
+    "follow_ups": [
+      "How should conflicting changes made locally and in the cloud during an outage be resolved?",
+      "What visual or API indicator should tell users the device is operating in offline mode?"
+    ],
+    "estimated_seconds": 120,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-h-001",
+    "category": "technical",
+    "topic": "Multi-Protocol IoT Gateway Architecture",
+    "skills": [
+      "Raspberry Pi",
+      "MQTT"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Design a field gateway that bridges legacy Modbus RTU, BLE, and Zigbee sensors into a unified, resilient cloud MQTT pipeline.",
+    "reference_answer": "Decouple each southbound field protocol into its own isolated adapter process that normalizes readings into a versioned canonical internal schema with device metadata and quality flags. Feed normalized events into a durable local queue before a single northbound publisher forwards batched, compressed messages over mTLS MQTT with backpressure handling.",
+    "expected_key_points": [
+      "Isolates southbound protocol adapters from northbound cloud transport",
+      "Normalizes diverse sensors into a versioned canonical schema",
+      "Uses durable local buffering and backpressure for outage resilience"
+    ],
+    "common_misconceptions": [
+      "Writing a monolithic script where a stalled serial sensor freezes cloud publishing for all other protocols"
+    ],
+    "follow_ups": [
+      "How do you push adapter configuration updates remotely without disrupting healthy protocols?",
+      "What health metrics should the gateway publish about each southbound bus?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-h-002",
+    "category": "technical",
+    "topic": "Edge ML Inference Under Memory Constraints",
+    "skills": [
+      "ESP32",
+      "Python"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "You need to deploy an acoustic anomaly detector directly on a microcontroller with 512 KB RAM to save cellular bandwidth. Walk through the end-to-end engineering constraints and workflow.",
+    "reference_answer": "Collect representative on-device sensor data including real background noise, extract compact DSP features such as spectrograms, and train a small model optimized via pruning and 8-bit integer quantization. Measure peak tensor-arena RAM, flash size, and inference energy per window, and run a shadow validation mode before shipping OTA model updates.",
+    "expected_key_points": [
+      "Applies quantization and compact feature extraction for MCU budgets",
+      "Measures peak RAM, latency, and energy per inference cycle",
+      "Supports versioned OTA model updates and fallback reporting"
+    ],
+    "common_misconceptions": [
+      "Training solely on clean desktop audio and assuming quantized edge accuracy will match"
+    ],
+    "follow_ups": [
+      "Why is transmitting only anomaly events plus short clips better than continuous streaming?",
+      "How do you detect model drift in the field after deployment?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-h-003",
+    "category": "technical",
+    "topic": "Distributed Telemetry Schema Evolution",
+    "skills": [
+      "MQTT",
+      "Python"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "In a fleet of 100,000 devices running four different firmware generations, how do you evolve telemetry payload schemas without breaking cloud ingestion or downstream dashboards?",
+    "reference_answer": "Embed an explicit schema version field inside every payload or topic path, and follow strictly backward-compatible additive changes whenever possible rather than renaming or reusing existing fields. Route incoming messages through versioned decoders in ingestion that normalize into a canonical warehouse schema, quarantining malformed payloads in a dead-letter queue.",
+    "expected_key_points": [
+      "Tags payloads or topics with explicit schema versions",
+      "Enforces additive backward-compatible evolution rules",
+      "Normalizes at ingestion with dead-letter handling for bad payloads"
+    ],
+    "common_misconceptions": [
+      "Expecting an entire hardware fleet to upgrade firmware simultaneously on the same day"
+    ],
+    "follow_ups": [
+      "How do Protobuf/CBOR compare with JSON for safe schema evolution on small nodes?",
+      "What automated contract tests catch breaking changes before a firmware release?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-h-004",
+    "category": "technical",
+    "topic": "Multi-Tenant IoT Device Authorization",
+    "skills": [
+      "MQTT",
+      "REST APIs"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Design a multi-tenant MQTT broker authorization model so a compromised sensor belonging to Tenant A can never read or publish into Tenant B's topics.",
+    "reference_answer": "Bind each device's unique client certificate identity to its tenant and device ID at connection time, and enforce broker ACL templates that restrict publish and subscribe rights strictly to that device's scoped topic subtree. Disable broad cross-tenant wildcard subscriptions for device credentials and audit ACL policy changes centrally.",
+    "expected_key_points": [
+      "Derives topic authorization from verified per-device identity",
+      "Scopes publish/subscribe ACLs using tenant and device placeholders",
+      "Forbids wildcard cross-tenant subscriptions from field devices"
+    ],
+    "common_misconceptions": [
+      "Relying on client-chosen MQTT client IDs or unverified payload fields for tenant isolation"
+    ],
+    "follow_ups": [
+      "How do you reassign a physical device cleanly when ownership transfers between tenants?",
+      "Where should backend service accounts authenticate differently from field devices?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-h-005",
+    "category": "technical",
+    "topic": "Factory Provisioning and Trust Anchoring",
+    "skills": [
+      "ESP32",
+      "Embedded C"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "How should you design the manufacturing-line provisioning flow to inject unique identities and keys into IoT devices at scale without trusting the contract factory with master secrets?",
+    "reference_answer": "Have each device generate its keypair internally inside a hardware secure element or protected flash during manufacturing, exporting only its public key/CSR for signing by an isolated cloud PKI. Store only signed certificates and non-secret metadata on the line, log every unit's serial binding, and verify boot attestation at end-of-line test.",
+    "expected_key_points": [
+      "Generates private keys on-device so they never leave hardware",
+      "Signs CSRs using an isolated CA rather than storing CA keys on the factory floor",
+      "Maintains serial-to-certificate traceability and end-of-line verification"
+    ],
+    "common_misconceptions": [
+      "Flashing a single shared golden firmware image containing identical credentials across all units"
+    ],
+    "follow_ups": [
+      "What happens if a batch of boards is scrapped after provisioning?",
+      "How does just-in-time cloud registration handle devices powered on months after manufacture?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-h-006",
+    "category": "technical",
+    "topic": "LoRaWAN Adaptive Data Rate and Duty Cycle",
+    "skills": [
+      "Computer Networks",
+      "Sensor Interfacing"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "When deploying thousands of LoRaWAN sensors in an urban area, how do Adaptive Data Rate (ADR), spreading factors, and regional duty-cycle limits govern capacity and battery life?",
+    "reference_answer": "Higher spreading factors increase range and link budget but stretch airtime dramatically, consuming battery, raising collision probability, and hitting regional duty-cycle caps sooner. ADR lets the network server dynamically tune nearby static nodes to faster spreading factors and lower transmit power, maximizing overall gateway capacity.",
+    "expected_key_points": [
+      "Links spreading factor directly to airtime, range, and battery draw",
+      "Explains ADR optimization for stationary nodes",
+      "Designs transmission intervals within regional duty-cycle budgets"
+    ],
+    "common_misconceptions": [
+      "Hardcoding the slowest spreading factor on every node regardless of distance to gateways"
+    ],
+    "follow_ups": [
+      "Why should mobile asset trackers disable standard network-managed ADR?",
+      "How do unconfirmed vs confirmed uplinks affect gateway downlink capacity?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-h-007",
+    "category": "technical",
+    "topic": "Fleet Observability and Silent Failure Detection",
+    "skills": [
+      "MQTT",
+      "Python"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "A sensor node appears online and keeps sending heartbeats, yet its temperature reading has been frozen at 21.4 C for three days. How do you detect silent failures across a large IoT fleet?",
+    "reference_answer": "Pair connectivity heartbeats with device-health metrics (reset reason, free heap, battery voltage, signal quality) and data-quality monitors checking for flatlined readings, impossible deltas, or missing reporting windows. Alert on fleet-level anomalies grouped by firmware version or hardware batch rather than paging on every single isolated node.",
+    "expected_key_points": [
+      "Combines presence monitoring with data-quality and staleness checks",
+      "Tracks internal health telemetry like reset causes and memory headroom",
+      "Aggregates alerts by batch, firmware version, or region"
+    ],
+    "common_misconceptions": [
+      "Equating MQTT connection status with valid, healthy sensor measurements"
+    ],
+    "follow_ups": [
+      "How do you avoid false stuck-sensor alerts in genuinely stable indoor environments?",
+      "What lightweight diagnostic counters fit best inside periodic health payloads?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-h-008",
+    "category": "technical",
+    "topic": "Energy Harvesting Power Management Design",
+    "skills": [
+      "ESP32",
+      "Sensor Interfacing"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "How would you design firmware power management for a solar-harvesting outdoor IoT sensor operating through multi-day cloudy periods?",
+    "reference_answer": "Track stored energy state (battery or supercapacitor voltage) and adapt sampling frequency, radio transmit intervals, and payload batching dynamically across normal, conserve, and survival tiers. Defer non-essential tasks like OTA downloads until high-charge windows, and prevent repeated high-current radio boot loops below brownout thresholds.",
+    "expected_key_points": [
+      "Implements tiered energy-aware duty cycling based on charge state",
+      "Defers heavy operations like OTA until sufficient energy reserve",
+      "Guards against brownout reboot loops when storage voltage is depleted"
+    ],
+    "common_misconceptions": [
+      "Using a fixed transmission schedule calibrated only for peak summer sunlight"
+    ],
+    "follow_ups": [
+      "Why do supercapacitors and rechargeable batteries have different cold-weather constraints?",
+      "How can quiescent current of the power regulator dominate a harvesting budget?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-h-009",
+    "category": "technical",
+    "topic": "Delta OTA Compression Over Narrowband Links",
+    "skills": [
+      "Embedded C",
+      "MQTT"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Sending a 1 MB full firmware image over narrowband cellular links costs too much data and battery. How does delta OTA updating work safely on constrained flash?",
+    "reference_answer": "Generate a binary patch between the exact currently installed firmware version and the target release on the server, signing the final target image hash and verifying patch integrity. The device reconstructs the new image into its staging flash slot using resumable chunked downloads, verifies the full cryptographic signature, and rolls back automatically if self-test fails.",
+    "expected_key_points": [
+      "Computes version-specific binary diffs to cut transfer size sharply",
+      "Supports resumable chunked transfers across unreliable links",
+      "Verifies full reconstructed image signature with rollback safety"
+    ],
+    "common_misconceptions": [
+      "Applying a delta patch directly in place over the actively executing firmware image"
+    ],
+    "follow_ups": [
+      "Why must the server track exact source-to-target patch matrices across fleet versions?",
+      "When is falling back to a full compressed image safer than chaining multiple deltas?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-h-010",
+    "category": "technical",
+    "topic": "Geospatial Geofencing and Streaming Alerts",
+    "skills": [
+      "Python",
+      "REST APIs"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Design a streaming pipeline for a fleet of moving cargo trackers that evaluates geofence enter/exit alerts accurately despite noisy GPS fixes.",
+    "reference_answer": "Filter incoming coordinates by accuracy dilution and speed plausibility before evaluating polygon boundaries using spatial indexing. Apply hysteresis or consecutive-fix dwell checks so GPS jitter near a fence border does not emit alert storms, and push deduplicated state transitions downstream to notification services.",
+    "expected_key_points": [
+      "Filters inaccurate GPS fixes using HDOP/speed plausibility",
+      "Uses spatial indexing for scalable polygon checks",
+      "Applies hysteresis/dwell thresholds to suppress boundary flapping"
+    ],
+    "common_misconceptions": [
+      "Triggering instant geofence alerts on every single raw coordinate crossing"
+    ],
+    "follow_ups": [
+      "When should geofence evaluation run on the tracker itself vs in the cloud?",
+      "How do you handle delayed buffered GPS batches arriving out of order?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-h-011",
+    "category": "technical",
+    "topic": "Mesh Networking Reliability and Self-Healing",
+    "skills": [
+      "Computer Networks",
+      "ESP32"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "In a wireless sensor mesh across a large warehouse, what failure modes arise when a central router node loses power, and how do self-healing meshes stay reliable?",
+    "reference_answer": "Loss of a key relay node can partition downstream sensors and trigger simultaneous route-discovery storms that drain batteries. Reliable meshes maintain multiple neighbor parent candidates, apply randomized jitter during re-routing, rate-limit control traffic, and place redundant mains-powered routers at key bottleneck corridors.",
+    "expected_key_points": [
+      "Identifies single-relay bottlenecks and partition risk",
+      "Uses multi-parent routing and jittered route recovery",
+      "Separates mains-powered routers from sleepy battery leaf nodes"
+    ],
+    "common_misconceptions": [
+      "Assuming adding more hops always improves reliability without increasing latency and airtime"
+    ],
+    "follow_ups": [
+      "How do you prevent battery-powered nodes from accidentally becoming mesh routers?",
+      "What mesh diagnostics help field technicians spot weak RF links during installation?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-h-012",
+    "category": "technical",
+    "topic": "Hardware Root of Trust for Edge Gateways",
+    "skills": [
+      "Raspberry Pi",
+      "Embedded C"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "Because edge gateways often sit in physically accessible closets or outdoor poles, how do you protect stored credentials, firmware integrity, and local data?",
+    "reference_answer": "Anchor boot integrity in verified secure boot backed by a hardware TPM or secure element that guards private keys against extraction. Bind full-disk encryption keys to boot measurements, disable unused debug ports and physical interfaces in production, and maintain remote attestation checks before granting cloud access.",
+    "expected_key_points": [
+      "Uses TPM/secure element to protect keys and verify boot integrity",
+      "Encrypts local storage bound to trusted boot measurements",
+      "Disables physical debug interfaces and unused services in production"
+    ],
+    "common_misconceptions": [
+      "Assuming standard software file permissions protect secrets stored on a removable microSD card"
+    ],
+    "follow_ups": [
+      "How does measured boot affect legitimate OS and kernel updates?",
+      "What trade-offs exist between tamper detection alerts and aggressive key zeroization?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-h-013",
+    "category": "technical",
+    "topic": "Decommissioning and Lifecycle Data Hygiene",
+    "skills": [
+      "REST APIs",
+      "MQTT"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "scenario",
+    "question": "How should an IoT platform handle end-of-life device decommissioning, refurbishment, and resale so old credentials and user data never leak across owners?",
+    "reference_answer": "Revoke the device's certificates, cloud permissions, and topic ACLs immediately on decommission, then unlink it from the previous tenant's account. During refurbishment, perform a verified wipe of local user data and configuration, reprovision fresh identity credentials, and enforce retention policies for historical cloud telemetry.",
+    "expected_key_points": [
+      "Revokes device certificates and tenant bindings immediately",
+      "Wipes local storage and re-provisions fresh keys for resale",
+      "Applies clear data retention or deletion policies in the cloud"
+    ],
+    "common_misconceptions": [
+      "Deleting a device from the mobile app UI without revoking its underlying broker credentials"
+    ],
+    "follow_ups": [
+      "How do you handle a stolen or lost device that cannot receive a remote wipe command?",
+      "What audit trail proves a device was safely decommissioned for compliance?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  },
+  {
+    "question_id": "iq-t101-iot-h-014",
+    "category": "technical",
+    "topic": "End-to-End Telemetry Latency SLA Design",
+    "skills": [
+      "MQTT",
+      "Computer Networks"
+    ],
+    "roles": [
+      "IoT Developer"
+    ],
+    "difficulty": "hard",
+    "question_type": "architecture",
+    "question": "A customer demands sub-2-second end-to-end latency from sensor reading to dashboard alert across cellular IoT links. How do you budget latency and set realistic SLAs?",
+    "reference_answer": "Break the budget across sensing, MCU processing, radio wakeup, cellular transport, broker ingestion, rule evaluation, and UI delivery, measuring P95 and P99 latencies rather than averages. Keep persistent connections warm where power permits, move urgent threshold alerting directly to the edge node, and negotiate SLA targets acknowledging carrier variability.",
+    "expected_key_points": [
+      "Budgets latency across every hop from sensor to dashboard",
+      "Tracks P95/P99 tail latency instead of averages",
+      "Places critical safety alerts at the edge rather than relying solely on cloud SLAs"
+    ],
+    "common_misconceptions": [
+      "Guaranteeing deterministic millisecond cloud SLAs over best-effort public cellular networks"
+    ],
+    "follow_ups": [
+      "How do you measure true end-to-end latency accurately when device clocks drift?",
+      "Which hops usually dominate tail latency spikes during peak traffic?"
+    ],
+    "estimated_seconds": 180,
+    "source_classification": "talentorbit_original",
+    "verification_status": "original_unreviewed",
+    "dataset_version": "3.1"
+  }
+]

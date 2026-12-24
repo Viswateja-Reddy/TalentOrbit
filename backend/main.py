@@ -18,6 +18,8 @@ from routers.assessments import router as assessments_router
 from routers.auth import router as auth_router
 from routers.database import router as database_router
 from routers.health import router as health_router
+from routers.interview_phase10_3 import router as interview_phase10_3_router
+from routers.interviews import router as interviews_router
 from routers.rag import router as rag_router
 from routers.resume import router as resume_router
 from routers.roadmaps import router as roadmaps_router
@@ -123,6 +125,8 @@ def create_app() -> FastAPI:
     application.include_router(skill_gap_router)
     application.include_router(roadmaps_router)
     application.include_router(assessments_router)
+    application.include_router(interview_phase10_3_router)
+    application.include_router(interviews_router)
 
     @application.get("/", tags=["Root"], summary="API Welcome")
     async def root() -> dict[str, str]:

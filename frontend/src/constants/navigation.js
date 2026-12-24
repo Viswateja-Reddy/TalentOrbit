@@ -84,9 +84,9 @@ export const SIDEBAR_SECTIONS = [
       {
         id: 'mock-interviews',
         label: 'Mock Interviews',
+        to: ROUTES.MOCK_INTERVIEWS,
         icon: Mic,
-        available: false,
-        comingSoonLabel: 'Coming soon',
+        available: true,
       },
     ],
   },

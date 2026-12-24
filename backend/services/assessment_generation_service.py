@@ -53,7 +53,7 @@ async def generate_ai_questions_optional(
             system_prompt=ASSESSMENT_SYSTEM_PROMPT,
             user_prompt=prompt,
             response_model=AIGeneratedBatch,
-            temperature=0.3,
+            schema_name="talentorbit_assessment_batch",
         )
         batch = llm_res.parsed
     except Exception as exc:

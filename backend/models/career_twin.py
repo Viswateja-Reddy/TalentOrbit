@@ -94,6 +94,14 @@ class SkillEvidence(UUIDPrimaryKeyMixin, CreatedAtMixin, Base):
             sqlite_where=text("practice_test_id IS NOT NULL"),
             postgresql_where=text("practice_test_id IS NOT NULL"),
         ),
+        Index(
+            "uq_skill_evidence_user_skill_interview",
+            "user_skill_id",
+            "interview_id",
+            unique=True,
+            sqlite_where=text("interview_id IS NOT NULL"),
+            postgresql_where=text("interview_id IS NOT NULL"),
+        ),
     )
 
     user_skill_id: Mapped[uuid.UUID] = mapped_column(

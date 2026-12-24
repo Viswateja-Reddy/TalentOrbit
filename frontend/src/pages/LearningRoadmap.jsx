@@ -634,6 +634,11 @@ export default function LearningRoadmap() {
                       Take roadmap assessment
                     </Button>
                   </Link>
+                  <Link to={`${ROUTES.MOCK_INTERVIEWS_CREATE}?mode=roadmap&roadmap_id=${encodeURIComponent(roadmap.id)}`}>
+                    <Button type="button" variant="outline">
+                      Take roadmap interview
+                    </Button>
+                  </Link>
                   <Button type="button" variant="outline" onClick={handlePauseToggle}>
                     {roadmap.status === 'paused' ? <><Play className="h-4 w-4" /> Resume</> : <><Pause className="h-4 w-4" /> Pause</>}
                   </Button>

@@ -15,5 +15,13 @@ export const ROUTES = {
   PRACTICE_TESTS_ANALYTICS: '/practice-tests/analytics',
   PRACTICE_TESTS_SESSION: '/practice-tests/:id',
   PRACTICE_TESTS_RESULTS: '/practice-tests/:id/results',
+  MOCK_INTERVIEWS: '/mock-interviews',
+  MOCK_INTERVIEWS_CREATE: '/mock-interviews/create',
+  MOCK_INTERVIEWS_HISTORY: '/mock-interviews/history',
+  MOCK_INTERVIEWS_ANALYTICS: '/mock-interviews/analytics',
+  MOCK_INTERVIEWS_SAVED: '/mock-interviews/saved',
+  MOCK_INTERVIEWS_SIMULATIONS: '/mock-interviews/simulations',
+  MOCK_INTERVIEWS_SESSION: '/mock-interviews/:id',
+  MOCK_INTERVIEWS_REPORT: '/mock-interviews/:id/report',
   SETTINGS: '/settings',
 }

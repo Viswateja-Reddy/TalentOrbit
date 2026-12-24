@@ -1,7 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
+import { Link } from 'react-router-dom'
 import {
   AlertCircle,
   FileText,
+  Mic,
   ShieldCheck,
   Sparkles,
   Trash2,
@@ -14,6 +16,7 @@ import Toast from '../components/common/Toast.jsx'
 import AppLayout from '../components/layout/AppLayout.jsx'
 import ProfileSyncModal from '../components/resume/ProfileSyncModal.jsx'
 import ResumeResults from '../components/resume/ResumeResults.jsx'
+import { ROUTES } from '../constants/routes.js'
 import { useAuth } from '../hooks/useAuth.js'
 import {
   analyzeResume,
@@ -389,7 +392,37 @@ export default function ResumeAnalyzer() {
 
         {/* Analysis results */}
         {activeDetail?.analysis_result && (
-          <ResumeResults detail={activeDetail} onOpenSync={handleOpenSync} />
+          <>
+            <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-teal-500/30 bg-teal-500/5 px-5 py-3.5">
+              <div>
+                <p className="text-sm font-semibold text-[var(--to-text)]">
+                  Practice an interview grounded in this resume
+                </p>
+                <p className="text-xs text-[var(--to-text-muted)]">
+                  Launch a personalized mock interview using your extracted skills, experience, or projects.
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center gap-2">
+                <Link
+                  to={`${ROUTES.MOCK_INTERVIEWS_CREATE}?mode=resume&resume_id=${encodeURIComponent(activeDetail.id)}`}
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-[var(--to-primary)] px-3.5 py-2 text-xs font-semibold text-white hover:opacity-90"
+                >
+                  <Mic className="h-3.5 w-3.5" aria-hidden="true" />
+                  Start Resume Interview
+                </Link>
+                {Array.isArray(activeDetail.analysis_result?.projects) &&
+                  activeDetail.analysis_result.projects.length > 0 && (
+                    <Link
+                      to={`${ROUTES.MOCK_INTERVIEWS_CREATE}?mode=project&resume_id=${encodeURIComponent(activeDetail.id)}`}
+                      className="inline-flex items-center gap-1.5 rounded-xl border border-[var(--to-border)] bg-[var(--to-surface)] px-3.5 py-2 text-xs font-semibold text-[var(--to-text)] hover:border-[var(--to-primary)]"
+                    >
+                      Interview a Project
+                    </Link>
+                  )}
+              </div>
+            </div>
+            <ResumeResults detail={activeDetail} onOpenSync={handleOpenSync} />
+          </>
         )}
 
         {/* History */}

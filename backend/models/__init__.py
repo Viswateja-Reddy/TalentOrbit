@@ -11,6 +11,17 @@ from models.career_twin import CareerTwin, SkillEvidence
 from models.company import Company, CompanyRole
 from models.company_requirements import CompanyRequirementCache
 from models.interview import Interview, InterviewResponse
+from models.interview_extensions import (
+    InterviewAnswerRevision,
+    InterviewBookmark,
+    InterviewCollection,
+    InterviewCollectionItem,
+    InterviewCommunicationMetric,
+    InterviewImprovementActivity,
+    InterviewImprovementPlan,
+    InterviewRound,
+    InterviewSimulation,
+)
 from models.knowledge import (
     InterviewQuestion,
     KnowledgeDocument,
@@ -56,6 +67,15 @@ __all__ = [
     "AssessmentQuestionReport",
     "Interview",
     "InterviewResponse",
+    "InterviewSimulation",
+    "InterviewRound",
+    "InterviewAnswerRevision",
+    "InterviewBookmark",
+    "InterviewCollection",
+    "InterviewCollectionItem",
+    "InterviewCommunicationMetric",
+    "InterviewImprovementPlan",
+    "InterviewImprovementActivity",
     "LearningResource",
     "InterviewQuestion",
     "KnowledgeDocument",

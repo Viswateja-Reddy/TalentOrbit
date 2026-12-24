@@ -203,7 +203,7 @@ async def update_self_rated_skill_proficiency(
         )
 
     has_protected_evidence = any(
-        getattr(ev, "evidence_type", None) not in {"assessment", "practice_test"}
+        getattr(ev, "evidence_type", None) not in {"assessment", "practice_test", "interview"}
         for ev in (row.evidence_records or [])
     )
     if row.source not in {"manual", "resume"} or has_protected_evidence:

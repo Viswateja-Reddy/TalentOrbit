@@ -27,9 +27,7 @@ import {
 } from '../utils/profileCompletion.js'
 import { proficiencyToPercent } from '../utils/validation.js'
 
-const COMING_NEXT = [
-  { id: 'interview', title: 'AI Mock Interviews', icon: Mic },
-]
+const COMING_NEXT = []
 
 function ProfileCompletionRing({ percentage }) {
   const radius = 44
@@ -461,6 +459,12 @@ export default function Dashboard() {
             </div>
           </div>
           <div className="flex flex-wrap gap-2">
+            <Link to={ROUTES.MOCK_INTERVIEWS}>
+              <Button type="button" variant="outline">
+                <Mic className="h-4 w-4" aria-hidden="true" />
+                Mock Interviews
+              </Button>
+            </Link>
             <Link to={ROUTES.PRACTICE_TESTS}>
               <Button type="button" variant="outline">
                 Practice Tests
