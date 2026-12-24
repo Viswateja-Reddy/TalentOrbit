@@ -16,6 +16,7 @@ from core.config import settings
 from core.database import dispose_engine
 from routers.assessments import router as assessments_router
 from routers.auth import router as auth_router
+from routers.career_twin import router as career_twin_router
 from routers.database import router as database_router
 from routers.health import router as health_router
 from routers.interview_phase10_3 import router as interview_phase10_3_router
@@ -126,6 +127,7 @@ def create_app() -> FastAPI:
     application.include_router(roadmaps_router)
     application.include_router(assessments_router)
     application.include_router(interview_phase10_3_router)
+    application.include_router(career_twin_router)
     application.include_router(interviews_router)
 
     @application.get("/", tags=["Root"], summary="API Welcome")

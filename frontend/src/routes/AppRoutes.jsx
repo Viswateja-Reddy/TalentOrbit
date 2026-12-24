@@ -18,6 +18,7 @@ import InterviewHistory from '../pages/InterviewHistory.jsx'
 import InterviewAnalytics from '../pages/InterviewAnalytics.jsx'
 import SavedQuestions from '../pages/SavedQuestions.jsx'
 import RecruitmentSimulations from '../pages/RecruitmentSimulations.jsx'
+import CareerTwin from '../pages/CareerTwin.jsx'
 import Login from '../pages/Login.jsx'
 import NotFound from '../pages/NotFound.jsx'
 import Profile from '../pages/Profile.jsx'
@@ -193,6 +194,14 @@ export default function AppRoutes() {
         element={
           <ProtectedRoute>
             <RecruitmentSimulations />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path={ROUTES.CAREER_TWIN}
+        element={
+          <ProtectedRoute>
+            <CareerTwin />
           </ProtectedRoute>
         }
       />

@@ -8,6 +8,13 @@ from models.auth_session import AuthSession
 from models.base import Base
 from models.career_role import CareerRole, RoleSkillRequirement
 from models.career_twin import CareerTwin, SkillEvidence
+from models.career_twin_extensions import (
+    CareerTwinEvent,
+    CareerTwinInsight,
+    CareerTwinSkill,
+    CareerTwinSnapshot,
+    CareerTwinSyncState,
+)
 from models.company import Company, CompanyRole
 from models.company_requirements import CompanyRequirementCache
 from models.interview import Interview, InterviewResponse
@@ -81,6 +88,11 @@ __all__ = [
     "KnowledgeDocument",
     "KnowledgeIndexRun",
     "CareerTwin",
+    "CareerTwinSkill",
+    "CareerTwinSnapshot",
+    "CareerTwinEvent",
+    "CareerTwinInsight",
+    "CareerTwinSyncState",
     "SkillEvidence",
     "ReadinessHistory",
     "CareerScenario",

@@ -97,9 +97,9 @@ export const SIDEBAR_SECTIONS = [
       {
         id: 'career-twin',
         label: 'Career Twin',
+        to: ROUTES.CAREER_TWIN,
         icon: Sparkles,
-        available: false,
-        comingSoonLabel: 'Coming soon',
+        available: true,
       },
       {
         id: 'scenario-sim',

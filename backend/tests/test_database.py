@@ -8,7 +8,7 @@ import pytest
 from sqlalchemy import text
 from sqlalchemy.dialects import postgresql
 from sqlalchemy.exc import IntegrityError
-from sqlalchemy.schema import CreateTable
+from sqlalchemy.schema import CreateIndex, CreateTable
 
 from core.config import BASE_DIR, get_database_type, resolve_database_url
 from core.database import build_async_engine, check_database_connection
@@ -59,12 +59,80 @@ def test_postgresql_url_parsing_and_asyncpg_import():
     assert get_database_type(resolved) == "postgresql"
 
 
+EXPECTED_ORM_TABLES: frozenset[str] = frozenset(
+    {
+        # Core identity & profile (Phases 2–3)
+        "users",
+        "auth_sessions",
+        "skills",
+        "user_skills",
+        "resumes",
+        # Companies, roles & skill gap (Phases 2, 7)
+        "companies",
+        "career_roles",
+        "company_roles",
+        "company_requirement_cache",
+        "role_skill_requirements",
+        "skill_gap_analyses",
+        # Knowledge base & RAG (Phase 6)
+        "knowledge_documents",
+        "knowledge_index_runs",
+        "learning_resources",
+        "interview_questions",
+        # Roadmaps (Phases 2, 8, 8.1)
+        "roadmaps",
+        "roadmap_topics",
+        "roadmap_progress",
+        "roadmap_tasks",
+        "roadmap_milestones",
+        "roadmap_versions",
+        # Practice tests & assessments (Phases 2, 9, 9.1)
+        "practice_tests",
+        "practice_test_questions",
+        "assessment_question_bank",
+        "assessment_question_reports",
+        # Mock interviews & Phase 10.3 extensions
+        "interviews",
+        "interview_responses",
+        "interview_simulations",
+        "interview_rounds",
+        "interview_answer_revisions",
+        "interview_bookmarks",
+        "interview_collections",
+        "interview_collection_items",
+        "interview_communication_metrics",
+        "interview_improvement_plans",
+        "interview_improvement_activities",
+        # Career Twin, evidence, readiness & scenarios (Phases 2, 11)
+        "career_twins",
+        "career_twin_skills",
+        "career_twin_snapshots",
+        "career_twin_events",
+        "career_twin_insights",
+        "career_twin_sync_states",
+        "skill_evidence",
+        "readiness_history",
+        "career_scenarios",
+    }
+)
+
+
 def test_all_tables_compile_for_postgresql_dialect():
     pg_dialect = postgresql.dialect()
-    assert len(Base.metadata.tables) == 31
+    actual_tables = frozenset(Base.metadata.tables.keys())
+    missing = sorted(EXPECTED_ORM_TABLES - actual_tables)
+    unexpected = sorted(actual_tables - EXPECTED_ORM_TABLES)
+    assert not missing and not unexpected, (
+        f"ORM schema contract mismatch — missing={missing}, unexpected={unexpected}"
+    )
+    assert len(actual_tables) == len(EXPECTED_ORM_TABLES) == 45
+
     for table in Base.metadata.sorted_tables:
         ddl = str(CreateTable(table).compile(dialect=pg_dialect))
         assert f"CREATE TABLE {table.name}" in ddl
+        for index in table.indexes:
+            idx_ddl = str(CreateIndex(index).compile(dialect=pg_dialect))
+            assert "CREATE " in idx_ddl and "INDEX" in idx_ddl
 
 
 @pytest.mark.asyncio
