@@ -1,0 +1,632 @@
+[
+  {
+    "id": "digital-electronics-logic-easy-001",
+    "version": 1,
+    "skill": "Digital Electronics",
+    "skill_normalized": "digital electronics",
+    "secondary_skills": [],
+    "topic": "Logic",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which logic gate outputs HIGH (1) only when ALL of its inputs are HIGH?",
+    "options": [
+      {
+        "id": "a",
+        "text": "NAND"
+      },
+      {
+        "id": "b",
+        "text": "OR"
+      },
+      {
+        "id": "c",
+        "text": "AND"
+      },
+      {
+        "id": "d",
+        "text": "XOR"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "An AND gate implements logical conjunction.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ae382774418da4785d9abdfdb40b281b87795284567dcf2c8f6d5e913aa8f608",
+    "is_active": true
+  },
+  {
+    "id": "digital-electronics-flip-flops-medium-001",
+    "version": 1,
+    "skill": "Digital Electronics",
+    "skill_normalized": "digital electronics",
+    "secondary_skills": [],
+    "topic": "Flip-Flops",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the key difference between combinational logic and sequential logic?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sequential logic depends on current inputs AND stored prior state (memory/clock); combinational depends only on current inputs"
+      },
+      {
+        "id": "b",
+        "text": "Combinational requires flip-flops"
+      },
+      {
+        "id": "c",
+        "text": "Sequential has no gates"
+      },
+      {
+        "id": "d",
+        "text": "They are identical"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Flip-flops/registers give sequential circuits state.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "6f87aeeb7eb24973bff972aa9e50b9a1e01874ea78e9b49af96fb6d6f3c15058",
+    "is_active": true
+  },
+  {
+    "id": "digital-electronics-timing-hard-001",
+    "version": 1,
+    "skill": "Digital Electronics",
+    "skill_normalized": "digital electronics",
+    "secondary_skills": [],
+    "topic": "Timing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What causes a *setup time* violation in a synchronous flip-flop circuit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Clock is too slow"
+      },
+      {
+        "id": "b",
+        "text": "Power supply is too clean"
+      },
+      {
+        "id": "c",
+        "text": "Too many pull-ups"
+      },
+      {
+        "id": "d",
+        "text": "Input data changes too close to the active clock edge before it can be reliably sampled"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Violating setup/hold windows risks metastability and corrupted state.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "7e4ad9187f8c11caf8e6a310e5ff5eaa635dc61a5be1046f8d0e3ff1144d28d1",
+    "is_active": true
+  },
+  {
+    "id": "digital-electronics-gates-easy-002",
+    "version": 1,
+    "skill": "Digital Electronics",
+    "skill_normalized": "digital electronics",
+    "secondary_skills": [],
+    "topic": "Gates",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which two logic gates are called *universal gates* because any Boolean function can be constructed using only one of them?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Buffer and Inverter"
+      },
+      {
+        "id": "b",
+        "text": "NAND and NOR"
+      },
+      {
+        "id": "c",
+        "text": "AND and OR"
+      },
+      {
+        "id": "d",
+        "text": "XOR and XNOR"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "By De Morgan's laws, NAND alone or NOR alone can synthesize NOT, AND, OR, and any combinational logic circuit.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3e4a5300696ed0c67e29b09155f648207358c937222b7e4624febcfefd8759a0",
+    "is_active": true
+  },
+  {
+    "id": "digital-electronics-number-systems-easy-003",
+    "version": 1,
+    "skill": "Digital Electronics",
+    "skill_normalized": "digital electronics",
+    "secondary_skills": [],
+    "topic": "Number Systems",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is the 8-bit unsigned binary representation of decimal `13`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "00001110"
+      },
+      {
+        "id": "b",
+        "text": "00001011"
+      },
+      {
+        "id": "c",
+        "text": "00001101"
+      },
+      {
+        "id": "d",
+        "text": "00010101"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "8 + 4 + 1 = 13 -> `00001101`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3430689d2be86783fc4803f3b60338b493adb296fc230398ef58cd19655877fa",
+    "is_active": true
+  },
+  {
+    "id": "digital-electronics-gates-easy-004",
+    "version": 1,
+    "skill": "Digital Electronics",
+    "skill_normalized": "digital electronics",
+    "secondary_skills": [],
+    "topic": "Gates",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does an XOR gate output when its two inputs are *different* (one 0, one 1)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1 (HIGH)"
+      },
+      {
+        "id": "b",
+        "text": "High-impedance (Z)"
+      },
+      {
+        "id": "c",
+        "text": "Undefined"
+      },
+      {
+        "id": "d",
+        "text": "0 (LOW)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "XOR (exclusive OR) outputs 1 when an odd number of inputs are 1; it is foundational for adders and parity checks.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6dcf1894437578e9d5076f91ae2aa13a5d3d003725a27b0b86adde7574628125",
+    "is_active": true
+  },
+  {
+    "id": "digital-electronics-circuits-easy-005",
+    "version": 1,
+    "skill": "Digital Electronics",
+    "skill_normalized": "digital electronics",
+    "secondary_skills": [],
+    "topic": "Circuits",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary function of a *multiplexer (MUX)*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Converting analog voltage to digital bits"
+      },
+      {
+        "id": "b",
+        "text": "Generating a stable crystal oscillator frequency"
+      },
+      {
+        "id": "c",
+        "text": "Storing a single bit of memory across clock cycles"
+      },
+      {
+        "id": "d",
+        "text": "Selecting one of several input signals and forwarding it to a single output line based on select bits"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "An N:1 multiplexer routes one chosen data path to its output using log2(N) select lines.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "99162660bee77eb2cceb1df01553a08f29afb8e7ff32c72a642f1f2a97bf2ff0",
+    "is_active": true
+  },
+  {
+    "id": "digital-electronics-boolean-algebra-medium-002",
+    "version": 1,
+    "skill": "Digital Electronics",
+    "skill_normalized": "digital electronics",
+    "secondary_skills": [],
+    "topic": "Boolean Algebra",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "According to De Morgan's theorem, what is `NOT(A AND B)` equivalent to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A OR B"
+      },
+      {
+        "id": "b",
+        "text": "(NOT A) OR (NOT B)"
+      },
+      {
+        "id": "c",
+        "text": "(NOT A) AND (NOT B)"
+      },
+      {
+        "id": "d",
+        "text": "A XOR B"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Breaking the bar changes the operator: `!(A & B) == (!A) | (!B)`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ba638becafd87a1afa629ad5f10f8d59526e762342baaf2f63c8e12a2cf0da71",
+    "is_active": true
+  },
+  {
+    "id": "digital-electronics-arithmetic-medium-003",
+    "version": 1,
+    "skill": "Digital Electronics",
+    "skill_normalized": "digital electronics",
+    "secondary_skills": [],
+    "topic": "Arithmetic",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do virtually all modern CPUs represent signed integers using *two's complement* instead of sign-magnitude?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It makes multiplication take zero clock cycles"
+      },
+      {
+        "id": "b",
+        "text": "It provides a single representation of zero and lets addition and subtraction share the exact same adder hardware"
+      },
+      {
+        "id": "c",
+        "text": "It eliminates integer overflow completely"
+      },
+      {
+        "id": "d",
+        "text": "It doubles the maximum positive integer for a given bit width"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Two's complement simplifies ALU design and avoids distinct +0 and -0 encodings.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1d9e1d395579e2c2bda2dd9d5ecd050c8634923605e7b3d8f1f76f41c5179cc6",
+    "is_active": true
+  },
+  {
+    "id": "digital-electronics-interfaces-medium-004",
+    "version": 1,
+    "skill": "Digital Electronics",
+    "skill_normalized": "digital electronics",
+    "secondary_skills": [],
+    "topic": "Interfaces",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does a *tri-state* output's high-impedance (`Hi-Z`) state allow on a shared digital bus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Boosting output current above 5V"
+      },
+      {
+        "id": "b",
+        "text": "Doubling the clock frequency"
+      },
+      {
+        "id": "c",
+        "text": "Latching the previous bit permanently"
+      },
+      {
+        "id": "d",
+        "text": "Electronically disconnecting the output so another device can drive the bus without contention or short circuits"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Hi-Z prevents two push-pull drivers from fighting HIGH vs LOW on the same shared line.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d7c141e445c110d02bae68a21ae27fa81b090e90e8dd6418f58723bf0fe1b945",
+    "is_active": true
+  },
+  {
+    "id": "digital-electronics-sequential-medium-005",
+    "version": 1,
+    "skill": "Digital Electronics",
+    "skill_normalized": "digital electronics",
+    "secondary_skills": [],
+    "topic": "Sequential",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a *D latch* differ from a *D flip-flop*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They behave identically in synchronous designs"
+      },
+      {
+        "id": "b",
+        "text": "A latch stores 8 bits while a flip-flop stores 1 bit"
+      },
+      {
+        "id": "c",
+        "text": "A latch is level-sensitive (transparent while enable is active); a flip-flop is edge-triggered (samples only on a clock transition)"
+      },
+      {
+        "id": "d",
+        "text": "A flip-flop ignores the clock signal entirely"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Edge-triggered flip-flops simplify timing analysis and prevent race-through glitches in synchronous pipelines.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "57dcf6fab62af9597d4213b124f0704504051c08f1ae0306b32ceabd0e519927",
+    "is_active": true
+  },
+  {
+    "id": "digital-electronics-timing-hard-002",
+    "version": 1,
+    "skill": "Digital Electronics",
+    "skill_normalized": "digital electronics",
+    "secondary_skills": [],
+    "topic": "Timing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *metastability* in a digital circuit, and when does it commonly occur?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An unstable intermediate output state in a flip-flop when an asynchronous input violates setup/hold windows near a clock edge"
+      },
+      {
+        "id": "b",
+        "text": "Static voltage drop across long copper traces"
+      },
+      {
+        "id": "c",
+        "text": "Intentional tri-state bus sharing"
+      },
+      {
+        "id": "d",
+        "text": "Overheating caused by using too many pull-up resistors"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Signals crossing clock domains (CDC) use multi-stage synchronizer flip-flops (or async FIFOs for buses) to reduce failure probability.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cbf9df1617c7d0f8657fd454ea709dbae6399f0ef72584a73c3c346f6c050417",
+    "is_active": true
+  },
+  {
+    "id": "digital-electronics-timing-hard-003",
+    "version": 1,
+    "skill": "Digital Electronics",
+    "skill_normalized": "digital electronics",
+    "secondary_skills": [],
+    "topic": "Timing",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "In a synchronous design, what distinguishes a *hold time* violation from a *setup time* violation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both depend solely on ambient temperature"
+      },
+      {
+        "id": "b",
+        "text": "Setup violation happens after the clock edge"
+      },
+      {
+        "id": "c",
+        "text": "Hold violation occurs when data changes too soon *after* the active clock edge and generally cannot be fixed simply by slowing the clock"
+      },
+      {
+        "id": "d",
+        "text": "Hold violation disappears automatically when clock frequency is halved"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Slowing the clock widens the setup margin, but hold time is a same-edge race requiring extra data-path delay (buffers) to fix.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8b38ff9425626f80e8120736637dc6cbb0fb14ca50facd4731f533dcc1078b24",
+    "is_active": true
+  },
+  {
+    "id": "digital-electronics-logic-families-hard-004",
+    "version": 1,
+    "skill": "Digital Electronics",
+    "skill_normalized": "digital electronics",
+    "secondary_skills": [],
+    "topic": "Logic Families",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does static CMOS logic consume very little power when idle compared to continuous switching?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When inputs are stable, either the PMOS pull-up or NMOS pull-down network is off, leaving almost no DC current path from VDD to GND (only leakage)"
+      },
+      {
+        "id": "b",
+        "text": "NMOS transistors conduct only at high temperatures"
+      },
+      {
+        "id": "c",
+        "text": "CMOS gates disconnect VDD during HIGH outputs"
+      },
+      {
+        "id": "d",
+        "text": "Switching dissipates zero energy because capacitance is negligible"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Dynamic CMOS power scales with `C * V^2 * f` during switching transitions.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4444159ade830b6f77d53475a3ae7c7f1017b24819da1d3a73b110c51d56c8e8",
+    "is_active": true
+  },
+  {
+    "id": "digital-electronics-noise-hard-005",
+    "version": 1,
+    "skill": "Digital Electronics",
+    "skill_normalized": "digital electronics",
+    "secondary_skills": [],
+    "topic": "Noise",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is a *Schmitt trigger* input preferred over a standard digital input buffer when conditioning slow or noisy analog edges?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It removes the need for a ground reference"
+      },
+      {
+        "id": "b",
+        "text": "Hysteresis gives separate upper and lower switching thresholds, preventing rapid false oscillations near the midpoint voltage"
+      },
+      {
+        "id": "c",
+        "text": "It converts 3.3V logic into 24V AC"
+      },
+      {
+        "id": "d",
+        "text": "It lowers input impedance to 50 Ω"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Dual thresholds reject noise superimposed on slow ramps, producing clean crisp digital transitions.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "daa8af8557a0fd77e64d24c5ee63c81c4e8f61b5662370cb8d927ca534c5f741",
+    "is_active": true
+  }
+]

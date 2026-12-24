@@ -1,0 +1,632 @@
+[
+  {
+    "id": "web-security-sqli-easy-001",
+    "version": 1,
+    "skill": "Web Security",
+    "skill_normalized": "web security",
+    "secondary_skills": [],
+    "topic": "SQLi",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the most reliable primary defense against SQL Injection?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using GET instead of POST"
+      },
+      {
+        "id": "b",
+        "text": "Parameterized queries (prepared statements)"
+      },
+      {
+        "id": "c",
+        "text": "Stripping spaces on the frontend"
+      },
+      {
+        "id": "d",
+        "text": "Hiding the URL bar"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Parameter binding keeps SQL syntax strictly separate from untrusted data.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "b79ce70ffd0c4d3b51ebc536ce7a8764bd24128b089cc4828c1b22bc8a2a4c29",
+    "is_active": true
+  },
+  {
+    "id": "web-security-xss-medium-001",
+    "version": 1,
+    "skill": "Web Security",
+    "skill_normalized": "web security",
+    "secondary_skills": [],
+    "topic": "XSS",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Cross-Site Scripting (XSS) execute in a victim's browser?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Via corrupted RAM"
+      },
+      {
+        "id": "b",
+        "text": "Untrusted input is rendered as executable HTML/JavaScript without proper context-aware encoding/sanitization"
+      },
+      {
+        "id": "c",
+        "text": "Via expired TLS certs"
+      },
+      {
+        "id": "d",
+        "text": "Via slow DNS"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Output escaping and Content Security Policy (CSP) neutralize script injection.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "47ee838a810f20c7c35924c3a37a99464db013b849cb125a011a3fbb86670619",
+    "is_active": true
+  },
+  {
+    "id": "web-security-csrf-hard-001",
+    "version": 1,
+    "skill": "Web Security",
+    "skill_normalized": "web security",
+    "secondary_skills": [],
+    "topic": "CSRF",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are APIs authenticating exclusively via `Authorization: Bearer <token>` header less exposed to classic CSRF than ambient cookies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Headers are encrypted automatically"
+      },
+      {
+        "id": "b",
+        "text": "GET bypasses cookies"
+      },
+      {
+        "id": "c",
+        "text": "Bearer tokens never expire"
+      },
+      {
+        "id": "d",
+        "text": "Browsers automatically attach cookies on cross-site requests, whereas custom Authorization headers are not sent automatically"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "CSRF exploits ambient browser-attached credentials like session cookies.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "59f236c2d0c3e232a521e8398c56654059cd4e8db1709e5c4bb3212e9574818d",
+    "is_active": true
+  },
+  {
+    "id": "web-security-headers-easy-002",
+    "version": 1,
+    "skill": "Web Security",
+    "skill_normalized": "web security",
+    "secondary_skills": [],
+    "topic": "Headers",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which HTTP response header enforces HTTPS-only connections in supporting browsers to reduce downgrade risks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "X-Powered-By"
+      },
+      {
+        "id": "b",
+        "text": "Accept-Language"
+      },
+      {
+        "id": "c",
+        "text": "Strict-Transport-Security (HSTS)"
+      },
+      {
+        "id": "d",
+        "text": "Cache-Control: public"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "HSTS instructs browsers to automatically upgrade future HTTP requests for that domain to HTTPS.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "88b42d90b170a953583e8240fdfcd8337e3939956043f93eda5cd5489b6fe744",
+    "is_active": true
+  },
+  {
+    "id": "web-security-cookies-easy-003",
+    "version": 1,
+    "skill": "Web Security",
+    "skill_normalized": "web security",
+    "secondary_skills": [],
+    "topic": "Cookies",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which cookie attribute prevents client-side JavaScript (`document.cookie`) from reading a session cookie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HttpOnly"
+      },
+      {
+        "id": "b",
+        "text": "Max-Age"
+      },
+      {
+        "id": "c",
+        "text": "Path"
+      },
+      {
+        "id": "d",
+        "text": "Domain"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Setting `HttpOnly` reduces the impact of XSS by hiding session cookies from browser scripts.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5a96c607649cdb0837c0e7d203f81276b0b8a5491750c92f1deb6a12bca65177",
+    "is_active": true
+  },
+  {
+    "id": "web-security-cookies-easy-004",
+    "version": 1,
+    "skill": "Web Security",
+    "skill_normalized": "web security",
+    "secondary_skills": [],
+    "topic": "Cookies",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the `Secure` attribute on a session cookie ensure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The cookie is encrypted inside SQLite on the server"
+      },
+      {
+        "id": "b",
+        "text": "The cookie cannot expire"
+      },
+      {
+        "id": "c",
+        "text": "The cookie is sent to all third-party domains"
+      },
+      {
+        "id": "d",
+        "text": "The browser transmits the cookie only over encrypted HTTPS connections"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`Secure` prevents accidental leakage of session tokens over plaintext HTTP requests.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "943e915f5e61be0b7259ce9380318f740b9f78bba54c1940ac8cc5ec2353af20",
+    "is_active": true
+  },
+  {
+    "id": "web-security-access-control-easy-005",
+    "version": 1,
+    "skill": "Web Security",
+    "skill_normalized": "web security",
+    "secondary_skills": [],
+    "topic": "Access Control",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which vulnerability occurs when an application uses a user-supplied record ID without verifying the caller is authorized to access that specific record?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Broken Object Level Authorization (IDOR / BOLA)"
+      },
+      {
+        "id": "b",
+        "text": "ARP Spoofing"
+      },
+      {
+        "id": "c",
+        "text": "DNS Rebinding"
+      },
+      {
+        "id": "d",
+        "text": "Buffer Underflow"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Every endpoint accessing an object by ID must enforce server-side ownership or permission checks.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bb9e873d4d2dfe4eafd1dfa224353f919b042b63175d6eb4e0d8949c18b341ca",
+    "is_active": true
+  },
+  {
+    "id": "web-security-xss-defense-medium-002",
+    "version": 1,
+    "skill": "Web Security",
+    "skill_normalized": "web security",
+    "secondary_skills": [],
+    "topic": "XSS Defense",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a *Content-Security-Policy (CSP)* HTTP header mitigate XSS impact?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By disabling TLS certificate checks"
+      },
+      {
+        "id": "b",
+        "text": "By replacing server-side input validation"
+      },
+      {
+        "id": "c",
+        "text": "By restricting allowed sources of scripts, styles, and connections so unauthorized inline or external scripts are blocked by the browser"
+      },
+      {
+        "id": "d",
+        "text": "By encrypting database rows at rest"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "CSP acts as strong defense-in-depth alongside context-aware output encoding.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1631b721d845029bf8f66255b428df346aadcb566e0207caedee361bac008439",
+    "is_active": true
+  },
+  {
+    "id": "web-security-csrf-medium-003",
+    "version": 1,
+    "skill": "Web Security",
+    "skill_normalized": "web security",
+    "secondary_skills": [],
+    "topic": "CSRF",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does the cookie attribute `SameSite=Lax` (or `Strict`) help mitigate CSRF attacks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It prevents browsers from automatically attaching session cookies on most cross-site state-changing requests"
+      },
+      {
+        "id": "b",
+        "text": "It blocks all GET requests from bookmarks"
+      },
+      {
+        "id": "c",
+        "text": "It hashes the cookie value with SHA-256"
+      },
+      {
+        "id": "d",
+        "text": "It disables CORS preflight headers"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`SameSite` limits cross-origin cookie transmission, complementing anti-CSRF synchronizer tokens.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f34685208517632901a7ae37d94b5337e08b6106ca8a923baebf330c7d5240ca",
+    "is_active": true
+  },
+  {
+    "id": "web-security-cors-medium-004",
+    "version": 1,
+    "skill": "Web Security",
+    "skill_normalized": "web security",
+    "secondary_skills": [],
+    "topic": "CORS",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is returning `Access-Control-Allow-Origin: *` combined with `Access-Control-Allow-Credentials: true` invalid/unsafe in browsers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables HTTPS on the API server"
+      },
+      {
+        "id": "b",
+        "text": "It blocks all same-origin requests"
+      },
+      {
+        "id": "c",
+        "text": "Browsers forbid wildcard origins with credentialed responses to prevent arbitrary third-party sites from reading authenticated user data"
+      },
+      {
+        "id": "d",
+        "text": "It breaks JSON serialization"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "APIs allowing credentials must validate the request `Origin` against an explicit allowlist rather than reflecting arbitrary origins.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2c703d63593e5729e1b179c6af38ca82a1f24e4dde6954a8ed8905c2907401cc",
+    "is_active": true
+  },
+  {
+    "id": "web-security-ssrf-medium-005",
+    "version": 1,
+    "skill": "Web Security",
+    "skill_normalized": "web security",
+    "secondary_skills": [],
+    "topic": "SSRF",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the core defense against Server-Side Request Forgery (SSRF) when a backend fetches user-provided URLs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compressing outbound HTTP requests with gzip"
+      },
+      {
+        "id": "b",
+        "text": "Using client-side JavaScript regex only"
+      },
+      {
+        "id": "c",
+        "text": "Enabling directory listing on the web server"
+      },
+      {
+        "id": "d",
+        "text": "Strict scheme/host allowlisting, blocking private/link-local IP ranges (including cloud metadata endpoints), and disabling unsafe redirects"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Validating resolved IP addresses and enforcing outbound egress restrictions prevents internal network pivoting.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cc86a9b9e5aff8074ddd275afa34967152a6102a47742196c3975e78f149d4df",
+    "is_active": true
+  },
+  {
+    "id": "web-security-jwt-hard-002",
+    "version": 1,
+    "skill": "Web Security",
+    "skill_normalized": "web security",
+    "secondary_skills": [],
+    "topic": "JWT",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which server-side validation mistake makes JWT (JSON Web Token) authentication critically insecure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Setting an `exp` claim shorter than 15 minutes"
+      },
+      {
+        "id": "b",
+        "text": "Trusting the token's `alg` header without pinning expected algorithms (e.g., permitting `none` or HMAC/RSA confusion) or skipping signature/expiry verification"
+      },
+      {
+        "id": "c",
+        "text": "Using short opaque claim names"
+      },
+      {
+        "id": "d",
+        "text": "Signing tokens with RS256 using a hardware key"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Always verify signatures against an explicit server-configured algorithm allowlist and enforce `iss`, `aud`, and `exp` claims.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dd236b0d61684ea5c32da0ca028f1ab7c5c974f4e22d2c55c2dd425e015f206f",
+    "is_active": true
+  },
+  {
+    "id": "web-security-headers-hard-003",
+    "version": 1,
+    "skill": "Web Security",
+    "skill_normalized": "web security",
+    "secondary_skills": [],
+    "topic": "Headers",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a nonce-based Content-Security-Policy (`script-src 'nonce-...'`) improve upon domain allowlists?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It allows any inline event handler like `onclick=` to run"
+      },
+      {
+        "id": "b",
+        "text": "It replaces HTTPS entirely"
+      },
+      {
+        "id": "c",
+        "text": "Only scripts carrying the unpredictable per-response server nonce execute, eliminating bypasses via JSONP endpoints or open CDNs on allowlisted hosts"
+      },
+      {
+        "id": "d",
+        "text": "It caches scripts permanently across all users"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Strict nonce- or hash-based CSP policies resist bypass techniques that undermine broad domain allowlists.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3cf8069f6800998cc5f33edb7b8eaacacc00118647fc8095cfa4e8231993ff3f",
+    "is_active": true
+  },
+  {
+    "id": "web-security-clickjacking-hard-004",
+    "version": 1,
+    "skill": "Web Security",
+    "skill_normalized": "web security",
+    "secondary_skills": [],
+    "topic": "Clickjacking",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which modern CSP directive prevents a site from being embedded inside a malicious invisible iframe on another origin?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`form-action *`"
+      },
+      {
+        "id": "b",
+        "text": "`default-src *`"
+      },
+      {
+        "id": "c",
+        "text": "`upgrade-insecure-requests`"
+      },
+      {
+        "id": "d",
+        "text": "`frame-ancestors 'none'` (or explicit trusted origins)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`frame-ancestors` supersedes legacy `X-Frame-Options` with flexible origin matching to defend against clickjacking.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4b77b33d3c725997c010fdf952a86839e3aff4d0deec99bc548a9c733d638a9b",
+    "is_active": true
+  },
+  {
+    "id": "web-security-auth-hard-005",
+    "version": 1,
+    "skill": "Web Security",
+    "skill_normalized": "web security",
+    "secondary_skills": [],
+    "topic": "Auth",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In OAuth 2.0 Authorization Code flow for public clients (SPAs and mobile apps), what security problem does PKCE (Proof Key for Code Exchange) solve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It allows skipping TLS certificate verification"
+      },
+      {
+        "id": "b",
+        "text": "It binds the authorization code to a dynamically generated secret (`code_verifier`), preventing an interceptor from redeeming a stolen authorization code"
+      },
+      {
+        "id": "c",
+        "text": "It encrypts user passwords in the browser URL"
+      },
+      {
+        "id": "d",
+        "text": "It replaces refresh token rotation"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "PKCE (RFC 7636) is now recommended for all OAuth 2.0 authorization code clients, public and confidential alike.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dcf4a1853491ef32ecd33254997590828bde256352293d3fe4acd07fc871942e",
+    "is_active": true
+  }
+]

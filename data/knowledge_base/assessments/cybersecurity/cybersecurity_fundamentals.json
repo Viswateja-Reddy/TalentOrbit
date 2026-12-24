@@ -1,0 +1,632 @@
+[
+  {
+    "id": "cybersecurity-fundamentals-cia-easy-001",
+    "version": 1,
+    "skill": "Cybersecurity Fundamentals",
+    "skill_normalized": "cybersecurity fundamentals",
+    "secondary_skills": [],
+    "topic": "CIA",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In the CIA triad of information security, what does 'Integrity' mean?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keeping servers powered on 24/7"
+      },
+      {
+        "id": "b",
+        "text": "Deleting old logs"
+      },
+      {
+        "id": "c",
+        "text": "Keeping data secret"
+      },
+      {
+        "id": "d",
+        "text": "Ensuring data has not been altered improperly or without authorization"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Confidentiality = secrecy, Integrity = trustworthiness/no tampering, Availability = uptime.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f4dc518bb19429e313b30c78afde84417f53c67c8dbde856433fd7bc3ac11f3a",
+    "is_active": true
+  },
+  {
+    "id": "cybersecurity-fundamentals-defense-medium-001",
+    "version": 1,
+    "skill": "Cybersecurity Fundamentals",
+    "skill_normalized": "cybersecurity fundamentals",
+    "secondary_skills": [],
+    "topic": "Defense",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the principle of *Defense in Depth*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sharing admin keys"
+      },
+      {
+        "id": "b",
+        "text": "Relying solely on a strong firewall"
+      },
+      {
+        "id": "c",
+        "text": "Layering independent security controls so a single failure does not compromise the entire system"
+      },
+      {
+        "id": "d",
+        "text": "Disabling user passwords"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Multiple layers (network, auth, validation, encryption, auditing) contain breaches.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "cd2ddb30b3053bf9bbd16417c6662aa5dce59b6962afc5248b6d44ac81c37bff",
+    "is_active": true
+  },
+  {
+    "id": "cybersecurity-fundamentals-threat-modeling-hard-001",
+    "version": 1,
+    "skill": "Cybersecurity Fundamentals",
+    "skill_normalized": "cybersecurity fundamentals",
+    "secondary_skills": [],
+    "topic": "Threat Modeling",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is threat modeling most valuable during architecture design rather than after launch?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Structural authorization and trust-boundary flaws are far cheaper to prevent early than retrofit later"
+      },
+      {
+        "id": "b",
+        "text": "Production has no threats"
+      },
+      {
+        "id": "c",
+        "text": "Design docs disable scanners"
+      },
+      {
+        "id": "d",
+        "text": "Code cannot change"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Shifting security left catches systemic flaws before release.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "11ed96bbbadf1717680cba56ca717f01428feb3dbab40d5f9988340507724612",
+    "is_active": true
+  },
+  {
+    "id": "cybersecurity-fundamentals-cia-triad-easy-002",
+    "version": 1,
+    "skill": "Cybersecurity Fundamentals",
+    "skill_normalized": "cybersecurity fundamentals",
+    "secondary_skills": [],
+    "topic": "CIA Triad",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In the CIA triad, what does *Availability* ensure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Every employee has administrator privileges"
+      },
+      {
+        "id": "b",
+        "text": "Authorized users can reliably access systems and data when needed"
+      },
+      {
+        "id": "c",
+        "text": "All files are encrypted with RSA-4096"
+      },
+      {
+        "id": "d",
+        "text": "Data is never backed up off-site"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Availability guards against downtime, DDoS disruptions, and hardware failures through redundancy and recovery planning.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f2ba3939502f19e1282ee58e411805139b51df19c598247f8acd442a98bbd16b",
+    "is_active": true
+  },
+  {
+    "id": "cybersecurity-fundamentals-access-control-easy-003",
+    "version": 1,
+    "skill": "Cybersecurity Fundamentals",
+    "skill_normalized": "cybersecurity fundamentals",
+    "secondary_skills": [],
+    "topic": "Access Control",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does *Authentication* differ from *Authorization*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Authentication only applies to physical buildings"
+      },
+      {
+        "id": "b",
+        "text": "Authorization checks passwords; authentication checks firewall rules"
+      },
+      {
+        "id": "c",
+        "text": "They are exact synonyms"
+      },
+      {
+        "id": "d",
+        "text": "Authentication verifies who you are; authorization determines what you are permitted to do"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "AuthN establishes identity first; AuthZ enforces permissions and access policies for that identity.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0de6978e969efdfa41bb434557b6d8a356ef240c3e4f819aa1ca06ee34df0055",
+    "is_active": true
+  },
+  {
+    "id": "cybersecurity-fundamentals-concepts-easy-004",
+    "version": 1,
+    "skill": "Cybersecurity Fundamentals",
+    "skill_normalized": "cybersecurity fundamentals",
+    "secondary_skills": [],
+    "topic": "Concepts",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does Multi-Factor Authentication (MFA) significantly reduce account takeover risk?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables session timeouts"
+      },
+      {
+        "id": "b",
+        "text": "It allows reusing the same password across all sites safely"
+      },
+      {
+        "id": "c",
+        "text": "It requires combining independent factors (e.g., something you know plus something you have), so a stolen password alone is insufficient"
+      },
+      {
+        "id": "d",
+        "text": "It replaces TLS encryption"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Requiring a second independent factor blocks credential-stuffing and phishing attacks that capture only passwords.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "09b9dbf72a002889660e129e3a778baba6b2b69392fdc7f7c18e6156e7155e26",
+    "is_active": true
+  },
+  {
+    "id": "cybersecurity-fundamentals-risk-easy-005",
+    "version": 1,
+    "skill": "Cybersecurity Fundamentals",
+    "skill_normalized": "cybersecurity fundamentals",
+    "secondary_skills": [],
+    "topic": "Risk",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In security risk management, what is the difference between a *vulnerability* and a *threat*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They mean the same thing"
+      },
+      {
+        "id": "b",
+        "text": "A vulnerability is a weakness in a system; a threat is a potential event or actor that could exploit that weakness"
+      },
+      {
+        "id": "c",
+        "text": "A vulnerability only exists in physical locks"
+      },
+      {
+        "id": "d",
+        "text": "A threat is always a software patch"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Risk emerges when a credible threat meets an exploitable vulnerability affecting a valuable asset.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e52e37dfbe13bf512300769fdccbc8f5cd62a0c827aa3da5d95acedd61babc81",
+    "is_active": true
+  },
+  {
+    "id": "cybersecurity-fundamentals-incident-response-medium-002",
+    "version": 1,
+    "skill": "Cybersecurity Fundamentals",
+    "skill_normalized": "cybersecurity fundamentals",
+    "secondary_skills": [],
+    "topic": "Incident Response",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "During a typical incident response lifecycle (e.g., NIST SP 800-61), what phase immediately follows *Detection and Analysis*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Containment, Eradication, and Recovery"
+      },
+      {
+        "id": "b",
+        "text": "Deleting all audit logs immediately"
+      },
+      {
+        "id": "c",
+        "text": "Ignoring alerts until quarterly review"
+      },
+      {
+        "id": "d",
+        "text": "Publishing internal credentials publicly"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Once an incident is confirmed, responders contain the blast radius, eradicate root cause, and restore services cleanly before post-incident lessons learned.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ab7f2cb11328df0c5b8898c445b28a6263aed94f2ce3a658e158075633b0f166",
+    "is_active": true
+  },
+  {
+    "id": "cybersecurity-fundamentals-governance-medium-003",
+    "version": 1,
+    "skill": "Cybersecurity Fundamentals",
+    "skill_normalized": "cybersecurity fundamentals",
+    "secondary_skills": [],
+    "topic": "Governance",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between *RPO* (Recovery Point Objective) and *RTO* (Recovery Time Objective)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "RTO measures backup disk cost; RPO measures CPU speed"
+      },
+      {
+        "id": "b",
+        "text": "RPO applies only to laptops; RTO applies only to firewalls"
+      },
+      {
+        "id": "c",
+        "text": "They are identical metrics"
+      },
+      {
+        "id": "d",
+        "text": "RPO is maximum tolerable data loss measured in time; RTO is maximum tolerable downtime to restore service"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "RPO dictates backup/replication frequency, whereas RTO dictates failover speed and disaster-recovery automation.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "92150b95d35827a96d2785e9c617d17647faf1942af45604e6e57758465ba928",
+    "is_active": true
+  },
+  {
+    "id": "cybersecurity-fundamentals-controls-medium-004",
+    "version": 1,
+    "skill": "Cybersecurity Fundamentals",
+    "skill_normalized": "cybersecurity fundamentals",
+    "secondary_skills": [],
+    "topic": "Controls",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which security control category describes encryption, MFA, and firewall rules compared to audit logging or written policies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Physical deterrents"
+      },
+      {
+        "id": "b",
+        "text": "Technical / preventive controls"
+      },
+      {
+        "id": "c",
+        "text": "Insurance transfers"
+      },
+      {
+        "id": "d",
+        "text": "Post-mortem narratives"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Controls are classified by implementation (administrative, technical, physical) and function (preventive, detective, corrective).",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5a9a0fbe4f4510df5a61268ea22d22eec187b1508df9aa8fd9e4cbe56c8d33dc",
+    "is_active": true
+  },
+  {
+    "id": "cybersecurity-fundamentals-operations-medium-005",
+    "version": 1,
+    "skill": "Cybersecurity Fundamentals",
+    "skill_normalized": "cybersecurity fundamentals",
+    "secondary_skills": [],
+    "topic": "Operations",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is *Separation of Duties* important in sensitive workflows such as code deployment or financial approvals?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It prevents any single individual from both initiating and approving a critical action, reducing fraud and accidental error"
+      },
+      {
+        "id": "b",
+        "text": "It grants everyone identical permissions"
+      },
+      {
+        "id": "c",
+        "text": "It eliminates the need for logging"
+      },
+      {
+        "id": "d",
+        "text": "It speeds up single-person solo deployments"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Splitting privileged responsibilities enforces independent checks and limits insider risk.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "379fe12cce33c3c2dd5176b496a1e232e743c08926b16de4975a2ebf9c1304da",
+    "is_active": true
+  },
+  {
+    "id": "cybersecurity-fundamentals-vulnerability-mgmt-hard-002",
+    "version": 1,
+    "skill": "Cybersecurity Fundamentals",
+    "skill_normalized": "cybersecurity fundamentals",
+    "secondary_skills": [],
+    "topic": "Vulnerability Mgmt",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "When prioritizing thousands of CVEs across an enterprise fleet, why is combining CVSS severity with EPSS / KEV / asset exposure superior to sorting by CVSS alone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Asset criticality has no impact on business risk"
+      },
+      {
+        "id": "b",
+        "text": "CVSS scores are assigned randomly"
+      },
+      {
+        "id": "c",
+        "text": "CVSS measures theoretical severity, whereas exposure and active-exploitation intelligence identify which flaws pose immediate real-world risk"
+      },
+      {
+        "id": "d",
+        "text": "Low-exposure internal systems are always compromised first"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Risk-based remediation focuses engineering effort on actively exploited, internet-exposed vulnerabilities affecting critical assets.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0476e290c6804c17e6c5ee3f3484d8c23b89bf17e4158429431e3917837fb7fa",
+    "is_active": true
+  },
+  {
+    "id": "cybersecurity-fundamentals-social-engineering-hard-003",
+    "version": 1,
+    "skill": "Cybersecurity Fundamentals",
+    "skill_normalized": "cybersecurity fundamentals",
+    "secondary_skills": [],
+    "topic": "Social Engineering",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which MFA mechanism provides the strongest resistance against real-time adversary-in-the-middle (AiTM) phishing proxies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hardware-bound FIDO2/WebAuthn passkeys"
+      },
+      {
+        "id": "b",
+        "text": "SMS one-time codes"
+      },
+      {
+        "id": "c",
+        "text": "Email-based 4-digit PINs"
+      },
+      {
+        "id": "d",
+        "text": "Security questions"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "WebAuthn binds cryptographic assertions directly to the legitimate origin domain, refusing to authenticate on spoofed phishing domains.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "639b5f9ffcb5d1bf5954e2248c7aaf91ffb939f29778df681ea858c7c14abdca",
+    "is_active": true
+  },
+  {
+    "id": "cybersecurity-fundamentals-supply-chain-hard-004",
+    "version": 1,
+    "skill": "Cybersecurity Fundamentals",
+    "skill_normalized": "cybersecurity fundamentals",
+    "secondary_skills": [],
+    "topic": "Supply Chain",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a software *supply-chain attack* mitigation that verifies integrity across build, dependency, and deployment stages?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Storing third-party binaries in unmonitored shared folders"
+      },
+      {
+        "id": "b",
+        "text": "Disabling TLS on package registries"
+      },
+      {
+        "id": "c",
+        "text": "Skipping code review for dependency upgrades"
+      },
+      {
+        "id": "d",
+        "text": "Signed artifacts, pinned dependencies, SBOM tracking, and least-privilege CI/CD pipelines"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Supply-chain defense validates provenance from source commit through packaged artifacts before production execution.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3434b2493866119a935159841ea7f82c3022d782b9c868492d98c4c0f15f3c2e",
+    "is_active": true
+  },
+  {
+    "id": "cybersecurity-fundamentals-metrics-hard-005",
+    "version": 1,
+    "skill": "Cybersecurity Fundamentals",
+    "skill_normalized": "cybersecurity fundamentals",
+    "secondary_skills": [],
+    "topic": "Metrics",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In security operations, what do *MTTD* and *MTTR* measure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Memory Transfer Time Delay and Memory Table Ratio"
+      },
+      {
+        "id": "b",
+        "text": "Mean Time To Detect an incident and Mean Time To Respond/Remediate it"
+      },
+      {
+        "id": "c",
+        "text": "Minimum Time To Download and Maximum Time To Reboot"
+      },
+      {
+        "id": "d",
+        "text": "Monthly Total Threat Density and Monthly Total Risk"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Lowering MTTD and MTTR shrinks adversary dwell time and reduces overall incident impact.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "524dda292306f8f780e3bbc008b85c3c830b3151b2d97c3d915f0b0a6fcde725",
+    "is_active": true
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "id": "net-runtime-easy-001",
+    "version": 1,
+    "skill": ".NET",
+    "skill_normalized": ".net",
+    "secondary_skills": [],
+    "topic": "Runtime",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the Common Language Runtime (CLR) in .NET?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A Git hosting service"
+      },
+      {
+        "id": "b",
+        "text": "A SQL driver"
+      },
+      {
+        "id": "c",
+        "text": "A CSS framework"
+      },
+      {
+        "id": "d",
+        "text": "The managed execution engine handling JIT compilation, garbage collection, and type safety"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The CLR executes .NET IL bytecode and manages memory, security, and threading.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "cb170616f15878ac5056b32303c422fda21823636f5909a3d8d17db2536e175e",
+    "is_active": true
+  },
+  {
+    "id": "net-asp-net-core-medium-001",
+    "version": 1,
+    "skill": ".NET",
+    "skill_normalized": ".net",
+    "secondary_skills": [],
+    "topic": "ASP.NET Core",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In ASP.NET Core DI, how does `AddScoped` differ from `AddSingleton`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They are identical"
+      },
+      {
+        "id": "b",
+        "text": "AddScoped creates one instance per HTTP request; AddSingleton creates one for the application lifetime"
+      },
+      {
+        "id": "c",
+        "text": "AddScoped creates one per thread pool"
+      },
+      {
+        "id": "d",
+        "text": "AddSingleton recreates on every injection"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Scoped lifetime shares one service instance within a single HTTP request scope.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "58e6921c4d2ed9bf54fd2328668a8ba04cba5133044e6deee6c947cc2f7f47b3",
+    "is_active": true
+  },
+  {
+    "id": "net-async-hard-001",
+    "version": 1,
+    "skill": ".NET",
+    "skill_normalized": ".net",
+    "secondary_skills": [],
+    "topic": "Async",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In C#/.NET library code, why is `ConfigureAwait(false)` often used on awaited tasks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To run synchronously"
+      },
+      {
+        "id": "b",
+        "text": "To avoid capturing the caller's SynchronizationContext, reducing deadlock risk and overhead"
+      },
+      {
+        "id": "c",
+        "text": "To suppress exceptions"
+      },
+      {
+        "id": "d",
+        "text": "To disable cancellation tokens"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Avoiding context capture prevents deadlocks when sync callers block on async libraries.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "5e08ad71aea3304900e75dae5dffa012c025414ac9dad4256b444c90fc66a956",
+    "is_active": true
+  },
+  {
+    "id": "net-sdk-easy-001",
+    "version": 1,
+    "skill": ".NET",
+    "skill_normalized": ".net",
+    "secondary_skills": [],
+    "topic": "SDK",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which CLI command compiles and executes a .NET project from the directory containing its `.csproj` file?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`dotnet restore`"
+      },
+      {
+        "id": "b",
+        "text": "`dotnet run`"
+      },
+      {
+        "id": "c",
+        "text": "`dotnet pack`"
+      },
+      {
+        "id": "d",
+        "text": "`dotnet nuget`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`dotnet run` builds (if needed) and launches the application defined in the project file.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6ffcb25fb18a334ad21ccb669fd31c0012ee749b8cdc729574c0556296383a70",
+    "is_active": true
+  },
+  {
+    "id": "net-middleware-easy-001",
+    "version": 1,
+    "skill": ".NET",
+    "skill_normalized": ".net",
+    "secondary_skills": [],
+    "topic": "Middleware",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In ASP.NET Core, what is the HTTP request pipeline composed of?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Static HTML files compiled into the CLR"
+      },
+      {
+        "id": "b",
+        "text": "A single synchronous loop that handles one client at a time"
+      },
+      {
+        "id": "c",
+        "text": "Database triggers executed per HTTP header"
+      },
+      {
+        "id": "d",
+        "text": "A sequence of middleware delegates where each can inspect/modify the request, call the next delegate, or short-circuit the response"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "ASP.NET Core middleware forms a nested pipeline registered via `app.Use...` and `app.Map...`, allowing ordered cross-cutting concerns.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "47db396190b1d935b8b540250d19a6810030d94790b48d42e656e91e10e0b4b2",
+    "is_active": true
+  },
+  {
+    "id": "net-configuration-easy-001",
+    "version": 1,
+    "skill": ".NET",
+    "skill_normalized": ".net",
+    "secondary_skills": [],
+    "topic": "Configuration",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which JSON file is commonly used by default in ASP.NET Core templates to hold non-secret application settings?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`appsettings.json`"
+      },
+      {
+        "id": "b",
+        "text": "`web.manifest`"
+      },
+      {
+        "id": "c",
+        "text": "`dotnet.ini`"
+      },
+      {
+        "id": "d",
+        "text": "`package.json`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "ASP.NET Core's default host builder loads `appsettings.json` and `appsettings.{Environment}.json`, layered with environment variables and command-line args.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a1cf22d18d25cef83eece008a96a44cdb92fcb7f47e358e8f8aa7941a3fd7fe3",
+    "is_active": true
+  },
+  {
+    "id": "net-ef-core-easy-001",
+    "version": 1,
+    "skill": ".NET",
+    "skill_normalized": ".net",
+    "secondary_skills": [],
+    "topic": "EF Core",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Entity Framework Core, what class represents a session with the database and exposes `DbSet<T>` properties?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`SqlReader`"
+      },
+      {
+        "id": "b",
+        "text": "`HttpContext`"
+      },
+      {
+        "id": "c",
+        "text": "`DbContext`"
+      },
+      {
+        "id": "d",
+        "text": "`ServiceProvider`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`DbContext` manages entity tracking, querying, and persisting changes via `SaveChanges` / `SaveChangesAsync`.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "abec8b27d8ba65ad07bc2a811cd3df08c25f950026b197007ecb0f991b227a65",
+    "is_active": true
+  },
+  {
+    "id": "net-dependency-injection-medium-001",
+    "version": 1,
+    "skill": ".NET",
+    "skill_normalized": ".net",
+    "secondary_skills": [],
+    "topic": "Dependency Injection",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What problem occurs in ASP.NET Core if a `Singleton` service injects a `Scoped` service (like `DbContext`) directly through its constructor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The application switches from Kestrel to IIS automatically"
+      },
+      {
+        "id": "b",
+        "text": "A captive dependency, causing the scoped service to live for the entire app lifetime and risk thread-safety bugs"
+      },
+      {
+        "id": "c",
+        "text": "The scoped service is automatically converted into a transient per method call"
+      },
+      {
+        "id": "d",
+        "text": "Dependency injection skips constructor validation entirely"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Injecting a scoped dependency into a singleton captures it beyond its request scope, which breaks `DbContext` thread safety and leaks state. Use `IServiceScopeFactory` instead.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a009f8b4972e63a48011429ab73b8226e7fb3876fa6483f589fb7af462d8bb80",
+    "is_active": true
+  },
+  {
+    "id": "net-middleware-medium-001",
+    "version": 1,
+    "skill": ".NET",
+    "skill_normalized": ".net",
+    "secondary_skills": [],
+    "topic": "Middleware",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "In ASP.NET Core `Program.cs`, why must `app.UseAuthentication()` be registered before `app.UseAuthorization()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The order of middleware in ASP.NET Core does not matter"
+      },
+      {
+        "id": "b",
+        "text": "Authentication can only run after a controller returns 403"
+      },
+      {
+        "id": "c",
+        "text": "`UseAuthorization()` strips the `Authorization` header from the request"
+      },
+      {
+        "id": "d",
+        "text": "Authorization middleware depends on the `HttpContext.User` principal populated by authentication middleware"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Middleware runs in registration order; `UseAuthentication` parses credentials into `HttpContext.User`, which `UseAuthorization` then evaluates against policies.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "613449a46aad2f5883e1fde4c5c1c3d73d71e79ad4c56e9c410292f010fd0b42",
+    "is_active": true
+  },
+  {
+    "id": "net-gc-medium-001",
+    "version": 1,
+    "skill": ".NET",
+    "skill_normalized": ".net",
+    "secondary_skills": [],
+    "topic": "GC",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "How does the .NET Garbage Collector reduce pause times for short-lived objects?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It never collects objects smaller than 1 KB"
+      },
+      {
+        "id": "b",
+        "text": "It runs a full process compaction on every `new` allocation"
+      },
+      {
+        "id": "c",
+        "text": "It delegates all memory freeing to manual `free()` calls"
+      },
+      {
+        "id": "d",
+        "text": "It uses generational collection (Gen 0, Gen 1, Gen 2), collecting frequently allocated short-lived objects primarily in Gen 0"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Most objects die young, so collecting Gen 0 rapidly reclaims memory without scanning long-lived Gen 2 objects every time.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "714151c4a03d1811a14b9c5fb7d66b3a7b6877f4463d41c6831ae3dc96c2199c",
+    "is_active": true
+  },
+  {
+    "id": "net-options-pattern-medium-001",
+    "version": 1,
+    "skill": ".NET",
+    "skill_normalized": ".net",
+    "secondary_skills": [],
+    "topic": "Options Pattern",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "In ASP.NET Core, how does `IOptionsSnapshot<T>` differ from `IOptions<T>`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`IOptionsSnapshot<T>` is faster because it freezes config at compile time"
+      },
+      {
+        "id": "b",
+        "text": "`IOptions<T>` automatically encrypts secrets in Azure Key Vault"
+      },
+      {
+        "id": "c",
+        "text": "`IOptionsSnapshot<T>` is scoped per request and reflects configuration changes without restarting the app"
+      },
+      {
+        "id": "d",
+        "text": "`IOptionsSnapshot<T>` can only be injected into static methods"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`IOptions<T>` is a singleton read once at startup, whereas `IOptionsSnapshot<T>` is scoped and recomputes on each request when underlying config reloads.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "13e60e1d722b5cbab800dccb00ccce064a5e5a72b0d6db16ee28d5890a304df4",
+    "is_active": true
+  },
+  {
+    "id": "net-httpclient-hard-001",
+    "version": 1,
+    "skill": ".NET",
+    "skill_normalized": ".net",
+    "secondary_skills": [],
+    "topic": "HttpClient",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why does instantiating and disposing `new HttpClient()` inside a loop per request cause outages in high-traffic .NET services?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disposing `HttpClient` leaves underlying sockets in `TIME_WAIT`, leading to ephemeral port exhaustion"
+      },
+      {
+        "id": "b",
+        "text": "The CLR limits each process to a single `HttpClient` constructor call"
+      },
+      {
+        "id": "c",
+        "text": "`HttpClient` only supports HTTP/1.0 when created inside loops"
+      },
+      {
+        "id": "d",
+        "text": "Creating `HttpClient` blocks the GC finalizer thread for 30 seconds"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Use a shared/static `HttpClient` or `IHttpClientFactory` (which pools `HttpMessageHandler` instances and rotates them cleanly to respect DNS changes).",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a79a2e9cd037a0d88d974987b802be820665f4db0fd52a64e55ee34ef2e806fd",
+    "is_active": true
+  },
+  {
+    "id": "net-hosted-services-hard-001",
+    "version": 1,
+    "skill": ".NET",
+    "skill_normalized": ".net",
+    "secondary_skills": [],
+    "topic": "Hosted Services",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "Which base class is provided in `Microsoft.Extensions.Hosting` for implementing long-running background workers in ASP.NET Core?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`ControllerBase`"
+      },
+      {
+        "id": "b",
+        "text": "`ActionFilterAttribute`"
+      },
+      {
+        "id": "c",
+        "text": "`BackgroundService`"
+      },
+      {
+        "id": "d",
+        "text": "`ModelBinder`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`BackgroundService` implements `IHostedService` and provides an `ExecuteAsync(CancellationToken)` method wired to host startup and graceful shutdown.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4224a04b711c25d63d852f7a4c889c7a74a0bdd5f3115f02ba5baec0cae89c36",
+    "is_active": true
+  },
+  {
+    "id": "net-ef-core-hard-001",
+    "version": 1,
+    "skill": ".NET",
+    "skill_normalized": ".net",
+    "secondary_skills": [],
+    "topic": "EF Core",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "When executing a read-only query in EF Core, what benefit does appending `.AsNoTracking()` provide?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It skips change-tracker snapshot creation, reducing memory allocations and CPU overhead"
+      },
+      {
+        "id": "b",
+        "text": "It forces the query to execute on the client thread pool"
+      },
+      {
+        "id": "c",
+        "text": "It bypasses database indexes to perform sequential scans"
+      },
+      {
+        "id": "d",
+        "text": "It disables SQL parameterization"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Change tracking is unnecessary for read-only projections; `.AsNoTracking()` avoids allocating state entries and improves throughput.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "87e26fa9627f48ecd71eeb03693a90a9843c4740ebbd6df2f92b5af45892bbe2",
+    "is_active": true
+  },
+  {
+    "id": "net-jit-hard-001",
+    "version": 1,
+    "skill": ".NET",
+    "skill_normalized": ".net",
+    "secondary_skills": [],
+    "topic": "JIT",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "What advantage does .NET Native AOT (Ahead-of-Time compilation) offer over standard JIT-compiled deployments for microservices?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Faster startup time, lower memory footprint, and no runtime JIT compiler requirement (at the cost of restricted dynamic codegen)"
+      },
+      {
+        "id": "b",
+        "text": "It enables runtime reflection on arbitrary dynamic assemblies"
+      },
+      {
+        "id": "c",
+        "text": "It guarantees zero garbage collection pauses"
+      },
+      {
+        "id": "d",
+        "text": "It automatically converts C# code into SQL stored procedures"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Native AOT compiles IL directly to native machine code at publish time, eliminating JIT warmup overhead and shrinking memory usage, though reflection/trimming requires care.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "77934d8c9ca363f529fabc23a358e92a18d4bc0ab8b6c209fa2383c030728bbe",
+    "is_active": true
+  }
+]

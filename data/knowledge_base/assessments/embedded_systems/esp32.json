@@ -1,0 +1,632 @@
+[
+  {
+    "id": "esp32-connectivity-easy-001",
+    "version": 1,
+    "skill": "ESP32",
+    "skill_normalized": "esp32",
+    "secondary_skills": [],
+    "topic": "Connectivity",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which built-in wireless technologies make the ESP32 popular for IoT projects?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ethernet only"
+      },
+      {
+        "id": "b",
+        "text": "NFC only"
+      },
+      {
+        "id": "c",
+        "text": "5G cellular only"
+      },
+      {
+        "id": "d",
+        "text": "Integrated Wi-Fi and Bluetooth/BLE"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "On-chip Wi-Fi and BLE simplify connected sensor nodes.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "aa55d202cf469a78e958d73c5a90984abc92da0a8b51167f6c54f28c3d7b6c72",
+    "is_active": true
+  },
+  {
+    "id": "esp32-power-medium-001",
+    "version": 1,
+    "skill": "ESP32",
+    "skill_normalized": "esp32",
+    "secondary_skills": [],
+    "topic": "Power",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which ESP32 sleep mode drastically reduces power consumption while retaining RTC wake capabilities?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Full brightness"
+      },
+      {
+        "id": "b",
+        "text": "Active Wi-Fi TX"
+      },
+      {
+        "id": "c",
+        "text": "Deep Sleep"
+      },
+      {
+        "id": "d",
+        "text": "Busy-wait loop"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Deep sleep powers down CPU/radio domains between periodic sensor transmissions.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "03dea64a4be3b2f3c4244093d6d4aba20786fdf3c4bca9ddef934077647a9e79",
+    "is_active": true
+  },
+  {
+    "id": "esp32-rtos-hard-001",
+    "version": 1,
+    "skill": "ESP32",
+    "skill_normalized": "esp32",
+    "secondary_skills": [],
+    "topic": "RTOS",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "On dual-core ESP32 chips running FreeRTOS, why is pinning time-critical tasks carefully helpful?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It isolates deterministic real-time tasks from heavy Wi-Fi/BLE protocol stack activity on the other core"
+      },
+      {
+        "id": "b",
+        "text": "It deletes one core"
+      },
+      {
+        "id": "c",
+        "text": "It doubles flash"
+      },
+      {
+        "id": "d",
+        "text": "It removes mutexes"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Separating protocol and control tasks lowers jitter.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "c366a32a4cff573b5f1b947d9a25d3a75571da8daf2b6bbd461b58729851b3e6",
+    "is_active": true
+  },
+  {
+    "id": "esp32-hardware-easy-002",
+    "version": 1,
+    "skill": "ESP32",
+    "skill_normalized": "esp32",
+    "secondary_skills": [],
+    "topic": "Hardware",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What logic voltage level do ESP32 GPIO pins operate at (and are they 5V-tolerant)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1.8V logic only"
+      },
+      {
+        "id": "b",
+        "text": "3.3V logic and NOT 5V-tolerant"
+      },
+      {
+        "id": "c",
+        "text": "Open-collector 24V industrial logic"
+      },
+      {
+        "id": "d",
+        "text": "5V logic and 12V-tolerant"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Connecting 5V signals directly to ESP32 GPIOs can damage the chip; use voltage dividers or level shifters.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ab7e3fa0294e5165076aeaccda965efe878fff4be8cee7803d1210390ef34c88",
+    "is_active": true
+  },
+  {
+    "id": "esp32-sdk-easy-003",
+    "version": 1,
+    "skill": "ESP32",
+    "skill_normalized": "esp32",
+    "secondary_skills": [],
+    "topic": "SDK",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *ESP-IDF* in the ESP32 ecosystem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A web browser plugin for editing HTML"
+      },
+      {
+        "id": "b",
+        "text": "A Python package manager for Raspberry Pi"
+      },
+      {
+        "id": "c",
+        "text": "Espressif's official IoT Development Framework (based on C/C++ and FreeRTOS) providing full low-level control over peripherals and Wi-Fi/BLE"
+      },
+      {
+        "id": "d",
+        "text": "A PCB routing simulator"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ESP-IDF exposes full FreeRTOS, networking, security, and peripheral APIs beyond the simplified Arduino wrapper.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "83ecc42e208f2021533b90337a00eec94f2aa036fe40e2770c5c6b3a395df056",
+    "is_active": true
+  },
+  {
+    "id": "esp32-peripherals-easy-004",
+    "version": 1,
+    "skill": "ESP32",
+    "skill_normalized": "esp32",
+    "secondary_skills": [],
+    "topic": "Peripherals",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What capability does the ESP32's *touch sensor* GPIO functionality provide?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Capacitive touch sensing directly on supported pins without an external touch IC"
+      },
+      {
+        "id": "b",
+        "text": "Direct 230V AC sensing"
+      },
+      {
+        "id": "c",
+        "text": "Infrared laser distance measurement"
+      },
+      {
+        "id": "d",
+        "text": "High-voltage ultrasonic welding control"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Built-in capacitive touch channels detect finger proximity and can even wake the ESP32 from deep sleep.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2cf9cc375e7e34b8d3f30a56bc167a7b839d733f77f0ee6800eff16206a5bfde",
+    "is_active": true
+  },
+  {
+    "id": "esp32-storage-easy-005",
+    "version": 1,
+    "skill": "ESP32",
+    "skill_normalized": "esp32",
+    "secondary_skills": [],
+    "topic": "Storage",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Where does an ESP32 typically store small persistent configuration items such as Wi-Fi credentials or calibration offsets across reboots?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bluetooth advertisement packets"
+      },
+      {
+        "id": "b",
+        "text": "NVS (Non-Volatile Storage) partition in Flash"
+      },
+      {
+        "id": "c",
+        "text": "Internal CPU L1 cache"
+      },
+      {
+        "id": "d",
+        "text": "RTC SRAM only (survives power loss without battery)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "NVS provides wear-leveled key-value storage inside external SPI Flash.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c253f3aa8e98ee0984d0c3b72286f9a5917049345e2abd2f07b0dcdb6dcd2901",
+    "is_active": true
+  },
+  {
+    "id": "esp32-adc-medium-002",
+    "version": 1,
+    "skill": "ESP32",
+    "skill_normalized": "esp32",
+    "secondary_skills": [],
+    "topic": "ADC",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "On the classic ESP32, what limitation affects *ADC2* channels when Wi-Fi is active?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ADC2 only works when Bluetooth is disabled and CPU is under 10 MHz"
+      },
+      {
+        "id": "b",
+        "text": "ADC2 outputs negative voltages only"
+      },
+      {
+        "id": "c",
+        "text": "ADC2 pins cannot be configured as outputs"
+      },
+      {
+        "id": "d",
+        "text": "ADC2 shares hardware with the Wi-Fi driver, so ADC2 reads cannot be used reliably while Wi-Fi is enabled; use ADC1 instead"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Assigning analog sensors to ADC1 avoids resource conflicts with the Wi-Fi radio subsystem.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9f6e09aa2a693d0a93f5f3ef6791e7e709f8b93c270f53bf888967de62d16101",
+    "is_active": true
+  },
+  {
+    "id": "esp32-boot-medium-003",
+    "version": 1,
+    "skill": "ESP32",
+    "skill_normalized": "esp32",
+    "secondary_skills": [],
+    "topic": "Boot",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the role of ESP32 *strapping pins* (such as `GPIO0`, `GPIO2`, `GPIO12`, `GPIO15`) during reset?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They permanently lock the CPU frequency"
+      },
+      {
+        "id": "b",
+        "text": "They supply 5V USB power to external motors"
+      },
+      {
+        "id": "c",
+        "text": "Their voltage levels sampled at reset select boot mode (normal Flash boot vs. serial download) and flash voltage settings"
+      },
+      {
+        "id": "d",
+        "text": "They mirror UART0 TX continuously"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "External pull-ups/downs or connected sensors on strapping pins can accidentally prevent the chip from booting.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4e601851fc1cd4c794e733c9f9bd70312026426e60892757e6e4cdb76defed26",
+    "is_active": true
+  },
+  {
+    "id": "esp32-power-medium-004",
+    "version": 1,
+    "skill": "ESP32",
+    "skill_normalized": "esp32",
+    "secondary_skills": [],
+    "topic": "Power",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why is `RTC_DATA_ATTR` used on variables in ESP32 firmware that performs periodic deep-sleep sensing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It stores variables permanently across full battery removal"
+      },
+      {
+        "id": "b",
+        "text": "It doubles CPU speed upon wake"
+      },
+      {
+        "id": "c",
+        "text": "It encrypts variables with TLS"
+      },
+      {
+        "id": "d",
+        "text": "It places those variables in RTC slow memory so their values survive deep sleep without incurring Flash wear"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Normal SRAM loses state during deep sleep, whereas RTC memory stays powered to hold counters or buffered readings.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9ee4dc5f0639ae7e032e5094a3926a7267c714c78c2885413864ff7776908fb4",
+    "is_active": true
+  },
+  {
+    "id": "esp32-peripherals-medium-005",
+    "version": 1,
+    "skill": "ESP32",
+    "skill_normalized": "esp32",
+    "secondary_skills": [],
+    "topic": "Peripherals",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What major advantage does the ESP32 GPIO matrix provide?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Most peripheral signals (UART, SPI, I2C, PWM) can be flexibly routed to almost any GPIO pin in software"
+      },
+      {
+        "id": "b",
+        "text": "It turns digital GPIOs into true differential Ethernet ports"
+      },
+      {
+        "id": "c",
+        "text": "It allows every pin to source 1 A of current"
+      },
+      {
+        "id": "d",
+        "text": "It eliminates the need for pull-up resistors on I2C"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Peripheral pin multiplexing simplifies PCB routing and board reuse.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5ff4db066d7728b609ee2c3c6558b749dab66327c381250a349b16d9d29867bf",
+    "is_active": true
+  },
+  {
+    "id": "esp32-security-hard-002",
+    "version": 1,
+    "skill": "ESP32",
+    "skill_normalized": "esp32",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What do ESP32 *Secure Boot* and *Flash Encryption* together protect against in commercial IoT products?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They double Wi-Fi transmission range"
+      },
+      {
+        "id": "b",
+        "text": "Secure Boot verifies firmware signatures to block unauthorized code; Flash Encryption protects firmware/secrets stored in external SPI Flash from physical readout"
+      },
+      {
+        "id": "c",
+        "text": "They automatically block DDoS traffic from the ISP"
+      },
+      {
+        "id": "d",
+        "text": "They replace TLS certificates on remote cloud brokers"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Because ESP32 code typically lives on external Flash, encrypting Flash and verifying boot signatures are essential hardware defenses.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8589c47a589ffc5da67b2547a3efc3bdc9179d887920356851fbf59c6edc58fc",
+    "is_active": true
+  },
+  {
+    "id": "esp32-memory-hard-003",
+    "version": 1,
+    "skill": "ESP32",
+    "skill_normalized": "esp32",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why do ESP32 interrupts that execute while Flash cache is disabled (e.g., during SPI Flash writes or OTA) need the `IRAM_ATTR` attribute?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables the watchdog timer permanently"
+      },
+      {
+        "id": "b",
+        "text": "`IRAM_ATTR` moves the ISR into external SD card storage"
+      },
+      {
+        "id": "c",
+        "text": "It allows using `printf` safely inside ISRs"
+      },
+      {
+        "id": "d",
+        "text": "Placing the ISR code in internal RAM (IRAM) ensures it can run immediately without crashing when Flash cache is temporarily suspended"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Calling Flash-resident code while Flash cache is off triggers a Guru Meditation / Cache disabled panic.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "25fbbeafec53c2071a54f61674b105b4ece37f7cba3849d5fbc7226df022c6be",
+    "is_active": true
+  },
+  {
+    "id": "esp32-debugging-hard-004",
+    "version": 1,
+    "skill": "ESP32",
+    "skill_normalized": "esp32",
+    "secondary_skills": [],
+    "topic": "Debugging",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What commonly causes an ESP32 *brownout detector* reset loop specifically when Wi-Fi initializes or transmits?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using too many `const` variables in Flash"
+      },
+      {
+        "id": "b",
+        "text": "Calling `millis()` too frequently"
+      },
+      {
+        "id": "c",
+        "text": "Wi-Fi TX bursts draw high current spikes (~300–500 mA), sagging voltage on weak USB cables or under-rated 3.3V regulators"
+      },
+      {
+        "id": "d",
+        "text": "Enabling deep sleep for more than 10 seconds"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Adequate bulk decoupling capacitors and a properly rated 3.3V power supply eliminate RF transmit voltage dips.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bb6ecf717a0899bb67c430cd265ba50537c6aeefbad0d9431eed5a28d6987f1a",
+    "is_active": true
+  },
+  {
+    "id": "esp32-architecture-hard-005",
+    "version": 1,
+    "skill": "ESP32",
+    "skill_normalized": "esp32",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does the ESP32 *ULP* (Ultra-Low-Power) coprocessor reduce average battery consumption?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It runs simple sampling and threshold logic at microamp power while the main Xtensa/RISC-V cores stay asleep, waking them only when needed"
+      },
+      {
+        "id": "b",
+        "text": "It boosts the main CPU to 480 MHz"
+      },
+      {
+        "id": "c",
+        "text": "It stores OTA firmware images"
+      },
+      {
+        "id": "d",
+        "text": "It replaces the Wi-Fi RF antenna"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Offloading periodic ADC or sensor checks to the ULP coprocessor extends battery life from days to months or years.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4061bae662f0c05950d096aca51c2099c18432145af2accb5465bbdea1aad8c5",
+    "is_active": true
+  }
+]

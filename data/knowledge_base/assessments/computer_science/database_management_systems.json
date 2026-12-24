@@ -1,0 +1,2582 @@
+[
+  {
+    "id": "database-management-systems-acid-easy-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "ACID",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the 'A' (Atomicity) in ACID guarantee?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Queries always finish in 1ms"
+      },
+      {
+        "id": "b",
+        "text": "All users see the same clock"
+      },
+      {
+        "id": "c",
+        "text": "A transaction's operations succeed completely or roll back completely as one unit"
+      },
+      {
+        "id": "d",
+        "text": "Tables are stored alphabetically"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Atomicity prevents partial updates when an error interrupts a transaction.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "322f7d78b82e5ef4e24bc5f789f59969e7d6f3a0e2283f0740d1c73d4beb176a",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-indexing-medium-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Indexing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What data structure do most relational databases use for general-purpose ordered range indexes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "B+ Tree"
+      },
+      {
+        "id": "b",
+        "text": "Singly linked list"
+      },
+      {
+        "id": "c",
+        "text": "Binary heap"
+      },
+      {
+        "id": "d",
+        "text": "Bloom filter only"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "B+ trees keep keys sorted in balanced high-fanout pages ideal for disk/SSD range scans.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "beb3c7b86f8ae63c1a9391a76c97f0a81cd80d6df3fa9bb558af179037483226",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-concurrency-hard-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does MVCC (Multi-Version Concurrency Control) improve read concurrency?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Readers see a consistent snapshot version without blocking writers and vice versa"
+      },
+      {
+        "id": "b",
+        "text": "By locking the entire database on SELECT"
+      },
+      {
+        "id": "c",
+        "text": "By storing data in RAM only"
+      },
+      {
+        "id": "d",
+        "text": "By deleting old tables nightly"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "MVCC avoids reader-writer lock contention by retaining versioned row snapshots.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "defa6e3e6f7f83cca5ec3704b3de23b1346775541d832b838e8b848ab1038c3c",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-acid-easy-002",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "ACID",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the 'D' (Durability) property in ACID guarantee?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Data is replicated across at least three continents"
+      },
+      {
+        "id": "b",
+        "text": "Once a transaction commits, its changes persist even after a system crash or power loss"
+      },
+      {
+        "id": "c",
+        "text": "Duplicate rows are automatically purged"
+      },
+      {
+        "id": "d",
+        "text": "Queries run identically on any CPU architecture"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Durability is typically enforced with write-ahead logging (WAL) flushed to non-volatile storage before commit acknowledgment.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7b3845eaf6606d6ac1bb4fc5f8971808d7e789d3bd2d6846fabd7d5f0833c3db",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-acid-easy-003",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "ACID",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the 'I' (Isolation) property in ACID prevent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Users from reading public views"
+      },
+      {
+        "id": "b",
+        "text": "SQL syntax errors during compilation"
+      },
+      {
+        "id": "c",
+        "text": "Indexes from growing larger than the table"
+      },
+      {
+        "id": "d",
+        "text": "Concurrent transactions from exposing unstable intermediate state to one another"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Isolation ensures concurrent execution produces a result equivalent to some acceptable serialization or snapshot behavior.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9ab8908b3195f9c39f5e8179c009a056dd80e6256d950c78b98174422eab941d",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-keys-easy-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Keys",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which constraint guarantees that a column (or set of columns) uniquely identifies each row and cannot contain NULL values?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DEFAULT"
+      },
+      {
+        "id": "b",
+        "text": "FOREIGN KEY"
+      },
+      {
+        "id": "c",
+        "text": "CHECK"
+      },
+      {
+        "id": "d",
+        "text": "PRIMARY KEY"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A primary key enforces both uniqueness and NOT NULL across all rows in the table.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bcd84d304319bd425748d84115b201679cf8efa8cb8a8e075ac7f664155cc8c3",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-keys-easy-002",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Keys",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the role of a FOREIGN KEY constraint in a relational database?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It automatically encrypts sensitive string columns"
+      },
+      {
+        "id": "b",
+        "text": "It sorts rows physically on disk"
+      },
+      {
+        "id": "c",
+        "text": "It enforces referential integrity by requiring values to match an existing key in a referenced table (or be NULL)"
+      },
+      {
+        "id": "d",
+        "text": "It limits a table to at most 1000 rows"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Foreign keys prevent orphaned child records referencing non-existent parent rows.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7462ca44de16a86a8e7832739509cacc11e87468df30ad13a148d69dd4dd0fae",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-keys-easy-003",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Keys",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a composite key?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A primary key that uses auto-incrementing integers"
+      },
+      {
+        "id": "b",
+        "text": "A key formed by combining two or more columns to uniquely identify a row"
+      },
+      {
+        "id": "c",
+        "text": "A JSON object indexed by hash"
+      },
+      {
+        "id": "d",
+        "text": "A key stored in both RAM and disk simultaneously"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "When no single column is unique alone (e.g., student_id + course_id), multiple columns form a composite key.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d215ec49377ed79d1fccf65757fc70e918e5ade1640e174af91fd62cf006678e",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-sql-basics-easy-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "SQL Basics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which SQL clause filters rows *before* grouping with GROUP BY occurs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "LIMIT"
+      },
+      {
+        "id": "b",
+        "text": "WHERE"
+      },
+      {
+        "id": "c",
+        "text": "HAVING"
+      },
+      {
+        "id": "d",
+        "text": "ORDER BY"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "WHERE filters individual input rows; HAVING filters aggregated groups afterward.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "54feb8a9284aa65a4db1bd3956b8a33bed8eeb58c34bfb85d48e6236400906a5",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-sql-basics-easy-002",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "SQL Basics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which SQL clause filters aggregated groups produced by GROUP BY?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HAVING"
+      },
+      {
+        "id": "b",
+        "text": "WHERE"
+      },
+      {
+        "id": "c",
+        "text": "DISTINCT"
+      },
+      {
+        "id": "d",
+        "text": "ON"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Aggregate conditions like COUNT(*) > 5 must appear in HAVING rather than WHERE.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "daf5aba02a79f36b65c5675f46c17f1b606c520352272ecd67d35ab82724e7c6",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-sql-basics-easy-003",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "SQL Basics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between INNER JOIN and LEFT JOIN?",
+    "options": [
+      {
+        "id": "a",
+        "text": "INNER JOIN cannot join on foreign keys"
+      },
+      {
+        "id": "b",
+        "text": "LEFT JOIN removes duplicate primary keys automatically"
+      },
+      {
+        "id": "c",
+        "text": "LEFT JOIN sorts results alphabetically while INNER JOIN does not"
+      },
+      {
+        "id": "d",
+        "text": "INNER JOIN returns only matching rows; LEFT JOIN returns all left-table rows with NULLs for unmatched right-table columns"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "LEFT OUTER JOIN preserves every row from the left side even when no matching row exists on the right.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4b044002be7c9f3a84e9f4bf08d43955e71cec06acd7191c41fdabd7c7b1c4ac",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-sql-basics-easy-004",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "SQL Basics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which SQL statement removes all rows from a table while keeping the table schema intact and allowing WHERE filtering?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CREATE VIEW"
+      },
+      {
+        "id": "b",
+        "text": "DROP TABLE"
+      },
+      {
+        "id": "c",
+        "text": "DELETE"
+      },
+      {
+        "id": "d",
+        "text": "ALTER TABLE"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "DELETE removes selected rows (optionally filtered by WHERE) and preserves table structure and constraints.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "850767b6a94a1efbfd852809c5b3259541813effbe499a1e690c1f710f7b3d8b",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-sql-basics-easy-005",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "SQL Basics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does COUNT(*) behave compared to COUNT(column_name) in SQL?",
+    "options": [
+      {
+        "id": "a",
+        "text": "COUNT(*) is only valid with GROUP BY"
+      },
+      {
+        "id": "b",
+        "text": "COUNT(*) counts all rows including NULLs; COUNT(column_name) counts only rows where that column is not NULL"
+      },
+      {
+        "id": "c",
+        "text": "COUNT(column_name) counts distinct values automatically"
+      },
+      {
+        "id": "d",
+        "text": "They always return the same value on every table"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "COUNT(col) ignores NULL values in col, whereas COUNT(*) counts every tuple.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3724c99facbf940eb94e14e19b0abffdaa6b2cb3fbfc3c732f23461a996e5aaa",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-sql-basics-easy-006",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "SQL Basics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a SQL VIEW?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A compressed log of failed queries"
+      },
+      {
+        "id": "b",
+        "text": "A required index on every foreign key"
+      },
+      {
+        "id": "c",
+        "text": "A virtual table defined by a stored SELECT query whose rows are typically computed on demand"
+      },
+      {
+        "id": "d",
+        "text": "A hardware-level backup snapshot"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Standard views encapsulate query logic without duplicating base table rows on disk.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "51be9ef45072c37c2ba8723066dbe75ff50a1028b9a9899463e432f3c7f98bd5",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-sql-basics-easy-007",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "SQL Basics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which keyword eliminates duplicate rows from a SELECT result set?",
+    "options": [
+      {
+        "id": "a",
+        "text": "FILTER"
+      },
+      {
+        "id": "b",
+        "text": "UNIQUE"
+      },
+      {
+        "id": "c",
+        "text": "LIMIT"
+      },
+      {
+        "id": "d",
+        "text": "DISTINCT"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "SELECT DISTINCT deduplicates projected tuples before returning the result.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "29d42fcc2a46a12c6915da144530c58e4b346a4de90a5e89f6674a546d7a6025",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-sql-basics-easy-008",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "SQL Basics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In SQL, what does the expression `col = NULL` evaluate to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "UNKNOWN (not TRUE), so `col IS NULL` must be used instead"
+      },
+      {
+        "id": "b",
+        "text": "TRUE whenever col is empty string"
+      },
+      {
+        "id": "c",
+        "text": "FALSE when col is NULL and TRUE otherwise"
+      },
+      {
+        "id": "d",
+        "text": "Syntax error in ANSI SQL"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "SQL uses three-valued logic (TRUE, FALSE, UNKNOWN); equality comparisons with NULL yield UNKNOWN.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "50ca9ef9bfc359f95bd94aa399a70a16b05767ded3f1f14b0021bac1a10f79ee",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-normalization-easy-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Normalization",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary requirement for a table to be in First Normal Form (1NF)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All numeric columns must be positive"
+      },
+      {
+        "id": "b",
+        "text": "Each column must contain only atomic (indivisible) values with no repeating groups"
+      },
+      {
+        "id": "c",
+        "text": "Every non-key column must be indexed"
+      },
+      {
+        "id": "d",
+        "text": "Every table must contain at least one foreign key"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "1NF prohibits multi-valued cells or embedded lists inside a single attribute.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8e4afb624afa75a3db0c19e0430b3ec52ec9b3e16ad988e5496512107d3e3dc5",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-normalization-easy-002",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Normalization",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the main goal of database normalization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Converting all tables to key-value JSON blobs"
+      },
+      {
+        "id": "b",
+        "text": "Maximizing the number of duplicate columns for faster reads"
+      },
+      {
+        "id": "c",
+        "text": "Eliminating the need for primary keys"
+      },
+      {
+        "id": "d",
+        "text": "Reducing data redundancy and preventing insert, update, and delete anomalies"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Normalization decomposes relations along functional dependencies to preserve integrity and avoid inconsistent updates.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "201dc8992577dc845946d4c801c105127dc8d480ec252cf9c894887d3e1897ce",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-transactions-easy-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Transactions",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which SQL command permanently saves the changes made within the current transaction?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ROLLBACK"
+      },
+      {
+        "id": "b",
+        "text": "SAVEPOINT"
+      },
+      {
+        "id": "c",
+        "text": "COMMIT"
+      },
+      {
+        "id": "d",
+        "text": "CHECKPOINT"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "COMMIT makes transactional modifications visible and durable.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "544413ae67064813dd08574cb365b25eebf144cb89fad85ee120a4d91864e663",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-transactions-easy-002",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Transactions",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which SQL command undoes all uncommitted changes made in the current transaction?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ROLLBACK"
+      },
+      {
+        "id": "b",
+        "text": "TRUNCATE"
+      },
+      {
+        "id": "c",
+        "text": "REVOKE"
+      },
+      {
+        "id": "d",
+        "text": "COMMIT"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "ROLLBACK restores the database state to before the transaction began.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3c14a35f337fb123516843e0b4178735d673269de1715859c52401a2979a6666",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-indexing-easy-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Indexing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the main trade-off of adding an extra index to a heavily updated table?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatic elimination of foreign keys"
+      },
+      {
+        "id": "b",
+        "text": "Faster read lookups on indexed columns at the cost of slower writes and extra storage"
+      },
+      {
+        "id": "c",
+        "text": "Slower read lookups and faster bulk inserts"
+      },
+      {
+        "id": "d",
+        "text": "Zero storage overhead with slower deletes"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Every INSERT, UPDATE, or DELETE affecting an indexed column must also maintain the index structure.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5ee352ac4b03b92a60bf679535abf7efd7224b708f84a30650ec09579cc89825",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-data-modeling-easy-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Data Modeling",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In an Entity-Relationship (ER) diagram, how is a many-to-many relationship typically implemented in a relational schema?",
+    "options": [
+      {
+        "id": "a",
+        "text": "With a junction (bridge) table containing foreign keys referencing both entities"
+      },
+      {
+        "id": "b",
+        "text": "By adding comma-separated IDs inside one column"
+      },
+      {
+        "id": "c",
+        "text": "By merging both entities into a single row with 100 columns"
+      },
+      {
+        "id": "d",
+        "text": "By removing primary keys from both tables"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A junction table decomposes M:N into two 1:N relationships while preserving 1NF and referential integrity.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "868103b9733b6904685b950199c5af876cc2b2e8b4b56922ca081291b3971563",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-normalization-medium-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Normalization",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What anomaly does Second Normal Form (2NF) specifically eliminate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multi-valued independent attributes"
+      },
+      {
+        "id": "b",
+        "text": "Hash collisions on primary keys"
+      },
+      {
+        "id": "c",
+        "text": "Repeating groups inside a single cell"
+      },
+      {
+        "id": "d",
+        "text": "Partial dependencies, where a non-prime attribute depends on only part of a composite candidate key"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A 1NF table is in 2NF when every non-prime attribute depends on the whole candidate key, not a proper subset.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "26a99a4f8b6e14aed6d3fb680d4df5535f8a9857645129b8b7e8c327885964f8",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-normalization-medium-002",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Normalization",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When is a 2NF relation considered to be in Third Normal Form (3NF)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When foreign keys are forbidden"
+      },
+      {
+        "id": "b",
+        "text": "When the table has fewer than five columns"
+      },
+      {
+        "id": "c",
+        "text": "When no non-prime attribute is transitively dependent on a candidate key"
+      },
+      {
+        "id": "d",
+        "text": "When every column has a unique index"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "3NF prevents non-key attributes from depending on another non-key attribute (e.g., A -> B -> C).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8cd96974dab5d012dcb57f2adc638904a2a39615c41c118a6ce5f805a0c9190f",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-normalization-medium-003",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Normalization",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How is Boyce-Codd Normal Form (BCNF) stricter than 3NF?",
+    "options": [
+      {
+        "id": "a",
+        "text": "BCNF prohibits composite primary keys entirely"
+      },
+      {
+        "id": "b",
+        "text": "For every non-trivial functional dependency X -> Y, X must be a superkey"
+      },
+      {
+        "id": "c",
+        "text": "BCNF requires every column to be NOT NULL"
+      },
+      {
+        "id": "d",
+        "text": "BCNF forbids foreign keys between tables"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "3NF allows X -> Y if Y is a prime attribute; BCNF removes that exception.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "85ca024ef27e283e8ed505725e6c756478727ba3b619d22e6f797994e0827358",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-normalization-medium-004",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Normalization",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do analytics or read-heavy systems sometimes deliberately denormalize tables?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To decrease total disk usage"
+      },
+      {
+        "id": "b",
+        "text": "To eliminate the need for backups"
+      },
+      {
+        "id": "c",
+        "text": "To reduce expensive multi-table joins and improve read query latency"
+      },
+      {
+        "id": "d",
+        "text": "To guarantee strict serializability automatically"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Denormalization trades write simplicity and storage redundancy for faster read-path aggregation or lookups.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "61b1b466e65aef770cd1e6c1cae24329c2134549a86e65f6b4fffd90500a8673",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-indexing-medium-002",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Indexing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a covering index (index-only scan)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A clustered index replicated across shards"
+      },
+      {
+        "id": "b",
+        "text": "An index created on every column of every table"
+      },
+      {
+        "id": "c",
+        "text": "A hash index that only stores NULL values"
+      },
+      {
+        "id": "d",
+        "text": "An index that contains all columns referenced by a query so the engine avoids fetching base table rows"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Satisfying a query solely from leaf index pages avoids random heap lookups.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "07e7488ac259852d3189120965c0665e491e3eb21457552edcf29cc77681e6a3",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-indexing-medium-003",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Indexing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does a composite B+ tree index on (a, b) efficiently serve `WHERE a = 5 AND b > 10` but usually not `WHERE b > 10` alone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Leftmost prefix rule: keys are sorted first by a, so entries for a given b are scattered across the tree when a is unconstrained"
+      },
+      {
+        "id": "b",
+        "text": "B+ trees cannot store more than one integer column"
+      },
+      {
+        "id": "c",
+        "text": "Column b is hashed instead of sorted"
+      },
+      {
+        "id": "d",
+        "text": "SQL optimizers ignore the second column in WHERE clauses"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Range/equality lookups can navigate cleanly only along a leading prefix of the composite key.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "00e8050c5fd30de566bc428ac2107cba8f17d4f256c46175aa90c274fedfb1c6",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-indexing-medium-004",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Indexing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the key difference between a clustered index and a non-clustered (secondary) index?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A table can have unlimited clustered indexes"
+      },
+      {
+        "id": "b",
+        "text": "A clustered index defines the physical sort order of the table rows; a secondary index stores key entries pointing back to the row location or primary key"
+      },
+      {
+        "id": "c",
+        "text": "Non-clustered indexes never use B+ trees"
+      },
+      {
+        "id": "d",
+        "text": "Clustered indexes only work for text columns"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Because rows can only be physically ordered one way, a table has at most one clustered index.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "53def2c0f4839c3f26182a937f1b504299873ac59ecd0bf620e34379195b7729",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-indexing-medium-005",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Indexing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When is a hash index strictly inferior to a B+ tree index?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When verifying exact key membership"
+      },
+      {
+        "id": "b",
+        "text": "For exact equality lookups on high-cardinality keys"
+      },
+      {
+        "id": "c",
+        "text": "When keys are UUIDs queried with `=`"
+      },
+      {
+        "id": "d",
+        "text": "For range queries (BETWEEN, <, >) and ORDER BY sorting"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Hashing destroys key ordering, preventing efficient range scans.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "71bfdd20de15efa9d68ba66e239e7769ec7ee41bc18fdacb07550d3307f0c690",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-transactions-medium-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Transactions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a 'dirty read' anomaly in concurrent database transactions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reading a row twice and seeing different committed values"
+      },
+      {
+        "id": "b",
+        "text": "Reading newly inserted rows matching a WHERE range"
+      },
+      {
+        "id": "c",
+        "text": "Reading uncommitted data written by another transaction that may later roll back"
+      },
+      {
+        "id": "d",
+        "text": "Reading stale data from a read replica"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Dirty reads occur under READ UNCOMMITTED when aborted writes leak to other transactions.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6326322c4feabd2e5187ea85e600d57e9bd25e5af9d4b99bc06ae846e3f1842d",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-transactions-medium-002",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Transactions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a 'non-repeatable read'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A transaction reads the same row twice and sees different values because another committed transaction modified or deleted it in between"
+      },
+      {
+        "id": "b",
+        "text": "Two queries execute on different schemas"
+      },
+      {
+        "id": "c",
+        "text": "A read returns uncommitted data that rolls back"
+      },
+      {
+        "id": "d",
+        "text": "A transaction fails due to a foreign key error"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "REPEATABLE READ prevents non-repeatable reads by holding row read locks or reading from a consistent snapshot.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "610c0ae849df1ccf7d91729e4300ef636af945a5dddd36170070fe3af86ea9b5",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-transactions-medium-003",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Transactions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a 'phantom read'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A deadlock caused by two updates on the same row"
+      },
+      {
+        "id": "b",
+        "text": "Re-executing a range query inside the same transaction returns a different set of rows because another transaction inserted or deleted matching rows"
+      },
+      {
+        "id": "c",
+        "text": "A backup finishes without copying indexes"
+      },
+      {
+        "id": "d",
+        "text": "Reading NULL values from a left join"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Preventing phantoms under locking requires predicate/gap locks or serializable snapshot isolation.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "397b94dcf9c436dabded3aaf34cf910c0204e31ab6118379be4e175659aff807",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-transactions-medium-004",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Transactions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which ANSI SQL isolation level prevents dirty reads while still permitting non-repeatable reads?",
+    "options": [
+      {
+        "id": "a",
+        "text": "READ COMMITTED"
+      },
+      {
+        "id": "b",
+        "text": "READ UNCOMMITTED"
+      },
+      {
+        "id": "c",
+        "text": "REPEATABLE READ"
+      },
+      {
+        "id": "d",
+        "text": "SERIALIZABLE"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "READ COMMITTED ensures transactions only see committed data, though subsequent reads may observe newer commits.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6dea9fca67ea1f746b9acc99fedafbbe5df8fa3bcfe22abdf7d318d470eaba55",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-query-processing-medium-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Query Processing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `EXPLAIN` (or `EXPLAIN ANALYZE`) output help an engineer diagnose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All user passwords stored in system tables"
+      },
+      {
+        "id": "b",
+        "text": "The physical sector health of SSD drives"
+      },
+      {
+        "id": "c",
+        "text": "The database server's TLS certificate chain"
+      },
+      {
+        "id": "d",
+        "text": "The query execution plan—such as join algorithms, index usage, scan types, and estimated or actual row counts"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Inspecting execution plans exposes full table scans, poor cardinality estimates, and costly sorts.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b9df0c4582ab76d68fc890b6db9bb0cdb1612a6254d5877c52978f9bafdd0a89",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-query-processing-medium-002",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Query Processing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a cost-based query optimizer, what role do table statistics (histograms, row counts, distinct counts) play?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compacting dead WAL files"
+      },
+      {
+        "id": "b",
+        "text": "Encrypting query parameters in transit"
+      },
+      {
+        "id": "c",
+        "text": "Estimating selectivity and row cardinality to choose cheaper join orders and scan methods"
+      },
+      {
+        "id": "d",
+        "text": "Enforcing foreign key constraints"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Accurate histograms help the optimizer pick index scans for selective filters and hash joins for large sets.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "59cea9d8ec01987c231b371d91c8bb796eb83bf9a5df91f323824af9f8940103",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-sql-advanced-medium-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "SQL Advanced",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do window functions (`OVER (...)`) differ from `GROUP BY` aggregations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Window functions cannot use SUM or AVG"
+      },
+      {
+        "id": "b",
+        "text": "Window functions compute aggregate/ranking values across related rows while preserving each individual row in the output"
+      },
+      {
+        "id": "c",
+        "text": "GROUP BY preserves every individual row unchanged"
+      },
+      {
+        "id": "d",
+        "text": "Window functions only work inside DELETE statements"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Functions like ROW_NUMBER() and LAG() attach per-row analytical context without collapsing rows.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "18886540c003bf50809e495f8cc78988eda51ad6fc820e91141f7938c460908b",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-sql-advanced-medium-002",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "SQL Advanced",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the main difference between `UNION` and `UNION ALL`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "UNION works only on integer columns"
+      },
+      {
+        "id": "b",
+        "text": "UNION ALL joins tables horizontally"
+      },
+      {
+        "id": "c",
+        "text": "UNION removes duplicate rows (typically incurring sort/hash cost), whereas UNION ALL keeps all rows"
+      },
+      {
+        "id": "d",
+        "text": "UNION ALL sorts output ascending while UNION does not"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "When duplicates are impossible or acceptable, UNION ALL avoids deduplication overhead.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d5165ee03cddf2eb485fd725db4f6928b9b8fad41d464803f057b7ea99ba16db",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-storage-logging-medium-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Storage & Logging",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do relational databases use Write-Ahead Logging (WAL)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To allow clients to bypass authentication"
+      },
+      {
+        "id": "b",
+        "text": "To avoid creating indexes on primary keys"
+      },
+      {
+        "id": "c",
+        "text": "To replace SQL parsing with raw file reads"
+      },
+      {
+        "id": "d",
+        "text": "To guarantee durability and atomicity by writing log records to durable storage before applying dirty page modifications to data files"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "If a crash occurs, the engine replays committed WAL entries (redo) and reverts uncommitted ones (undo).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d4f0a3a283ef3cd672631f140d840d0b618106bad215a71adf23486a4362032e",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-concurrency-medium-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What distinguishes optimistic concurrency control from pessimistic locking?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Optimistic control checks for conflicts only at commit/update time (e.g., via version columns); pessimistic locking acquires locks before modifying data"
+      },
+      {
+        "id": "b",
+        "text": "Optimistic control forbids concurrent reads"
+      },
+      {
+        "id": "c",
+        "text": "Pessimistic locking never deadlocks"
+      },
+      {
+        "id": "d",
+        "text": "Optimistic control works only on single-user databases"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Optimistic control avoids lock overhead under low contention; pessimistic locking avoids wasted retries under high contention.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9411311481e76e46245a00240a077c7751d7a87784a2f072b8bf11802170a91c",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-partitioning-medium-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Partitioning",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary distinction between horizontal partitioning (sharding) and vertical partitioning?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vertical partitioning requires distributed consensus"
+      },
+      {
+        "id": "b",
+        "text": "Horizontal splits rows across partitions; vertical splits columns across separate tables or stores"
+      },
+      {
+        "id": "c",
+        "text": "Horizontal partitioning always duplicates every column"
+      },
+      {
+        "id": "d",
+        "text": "Horizontal splits schemas while vertical splits indexes"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Range/hash sharding spreads rows across partitions, while vertical partitioning separates cold or wide columns from hot ones.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "105fa4103cc5b49ef39149734d19f5f3c92140a2fb98fde1215568e0fef5bac7",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-concurrency-hard-002",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is 'write skew' in Snapshot Isolation (SI)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lost index entries during B+ tree splits"
+      },
+      {
+        "id": "b",
+        "text": "Two transactions updating the exact same row causing an automatic deadlock"
+      },
+      {
+        "id": "c",
+        "text": "A reader seeing uncommitted changes before rollback"
+      },
+      {
+        "id": "d",
+        "text": "Two concurrent transactions read overlapping data from the same snapshot, make decisions based on it, and update disjoint rows in a way that violates a global invariant"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Because the transactions modify different rows, Snapshot Isolation allows both to commit even though no serial order matches both.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "787ee8dddcf60df355c00b11ae13628053f60be13284e46f3ef88588181cf366",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-concurrency-hard-003",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does Strict Two-Phase Locking (Strict 2PL) guarantee beyond basic 2PL?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deadlocks become mathematically impossible"
+      },
+      {
+        "id": "b",
+        "text": "Read locks are never acquired"
+      },
+      {
+        "id": "c",
+        "text": "All exclusive (write) locks are held until commit or abort, preventing cascading aborts"
+      },
+      {
+        "id": "d",
+        "text": "Transactions run without logging"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Holding write locks until completion guarantees no other transaction reads uncommitted data from an aborting writer.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4fca3875f52f2a9baa6fce8aa0bacd72c0e0d5b8d620809d415f654020aab1d1",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-concurrency-hard-004",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Serializable Snapshot Isolation (SSI) prevent anomalies like write skew without heavy traditional locking?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It tracks read/write dependencies (rw-antidependencies) among concurrent snapshot transactions and aborts one when a dangerous cycle forms"
+      },
+      {
+        "id": "b",
+        "text": "It drops all secondary indexes during transactions"
+      },
+      {
+        "id": "c",
+        "text": "It executes every transaction on a single global CPU thread"
+      },
+      {
+        "id": "d",
+        "text": "It forces all SELECT queries to lock the entire database"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "SSI preserves non-blocking reads from MVCC while detecting potential serialization graph cycles.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4f971bd71b1c97159e563aa1a7b30c46b646b0d964365f0bc1cbe921e00a03dd",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-concurrency-hard-005",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a database engine typically detect and resolve a deadlock in lock-based concurrency?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Promote every shared lock to an exclusive lock"
+      },
+      {
+        "id": "b",
+        "text": "Periodically check a wait-for graph for cycles and abort a victim transaction to break the cycle"
+      },
+      {
+        "id": "c",
+        "text": "Pause all writes for 60 seconds and flush RAM"
+      },
+      {
+        "id": "d",
+        "text": "Increase the buffer pool size automatically"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Aborting and rolling back the lowest-cost victim releases its locks so blocked transactions proceed.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cb96f388b6f392b3cc1f0cb95f166e94b306088fa7c867942962796b78b8fd2a",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-concurrency-hard-006",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary purpose of intention locks (IS, IX) in multi-granularity locking?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To signal at coarse levels (table/page) that finer-grained locks exist below, preventing O(rows) scans when acquiring table locks"
+      },
+      {
+        "id": "b",
+        "text": "To prioritize analytical reads over OLTP writes"
+      },
+      {
+        "id": "c",
+        "text": "To compress transaction logs before fsync"
+      },
+      {
+        "id": "d",
+        "text": "To prevent foreign key checks during INSERT"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Checking table-level intention locks lets the lock manager detect conflicts in O(1) time.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9b8ea93ea80ff0a7ac76f6a017eaa688a25d32706121c5d17ffe728f9c6fef03",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-storage-engines-hard-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Storage Engines",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do LSM-tree (Log-Structured Merge-tree) engines achieve high write throughput compared to B+ trees?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They skip durability logging completely"
+      },
+      {
+        "id": "b",
+        "text": "They forbid reads while the table exists"
+      },
+      {
+        "id": "c",
+        "text": "They store all data exclusively in CPU registers"
+      },
+      {
+        "id": "d",
+        "text": "They buffer writes in memory (MemTable) and flush sorted immutable SSTables sequentially, avoiding random in-place disk updates"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Converting random writes into sequential appends boosts write speed, traded against read amplification and compaction overhead.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "516a9c1e8ecbc2c94b86109a7dd5cf4d587099dde653d7eb4b347f2e1e8f2085",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-storage-engines-hard-002",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Storage Engines",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What role does a Bloom filter serve in an LSM-tree storage engine?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Encrypting SSTable blocks on SSD"
+      },
+      {
+        "id": "b",
+        "text": "Guaranteeing zero hash collisions during merges"
+      },
+      {
+        "id": "c",
+        "text": "Quickly determining that a key is definitely absent from an SSTable to avoid unnecessary disk reads"
+      },
+      {
+        "id": "d",
+        "text": "Sorting keys inside the MemTable"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Bloom filters have zero false negatives and low false positive rates, pruning wasted SSTable lookups.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "524758ce88527ac325b7adc5110c0cd606fe032c284071bc7fb824da2bf6e440",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-storage-engines-hard-003",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Storage Engines",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is 'write amplification' in storage engines like B+ trees and LSM-trees?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The number of concurrent clients allowed per connection pool"
+      },
+      {
+        "id": "b",
+        "text": "The ratio of total bytes physically written to storage compared to the logical bytes updated by the application"
+      },
+      {
+        "id": "c",
+        "text": "The speed increase from SSD caching"
+      },
+      {
+        "id": "d",
+        "text": "The compression ratio of WAL archives"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Page rewrites (B+ tree) and repeated compactions (LSM-tree) multiply physical writes beyond logical payload size.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8183f5f9f92bc6f0430f7f87d0f9055855fea39a46088c0df8c1406672856228",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-storage-logging-hard-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Storage & Logging",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In ARIES crash recovery, what are the three ordered phases executed after a crash?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scan, Sort, Merge"
+      },
+      {
+        "id": "b",
+        "text": "Lock, Flush, Unlock"
+      },
+      {
+        "id": "c",
+        "text": "Analysis, Redo, Undo"
+      },
+      {
+        "id": "d",
+        "text": "Checkpoint, Truncate, Commit"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Analysis identifies dirty pages and active transactions, Redo repeats history to the crash state, and Undo rolls back uncommitted transactions.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2c3362fbd47898b120aff68f1504998d2cd413826b5cff570425ac9f1cbfc731",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-mvcc-hard-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "MVCC",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do MVCC databases like PostgreSQL require periodic garbage collection (e.g., VACUUM)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To delete foreign keys after joins"
+      },
+      {
+        "id": "b",
+        "text": "To rebuild the SQL parser cache every hour"
+      },
+      {
+        "id": "c",
+        "text": "To convert B+ trees into hash maps"
+      },
+      {
+        "id": "d",
+        "text": "To reclaim space from obsolete dead row versions and prevent transaction ID wraparound"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Retaining old tuple versions causes table/index bloat until no active snapshot can see them and cleanup reclaims them.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d1ad16bafbb3c2a30cf796666ad58100f6f8ac87d15edd2d76bb368ba0f8e930",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-query-processing-hard-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Query Processing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When does a Hash Join typically outperform a Sort-Merge Join or Index Nested Loop Join?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When joining large unsorted inputs on an equality condition where the smaller build input fits in memory"
+      },
+      {
+        "id": "b",
+        "text": "When joining on inequality range conditions like `a < b`"
+      },
+      {
+        "id": "c",
+        "text": "When one input has 1 row and an index on the join key"
+      },
+      {
+        "id": "d",
+        "text": "When output must be strictly ordered by the join key without sorting"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Building an in-memory hash table on the smaller relation allows O(M + N) equi-joins without sorting.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b4e129dd7dab40d845308ce7c1f3a07e255b35e67c3f487ceb644aa0b71d8b9f",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-query-processing-hard-002",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Query Processing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is a Sort-Merge Join well suited for large datasets when both inputs are already sorted on the join key?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It only works for cross joins"
+      },
+      {
+        "id": "b",
+        "text": "It streams both inputs in a single linear pass with minimal memory overhead"
+      },
+      {
+        "id": "c",
+        "text": "It avoids checking join predicates entirely"
+      },
+      {
+        "id": "d",
+        "text": "It requires hashing every row twice into SSD swap"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Pre-sorted inputs merge in O(M + N) without building large hash tables.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "38b8c977ad1bd415b21ceb696e99d7e9d5e216098469b69a517743e21e4b908d",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-query-processing-hard-003",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Query Processing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In external merge sort (used when data exceeds RAM), what limits the size of data sorted in two passes with B buffer pages?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Infinite pages with zero disk I/O"
+      },
+      {
+        "id": "b",
+        "text": "Strictly B pages regardless of passes"
+      },
+      {
+        "id": "c",
+        "text": "log(B) pages"
+      },
+      {
+        "id": "d",
+        "text": "Roughly B^2 pages (initial runs of size B, merged up to B - 1 ways)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Each pass multiplies run capacity by the fan-in (B - 1), enabling huge sorts in very few disk passes.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8f7dfae442dbe3b29c556e620d7e8b4284803bc86e418c72d3d2c6d69ea36e76",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-distributed-dbs-hard-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Distributed DBs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "According to the CAP theorem, during a network partition a distributed data store must choose between which two properties?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compression and Authentication"
+      },
+      {
+        "id": "b",
+        "text": "Indexing and Normalization"
+      },
+      {
+        "id": "c",
+        "text": "Consistency (linearizability) and Availability"
+      },
+      {
+        "id": "d",
+        "text": "Durability and Encryption"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "When nodes cannot communicate, rejecting writes preserves consistency (CP) while serving potentially stale reads preserves availability (AP).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ed8b3d178d646a4a9c2c0e8c8108b58497339a7cca4450e9604813a35509b8a0",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-distributed-dbs-hard-002",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Distributed DBs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the major operational vulnerability of classic Two-Phase Commit (2PC)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is blocking: if the coordinator crashes after participants vote YES, participants must hold locks indefinitely until the coordinator recovers"
+      },
+      {
+        "id": "b",
+        "text": "It cannot operate over TCP/IP"
+      },
+      {
+        "id": "c",
+        "text": "It removes primary keys on replicas"
+      },
+      {
+        "id": "d",
+        "text": "It allows participants to commit without writing to disk"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Prepared participants cannot unilaterally abort or commit without violating atomicity.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3e2076f9a2965a279066aae891af18353d52759ef240a300460c06fdce6d4b53",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-distributed-dbs-hard-003",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Distributed DBs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does consistent hashing reduce key movement when adding or removing a shard?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It eliminates hash functions in favor of alphabetical sorting"
+      },
+      {
+        "id": "b",
+        "text": "Only roughly K/N keys need to be reassigned when moving between N and N+1 nodes on a hash ring"
+      },
+      {
+        "id": "c",
+        "text": "All keys are hashed modulo N so every key moves"
+      },
+      {
+        "id": "d",
+        "text": "Keys are stored on every shard simultaneously"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Mapping nodes and keys onto a circular ring isolates rebalancing to adjacent ring segments.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "36b66cb930e24df3ecec397c229880aa486d05b11f14669486e278e473e00fcf",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-normalization-hard-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Normalization",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What property guarantees that decomposing a relation R into R1 and R2 produces no spurious tuples when joined back together?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lossless-join decomposition (e.g., R1 ∩ R2 is a superkey of R1 or R2)"
+      },
+      {
+        "id": "b",
+        "text": "Denormalization factor greater than 2"
+      },
+      {
+        "id": "c",
+        "text": "Equal number of columns in R1 and R2"
+      },
+      {
+        "id": "d",
+        "text": "Absence of foreign keys"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Joining on a shared attribute that determines all attributes of at least one side prevents phantom combinations.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9477d8613498a387915ab813c5c3a227d07869c3d832b3f3f60b39fe1f26f044",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-normalization-hard-002",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Normalization",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Can every relational schema be decomposed into BCNF while preserving all functional dependencies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No; BCNF cannot guarantee lossless join"
+      },
+      {
+        "id": "b",
+        "text": "Yes, provided every column is nullable"
+      },
+      {
+        "id": "c",
+        "text": "Yes; every BCNF decomposition strictly preserves every dependency"
+      },
+      {
+        "id": "d",
+        "text": "No; BCNF guarantees lossless join, whereas some schemas cannot preserve all dependencies without staying in 3NF"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Classic example: AB -> C and C -> B has a dependency-preserving 3NF form, while BCNF splits away AB -> C.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b8a27ae189e1fa9dbeec326a9e7746e16058edff4b65ae001433bd354d0298f6",
+    "is_active": true
+  },
+  {
+    "id": "database-management-systems-indexing-hard-001",
+    "version": 1,
+    "skill": "Database Management Systems",
+    "skill_normalized": "database management systems",
+    "secondary_skills": [],
+    "topic": "Indexing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary cause of B+ tree page splits causing write latency spikes on random UUIDv4 primary keys?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Databases lock the schema catalog on UUID inserts"
+      },
+      {
+        "id": "b",
+        "text": "UUIDv4 values cannot be compared lexicographically"
+      },
+      {
+        "id": "c",
+        "text": "Random insertion keys spread across all leaf pages, triggering frequent cache misses and half-full page splits"
+      },
+      {
+        "id": "d",
+        "text": "B+ trees cap keys at 4 bytes maximum"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Sequential/time-ordered keys (like UUIDv7 or auto-increment IDs) append mainly to the rightmost leaf, maximizing page density and cache locality.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "66e484241db2afe87aeaf53d6a682a2a51d52f0d773787abd7958723f403a286",
+    "is_active": true
+  }
+]

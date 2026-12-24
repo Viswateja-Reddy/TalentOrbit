@@ -1,0 +1,647 @@
+[
+  {
+    "id": "spi-signals-easy-001",
+    "version": 1,
+    "skill": "SPI",
+    "skill_normalized": "spi",
+    "secondary_skills": [],
+    "topic": "Signals",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which four standard signals define a basic single-peripheral SPI bus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SDA, SCL, GND, VCC"
+      },
+      {
+        "id": "b",
+        "text": "SCLK, MOSI, MISO, CS/SS"
+      },
+      {
+        "id": "c",
+        "text": "TX, RX, RTS, CTS"
+      },
+      {
+        "id": "d",
+        "text": "CAN_H, CAN_L, GND, V+"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "SPI uses separate clock, data-out, data-in, and chip-select lines.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "56fc71c189f02554f289d8bf2d0b17eed815e4643eb7f8e4006d84eda5fa64d7",
+    "is_active": true
+  },
+  {
+    "id": "spi-duplex-medium-001",
+    "version": 1,
+    "skill": "SPI",
+    "skill_normalized": "spi",
+    "secondary_skills": [],
+    "topic": "Duplex",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What major throughput advantage does SPI have over I2C?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only 1 wire"
+      },
+      {
+        "id": "b",
+        "text": "Built-in addressing without CS"
+      },
+      {
+        "id": "c",
+        "text": "Long-distance differential"
+      },
+      {
+        "id": "d",
+        "text": "Full-duplex simultaneous send/receive and typically much higher clock rates with push-pull drivers"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Dedicated TX/RX lines enable high-speed streaming to displays and flash.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "b4b408e7c2516ef07af57f786c9267d4497a2fadab1853888a09462d862a8218",
+    "is_active": true
+  },
+  {
+    "id": "spi-modes-hard-001",
+    "version": 1,
+    "skill": "SPI",
+    "skill_normalized": "spi",
+    "secondary_skills": [],
+    "topic": "Modes",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What do SPI CPOL and CPHA settings configure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Packet encryption"
+      },
+      {
+        "id": "b",
+        "text": "Voltage level"
+      },
+      {
+        "id": "c",
+        "text": "Clock idle polarity and which clock edge samples data"
+      },
+      {
+        "id": "d",
+        "text": "Baud rate parity"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Controller and peripheral must match SPI mode (0–3) to sample bits accurately.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "1568db2e0bc8c3ea75ca9a31336c2d062070f08c556f53e520b5733cd568ab60",
+    "is_active": true
+  },
+  {
+    "id": "spi-signals-easy-002",
+    "version": 1,
+    "skill": "SPI",
+    "skill_normalized": "spi",
+    "secondary_skills": [],
+    "topic": "Signals",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a single-controller SPI bus with three separate peripherals, how many Chip Select (`CS` / `SS`) lines are typically required?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3 (one dedicated CS line per peripheral)"
+      },
+      {
+        "id": "b",
+        "text": "0 (uses 7-bit addresses)"
+      },
+      {
+        "id": "c",
+        "text": "1 shared line"
+      },
+      {
+        "id": "d",
+        "text": "6 lines"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "SPI lacks built-in addressing, so the controller asserts the active-low CS line for the target peripheral.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9b461bb8aa77a0a12be357b311645432a2cceb87cbe7daee5999fbc608586f57",
+    "is_active": true
+  },
+  {
+    "id": "spi-topology-easy-003",
+    "version": 1,
+    "skill": "SPI",
+    "skill_normalized": "spi",
+    "secondary_skills": [],
+    "topic": "Topology",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Does SPI require external pull-up resistors on its data and clock lines like I2C does?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes — only on MISO"
+      },
+      {
+        "id": "b",
+        "text": "No — SPI typically uses push-pull drivers, enabling much higher clock speeds than open-drain I2C"
+      },
+      {
+        "id": "c",
+        "text": "Yes — identical 4.7 kΩ pull-ups are mandatory on all 4 lines"
+      },
+      {
+        "id": "d",
+        "text": "SPI uses differential twisted-pair signaling only"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Active push-pull driving produces sharp edges supporting tens of MHz on short PCB traces.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b5fc87e12d357562e146485f78bc05906f240f17747904e3e59b73ce12a3bc0d",
+    "is_active": true
+  },
+  {
+    "id": "spi-addressing-easy-004",
+    "version": 1,
+    "skill": "SPI",
+    "skill_normalized": "spi",
+    "secondary_skills": [],
+    "topic": "Addressing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does the SPI controller select which peripheral responds during a transfer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By broadcasting a CAN Arbitration ID"
+      },
+      {
+        "id": "b",
+        "text": "By changing the clock frequency"
+      },
+      {
+        "id": "c",
+        "text": "By pulling that peripheral's dedicated active-low Chip Select (`CS`) line LOW"
+      },
+      {
+        "id": "d",
+        "text": "By sending a 7-bit device address byte after a START condition"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Unselected peripherals keep their MISO/POCI pins in high-impedance (`Hi-Z`) state.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "932d1fb19d009caa5cc5959fa8447ee75539ff3a51263b10b187c9069c10df4b",
+    "is_active": true
+  },
+  {
+    "id": "spi-protocol-easy-005",
+    "version": 1,
+    "skill": "SPI",
+    "skill_normalized": "spi",
+    "secondary_skills": [],
+    "topic": "Protocol",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Does SPI include a built-in per-byte hardware ACK/NACK bit like I2C?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes — a mandatory 9th clock pulse carries ACK"
+      },
+      {
+        "id": "b",
+        "text": "Yes — MISO automatically retransmits dropped bytes"
+      },
+      {
+        "id": "c",
+        "text": "Yes — parity bits are built into the CS wire"
+      },
+      {
+        "id": "d",
+        "text": "No — SPI has no native ACK/NACK or flow control; any integrity checks (e.g., CRC) are implemented at the device protocol layer"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "SPI favors simplicity and raw throughput over built-in protocol framing.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f98bc472cc5c6ab153307848f845258eaa34218ab2469a12a8961c773bfc2015",
+    "is_active": true
+  },
+  {
+    "id": "spi-modes-medium-002",
+    "version": 1,
+    "skill": "SPI",
+    "skill_normalized": "spi",
+    "secondary_skills": [],
+    "topic": "Modes",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which SPI mode corresponds to `CPOL = 0` (clock idles LOW) and `CPHA = 0` (data sampled on the first/rising edge)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SPI Mode 0"
+      },
+      {
+        "id": "b",
+        "text": "SPI Mode 2"
+      },
+      {
+        "id": "c",
+        "text": "SPI Mode 1"
+      },
+      {
+        "id": "d",
+        "text": "SPI Mode 3"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Modes 0 and 3 are the most common in sensors and SPI Flash memories; always verify the datasheet timing diagram.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cb8688f884bbe26c3acc973d9eb3bd1c1a23514167cd19d0850cd469fe202d45",
+    "is_active": true
+  },
+  {
+    "id": "spi-duplex-medium-003",
+    "version": 1,
+    "skill": "SPI",
+    "skill_normalized": "spi",
+    "secondary_skills": [],
+    "topic": "Duplex",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In full-duplex SPI, how does the controller *read* a byte from a peripheral?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The controller disconnects MOSI and sends an I2C STOP"
+      },
+      {
+        "id": "b",
+        "text": "No clock pulses are needed for reads"
+      },
+      {
+        "id": "c",
+        "text": "The controller still generates clock pulses (typically shifting out a dummy byte like `0x00` or `0xFF`) while sampling incoming bits on MISO simultaneously"
+      },
+      {
+        "id": "d",
+        "text": "The peripheral drives the SCLK line independently"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Every SPI transfer exchanges bytes simultaneously in both directions via paired shift registers.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "28437cb5c1f967002b81fac3885afdf52b9f9310941290e0b47ee9767b9c607d",
+    "is_active": true
+  },
+  {
+    "id": "spi-topology-medium-004",
+    "version": 1,
+    "skill": "SPI",
+    "skill_normalized": "spi",
+    "secondary_skills": [],
+    "topic": "Topology",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When multiple peripherals share SPI via *daisy-chaining* instead of separate CS lines, how are they wired?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All MOSI and MISO pins are shorted together to GND"
+      },
+      {
+        "id": "b",
+        "text": "CS lines are wired in series with pull-ups"
+      },
+      {
+        "id": "c",
+        "text": "Each peripheral generates its own clock"
+      },
+      {
+        "id": "d",
+        "text": "MOSI feeds the first device's input, whose output feeds the next device's input in a chain, returning the final output to MISO"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Daisy chaining saves GPIO CS pins (common with LED drivers/shift registers) at the cost of longer shift frames.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "03a727aaf3a280a8a119b530c4761e19dd37eb691c6124e2294bd5873f10ede6",
+    "is_active": true
+  },
+  {
+    "id": "spi-variants-medium-005",
+    "version": 1,
+    "skill": "SPI",
+    "skill_normalized": "spi",
+    "secondary_skills": [],
+    "topic": "Variants",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of *Dual SPI* or *Quad SPI (QSPI)* used with external NOR Flash memory?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Re-purposing 2 or 4 bidirectional data lines per clock cycle to dramatically boost read throughput (e.g., execute-in-place code fetches)"
+      },
+      {
+        "id": "b",
+        "text": "Eliminating the clock wire completely"
+      },
+      {
+        "id": "c",
+        "text": "Encrypting Flash contents with AES"
+      },
+      {
+        "id": "d",
+        "text": "Supporting cable runs over 100 meters"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "QSPI quadruples raw transfer width per clock edge for fast boot, assets, and XIP firmware.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "65192d25e2635ecd425d2e9f215777dfd5a4ee35947f5d2f7a73b929cfb4e806",
+    "is_active": true
+  },
+  {
+    "id": "spi-signal-integrity-hard-002",
+    "version": 1,
+    "skill": "SPI",
+    "skill_normalized": "spi",
+    "secondary_skills": [],
+    "topic": "Signal Integrity",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "At high SPI clock speeds (e.g., 20–50 MHz) over longer PCB traces or jumper wires, what electrical problem causes bit flips?",
+    "options": [
+      {
+        "id": "a",
+        "text": "7-bit address collisions"
+      },
+      {
+        "id": "b",
+        "text": "Trace inductance/capacitance, impedance mismatch, crosstalk, and ringing; shorten traces, add series damping resistors, and maintain solid ground returns"
+      },
+      {
+        "id": "c",
+        "text": "UART baud-rate mismatch"
+      },
+      {
+        "id": "d",
+        "text": "Missing I2C 4.7 kΩ pull-ups"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Fast edge rates behave like transmission lines even on moderate trace lengths.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e866b14a39e465593f979e370f34d9985eebca02cab5b704cb510b0fb4ea2934",
+    "is_active": true
+  },
+  {
+    "id": "spi-software-hard-003",
+    "version": 1,
+    "skill": "SPI",
+    "skill_normalized": "spi",
+    "secondary_skills": [],
+    "topic": "Software",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "In multi-threaded/RTOS firmware where two tasks share one SPI bus connected to different peripherals (e.g., SD card and OLED display), what bug occurs without bus locking?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Interleaved transfers or two active CS lines corrupt data and fight on MISO; protect the entire transaction (CS assert -> transfer -> CS deassert) with a mutex"
+      },
+      {
+        "id": "b",
+        "text": "SPI switches to half-duplex I2C automatically"
+      },
+      {
+        "id": "c",
+        "text": "The hardware automatically buffers both tasks safely"
+      },
+      {
+        "id": "d",
+        "text": "CS lines convert to open-drain automatically"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Holding a bus mutex for the full framed transaction prevents race conditions across tasks.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bacfb61a2187d15a73fc528095520fca3ea4ad5947e747128c56a3578baaac72",
+    "is_active": true
+  },
+  {
+    "id": "spi-hardware-hard-004",
+    "version": 1,
+    "skill": "SPI",
+    "skill_normalized": "spi",
+    "secondary_skills": [],
+    "topic": "Hardware",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why is placing a *weak pull-up resistor* on each peripheral's active-low `CS` line recommended on PCB designs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It enables hardware ACK responses"
+      },
+      {
+        "id": "b",
+        "text": "It doubles the SPI clock frequency"
+      },
+      {
+        "id": "c",
+        "text": "It keeps peripherals cleanly deselected in Hi-Z during MCU reset or bootloader states while MCU GPIOs are floating"
+      },
+      {
+        "id": "d",
+        "text": "It replaces the GND connection"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Without pull-ups, floating CS lines can glitch LOW at boot and inadvertently trigger Flash writes or bus contention.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4d2e9d267d05352a26b230693e66f592f10f1e1dc5de1eaec570e2175715ac52",
+    "is_active": true
+  },
+  {
+    "id": "spi-troubleshooting-hard-005",
+    "version": 1,
+    "skill": "SPI",
+    "skill_normalized": "spi",
+    "secondary_skills": [],
+    "topic": "Troubleshooting",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "If an SPI sensor consistently returns `0xFF` or `0x00` bytes on MISO, what are the highest-probability root causes to check first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wrong I2C 7-bit address"
+      },
+      {
+        "id": "b",
+        "text": "Incorrect CS wiring/polarity, wrong CPOL/CPHA mode, swapped MOSI/MISO, missing power/ground, or clock too fast for the device"
+      },
+      {
+        "id": "c",
+        "text": "Wrong TCP port number"
+      },
+      {
+        "id": "d",
+        "text": "Missing 120 Ω bus terminators"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Inspecting CS, SCLK, MOSI, and MISO together on a logic analyzer isolates framing/mode mismatches rapidly.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e739b5d11df717b5a928bddac2771185e400e0802e7f502cf643e706de6b5040",
+    "is_active": true
+  }
+]

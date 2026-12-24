@@ -1,0 +1,632 @@
+[
+  {
+    "id": "large-language-models-decoding-easy-001",
+    "version": 1,
+    "skill": "Large Language Models",
+    "skill_normalized": "large language models",
+    "secondary_skills": [],
+    "topic": "Decoding",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What effect does lowering the sampling `temperature` toward 0 have on LLM output?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Token cost doubles"
+      },
+      {
+        "id": "b",
+        "text": "Output becomes more random and diverse"
+      },
+      {
+        "id": "c",
+        "text": "Output becomes more deterministic, favoring highest-probability tokens"
+      },
+      {
+        "id": "d",
+        "text": "Context length doubles"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Lower temperature sharpens the token probability distribution.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "d9ea4bb02a50673ed3e6423daadad174c369f3072be451f81643e4d6601950c2",
+    "is_active": true
+  },
+  {
+    "id": "large-language-models-attention-medium-001",
+    "version": 1,
+    "skill": "Large Language Models",
+    "skill_normalized": "large language models",
+    "secondary_skills": [],
+    "topic": "Attention",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does standard self-attention scale quadratically O(n²) with sequence length n?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Each token computes attention scores against every other token in the sequence"
+      },
+      {
+        "id": "b",
+        "text": "Weights double per layer"
+      },
+      {
+        "id": "c",
+        "text": "Tokenizer splits words twice"
+      },
+      {
+        "id": "d",
+        "text": "Embeddings must be 2D images"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "The n × n attention matrix creates quadratic compute and memory growth.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "7d0d62a70c78ca49f0401f6ab1bf6264b05038ecb8614255ca69aa92973d8e04",
+    "is_active": true
+  },
+  {
+    "id": "large-language-models-hallucination-hard-001",
+    "version": 1,
+    "skill": "Large Language Models",
+    "skill_normalized": "large language models",
+    "secondary_skills": [],
+    "topic": "Hallucination",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can lowering temperature alone NOT eliminate factual hallucinations in an LLM?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The model may assign very high probability to a fluent but factually wrong continuation from parametric memory"
+      },
+      {
+        "id": "b",
+        "text": "Low temperature disables prompts"
+      },
+      {
+        "id": "c",
+        "text": "Sampling skips attention"
+      },
+      {
+        "id": "d",
+        "text": "Hallucinations happen only at temperature > 2"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Confidence does not equal correctness; grounding via retrieval and verification is needed.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ea006744ceb55c5cf94b14cff8b36dfd4475c98ac075273eebea272c5572ff40",
+    "is_active": true
+  },
+  {
+    "id": "large-language-models-next-token-prediction-easy-002",
+    "version": 1,
+    "skill": "Large Language Models",
+    "skill_normalized": "large language models",
+    "secondary_skills": [],
+    "topic": "Next-Token Prediction",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What core pretraining objective teaches a decoder-only LLM like GPT to generate fluent text?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Predicting the next token given all preceding tokens (causal language modeling)"
+      },
+      {
+        "id": "b",
+        "text": "Sorting tokens alphabetically"
+      },
+      {
+        "id": "c",
+        "text": "Classifying every email as spam"
+      },
+      {
+        "id": "d",
+        "text": "Compressing images into JPEG"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Autoregressive pretraining minimizes cross-entropy loss over next-token probability distributions across massive text corpora.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5f7f41e49352d897d42d257f3bb67f9226fb9100fcf9c50cacb847096d86f747",
+    "is_active": true
+  },
+  {
+    "id": "large-language-models-top-p-sampling-easy-002",
+    "version": 1,
+    "skill": "Large Language Models",
+    "skill_normalized": "large language models",
+    "secondary_skills": [],
+    "topic": "Top-p Sampling",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `top_p` (nucleus) sampling control during text generation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The maximum number of layers used"
+      },
+      {
+        "id": "b",
+        "text": "Restricts next-token sampling to the smallest token set whose cumulative probability reaches p"
+      },
+      {
+        "id": "c",
+        "text": "The number of prompt tokens cached"
+      },
+      {
+        "id": "d",
+        "text": "The strength of weight decay"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Nucleus sampling dynamically adapts the candidate pool size to the model's confidence at each decoding step.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c6166ed992eee720f2131f4a5faaa63d6693fe5fc5a71b119bb10f40e00420e9",
+    "is_active": true
+  },
+  {
+    "id": "large-language-models-causal-mask-easy-002",
+    "version": 1,
+    "skill": "Large Language Models",
+    "skill_normalized": "large language models",
+    "secondary_skills": [],
+    "topic": "Causal Mask",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do decoder-only LLMs apply a causal (triangular) attention mask?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To drop punctuation tokens"
+      },
+      {
+        "id": "b",
+        "text": "To increase training speed by skipping embeddings"
+      },
+      {
+        "id": "c",
+        "text": "To prevent a token from attending to future tokens during parallel training"
+      },
+      {
+        "id": "d",
+        "text": "To normalize layer weights to unit length"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Masking future positions preserves the autoregressive constraint so next-token prediction cannot cheat by looking ahead.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1d1c608cdf29384f2d0216e46c41dad5b41b53c079d3d911d29602b00e9acc9b",
+    "is_active": true
+  },
+  {
+    "id": "large-language-models-rlhf-easy-002",
+    "version": 1,
+    "skill": "Large Language Models",
+    "skill_normalized": "large language models",
+    "secondary_skills": [],
+    "topic": "RLHF",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the main goal of alignment stages like RLHF or DPO after LLM pretraining?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To increase raw parameter count"
+      },
+      {
+        "id": "b",
+        "text": "To translate weights into Python"
+      },
+      {
+        "id": "c",
+        "text": "To eliminate the tokenizer"
+      },
+      {
+        "id": "d",
+        "text": "To steer the model toward helpful, honest, and instruction-following responses aligned with human preferences"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Base models only complete text; post-training alignment teaches conversational helpfulness and safety boundaries.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7079b03f908ea6a1dd3e12d359f3193152b2e57d6b187fea7077887ddf01ed4a",
+    "is_active": true
+  },
+  {
+    "id": "large-language-models-kv-cache-medium-002",
+    "version": 1,
+    "skill": "Large Language Models",
+    "skill_normalized": "large language models",
+    "secondary_skills": [],
+    "topic": "KV Cache",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does KV caching accelerate autoregressive decoding in LLMs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By reusing previously computed Key and Value vectors for past tokens instead of recomputing them at every generated token step"
+      },
+      {
+        "id": "b",
+        "text": "By permanently deleting old prompts from memory"
+      },
+      {
+        "id": "c",
+        "text": "By replacing attention with convolution"
+      },
+      {
+        "id": "d",
+        "text": "By lowering model dimension during inference"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Only the newest token's Q/K/V are computed each step; past K/V tensors are concatenated from cache, avoiding O(n) redundant work per token.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4710aee373255a941df431c0809f3c0c9289310ee5d13bfbb585dba8d31540fb",
+    "is_active": true
+  },
+  {
+    "id": "large-language-models-grouped-query-attention-medium-002",
+    "version": 1,
+    "skill": "Large Language Models",
+    "skill_normalized": "large language models",
+    "secondary_skills": [],
+    "topic": "Grouped-Query Attention",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do modern LLMs (e.g., Llama 3) use Grouped-Query Attention (GQA) instead of standard Multi-Head Attention?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To remove positional embeddings"
+      },
+      {
+        "id": "b",
+        "text": "To share Key/Value heads across groups of Query heads, shrinking KV-cache memory bandwidth during long-context inference"
+      },
+      {
+        "id": "c",
+        "text": "To double the number of parameters per layer"
+      },
+      {
+        "id": "d",
+        "text": "To turn causal attention into bidirectional attention"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "GQA keeps expressive multi-head queries while dramatically reducing KV-cache size and memory reads per decoded token.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5bd1a593a0a8ea9eee64e5ffd3c740b18d1edca163aaabbc5be81dcfbb40a14f",
+    "is_active": true
+  },
+  {
+    "id": "large-language-models-positional-encoding-medium-002",
+    "version": 1,
+    "skill": "Large Language Models",
+    "skill_normalized": "large language models",
+    "secondary_skills": [],
+    "topic": "Positional Encoding",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What advantage does RoPE (Rotary Position Embedding) provide over fixed sinusoidal absolute embeddings?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It eliminates the need for softmax"
+      },
+      {
+        "id": "b",
+        "text": "It compresses vocab size by 10x"
+      },
+      {
+        "id": "c",
+        "text": "It encodes relative token distances directly into Q/K dot products via rotation, improving length handling"
+      },
+      {
+        "id": "d",
+        "text": "It runs only during evaluation"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Rotating query and key pairs by position-dependent angles makes attention scores naturally depend on relative offset.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "80381bca683954eee1ae50d1c238ac66a1b0962975584ce996b774df4af114b6",
+    "is_active": true
+  },
+  {
+    "id": "large-language-models-dpo-vs-rlhf-medium-002",
+    "version": 1,
+    "skill": "Large Language Models",
+    "skill_normalized": "large language models",
+    "secondary_skills": [],
+    "topic": "DPO vs RLHF",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Direct Preference Optimization (DPO) simplify alignment compared to classic PPO-based RLHF?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DPO requires no preference data"
+      },
+      {
+        "id": "b",
+        "text": "DPO runs without gradient descent"
+      },
+      {
+        "id": "c",
+        "text": "DPO trains a separate image generator"
+      },
+      {
+        "id": "d",
+        "text": "DPO optimizes preference pairs directly with a closed-form loss, avoiding training a separate reward model and complex RL loop"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "By reparameterizing the reward analytically via the policy and reference model, DPO offers simpler, more stable preference tuning.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "576856cf6de49584ce07c2d5b7e4d453bb4968e020e38cda51a5b7341eaed42e",
+    "is_active": true
+  },
+  {
+    "id": "large-language-models-prefill-vs-decode-hard-002",
+    "version": 1,
+    "skill": "Large Language Models",
+    "skill_normalized": "large language models",
+    "secondary_skills": [],
+    "topic": "Prefill vs Decode",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In LLM serving systems, why is the prefill phase typically compute-bound while the decode phase is memory-bandwidth-bound?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prefill processes all prompt tokens in parallel with high arithmetic intensity, whereas decode generates 1 token per request while streaming all weights and KV cache from HBM"
+      },
+      {
+        "id": "b",
+        "text": "Prefill runs on CPU while decode runs on disk"
+      },
+      {
+        "id": "c",
+        "text": "Decode executes quadratic matrix multiplications on every single token"
+      },
+      {
+        "id": "d",
+        "text": "Prefill skips feed-forward layers"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Separating or scheduling prefill and decode carefully prevents long prompts from stalling token-by-token generation latency (TPOT).",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "788a95646fe439a57a0947b52973735757d721a9691010a7c9a531c134681444",
+    "is_active": true
+  },
+  {
+    "id": "large-language-models-mixture-of-experts-hard-002",
+    "version": 1,
+    "skill": "Large Language Models",
+    "skill_normalized": "large language models",
+    "secondary_skills": [],
+    "topic": "Mixture of Experts",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the main efficiency advantage and serving challenge of a sparse Mixture-of-Experts (MoE) LLM?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fewer total weights are stored on disk, making it fit on tiny CPUs"
+      },
+      {
+        "id": "b",
+        "text": "Each token activates only a subset of FFN experts (lower FLOPs per token), while total VRAM must still hold all expert weights and load-balancing routing is required"
+      },
+      {
+        "id": "c",
+        "text": "MoE removes the attention mechanism completely"
+      },
+      {
+        "id": "d",
+        "text": "MoE guarantees deterministic outputs across GPUs"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Sparse activation scales total model capacity cheaply in compute, though memory footprint and all-to-all communication stay high.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "79d9e84bec33d069a1b496395617418fdec7b6341b529dccf3e0e5c4e4d4a9a7",
+    "is_active": true
+  },
+  {
+    "id": "large-language-models-flashattention-hard-002",
+    "version": 1,
+    "skill": "Large Language Models",
+    "skill_normalized": "large language models",
+    "secondary_skills": [],
+    "topic": "FlashAttention",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does FlashAttention reduce memory usage and speed up self-attention without approximating the math?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It drops 50% of attention heads randomly"
+      },
+      {
+        "id": "b",
+        "text": "It quantizes all outputs to 1 bit"
+      },
+      {
+        "id": "c",
+        "text": "It tiles Q, K, V in fast GPU SRAM and computes online softmax to avoid materializing the full O(n²) attention matrix in HBM"
+      },
+      {
+        "id": "d",
+        "text": "It replaces softmax with ReLU"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "By minimizing slow HBM read/write round-trips via kernel fusion and tiling, FlashAttention yields exact attention much faster and with O(n) memory.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b4a5f201da674946f566ad8e3b60ae72f3163e5982799282edfb5e116be829c0",
+    "is_active": true
+  },
+  {
+    "id": "large-language-models-speculative-decoding-hard-002",
+    "version": 1,
+    "skill": "Large Language Models",
+    "skill_normalized": "large language models",
+    "secondary_skills": [],
+    "topic": "Speculative Decoding",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does speculative decoding speed up LLM inference while preserving the exact output distribution of the target model?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It returns answers directly from a smaller model without checking"
+      },
+      {
+        "id": "b",
+        "text": "It truncates responses after 20 tokens"
+      },
+      {
+        "id": "c",
+        "text": "It lowers floating-point precision permanently"
+      },
+      {
+        "id": "d",
+        "text": "A small draft model proposes multiple tokens that the large target model verifies in parallel in one forward pass, accepting matching prefixes mathematically"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Parallel verification turns memory-bound sequential steps into compute-efficient batched checks with lossless rejection sampling.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "491ca55001fe0e8981e9eb946372a1e6e4ba7918c78d38fc63bad30419b6afb4",
+    "is_active": true
+  }
+]

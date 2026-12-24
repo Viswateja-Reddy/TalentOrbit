@@ -1,0 +1,632 @@
+[
+  {
+    "id": "communication-clarity-easy-001",
+    "version": 1,
+    "skill": "Communication",
+    "skill_normalized": "communication",
+    "secondary_skills": [],
+    "topic": "Clarity",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What makes a technical status update most useful to stakeholders?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lead with clear conclusion/impact, key facts, blockers, and concrete next steps"
+      },
+      {
+        "id": "b",
+        "text": "Dump raw unedited terminal logs"
+      },
+      {
+        "id": "c",
+        "text": "Bury blockers at the bottom"
+      },
+      {
+        "id": "d",
+        "text": "Use unexplained jargon"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Concise executive-first structure accelerates alignment and decisions.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a84d8f735464e7595d55651d54655703e97a296b57b422f624c540b568419d6c",
+    "is_active": true
+  },
+  {
+    "id": "communication-questions-medium-001",
+    "version": 1,
+    "skill": "Communication",
+    "skill_normalized": "communication",
+    "secondary_skills": [],
+    "topic": "Questions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When escalating a blocker, what information speeds up resolution the most?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only typing 'it is broken'"
+      },
+      {
+        "id": "b",
+        "text": "Waiting a week silently"
+      },
+      {
+        "id": "c",
+        "text": "Blaming teammates"
+      },
+      {
+        "id": "d",
+        "text": "Exact symptom, steps tried, observed error/evidence, and the specific decision or help needed"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Context-rich escalations eliminate back-and-forth delay.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "15d519057c89719d1b7dc34c83d0016570499c63366b0c80c85576df50a9a437",
+    "is_active": true
+  },
+  {
+    "id": "communication-feedback-hard-001",
+    "version": 1,
+    "skill": "Communication",
+    "skill_normalized": "communication",
+    "secondary_skills": [],
+    "topic": "Feedback",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What characterizes constructive technical review feedback?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vague 'looks bad'"
+      },
+      {
+        "id": "b",
+        "text": "Passive silence"
+      },
+      {
+        "id": "c",
+        "text": "Focusing on specific code behavior, user impact, and actionable alternatives rather than criticizing the person"
+      },
+      {
+        "id": "d",
+        "text": "Personal remarks"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Objective feedback builds trust and raises engineering quality.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "03ce65aa1f2f3334e642e46e297e8adf03a36a251f59798072830abba42f27cf",
+    "is_active": true
+  },
+  {
+    "id": "communication-audience-tailoring-easy-002",
+    "version": 1,
+    "skill": "Communication",
+    "skill_normalized": "communication",
+    "secondary_skills": [],
+    "topic": "Audience Tailoring",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When presenting an analysis of churn drivers to non-technical executives, what should you lead with?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The key business takeaway, financial impact, and recommended action — keeping methodology details in an appendix"
+      },
+      {
+        "id": "b",
+        "text": "Raw Python stack traces and hyperparameter grids"
+      },
+      {
+        "id": "c",
+        "text": "Every SQL join used in the notebook"
+      },
+      {
+        "id": "d",
+        "text": "All 40 intermediate exploratory charts"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Executive communication follows the pyramid principle: conclusion first, supporting evidence second.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "35f87af2efe574204a203ab75cb443818e7adaf320760d92550947a5963a54b4",
+    "is_active": true
+  },
+  {
+    "id": "communication-written-clarity-easy-002",
+    "version": 1,
+    "skill": "Communication",
+    "skill_normalized": "communication",
+    "secondary_skills": [],
+    "topic": "Written Clarity",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is summarizing key decisions and action items (owner + due date) at the end of a meeting valuable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To make emails longer"
+      },
+      {
+        "id": "b",
+        "text": "To align everyone on exact commitments and prevent work from falling through the cracks"
+      },
+      {
+        "id": "c",
+        "text": "To prove who talked most"
+      },
+      {
+        "id": "d",
+        "text": "To avoid scheduling follow-ups"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Written recaps resolve ambiguity for both attendees and async teammates.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f8809d75617a48a64332a32d3bf52f84c6ed819e78183f7573caa419c83a23b5",
+    "is_active": true
+  },
+  {
+    "id": "communication-active-listening-easy-002",
+    "version": 1,
+    "skill": "Communication",
+    "skill_normalized": "communication",
+    "secondary_skills": [],
+    "topic": "Active Listening",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When a stakeholder describes a vague requirement like 'the dashboard feels slow', what is the best immediate response?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rewrite the entire backend immediately"
+      },
+      {
+        "id": "b",
+        "text": "Tell them their browser is outdated"
+      },
+      {
+        "id": "c",
+        "text": "Ask clarifying questions about which screen, user action, and acceptable load time they mean"
+      },
+      {
+        "id": "d",
+        "text": "Close the ticket as invalid"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Confirming specifics ensures you solve the actual pain point rather than guessing.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "589a9ac7d1a0bb56d393baafea0e46239a529eee42c5bff3b437391f211741ca",
+    "is_active": true
+  },
+  {
+    "id": "communication-transparency-easy-002",
+    "version": 1,
+    "skill": "Communication",
+    "skill_normalized": "communication",
+    "secondary_skills": [],
+    "topic": "Transparency",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "You realize on Wednesday that a feature promised for Friday will likely slip to Tuesday. When should you communicate this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Friday at 5:55 PM"
+      },
+      {
+        "id": "b",
+        "text": "Wait until someone asks next week"
+      },
+      {
+        "id": "c",
+        "text": "Hide the delay and push untested code"
+      },
+      {
+        "id": "d",
+        "text": "Immediately on Wednesday, along with the reason, revised ETA, and scope options"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Early honest escalation preserves trust and gives stakeholders time to adjust plans.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "440fa831989c22763dee27382c67f63734a1f683ff6c68191bf710c0db6030bc",
+    "is_active": true
+  },
+  {
+    "id": "communication-async-updates-medium-002",
+    "version": 1,
+    "skill": "Communication",
+    "skill_normalized": "communication",
+    "secondary_skills": [],
+    "topic": "Async Updates",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What makes an asynchronous engineering proposal (RFC) easy for a distributed team to review quickly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Clear problem statement, explicit options considered with trade-offs, a concrete recommendation, and specific open questions"
+      },
+      {
+        "id": "b",
+        "text": "A 10-page narrative with no headings"
+      },
+      {
+        "id": "c",
+        "text": "Only pasting raw code with no context"
+      },
+      {
+        "id": "d",
+        "text": "Saying 'thoughts?' with no recommendation"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Structured async documents let reviewers give sharp feedback without needing a synchronous meeting.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e5452b48f9c1055098a37fb265a503db90879b22b090209c87749f79c5d8e616",
+    "is_active": true
+  },
+  {
+    "id": "communication-bad-news-framing-medium-002",
+    "version": 1,
+    "skill": "Communication",
+    "skill_normalized": "communication",
+    "secondary_skills": [],
+    "topic": "Bad News Framing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When sharing an incident postmortem with leadership after an outage, what tone and structure build credibility?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blaming the individual engineer who merged the PR"
+      },
+      {
+        "id": "b",
+        "text": "Factual, blameless timeline of user impact, root cause, mitigation steps, and concrete preventive follow-ups"
+      },
+      {
+        "id": "c",
+        "text": "Minimizing the impact vaguely without numbers"
+      },
+      {
+        "id": "d",
+        "text": "Sending only raw server logs"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Accountable, solution-focused postmortems show maturity and turn failures into systemic improvements.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "196f11d6355b1e2a302cf6b976477c74c40c88a02f66281025adf23642fd2fdb",
+    "is_active": true
+  },
+  {
+    "id": "communication-data-storytelling-medium-002",
+    "version": 1,
+    "skill": "Communication",
+    "skill_normalized": "communication",
+    "secondary_skills": [],
+    "topic": "Data Storytelling",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "An A/B test result is inconclusive (`p = 0.22`). How should you communicate it to product stakeholders?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Claim the feature 'failed completely'"
+      },
+      {
+        "id": "b",
+        "text": "Hide the p-value and say it worked"
+      },
+      {
+        "id": "c",
+        "text": "State clearly that the data did not show a statistically reliable difference at current sample size, share the CI range, and recommend next steps (run longer, iterate, or deprioritize)"
+      },
+      {
+        "id": "d",
+        "text": "Pick the one lucky subgroup and present only that"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Accurate uncertainty communication prevents teams from shipping noise or killing good ideas prematurely.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cf544dbedf6f2a55e1f65092b867a57888dcc9faaab60a4edefeb5438f8dae80",
+    "is_active": true
+  },
+  {
+    "id": "communication-disagree-commit-medium-002",
+    "version": 1,
+    "skill": "Communication",
+    "skill_normalized": "communication",
+    "secondary_skills": [],
+    "topic": "Disagree & Commit",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "During a technical design debate, your preferred approach isn't chosen after everyone has been heard. What is the professional response?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Silently sabotage the chosen implementation"
+      },
+      {
+        "id": "b",
+        "text": "Re-litigate the decision in every standup"
+      },
+      {
+        "id": "c",
+        "text": "Leave sarcastic comments in code review"
+      },
+      {
+        "id": "d",
+        "text": "Document the rationale briefly, align openly with the team's decision, and execute it fully"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "'Disagree and commit' keeps teams fast while ensuring concerns are captured thoughtfully.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "67e9776216cd6b464b5980a5cbfe4014f39e99c0b1323b86e651d1461966d12e",
+    "is_active": true
+  },
+  {
+    "id": "communication-handling-ambiguity-hard-002",
+    "version": 1,
+    "skill": "Communication",
+    "skill_normalized": "communication",
+    "secondary_skills": [],
+    "topic": "Handling Ambiguity",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "A stakeholder urgently requests an exact completion date for a complex new integration full of unknown third-party API risks. How should you respond?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give a confidence range, list key assumptions/unknowns, and propose a short discovery spike to narrow the estimate before locking a hard date"
+      },
+      {
+        "id": "b",
+        "text": "Promise the most optimistic single day"
+      },
+      {
+        "id": "c",
+        "text": "Refuse to discuss timelines entirely"
+      },
+      {
+        "id": "d",
+        "text": "Multiply every estimate by 10 silently without explaining"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Transparent assumptions and ranges manage expectations honestly while de-risking the biggest unknowns first.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3bdd1c9dbc6796714ad7a566e29b55d0a0d281d97b83f2561dcbdd95adccc10c",
+    "is_active": true
+  },
+  {
+    "id": "communication-pushback-hard-002",
+    "version": 1,
+    "skill": "Communication",
+    "skill_normalized": "communication",
+    "secondary_skills": [],
+    "topic": "Pushback",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "A PM requests bypassing automated tests and code review to hit a demo deadline. How do you respond constructively?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Refuse rudely in a public channel"
+      },
+      {
+        "id": "b",
+        "text": "Say yes silently and hope nothing breaks"
+      },
+      {
+        "id": "c",
+        "text": "Acknowledge the deadline, explain the specific outage/regression risks clearly, and propose safer trade-offs (e.g., narrow demo scope, feature flag) to hit the date safely"
+      },
+      {
+        "id": "d",
+        "text": "Delay the demo without notifying anyone"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Framing pushback around shared risk and practical options fosters partnership rather than friction.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d403afa1096c11e39ac0ea35c1ffd80747c958f4720a90a9b73293c30a42ce49",
+    "is_active": true
+  },
+  {
+    "id": "communication-cross-functional-hard-002",
+    "version": 1,
+    "skill": "Communication",
+    "skill_normalized": "communication",
+    "secondary_skills": [],
+    "topic": "Cross-Functional",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should engineers avoid heavy internal jargon when updating legal, support, or sales partners on a security fix?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Non-engineers dislike written updates"
+      },
+      {
+        "id": "b",
+        "text": "Jargon obscures customer impact, action required, and timeline — translating technical facts into clear operational implications drives faster alignment"
+      },
+      {
+        "id": "c",
+        "text": "Simple language reduces technical accuracy"
+      },
+      {
+        "id": "d",
+        "text": "Legal teams only read spreadsheets"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Clear plain language makes critical updates actionable across every department.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c20d1bc8199802df623af143908fee351ee953a1ee212453401d2ce4b4fe1040",
+    "is_active": true
+  },
+  {
+    "id": "communication-calibration-hard-002",
+    "version": 1,
+    "skill": "Communication",
+    "skill_normalized": "communication",
+    "secondary_skills": [],
+    "topic": "Calibration",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a high-stakes code review or architecture critique, why should you separate *blocking* defects from *non-blocking* style suggestions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Never leave style comments"
+      },
+      {
+        "id": "b",
+        "text": "Block every PR over naming preferences"
+      },
+      {
+        "id": "c",
+        "text": "Marking everything equally urgent slows delivery and confuses authors about what truly protects correctness, security, or maintainability"
+      },
+      {
+        "id": "d",
+        "text": "Only praise code with no critiques"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Labeling severity (`[blocking]`, `[nit]`, `[question]`) keeps reviews fast, respectful, and high-signal.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b06fc57ee8b890b354a5e420531c0019aa988ab0e3ca873a8aa0f1b3b71cb2aa",
+    "is_active": true
+  }
+]

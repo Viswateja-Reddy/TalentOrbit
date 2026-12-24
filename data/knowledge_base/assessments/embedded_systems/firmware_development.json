@@ -1,0 +1,632 @@
+[
+  {
+    "id": "firmware-development-reliability-easy-001",
+    "version": 1,
+    "skill": "Firmware Development",
+    "skill_normalized": "firmware development",
+    "secondary_skills": [],
+    "topic": "Reliability",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of a *watchdog timer* (WDT) in firmware?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Charging batteries"
+      },
+      {
+        "id": "b",
+        "text": "Measuring room temperature"
+      },
+      {
+        "id": "c",
+        "text": "Automatically resetting the microcontroller if software hangs and stops periodically feeding/kicking the timer"
+      },
+      {
+        "id": "d",
+        "text": "Compressing UART"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "WDT recovers unmanned devices from deadlocks or unexpected faults.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "e63e3eda2e8ba731e8c35398ef299ac5f0b110b087fdf6eb3ae24a21e3c6cfe5",
+    "is_active": true
+  },
+  {
+    "id": "firmware-development-interrupts-medium-001",
+    "version": 1,
+    "skill": "Firmware Development",
+    "skill_normalized": "firmware development",
+    "secondary_skills": [],
+    "topic": "Interrupts",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should Interrupt Service Routines (ISRs) be kept short and non-blocking?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Long or blocking ISRs delay other interrupts and destabilize system timing; defer heavy work to the main loop/task"
+      },
+      {
+        "id": "b",
+        "text": "ISRs cannot read flags"
+      },
+      {
+        "id": "c",
+        "text": "ISRs run in Python"
+      },
+      {
+        "id": "d",
+        "text": "Short ISRs save flash"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Fast ISRs minimize interrupt latency and deadlock risk.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "605924be367f4306c0399096fe36fa628593d520cd1aacc8e23b87f7d49267d7",
+    "is_active": true
+  },
+  {
+    "id": "firmware-development-updates-hard-001",
+    "version": 1,
+    "skill": "Firmware Development",
+    "skill_normalized": "firmware development",
+    "secondary_skills": [],
+    "topic": "Updates",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What protects an IoT device from bricking during an interrupted Over-The-Air (OTA) firmware update?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Overwriting active code directly"
+      },
+      {
+        "id": "b",
+        "text": "Disabling checksums"
+      },
+      {
+        "id": "c",
+        "text": "Using telnet"
+      },
+      {
+        "id": "d",
+        "text": "Dual A/B partition staging with cryptographic signature verification and automatic rollback"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Atomic slot switching plus fallback keeps devices recoverable.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "3f6dcacd34a4deb6c3e49d13b3a33e2475b9c3671e031c0d7f79221cd7edbd1b",
+    "is_active": true
+  },
+  {
+    "id": "firmware-development-lifecycle-easy-002",
+    "version": 1,
+    "skill": "Firmware Development",
+    "skill_normalized": "firmware development",
+    "secondary_skills": [],
+    "topic": "Lifecycle",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a *bootloader* in microcontroller firmware?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A desktop IDE theme"
+      },
+      {
+        "id": "b",
+        "text": "A small initial program stored in protected memory that runs on reset to verify, optionally update, and jump to the main application image"
+      },
+      {
+        "id": "c",
+        "text": "A sensor calibration spreadsheet"
+      },
+      {
+        "id": "d",
+        "text": "A hardware PCB capacitor"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Bootloaders enable field firmware updates over UART, CAN, BLE, or Wi-Fi without external JTAG/SWD programmers.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "478c6ff1477a3c905e80db7d7e1b6ef28d89f217d4336c463fc8b196e79af5de",
+    "is_active": true
+  },
+  {
+    "id": "firmware-development-hardware-easy-003",
+    "version": 1,
+    "skill": "Firmware Development",
+    "skill_normalized": "firmware development",
+    "secondary_skills": [],
+    "topic": "Hardware",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should firmware initialize peripherals in a controlled sequence and wait for status ready flags (e.g., clock PLL lock) before using them?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compilers ignore initialization order otherwise"
+      },
+      {
+        "id": "b",
+        "text": "It lowers the PCB trace impedance"
+      },
+      {
+        "id": "c",
+        "text": "It automatically disables interrupts"
+      },
+      {
+        "id": "d",
+        "text": "Reading or driving peripherals before clocks, power rails, or resets settle causes erratic behavior or bus faults"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Respecting hardware bring-up sequences ensures reliable cold boots across temperature and voltage variations.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f504cc15e3752f071e0d9c71163975ecbda417c27fc26425c79f1d3d0e68a39a",
+    "is_active": true
+  },
+  {
+    "id": "firmware-development-debugging-easy-004",
+    "version": 1,
+    "skill": "Firmware Development",
+    "skill_normalized": "firmware development",
+    "secondary_skills": [],
+    "topic": "Debugging",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which hardware instrument captures multi-channel digital protocols (SPI, I2C, UART) over time to decode exact frames and timing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thermal fuse"
+      },
+      {
+        "id": "b",
+        "text": "Soldering iron"
+      },
+      {
+        "id": "c",
+        "text": "Logic analyzer"
+      },
+      {
+        "id": "d",
+        "text": "Bench power supply alone"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Logic analyzers decode digital bus traffic and verify timing relationships between CS, CLK, and data lines.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9523b9f26c26d16fad0d18337d21af89e6c27555a0196583fd94a5eb1616afb0",
+    "is_active": true
+  },
+  {
+    "id": "firmware-development-testing-easy-005",
+    "version": 1,
+    "skill": "Firmware Development",
+    "skill_normalized": "firmware development",
+    "secondary_skills": [],
+    "topic": "Testing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a *hardware abstraction layer (HAL)* in firmware architecture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A software boundary separating portable application logic from MCU-specific register/peripheral drivers"
+      },
+      {
+        "id": "b",
+        "text": "A cryptographic hash function"
+      },
+      {
+        "id": "c",
+        "text": "A copper ground plane on a PCB"
+      },
+      {
+        "id": "d",
+        "text": "A physical jumper wire"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A clean HAL enables unit testing application logic on a host PC and porting firmware across MCU families.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "061b2152b18b7e09191fc183f953f55ebea8d0c9ef8acab41b7f202923fcf86c",
+    "is_active": true
+  },
+  {
+    "id": "firmware-development-interrupts-medium-002",
+    "version": 1,
+    "skill": "Firmware Development",
+    "skill_normalized": "firmware development",
+    "secondary_skills": [],
+    "topic": "Interrupts",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is the standard *deferred interrupt processing* pattern used when an ISR triggers heavy work (like parsing a packet or writing Flash)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Calling `malloc()` and `sleep()` directly inside the ISR"
+      },
+      {
+        "id": "b",
+        "text": "The ISR quickly captures/clears hardware flags and posts a flag, queue item, or RTOS notification so main loop or a task performs heavy processing"
+      },
+      {
+        "id": "c",
+        "text": "Writing debug logs via blocking `printf` inside the ISR"
+      },
+      {
+        "id": "d",
+        "text": "Disabling all interrupts for several seconds"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Short ISRs keep system latency low and prevent missed events or watchdog resets.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2c0e7c3255936847f1bb17189f96f9bee608eec62e5c6f3f8308b5c451347fcd",
+    "is_active": true
+  },
+  {
+    "id": "firmware-development-memory-medium-003",
+    "version": 1,
+    "skill": "Firmware Development",
+    "skill_normalized": "firmware development",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In embedded firmware using circular/ring buffers for UART or sensor streams, what is their key advantage?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fixed O(1) memory footprint with lock-free single-producer/single-consumer indexing and zero heap allocation"
+      },
+      {
+        "id": "b",
+        "text": "Automatic dynamic resizing via the OS kernel"
+      },
+      {
+        "id": "c",
+        "text": "Elimination of baud rate requirements"
+      },
+      {
+        "id": "d",
+        "text": "Built-in compression for JPEG images"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Ring buffers cleanly decouple fast ISR producers from slower main-loop consumers.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8d1d3fd242c55d049f93dbd131651524ebe7c3e9c857244473789a6ac45ba2f9",
+    "is_active": true
+  },
+  {
+    "id": "firmware-development-reliability-medium-004",
+    "version": 1,
+    "skill": "Firmware Development",
+    "skill_normalized": "firmware development",
+    "secondary_skills": [],
+    "topic": "Reliability",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a *brown-out detector (BOD)* protect embedded systems?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It cools the microcontroller with an internal fan"
+      },
+      {
+        "id": "b",
+        "text": "It encrypts UART logs automatically"
+      },
+      {
+        "id": "c",
+        "text": "It monitors supply voltage and holds/resets the MCU if VCC drops below safe operating thresholds, preventing erratic execution or Flash corruption"
+      },
+      {
+        "id": "d",
+        "text": "It switches Wi-Fi channels automatically"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Operating an MCU below minimum voltage can corrupt RAM, registers, or ongoing Flash writes.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6ed6c6470c7d09feabd2b0f9c126ae73724d12f6bd33afac09a9a738b4543b54",
+    "is_active": true
+  },
+  {
+    "id": "firmware-development-build-medium-005",
+    "version": 1,
+    "skill": "Firmware Development",
+    "skill_normalized": "firmware development",
+    "secondary_skills": [],
+    "topic": "Build",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of a *linker script* (`.ld`) in bare-metal firmware development?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Configuring oscilloscope probe attenuation"
+      },
+      {
+        "id": "b",
+        "text": "Defining memory regions (Flash, RAM, CCMRAM) and specifying where code (`.text`), constants (`.rodata`), `.data`, `.bss`, stack, and heap are placed"
+      },
+      {
+        "id": "c",
+        "text": "Setting Wi-Fi SSID credentials"
+      },
+      {
+        "id": "d",
+        "text": "Generating Git commit messages"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Linker scripts map compiled object sections onto the exact physical memory map of the target MCU.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cdd595dca3e987efd1da1a7326a63ac4cf7b9e6581ec659b8144e02df4ae44a0",
+    "is_active": true
+  },
+  {
+    "id": "firmware-development-ota-hard-002",
+    "version": 1,
+    "skill": "Firmware Development",
+    "skill_normalized": "firmware development",
+    "secondary_skills": [],
+    "topic": "OTA",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why must firmware OTA images be cryptographically verified (digital signature) *before* booting or committing them?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To double SPI clock speed"
+      },
+      {
+        "id": "b",
+        "text": "To replace the hardware watchdog"
+      },
+      {
+        "id": "c",
+        "text": "To reduce the binary size by 50%"
+      },
+      {
+        "id": "d",
+        "text": "To ensure authenticity and integrity so tampered or corrupted binaries from compromised servers or networks cannot execute on the device"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Signed OTA updates plus anti-rollback version counters prevent malicious downgrades and supply-chain injection.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6de97360ab7f9053674a49749a2098aefa60242069e72fb4934aef8f9ca8e232",
+    "is_active": true
+  },
+  {
+    "id": "firmware-development-testing-hard-003",
+    "version": 1,
+    "skill": "Firmware Development",
+    "skill_normalized": "firmware development",
+    "secondary_skills": [],
+    "topic": "Testing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *Hardware-in-the-Loop (HIL)* testing in embedded firmware CI?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compiling code in Debug mode only"
+      },
+      {
+        "id": "b",
+        "text": "Running automated tests where real target firmware on physical hardware interacts with simulated electrical signals, sensors, and bus traffic"
+      },
+      {
+        "id": "c",
+        "text": "Replacing all firmware with Python scripts"
+      },
+      {
+        "id": "d",
+        "text": "Manually visually inspecting LED blinks once a year"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "HIL validates real-time timing, drivers, fault recovery, and peripheral interactions on actual silicon.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5584193554f3b0526837b80ff6261dfba5f1fdc9a3ba01d78e7cd668f29ab915",
+    "is_active": true
+  },
+  {
+    "id": "firmware-development-safety-hard-004",
+    "version": 1,
+    "skill": "Firmware Development",
+    "skill_normalized": "firmware development",
+    "secondary_skills": [],
+    "topic": "Safety",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is a *windowed watchdog timer* (WWDT) and why is it stricter than a standard watchdog?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It requires firmware to kick/feed the watchdog neither too late (hung task) *nor* too early (runaway loop resetting the timer continuously)"
+      },
+      {
+        "id": "b",
+        "text": "It disables reset pins permanently"
+      },
+      {
+        "id": "c",
+        "text": "It allows feeding the watchdog from an idle ISR indefinitely"
+      },
+      {
+        "id": "d",
+        "text": "It works only when a GUI window is open"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Windowing catches runaway code that repeatedly executes a watchdog kick inside a malfunctioning loop.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d51b988adf5796b32a031be102f6ac883e1942fea6f9e46af722a75139c40b4a",
+    "is_active": true
+  },
+  {
+    "id": "firmware-development-memory-hard-005",
+    "version": 1,
+    "skill": "Firmware Development",
+    "skill_normalized": "firmware development",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "When diagnosing sporadic Flash corruption in field devices, why should firmware avoid performing frequent variable writes directly to raw Flash sectors?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Flash writes automatically erase the CPU registers"
+      },
+      {
+        "id": "b",
+        "text": "Reading Flash reduces its endurance faster than writing"
+      },
+      {
+        "id": "c",
+        "text": "Flash memory can only be written once per decade"
+      },
+      {
+        "id": "d",
+        "text": "Flash memory has finite erase/write endurance (typically 10k–100k cycles) and requires full-page erases; use wear leveling or FRAM/EEPROM for frequent updates"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Wear-leveling schemes (like NVS or littlefs) spread writes evenly across sectors to maximize Flash lifetime.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "28083ead0e28c46acad6dc43a3843d20ee5e313af25c083d71747390b41c3e78",
+    "is_active": true
+  }
+]

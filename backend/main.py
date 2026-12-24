@@ -14,11 +14,14 @@ from ai.llm_engine import llm_engine
 from ai.rag.vector_store import vector_store
 from core.config import settings
 from core.database import dispose_engine
+from routers.assessments import router as assessments_router
 from routers.auth import router as auth_router
 from routers.database import router as database_router
 from routers.health import router as health_router
 from routers.rag import router as rag_router
 from routers.resume import router as resume_router
+from routers.roadmaps import router as roadmaps_router
+from routers.skill_gap import router as skill_gap_router
 from routers.users import router as users_router
 
 _SENSITIVE_ERROR_FIELDS = {
@@ -117,6 +120,9 @@ def create_app() -> FastAPI:
     application.include_router(users_router)
     application.include_router(resume_router)
     application.include_router(rag_router)
+    application.include_router(skill_gap_router)
+    application.include_router(roadmaps_router)
+    application.include_router(assessments_router)
 
     @application.get("/", tags=["Root"], summary="API Welcome")
     async def root() -> dict[str, str]:

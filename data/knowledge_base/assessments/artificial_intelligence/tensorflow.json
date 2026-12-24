@@ -1,0 +1,632 @@
+[
+  {
+    "id": "tensorflow-keras-easy-001",
+    "version": 1,
+    "skill": "TensorFlow",
+    "skill_normalized": "tensorflow",
+    "secondary_skills": [],
+    "topic": "Keras",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In TensorFlow/Keras, which method compiles a model with optimizer, loss, and metrics?",
+    "options": [
+      {
+        "id": "a",
+        "text": "model.train_setup()"
+      },
+      {
+        "id": "b",
+        "text": "model.prepare()"
+      },
+      {
+        "id": "c",
+        "text": "model.compile()"
+      },
+      {
+        "id": "d",
+        "text": "model.build_all()"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "model.compile(optimizer=..., loss=..., metrics=...) configures the training loop.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "4f3785182b91e88200ad4c9e8af60f6ddcbbb318fafcf82b5fa0e42ed7970909",
+    "is_active": true
+  },
+  {
+    "id": "tensorflow-execution-medium-001",
+    "version": 1,
+    "skill": "TensorFlow",
+    "skill_normalized": "tensorflow",
+    "secondary_skills": [],
+    "topic": "Execution",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does decorating a Python function with `@tf.function` do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Traces and compiles Python operations into a static TensorFlow graph for faster execution"
+      },
+      {
+        "id": "b",
+        "text": "Converts tensors to CSV"
+      },
+      {
+        "id": "c",
+        "text": "Disables GPU"
+      },
+      {
+        "id": "d",
+        "text": "Deletes variables"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Graph tracing removes Python dispatch overhead on repeated calls.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a9407597cdfcf25185e3029e39480b7532ef7d03eaa9e44311d5ed785aa9dfbb",
+    "is_active": true
+  },
+  {
+    "id": "tensorflow-input-hard-001",
+    "version": 1,
+    "skill": "TensorFlow",
+    "skill_normalized": "tensorflow",
+    "secondary_skills": [],
+    "topic": "Input",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `.prefetch(tf.data.AUTOTUNE)` improve `tf.data.Dataset` pipelines?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It reduces epochs to 1"
+      },
+      {
+        "id": "b",
+        "text": "It caches labels only"
+      },
+      {
+        "id": "c",
+        "text": "It disables shuffling"
+      },
+      {
+        "id": "d",
+        "text": "It overlaps CPU preprocessing of the next batch with GPU execution of the current batch"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Pipelining hides I/O and preprocessing latency behind accelerator compute.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "30baefea82a125ff1d918ee7cb211df413e00cf3e40b20cb33cb2efa10c41195",
+    "is_active": true
+  },
+  {
+    "id": "tensorflow-keras-apis-easy-002",
+    "version": 1,
+    "skill": "TensorFlow",
+    "skill_normalized": "tensorflow",
+    "secondary_skills": [],
+    "topic": "Keras APIs",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When should you prefer the Keras Functional API over `tf.keras.Sequential`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When building models with multiple inputs/outputs, residual skip connections, or branching graphs"
+      },
+      {
+        "id": "b",
+        "text": "Only when training linear regression"
+      },
+      {
+        "id": "c",
+        "text": "When running without a loss function"
+      },
+      {
+        "id": "d",
+        "text": "When saving models to CSV"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`Sequential` supports only a single linear stack of layers; the Functional API expresses arbitrary DAGs.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "04b6b5027d1c991df019f7b1c15cdfb826690c368ce78d4e97e668b66cc413ba",
+    "is_active": true
+  },
+  {
+    "id": "tensorflow-callbacks-easy-002",
+    "version": 1,
+    "skill": "TensorFlow",
+    "skill_normalized": "tensorflow",
+    "secondary_skills": [],
+    "topic": "Callbacks",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the `tf.keras.callbacks.EarlyStopping` callback do during `model.fit()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Doubles learning rate every epoch"
+      },
+      {
+        "id": "b",
+        "text": "Stops training when a monitored metric (e.g., `val_loss`) stops improving for `patience` epochs"
+      },
+      {
+        "id": "c",
+        "text": "Deletes the training dataset"
+      },
+      {
+        "id": "d",
+        "text": "Compresses weights to int8"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "With `restore_best_weights=True`, it also rolls the model back to its best validation checkpoint.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b3f9809a66d523475dd7bcdb9736c1dc61ea4f3353256ea3c9db6b467cb62a34",
+    "is_active": true
+  },
+  {
+    "id": "tensorflow-tensors-vs-numpy-easy-002",
+    "version": 1,
+    "skill": "TensorFlow",
+    "skill_normalized": "tensorflow",
+    "secondary_skills": [],
+    "topic": "Tensors vs NumPy",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a key difference between a `tf.Tensor` and a standard NumPy `ndarray`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "NumPy arrays cannot store floats"
+      },
+      {
+        "id": "b",
+        "text": "tf.Tensors can only hold strings"
+      },
+      {
+        "id": "c",
+        "text": "tf.Tensors are immutable and can reside on GPUs/TPUs with automatic differentiation support"
+      },
+      {
+        "id": "d",
+        "text": "tf.Tensors have no `.shape` attribute"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Immutability simplifies graph tracing and accelerator execution across TensorFlow runtimes.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b344fb285d37d038b539db3413faceac4db23e1370e0e0c4571dc1c6c07e51e4",
+    "is_active": true
+  },
+  {
+    "id": "tensorflow-gradienttape-easy-002",
+    "version": 1,
+    "skill": "TensorFlow",
+    "skill_normalized": "tensorflow",
+    "secondary_skills": [],
+    "topic": "GradientTape",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which TensorFlow context manager records operations for automatic differentiation in custom training loops?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`tf.data.Dataset`"
+      },
+      {
+        "id": "b",
+        "text": "`tf.function`"
+      },
+      {
+        "id": "c",
+        "text": "`tf.distribute.Strategy`"
+      },
+      {
+        "id": "d",
+        "text": "`tf.GradientTape`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Calling `tape.gradient(loss, model.trainable_variables)` computes derivatives for custom update logic.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f6af9e668f74d38a9f6ac93fb6851e9f9000b7b6967977b4f5d711ac6faf975e",
+    "is_active": true
+  },
+  {
+    "id": "tensorflow-sparse-ce-medium-002",
+    "version": 1,
+    "skill": "TensorFlow",
+    "skill_normalized": "tensorflow",
+    "secondary_skills": [],
+    "topic": "Sparse CE",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When should you use `SparseCategoricalCrossentropy` instead of `CategoricalCrossentropy` in Keras?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When labels are integer class indices (e.g., `0, 1, 2`) rather than one-hot encoded vectors"
+      },
+      {
+        "id": "b",
+        "text": "When predicting continuous house prices"
+      },
+      {
+        "id": "c",
+        "text": "When inputs are sparse text strings"
+      },
+      {
+        "id": "d",
+        "text": "When using sigmoid binary output"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Both optimize the same math; sparse cross-entropy avoids allocating large one-hot label matrices.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7a4183d2e2764130123b0b968211b24f827095b8d750d89c09e9aaa661984835",
+    "is_active": true
+  },
+  {
+    "id": "tensorflow-tf-data-map-medium-002",
+    "version": 1,
+    "skill": "TensorFlow",
+    "skill_normalized": "tensorflow",
+    "secondary_skills": [],
+    "topic": "tf.data Map",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should heavy image decoding/augmentation run inside `dataset.map(..., num_parallel_calls=tf.data.AUTOTUNE)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It runs augmentations on GPU only"
+      },
+      {
+        "id": "b",
+        "text": "It parallelizes CPU preprocessing across threads so accelerators do not sit idle waiting for batches"
+      },
+      {
+        "id": "c",
+        "text": "It caches raw JPEGs inside model weights"
+      },
+      {
+        "id": "d",
+        "text": "It disables shuffling"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Pairing parallel `.map()` with `.prefetch(AUTOTUNE)` overlaps CPU input preparation with GPU compute.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7a7471bd34df6b52cc66f41dc718717fc5c59b4aacb6017881b3a24e0578fc4e",
+    "is_active": true
+  },
+  {
+    "id": "tensorflow-retracing-medium-002",
+    "version": 1,
+    "skill": "TensorFlow",
+    "skill_normalized": "tensorflow",
+    "secondary_skills": [],
+    "topic": "Retracing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What causes excessive `@tf.function` retracing slowdowns in TensorFlow?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Passing a constant learning rate"
+      },
+      {
+        "id": "b",
+        "text": "Calling `model.evaluate()` once"
+      },
+      {
+        "id": "c",
+        "text": "Calling the decorated function repeatedly with changing Python primitives or dynamic tensor shapes"
+      },
+      {
+        "id": "d",
+        "text": "Using `float32` tensors"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Each new input signature triggers a fresh graph trace; defining `input_signature` or using consistent tensor shapes avoids retracing.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "32c5b5a79ef541ef9be39a493ae58043c471892998cdcaf0fc506c93557f7cc6",
+    "is_active": true
+  },
+  {
+    "id": "tensorflow-savedmodel-medium-002",
+    "version": 1,
+    "skill": "TensorFlow",
+    "skill_normalized": "tensorflow",
+    "secondary_skills": [],
+    "topic": "SavedModel",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is the TensorFlow `SavedModel` (or `.keras`) format preferred over saving raw HDF5 weights alone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HDF5 cannot store floating-point numbers"
+      },
+      {
+        "id": "b",
+        "text": "SavedModel automatically removes all overfitting"
+      },
+      {
+        "id": "c",
+        "text": "SavedModel converts models into React components"
+      },
+      {
+        "id": "d",
+        "text": "It bundles architecture, weights, and computation signatures cleanly for serving (e.g., TF Serving/TFLite)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Self-contained serialization allows serving pipelines to run inference without needing original Python model-building code.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4a67a7d1bcd409eb0b621d075ef153e6ccdc4a3c3463972fd62b7c309ac0fd93",
+    "is_active": true
+  },
+  {
+    "id": "tensorflow-variable-creation-hard-002",
+    "version": 1,
+    "skill": "TensorFlow",
+    "skill_normalized": "tensorflow",
+    "secondary_skills": [],
+    "topic": "Variable Creation",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does creating a `tf.Variable` inside a `@tf.function` on every call raise a `ValueError`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "TensorFlow forbids creating new stateful variables across repeated traced executions because graph state must be initialized once"
+      },
+      {
+        "id": "b",
+        "text": "Variables cannot live inside functions in Python"
+      },
+      {
+        "id": "c",
+        "text": "`@tf.function` only supports integers"
+      },
+      {
+        "id": "d",
+        "text": "Variables must always be stored on disk"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Initialize variables outside the traced function (or once conditionally) so the graph updates persistent state cleanly.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dfeee2ea8a9cda0d00a502814aca381fe87b8c076affb77e0d3a28e37fab0bec",
+    "is_active": true
+  },
+  {
+    "id": "tensorflow-cache-order-hard-002",
+    "version": 1,
+    "skill": "TensorFlow",
+    "skill_normalized": "tensorflow",
+    "secondary_skills": [],
+    "topic": "Cache Order",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a `tf.data.Dataset` pipeline with random data augmentation, why should `.cache()` be placed *before* random `.map(augment)` and `.shuffle()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`.shuffle()` crashes if placed before `.cache()`"
+      },
+      {
+        "id": "b",
+        "text": "Caching after random augmentation freezes one static augmented copy and loses fresh epoch-to-epoch randomness"
+      },
+      {
+        "id": "c",
+        "text": "Caching disables `AUTOTUNE`"
+      },
+      {
+        "id": "d",
+        "text": "Augmentation deletes cached RAM"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Cache deterministic I/O/decoding work once, then shuffle and apply stochastic augmentation freshly each epoch.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "02f59a6d124bdad93d52e126d129e71164047a37bf372deed8e37564610ce709",
+    "is_active": true
+  },
+  {
+    "id": "tensorflow-tf-lite-quantization-hard-002",
+    "version": 1,
+    "skill": "TensorFlow",
+    "skill_normalized": "tensorflow",
+    "secondary_skills": [],
+    "topic": "TF Lite Quantization",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What advantage does full-integer post-training quantization provide when deploying with TensorFlow Lite?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Improves float64 precision on server GPUs"
+      },
+      {
+        "id": "b",
+        "text": "Increases model file size by 4x for safety"
+      },
+      {
+        "id": "c",
+        "text": "Shrinks model size ~4x and accelerates inference on edge CPUs/NPUs using representative calibration data to bound activation ranges"
+      },
+      {
+        "id": "d",
+        "text": "Eliminates the need for a tokenizer"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Calibrated int8 quantization dramatically reduces latency and power draw on mobile and embedded targets.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5e7208a6b45127a75124a9115b83ca57e07b4d4685406f91a301411129c5981c",
+    "is_active": true
+  },
+  {
+    "id": "tensorflow-mirroredstrategy-hard-002",
+    "version": 1,
+    "skill": "TensorFlow",
+    "skill_normalized": "tensorflow",
+    "secondary_skills": [],
+    "topic": "MirroredStrategy",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `tf.distribute.MirroredStrategy` keep model weights synchronized across multiple GPUs on a single host?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It averages weights once at the end of training"
+      },
+      {
+        "id": "b",
+        "text": "It puts odd layers on GPU 0 and even layers on GPU 1"
+      },
+      {
+        "id": "c",
+        "text": "It disables gradients on GPU 1"
+      },
+      {
+        "id": "d",
+        "text": "It replicates the model on each GPU and uses NCCL all-reduce to aggregate gradients every step"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Synchronous data parallelism guarantees every replica applies the identical gradient update per step.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "03859ff434b0556ae4cd11855644688d1db5e40770603b6eaeef553b5ad1ca93",
+    "is_active": true
+  }
+]

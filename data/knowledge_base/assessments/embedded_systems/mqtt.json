@@ -1,0 +1,632 @@
+[
+  {
+    "id": "mqtt-architecture-easy-001",
+    "version": 1,
+    "skill": "MQTT",
+    "skill_normalized": "mqtt",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which messaging pattern does MQTT use between devices and applications?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Publish/Subscribe mediated by a central broker"
+      },
+      {
+        "id": "b",
+        "text": "Synchronous RPC only"
+      },
+      {
+        "id": "c",
+        "text": "SMTP polling"
+      },
+      {
+        "id": "d",
+        "text": "Direct peer-to-peer SQL"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Publishers send messages to topics; brokers route them to matching subscribers.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "d3a6106596176235910e74a940b0009e9e3c682535c61e7100f2ef2e003ace68",
+    "is_active": true
+  },
+  {
+    "id": "mqtt-qos-medium-001",
+    "version": 1,
+    "skill": "MQTT",
+    "skill_normalized": "mqtt",
+    "secondary_skills": [],
+    "topic": "QoS",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does MQTT QoS level 1 guarantee?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Exactly once delivery with zero overhead"
+      },
+      {
+        "id": "b",
+        "text": "No delivery"
+      },
+      {
+        "id": "c",
+        "text": "At most once delivery"
+      },
+      {
+        "id": "d",
+        "text": "At least once delivery (duplicates are possible)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "QoS 1 uses PUBACK retries, so consumers should handle duplicate messages idempotently.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "41b3225b3b944d0edb34517a36ea3cbea4f44a216484a1528015055e77eb04d5",
+    "is_active": true
+  },
+  {
+    "id": "mqtt-reliability-hard-001",
+    "version": 1,
+    "skill": "MQTT",
+    "skill_normalized": "mqtt",
+    "secondary_skills": [],
+    "topic": "Reliability",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of an MQTT *Last Will and Testament (LWT)* message?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rotating TLS certs"
+      },
+      {
+        "id": "b",
+        "text": "Deleting topics"
+      },
+      {
+        "id": "c",
+        "text": "Allowing the broker to notify subscribers automatically if a client disconnects ungracefully"
+      },
+      {
+        "id": "d",
+        "text": "Compressing payloads"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "LWT enables prompt offline status detection for IoT nodes.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "1761eda561dacc971ab8f5e1fc84041572860b3ecc2b52835492969b2c167378",
+    "is_active": true
+  },
+  {
+    "id": "mqtt-topics-easy-002",
+    "version": 1,
+    "skill": "MQTT",
+    "skill_normalized": "mqtt",
+    "secondary_skills": [],
+    "topic": "Topics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How are MQTT topic names typically structured?",
+    "options": [
+      {
+        "id": "a",
+        "text": "As fixed 8-bit numeric IDs"
+      },
+      {
+        "id": "b",
+        "text": "As hierarchical UTF-8 strings separated by forward slashes, e.g., `factory/line1/temp`"
+      },
+      {
+        "id": "c",
+        "text": "As relational SQL table joins"
+      },
+      {
+        "id": "d",
+        "text": "As comma-separated IP addresses"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Hierarchical topics let subscribers filter messages flexibly using wildcards.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a637576fb27ab3c24681c9070972a3f224adb7b3107b56602ce48ef7b358584d",
+    "is_active": true
+  },
+  {
+    "id": "mqtt-wildcards-easy-003",
+    "version": 1,
+    "skill": "MQTT",
+    "skill_normalized": "mqtt",
+    "secondary_skills": [],
+    "topic": "Wildcards",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "In MQTT topic filters, what is the difference between the `+` and `#` wildcards?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wildcards can only be used when publishing"
+      },
+      {
+        "id": "b",
+        "text": "`+` matches exactly one topic level; `#` matches zero or more remaining levels (and must appear last)"
+      },
+      {
+        "id": "c",
+        "text": "Both match only numeric values"
+      },
+      {
+        "id": "d",
+        "text": "`#` matches one level; `+` matches all remaining levels"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "For example, `sensors/+/temp` matches `sensors/room1/temp`, while `sensors/#` matches everything beneath `sensors/`.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "983301b8933e77c7adc59f2b6edd8d6b617e42c5de384e988dfc7e5c402d6634",
+    "is_active": true
+  },
+  {
+    "id": "mqtt-transport-easy-004",
+    "version": 1,
+    "skill": "MQTT",
+    "skill_normalized": "mqtt",
+    "secondary_skills": [],
+    "topic": "Transport",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which default TCP ports are used by standard unencrypted MQTT and TLS-encrypted MQTTS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "22 and 23"
+      },
+      {
+        "id": "b",
+        "text": "53 and 123"
+      },
+      {
+        "id": "c",
+        "text": "80 and 443"
+      },
+      {
+        "id": "d",
+        "text": "1883 (MQTT) and 8883 (MQTTS / TLS)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Production IoT deployments should use port 8883 with TLS encryption (or MQTT over WebSockets over TLS).",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d5c3daaafba922bd21688e0c6880e73d8943f53cf2d1333357b0cbf3c93d048e",
+    "is_active": true
+  },
+  {
+    "id": "mqtt-qos-easy-005",
+    "version": 1,
+    "skill": "MQTT",
+    "skill_normalized": "mqtt",
+    "secondary_skills": [],
+    "topic": "QoS",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does MQTT QoS level 0 ('at most once') provide?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatic storage in an SQL database"
+      },
+      {
+        "id": "b",
+        "text": "End-to-end asymmetric encryption"
+      },
+      {
+        "id": "c",
+        "text": "Fire-and-forget delivery with no acknowledgment or retransmission"
+      },
+      {
+        "id": "d",
+        "text": "Guaranteed exactly-once delivery with 4-step handshake"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "QoS 0 has minimal overhead and suits frequent telemetry where occasional dropped samples are tolerable.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c2d9cdb955d80791ae3c6f6c9fea3d9604d8ca5f7df1d34eb0da2bd2d872e4bf",
+    "is_active": true
+  },
+  {
+    "id": "mqtt-qos-medium-002",
+    "version": 1,
+    "skill": "MQTT",
+    "skill_normalized": "mqtt",
+    "secondary_skills": [],
+    "topic": "QoS",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does MQTT QoS level 2 ('exactly once') avoid duplicate delivery compared to QoS 1?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using a four-part handshake (`PUBLISH`, `PUBREC`, `PUBREL`, `PUBCOMP`) that guarantees each message is delivered exactly once"
+      },
+      {
+        "id": "b",
+        "text": "By restricting payloads to 1 byte"
+      },
+      {
+        "id": "c",
+        "text": "By hashing the broker password twice"
+      },
+      {
+        "id": "d",
+        "text": "By disabling persistent sessions"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "QoS 1 guarantees at-least-once (duplicates possible); QoS 2 adds protocol overhead to prevent duplicates.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6d9eb257bcfdd81073f04b6e5652e4891e009b47ed66ddcec513d7315bac6d1b",
+    "is_active": true
+  },
+  {
+    "id": "mqtt-state-medium-003",
+    "version": 1,
+    "skill": "MQTT",
+    "skill_normalized": "mqtt",
+    "secondary_skills": [],
+    "topic": "State",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does setting the `retain = true` flag on an MQTT published message accomplish?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The message is broadcast to all topics regardless of subscription"
+      },
+      {
+        "id": "b",
+        "text": "The broker stores the last known message for that topic and immediately delivers it to any newly subscribed client"
+      },
+      {
+        "id": "c",
+        "text": "The client disables Keep Alive timers"
+      },
+      {
+        "id": "d",
+        "text": "The broker prevents any subscriber from reading the message"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Retained messages are ideal for device status (`online`/`offline`) or latest sensor state so new dashboards show data immediately.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e516ab957199b89eb6e9b277b534b72e39d4e1fd0221fbc80f60ff5038a1b7b3",
+    "is_active": true
+  },
+  {
+    "id": "mqtt-sessions-medium-004",
+    "version": 1,
+    "skill": "MQTT",
+    "skill_normalized": "mqtt",
+    "secondary_skills": [],
+    "topic": "Sessions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the role of the MQTT *Keep Alive* interval (`PINGREQ` / `PINGRESP`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Flashing firmware updates automatically"
+      },
+      {
+        "id": "b",
+        "text": "Encrypting the TCP payload periodically"
+      },
+      {
+        "id": "c",
+        "text": "Detecting half-open/dead TCP connections quickly when no normal traffic is flowing so the broker can clean up and publish any LWT"
+      },
+      {
+        "id": "d",
+        "text": "Resetting topic wildcard permissions"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Keep Alive lets brokers detect silent cellular/Wi-Fi disconnects accurately.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "daa30165f89cf09b704bfa7f86f902a0b3495b81cb2137410d26a0a065a02d46",
+    "is_active": true
+  },
+  {
+    "id": "mqtt-sessions-medium-005",
+    "version": 1,
+    "skill": "MQTT",
+    "skill_normalized": "mqtt",
+    "secondary_skills": [],
+    "topic": "Sessions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When a client connects with `Clean Session = false` (or MQTT 5 `Session Expiry Interval > 0`), what does the broker maintain across brief disconnects?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The client's active subscriptions and queued QoS 1/2 messages that arrived while offline"
+      },
+      {
+        "id": "b",
+        "text": "The client's Wi-Fi router password"
+      },
+      {
+        "id": "c",
+        "text": "The client's local Flash memory contents"
+      },
+      {
+        "id": "d",
+        "text": "Unlimited QoS 0 historical telemetry forever"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Persistent sessions protect intermittent IoT devices from missing important commands during network dropouts.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4a212edc9b8ba53a258f9faba5debf09a520466b1ac671f3f675895bfc6b139d",
+    "is_active": true
+  },
+  {
+    "id": "mqtt-mqtt-5-hard-002",
+    "version": 1,
+    "skill": "MQTT",
+    "skill_normalized": "mqtt",
+    "secondary_skills": [],
+    "topic": "MQTT 5",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What scalability feature introduced in MQTT 5.0 allows a pool of backend microservice consumers to load-balance messages from one topic without duplicates?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retained wildcards"
+      },
+      {
+        "id": "b",
+        "text": "Mandatory UDP multicast"
+      },
+      {
+        "id": "c",
+        "text": "QoS 3 delivery"
+      },
+      {
+        "id": "d",
+        "text": "Shared Subscriptions (`$share/<group>/<topic>`)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Shared subscriptions distribute each matching message to one member of the consumer group, scaling horizontally.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4c91490ddd1bbe7c3ef2fcf96f5d6e3b30a5c43ca58328a38d2b586ea72b740e",
+    "is_active": true
+  },
+  {
+    "id": "mqtt-security-hard-003",
+    "version": 1,
+    "skill": "MQTT",
+    "skill_normalized": "mqtt",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why should MQTT brokers enforce per-device ACLs in addition to TLS and authentication?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To reduce QoS 2 handshake latency"
+      },
+      {
+        "id": "b",
+        "text": "To prevent a compromised device from publishing spoofed telemetry to other devices' topics or subscribing to fleet-wide sensitive channels"
+      },
+      {
+        "id": "c",
+        "text": "To eliminate the need for client IDs"
+      },
+      {
+        "id": "d",
+        "text": "Because TLS does not work with JSON payloads"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Fine-grained topic ACLs (e.g., binding client identity to `devices/{clientId}/#`) enforce least privilege across IoT fleets.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c0787c16199951e35fee4dd5b790a96c4e4ae1ff6933182eaae6442c6b46f3fc",
+    "is_active": true
+  },
+  {
+    "id": "mqtt-troubleshooting-hard-004",
+    "version": 1,
+    "skill": "MQTT",
+    "skill_normalized": "mqtt",
+    "secondary_skills": [],
+    "topic": "Troubleshooting",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What happens if two different IoT devices accidentally connect to an MQTT broker using the exact same `Client ID`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The broker merges both devices into one TLS tunnel"
+      },
+      {
+        "id": "b",
+        "text": "Both devices automatically switch to QoS 0"
+      },
+      {
+        "id": "c",
+        "text": "The broker disconnects the existing client session when the second client connects with the same Client ID, causing a reconnect loop"
+      },
+      {
+        "id": "d",
+        "text": "The broker deletes all retained messages"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Every MQTT client must use a globally unique Client ID (e.g., MAC or device serial) to prevent session kick loops.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "025a984ecf04957877ba889c83a287f2463c0ad83223d076d2148da1c7a1e940",
+    "is_active": true
+  },
+  {
+    "id": "mqtt-mqtt-5-hard-005",
+    "version": 1,
+    "skill": "MQTT",
+    "skill_normalized": "mqtt",
+    "secondary_skills": [],
+    "topic": "MQTT 5",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does MQTT 5.0 *Topic Aliasing* reduce bandwidth on constrained IoT links?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It maps long repeated UTF-8 topic strings to short 2-byte integer aliases for subsequent publishes on that connection"
+      },
+      {
+        "id": "b",
+        "text": "It skips TCP acknowledgments"
+      },
+      {
+        "id": "c",
+        "text": "It merges multiple brokers into one IP"
+      },
+      {
+        "id": "d",
+        "text": "It encrypts topic names with RSA"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Topic aliases substantially cut packet overhead for devices sending frequent telemetry to long hierarchical topics.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ea96ab15372306a47f8fe13fbce0205740fa857eebb313357755ae127835ac5a",
+    "is_active": true
+  }
+]

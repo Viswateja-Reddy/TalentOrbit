@@ -57,16 +57,16 @@ export const SIDEBAR_SECTIONS = [
       {
         id: 'skill-gap',
         label: 'Skill Gap Analysis',
+        to: ROUTES.SKILL_GAP,
         icon: Compass,
-        available: false,
-        comingSoonLabel: 'Coming soon',
+        available: true,
       },
       {
         id: 'roadmap',
         label: 'Learning Roadmap',
+        to: ROUTES.ROADMAP,
         icon: BookOpen,
-        available: false,
-        comingSoonLabel: 'Coming soon',
+        available: true,
       },
     ],
   },
@@ -77,9 +77,9 @@ export const SIDEBAR_SECTIONS = [
       {
         id: 'practice-tests',
         label: 'Practice Tests',
+        to: ROUTES.PRACTICE_TESTS,
         icon: Award,
-        available: false,
-        comingSoonLabel: 'Coming soon',
+        available: true,
       },
       {
         id: 'mock-interviews',

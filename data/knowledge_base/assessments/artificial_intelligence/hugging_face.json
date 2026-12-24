@@ -1,0 +1,632 @@
+[
+  {
+    "id": "hugging-face-ecosystem-easy-001",
+    "version": 1,
+    "skill": "Hugging Face",
+    "skill_normalized": "hugging face",
+    "secondary_skills": [],
+    "topic": "Ecosystem",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Hugging Face library provides pretrained Transformer models and tokenizers with a unified API?",
+    "options": [
+      {
+        "id": "a",
+        "text": "datasets"
+      },
+      {
+        "id": "b",
+        "text": "transformers"
+      },
+      {
+        "id": "c",
+        "text": "gradio"
+      },
+      {
+        "id": "d",
+        "text": "accelerate"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "transformers hosts AutoModel and AutoTokenizer interfaces across architectures.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "58a5450e27b9fa078641fd85baca741256ab9ce43bce08d9c3422a6459815fce",
+    "is_active": true
+  },
+  {
+    "id": "hugging-face-inference-medium-001",
+    "version": 1,
+    "skill": "Hugging Face",
+    "skill_normalized": "hugging face",
+    "secondary_skills": [],
+    "topic": "Inference",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should you wrap PyTorch inference calls with `torch.no_grad()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables autograd graph tracking, saving memory and speeding up inference"
+      },
+      {
+        "id": "b",
+        "text": "It quantizes weights to INT4"
+      },
+      {
+        "id": "c",
+        "text": "It downloads models faster"
+      },
+      {
+        "id": "d",
+        "text": "It doubles batch accuracy"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Skipping gradient tracking avoids unnecessary activation caching during evaluation.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "d980e4789910ccb10d71d883e20dcb361e1f8794808264fd002bdeae9d1a50a8",
+    "is_active": true
+  },
+  {
+    "id": "hugging-face-optimization-hard-001",
+    "version": 1,
+    "skill": "Hugging Face",
+    "skill_normalized": "hugging face",
+    "secondary_skills": [],
+    "topic": "Optimization",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary benefit of LoRA (Low-Rank Adaptation) when fine-tuning large models?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It eliminates tokenizers"
+      },
+      {
+        "id": "b",
+        "text": "It disables GPUs"
+      },
+      {
+        "id": "c",
+        "text": "It retrains all parameters from scratch"
+      },
+      {
+        "id": "d",
+        "text": "It freezes base weights and trains tiny low-rank adapter matrices, slashing memory and storage"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Parameter-efficient fine-tuning makes customization feasible on modest hardware.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "12b3694746e4d096acc1964f48496e977ca3f855d08f989be56dd3522fc30d8c",
+    "is_active": true
+  },
+  {
+    "id": "hugging-face-autoclasses-easy-002",
+    "version": 1,
+    "skill": "Hugging Face",
+    "skill_normalized": "hugging face",
+    "secondary_skills": [],
+    "topic": "AutoClasses",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are `AutoTokenizer` and `AutoModel` preferred over importing architecture-specific classes directly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They automatically select the matching tokenizer/model class from the checkpoint config so code works across architectures"
+      },
+      {
+        "id": "b",
+        "text": "They remove the need to download model weights"
+      },
+      {
+        "id": "c",
+        "text": "They run exclusively on TPUs"
+      },
+      {
+        "id": "d",
+        "text": "They convert PyTorch models to SQL"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Auto classes decouple loading code from specific model classes like BertModel or LlamaForCausalLM.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ef8acaf686dd8ad03d2c5405888cf5856707328c87b6f846e9f2410114a1f0f0",
+    "is_active": true
+  },
+  {
+    "id": "hugging-face-datasets-easy-002",
+    "version": 1,
+    "skill": "Hugging Face",
+    "skill_normalized": "hugging face",
+    "secondary_skills": [],
+    "topic": "Datasets",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Hugging Face library provides memory-mapped dataset loading, streaming, and `.map()` transformations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`accelerate`"
+      },
+      {
+        "id": "b",
+        "text": "`datasets`"
+      },
+      {
+        "id": "c",
+        "text": "`peft`"
+      },
+      {
+        "id": "d",
+        "text": "`safetensors`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`datasets` uses Apache Arrow under the hood for fast, low-RAM access and supports streaming massive corpora.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a136925c58e0a10665115caff05551e761b62b202f91ec519463f4735c8ca3db",
+    "is_active": true
+  },
+  {
+    "id": "hugging-face-safetensors-easy-002",
+    "version": 1,
+    "skill": "Hugging Face",
+    "skill_normalized": "hugging face",
+    "secondary_skills": [],
+    "topic": "Safetensors",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What security advantage does the `.safetensors` weight format have over standard PyTorch `.bin` pickle files?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It compresses weights losslessly by 10x"
+      },
+      {
+        "id": "b",
+        "text": "It runs inference without a GPU"
+      },
+      {
+        "id": "c",
+        "text": "It stores raw tensor data without arbitrary executable code deserialization"
+      },
+      {
+        "id": "d",
+        "text": "It automatically quantizes models to 4-bit"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Pickle files can execute malicious Python on load, whereas safetensors parses only validated header metadata and tensor bytes.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d38b8b70c1241a149afb0befacc1fc21a811aae90681c14cd77893b37d7881da",
+    "is_active": true
+  },
+  {
+    "id": "hugging-face-pipeline-easy-002",
+    "version": 1,
+    "skill": "Hugging Face",
+    "skill_normalized": "hugging face",
+    "secondary_skills": [],
+    "topic": "Pipeline",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the quickest high-level way in `transformers` to run a pretrained sentiment or NER model on a string?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`AutoConfig.from_pretrained()`"
+      },
+      {
+        "id": "b",
+        "text": "`Trainer.push_to_hub()`"
+      },
+      {
+        "id": "c",
+        "text": "`Tokenizer.decode()`"
+      },
+      {
+        "id": "d",
+        "text": "`pipeline('sentiment-analysis')`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The `pipeline()` helper wraps tokenization, forward pass, and post-processing into a single callable interface.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a9ab8fcb8641d9205205592bc6318783e3326dd8b80444d52ad2663deecee4d0",
+    "is_active": true
+  },
+  {
+    "id": "hugging-face-padding-attention-mask-medium-002",
+    "version": 1,
+    "skill": "Hugging Face",
+    "skill_normalized": "hugging face",
+    "secondary_skills": [],
+    "topic": "Padding & Attention Mask",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When batching variable-length sequences in `transformers`, what is the role of `attention_mask`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It indicates which tokens are real (1) vs padding (0) so attention ignores pad positions"
+      },
+      {
+        "id": "b",
+        "text": "It encrypts input IDs before GPU transfer"
+      },
+      {
+        "id": "c",
+        "text": "It sets the learning rate per token"
+      },
+      {
+        "id": "d",
+        "text": "It specifies which layer outputs to save"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Without an attention mask, padding tokens pollute self-attention weights and pooled representations.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2bd3e1821047e67eebf727e232513affcbdc88c617b413b140c44f2dca71bbf4",
+    "is_active": true
+  },
+  {
+    "id": "hugging-face-trainer-vs-loop-medium-002",
+    "version": 1,
+    "skill": "Hugging Face",
+    "skill_normalized": "hugging face",
+    "secondary_skills": [],
+    "topic": "Trainer vs Loop",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the Hugging Face `Trainer` class automate compared to writing a raw PyTorch loop?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatic SQL schema migration"
+      },
+      {
+        "id": "b",
+        "text": "Gradient accumulation, mixed precision, checkpointing, evaluation loops, and distributed training hooks"
+      },
+      {
+        "id": "c",
+        "text": "Zero-shot prompt engineering"
+      },
+      {
+        "id": "d",
+        "text": "Automatic data labeling"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`Trainer` encapsulates standard training boilerplate while allowing custom overrides when needed.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f1103f371823582721ecc8edc2452e8fd89a976d16c21b5cb3c3ad42d3d4e950",
+    "is_active": true
+  },
+  {
+    "id": "hugging-face-peft-qlora-medium-002",
+    "version": 1,
+    "skill": "Hugging Face",
+    "skill_normalized": "hugging face",
+    "secondary_skills": [],
+    "topic": "PEFT / QLoRA",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does QLoRA reduce VRAM enough to fine-tune large LLMs on a single consumer GPU?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It deletes half of the Transformer layers permanently"
+      },
+      {
+        "id": "b",
+        "text": "It trains only the tokenizer vocabulary"
+      },
+      {
+        "id": "c",
+        "text": "It loads the frozen base model in 4-bit NF4 quantization and trains small LoRA adapter matrices in higher precision"
+      },
+      {
+        "id": "d",
+        "text": "It stores gradients inside browser localStorage"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Combining quantized frozen weights with low-rank trainable adapters dramatically cuts memory for weights and optimizer states.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "91f71d380caaec8b8c23d97167b8a9a1d5d1a8b2ef7e94645a6a379f14c73410",
+    "is_active": true
+  },
+  {
+    "id": "hugging-face-accelerate-medium-002",
+    "version": 1,
+    "skill": "Hugging Face",
+    "skill_normalized": "hugging face",
+    "secondary_skills": [],
+    "topic": "Accelerate",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What problem does the `accelerate` library solve in Hugging Face workflows?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Web scraping HTML pages"
+      },
+      {
+        "id": "b",
+        "text": "Generating Mermaid diagrams"
+      },
+      {
+        "id": "c",
+        "text": "Managing Docker Compose networks"
+      },
+      {
+        "id": "d",
+        "text": "Enabling the same PyTorch training script to scale across single GPU, multi-GPU, FP16/BF16, and DeepSpeed/FSDP with minimal changes"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`accelerate` abstracts device placement, distributed samplers, and mixed-precision contexts behind a lightweight API.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "80b31fea0b9075451736058732f7821781cd9e76e6d241c36ba8a93747807d02",
+    "is_active": true
+  },
+  {
+    "id": "hugging-face-padding-side-hard-002",
+    "version": 1,
+    "skill": "Hugging Face",
+    "skill_normalized": "hugging face",
+    "secondary_skills": [],
+    "topic": "Padding Side",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should causal (decoder-only) LLMs typically use `padding_side='left'` during batched generation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Generation appends new tokens to the right end; left-padding keeps the last real prompt token aligned at the final index for every sequence"
+      },
+      {
+        "id": "b",
+        "text": "Left-padding doubles vocabulary size"
+      },
+      {
+        "id": "c",
+        "text": "Right-padding crashes softmax on CUDA"
+      },
+      {
+        "id": "d",
+        "text": "Causal masks only work on reversed strings"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "With right-padding, newly generated tokens would start after pad tokens instead of immediately following each sequence's real prompt end.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "667727ae15151f957a75bfe74ae9bb6f6734252add5d4e244e37bceccdf08346",
+    "is_active": true
+  },
+  {
+    "id": "hugging-face-device-map-hard-002",
+    "version": 1,
+    "skill": "Hugging Face",
+    "skill_normalized": "hugging face",
+    "secondary_skills": [],
+    "topic": "Device Map",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `device_map='auto'` do when loading a large model with `transformers` + `accelerate`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Copies the entire model identically to every CPU core"
+      },
+      {
+        "id": "b",
+        "text": "Shards layers across available GPUs (and CPU/disk if needed) to fit models larger than a single GPU's VRAM"
+      },
+      {
+        "id": "c",
+        "text": "Automatically fine-tunes on available GPUs"
+      },
+      {
+        "id": "d",
+        "text": "Converts weights to ONNX format"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Auto device placement computes layer-wise memory budgets and dispatches modules across heterogeneous memory tiers.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "561c298d6b2f2fe09b79991f396c35591032daedaaa91f309d1e05ee06f653f9",
+    "is_active": true
+  },
+  {
+    "id": "hugging-face-kv-cache-config-hard-002",
+    "version": 1,
+    "skill": "Hugging Face",
+    "skill_normalized": "hugging face",
+    "secondary_skills": [],
+    "topic": "KV Cache Config",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why must `model.config.use_cache = False` often be set when enabling gradient checkpointing during fine-tuning?",
+    "options": [
+      {
+        "id": "a",
+        "text": "KV caching disables LoRA adapter loading"
+      },
+      {
+        "id": "b",
+        "text": "Gradient checkpointing only supports CPU inference"
+      },
+      {
+        "id": "c",
+        "text": "Caching past key/value tensors conflicts with recomputing activations during backpropagation and wastes VRAM"
+      },
+      {
+        "id": "d",
+        "text": "It removes EOS tokens from the tokenizer"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "During training, full sequences are processed in parallel and activations are recomputed; KV cache is only useful for autoregressive inference.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ca3bf87d61384a50cfa2eb357f5913969f2f3dbf278afe6dafab9505cf0f70cd",
+    "is_active": true
+  },
+  {
+    "id": "hugging-face-chat-templates-hard-002",
+    "version": 1,
+    "skill": "Hugging Face",
+    "skill_normalized": "hugging face",
+    "secondary_skills": [],
+    "topic": "Chat Templates",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is calling `tokenizer.apply_chat_template(messages)` important when using instruction-tuned models from the Hub?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It compresses messages into binary protobuf"
+      },
+      {
+        "id": "b",
+        "text": "It runs safety moderation locally"
+      },
+      {
+        "id": "c",
+        "text": "It skips tokenization for system messages"
+      },
+      {
+        "id": "d",
+        "text": "It formats roles and special delimiter tokens exactly as the model saw during instruction fine-tuning"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Mismatched special tokens (e.g., `<|im_start|>`, `[/INST]`) degrade following instructions, tool calls, and stop behavior sharply.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7590e0139d91cb80a75f645ec4a0875564787aee4c79b8b3f2b69b7f931b9221",
+    "is_active": true
+  }
+]

@@ -1,0 +1,647 @@
+[
+  {
+    "id": "kubernetes-workloads-easy-001",
+    "version": 1,
+    "skill": "Kubernetes",
+    "skill_normalized": "kubernetes",
+    "secondary_skills": [],
+    "topic": "Workloads",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the smallest deployable computing unit in Kubernetes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ingress"
+      },
+      {
+        "id": "b",
+        "text": "Cluster"
+      },
+      {
+        "id": "c",
+        "text": "Pod"
+      },
+      {
+        "id": "d",
+        "text": "Node"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "A Pod wraps one or more tightly coupled containers sharing network and storage.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "7ecd42f10925d9dc1f33de7add64c53617126e6c74da9db220b1e36ec04b32c9",
+    "is_active": true
+  },
+  {
+    "id": "kubernetes-probes-medium-001",
+    "version": 1,
+    "skill": "Kubernetes",
+    "skill_normalized": "kubernetes",
+    "secondary_skills": [],
+    "topic": "Probes",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a *readiness probe* differ from a *liveness probe*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Readiness controls whether a Pod receives Service traffic; liveness restarts a stuck container"
+      },
+      {
+        "id": "b",
+        "text": "Liveness removes Services"
+      },
+      {
+        "id": "c",
+        "text": "Readiness deletes the Pod permanently"
+      },
+      {
+        "id": "d",
+        "text": "They are identical"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Readiness prevents sending traffic to starting/overloaded pods without killing them.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "9379398aa8bdedf041f946f45250bbfaca432e8bcdb337f5591266a1cbd1de21",
+    "is_active": true
+  },
+  {
+    "id": "kubernetes-scaling-hard-001",
+    "version": 1,
+    "skill": "Kubernetes",
+    "skill_normalized": "kubernetes",
+    "secondary_skills": [],
+    "topic": "Scaling",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can missing CPU/memory `requests` and `limits` destabilize a Kubernetes cluster?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pods cannot resolve DNS"
+      },
+      {
+        "id": "b",
+        "text": "Deployments fail YAML parsing"
+      },
+      {
+        "id": "c",
+        "text": "Images cannot pull"
+      },
+      {
+        "id": "d",
+        "text": "The scheduler cannot pack workloads accurately, and a single runaway container can starve or OOM-evict neighbors"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Resource requests guide scheduling and QoS eviction behavior.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a98175bd3d8b1b6391a7c90765600b1595104836b27ca5371ed3761c487122a7",
+    "is_active": true
+  },
+  {
+    "id": "kubernetes-objects-easy-002",
+    "version": 1,
+    "skill": "Kubernetes",
+    "skill_normalized": "kubernetes",
+    "secondary_skills": [],
+    "topic": "Objects",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Kubernetes resource manages a set of identical replicated Pods and supports declarative rolling updates and rollbacks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ConfigMap"
+      },
+      {
+        "id": "b",
+        "text": "Deployment"
+      },
+      {
+        "id": "c",
+        "text": "Secret"
+      },
+      {
+        "id": "d",
+        "text": "Ingress"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "A Deployment manages ReplicaSets to maintain desired replica counts and orchestrate rolling updates.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "834daf4712ed868fb207cea8c6ae8ef008c6946f49b60346abb63b3e1fe7d965",
+    "is_active": true
+  },
+  {
+    "id": "kubernetes-networking-easy-003",
+    "version": 1,
+    "skill": "Kubernetes",
+    "skill_normalized": "kubernetes",
+    "secondary_skills": [],
+    "topic": "Networking",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is a Kubernetes `Service` needed in front of a set of Pods?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Services replace Linux namespaces"
+      },
+      {
+        "id": "b",
+        "text": "Pods cannot listen on TCP ports without a Service"
+      },
+      {
+        "id": "c",
+        "text": "Pods are ephemeral and get new IPs on restart, so a Service provides a stable virtual IP and DNS name for load balancing"
+      },
+      {
+        "id": "d",
+        "text": "Services store container images"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Services use label selectors to route traffic reliably across dynamic Pod IP addresses.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bc9b9a779c787e5bfdd838b5bf3fa9b71100488c0d8fbb0efd447c644ad4514e",
+    "is_active": true
+  },
+  {
+    "id": "kubernetes-configuration-easy-004",
+    "version": 1,
+    "skill": "Kubernetes",
+    "skill_normalized": "kubernetes",
+    "secondary_skills": [],
+    "topic": "Configuration",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Kubernetes object stores non-confidential key-value configuration data decoupled from container images?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DaemonSet"
+      },
+      {
+        "id": "b",
+        "text": "ConfigMap"
+      },
+      {
+        "id": "c",
+        "text": "NodePort"
+      },
+      {
+        "id": "d",
+        "text": "PersistentVolume"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "ConfigMaps inject environment variables or mounted config files without rebuilding images.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a5fc46b00d356b873a0a325b7dd40e775fd03de22062418712bb18c70e886f48",
+    "is_active": true
+  },
+  {
+    "id": "kubernetes-cli-easy-005",
+    "version": 1,
+    "skill": "Kubernetes",
+    "skill_normalized": "kubernetes",
+    "secondary_skills": [],
+    "topic": "CLI",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which `kubectl` command streams live logs from a running Pod named `api-7d9f`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "kubectl describe node api-7d9f"
+      },
+      {
+        "id": "b",
+        "text": "kubectl expose pod api-7d9f"
+      },
+      {
+        "id": "c",
+        "text": "kubectl top api-7d9f"
+      },
+      {
+        "id": "d",
+        "text": "kubectl logs -f api-7d9f"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`kubectl logs -f` follows stdout/stderr output from the container in real time.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ee22b0b492784fa11e65d0dec19b5e7b13cdceb40d051aac7dcab04e17d0b2e8",
+    "is_active": true
+  },
+  {
+    "id": "kubernetes-workloads-medium-002",
+    "version": 1,
+    "skill": "Kubernetes",
+    "skill_normalized": "kubernetes",
+    "secondary_skills": [],
+    "topic": "Workloads",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a `StatefulSet` differ from a standard `Deployment`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "StatefulSet provides stable network identities, ordered startup/scaling, and dedicated persistent storage per Pod replica"
+      },
+      {
+        "id": "b",
+        "text": "StatefulSet runs on every node unconditionally"
+      },
+      {
+        "id": "c",
+        "text": "Deployment preserves Pod hostnames across restarts"
+      },
+      {
+        "id": "d",
+        "text": "StatefulSet cannot mount PersistentVolumes"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "StatefulSets suit databases and distributed consensus systems that require stable ordinal identities and per-replica volumes.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dc95afe1ff9451efcb6fcada324c9693915dd02e156648ea319d432ec72871a6",
+    "is_active": true
+  },
+  {
+    "id": "kubernetes-workloads-medium-003",
+    "version": 1,
+    "skill": "Kubernetes",
+    "skill_normalized": "kubernetes",
+    "secondary_skills": [],
+    "topic": "Workloads",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Kubernetes controller ensures that a copy of a Pod (such as a log shipper or node exporter) runs on every cluster node?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Job"
+      },
+      {
+        "id": "b",
+        "text": "CronJob"
+      },
+      {
+        "id": "c",
+        "text": "DaemonSet"
+      },
+      {
+        "id": "d",
+        "text": "ReplicaSet"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "DaemonSets automatically schedule one Pod per matching node as nodes join or leave the cluster.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "50998313c91e4dd6645eecdd2739329108c713d84ea163e2b80fd484d12626d5",
+    "is_active": true
+  },
+  {
+    "id": "kubernetes-networking-medium-004",
+    "version": 1,
+    "skill": "Kubernetes",
+    "skill_normalized": "kubernetes",
+    "secondary_skills": [],
+    "topic": "Networking",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the role of an Kubernetes `Ingress` resource (and Ingress controller)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assigning IP addresses to worker node NICs"
+      },
+      {
+        "id": "b",
+        "text": "Managing external Layer 7 HTTP/HTTPS routing, host/path rules, and TLS termination into cluster Services"
+      },
+      {
+        "id": "c",
+        "text": "Encrypting etcd snapshots on disk"
+      },
+      {
+        "id": "d",
+        "text": "Scheduling CronJobs on worker nodes"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Ingress centralizes HTTP/S reverse-proxy routing into Services, reducing the need for a separate LoadBalancer per app.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bfa8d3272a636938a696945ec2ae2e3baf1e53f0604380a0d562864c67db61e3",
+    "is_active": true
+  },
+  {
+    "id": "kubernetes-security-medium-005",
+    "version": 1,
+    "skill": "Kubernetes",
+    "skill_normalized": "kubernetes",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "By default in Kubernetes, what is the base64 encoding in a `Secret` object?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Encoding only (not encryption) — secrets still need RBAC, encryption at rest in etcd, or external secret managers"
+      },
+      {
+        "id": "b",
+        "text": "AES-256 hardware encryption"
+      },
+      {
+        "id": "c",
+        "text": "Salted Argon2 password hashing"
+      },
+      {
+        "id": "d",
+        "text": "Asymmetric RSA signing"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Base64 is trivially reversible; securing Kubernetes Secrets requires encryption-at-rest and strict RBAC or external stores.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "aacf4b32ab3a3fc2c05b093b0485c7aba9b5b7e6ad2c3962f8c736a18afeada2",
+    "is_active": true
+  },
+  {
+    "id": "kubernetes-scheduling-hard-002",
+    "version": 1,
+    "skill": "Kubernetes",
+    "skill_normalized": "kubernetes",
+    "secondary_skills": [],
+    "topic": "Scheduling",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What happens when a Kubernetes node has a `NoSchedule` taint and a Pod does NOT have a matching toleration?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The node is removed from etcd automatically"
+      },
+      {
+        "id": "b",
+        "text": "Existing running Pods are immediately deleted with `SIGKILL`"
+      },
+      {
+        "id": "c",
+        "text": "The Pod gets scheduled with elevated root privileges"
+      },
+      {
+        "id": "d",
+        "text": "The scheduler will not place the new Pod onto that node"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Taints repel Pods without matching tolerations; `NoSchedule` blocks new scheduling while `NoExecute` also evicts existing Pods.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "01e902ec8dcb636e1ab23beda80c1b9f980bade3b20764021e4263c6a64dd4f3",
+    "is_active": true
+  },
+  {
+    "id": "kubernetes-troubleshooting-hard-003",
+    "version": 1,
+    "skill": "Kubernetes",
+    "skill_normalized": "kubernetes",
+    "secondary_skills": [],
+    "topic": "Troubleshooting",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "A Pod enters `CrashLoopBackOff` with exit code `137` (`OOMKilled`). What is the most likely root cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Deployment selector did not match the Service label"
+      },
+      {
+        "id": "b",
+        "text": "DNS resolution timed out inside CoreDNS"
+      },
+      {
+        "id": "c",
+        "text": "The Kubernetes API server certificate expired"
+      },
+      {
+        "id": "d",
+        "text": "The container exceeded its memory limit (or node memory ran out) and the Linux kernel OOM killer terminated it"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Exit code 137 (128 + SIGKILL 9) paired with `OOMKilled` indicates memory usage exceeded the cgroup limit.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3d3ad0aed9a1f007e0850361b53c4607bac9d82c8b636f999e661f5a82b7a1de",
+    "is_active": true
+  },
+  {
+    "id": "kubernetes-security-hard-004",
+    "version": 1,
+    "skill": "Kubernetes",
+    "skill_normalized": "kubernetes",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the default network traffic behavior between Pods in Kubernetes *before* any `NetworkPolicy` is created?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All Pod-to-Pod traffic is blocked by default"
+      },
+      {
+        "id": "b",
+        "text": "Only Pods sharing the same Node can communicate"
+      },
+      {
+        "id": "c",
+        "text": "All Pods can communicate freely with all other Pods across namespaces"
+      },
+      {
+        "id": "d",
+        "text": "Only UDP traffic is permitted"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Kubernetes has a flat allow-all network model until NetworkPolicy objects are applied and enforced by a supporting CNI plugin.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "36ab4914a8691abd429cef8020d87a8d5725caa5d6a6d33c4f7f9b2a0c5dd9ca",
+    "is_active": true
+  },
+  {
+    "id": "kubernetes-availability-hard-005",
+    "version": 1,
+    "skill": "Kubernetes",
+    "skill_normalized": "kubernetes",
+    "secondary_skills": [],
+    "topic": "Availability",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "How does a `PodDisruptionBudget` (PDB) protect production services during cluster maintenance (such as node drains)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It limits the number of voluntary evictions so a minimum number/percentage of replicas remain available"
+      },
+      {
+        "id": "b",
+        "text": "It disables rolling updates permanently"
+      },
+      {
+        "id": "c",
+        "text": "It automatically doubles CPU limits during spikes"
+      },
+      {
+        "id": "d",
+        "text": "It prevents kernel panics on hardware nodes"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "PDBs constrain voluntary disruptions (like `kubectl drain`), ensuring quorum or minimum serving capacity stays online.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b64d97c882439a0e179df0fc7926abfe703ba4fb297d3c460a65c9ea33f14f2e",
+    "is_active": true
+  }
+]

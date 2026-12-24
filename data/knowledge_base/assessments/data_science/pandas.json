@@ -1,0 +1,647 @@
+[
+  {
+    "id": "pandas-selection-easy-001",
+    "version": 1,
+    "skill": "Pandas",
+    "skill_normalized": "pandas",
+    "secondary_skills": [],
+    "topic": "Selection",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `.loc[]` differ from `.iloc[]` in Pandas?",
+    "options": [
+      {
+        "id": "a",
+        "text": ".loc drops NaN"
+      },
+      {
+        "id": "b",
+        "text": "They are identical"
+      },
+      {
+        "id": "c",
+        "text": ".loc selects by label/boolean mask; .iloc selects strictly by integer position"
+      },
+      {
+        "id": "d",
+        "text": ".iloc only works on strings"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Label vs positional indexing avoids ambiguity on non-sequential indexes.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "326d828f5f6e6aaa4d9af4727dd650b8e8b92f67db656efb7c0945065419ebd9",
+    "is_active": true
+  },
+  {
+    "id": "pandas-merging-medium-001",
+    "version": 1,
+    "skill": "Pandas",
+    "skill_normalized": "pandas",
+    "secondary_skills": [],
+    "topic": "Merging",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should you pass `validate='many_to_one'` when merging lookup tables in Pandas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To compress RAM"
+      },
+      {
+        "id": "b",
+        "text": "To raise an error immediately if unexpected duplicate keys create an accidental Cartesian row explosion"
+      },
+      {
+        "id": "c",
+        "text": "To sort keys"
+      },
+      {
+        "id": "d",
+        "text": "To drop NULLs"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Merge validation catches silent key-uniqueness bugs early.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "e319bd7f422a8271e4e5a70bfdcbb291b9f0eb8ca70128f0c14b8a2008e8af13",
+    "is_active": true
+  },
+  {
+    "id": "pandas-performance-hard-001",
+    "version": 1,
+    "skill": "Pandas",
+    "skill_normalized": "pandas",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does `df.assign(...)` or vectorized operations outperform `df.iterrows()` on large DataFrames?",
+    "options": [
+      {
+        "id": "a",
+        "text": "iterrows() boxes every row into a Python Series inside an interpreted loop"
+      },
+      {
+        "id": "b",
+        "text": "iterrows() drops columns"
+      },
+      {
+        "id": "c",
+        "text": "Vectorization disables floats"
+      },
+      {
+        "id": "d",
+        "text": "assign() skips NaN"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Columnar vectorized ops keep execution inside compiled NumPy/C routines.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "44d7fb3e53423423c8f38e5ef6c7ee1da60a24622d9fe24a1a8c4822817aa281",
+    "is_active": true
+  },
+  {
+    "id": "pandas-missing-check-easy-002",
+    "version": 1,
+    "skill": "Pandas",
+    "skill_normalized": "pandas",
+    "secondary_skills": [],
+    "topic": "Missing Check",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which method returns a count of missing (`NaN`/`None`) values per column in a DataFrame `df`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`df.isna().sum()`"
+      },
+      {
+        "id": "b",
+        "text": "`df.dropna().count()`"
+      },
+      {
+        "id": "c",
+        "text": "`df.empty()`"
+      },
+      {
+        "id": "d",
+        "text": "`df.isnull().mean()`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`df.isna()` produces a boolean DataFrame where `sum()` counts `True` entries per column.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6aec88943301a91fbb0cdd254cfadf30ccdd5f1cebde58e276438fd807ec9d6e",
+    "is_active": true
+  },
+  {
+    "id": "pandas-value-counts-easy-002",
+    "version": 1,
+    "skill": "Pandas",
+    "skill_normalized": "pandas",
+    "secondary_skills": [],
+    "topic": "Value Counts",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `df['country'].value_counts(dropna=False)` show that omitting `dropna=False` hides?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Alphabetical sorting only"
+      },
+      {
+        "id": "b",
+        "text": "The count of missing (`NaN`) values alongside each observed category"
+      },
+      {
+        "id": "c",
+        "text": "Percentage shares automatically"
+      },
+      {
+        "id": "d",
+        "text": "Duplicate column names"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Inspecting missing-value counts during EDA catches silent nulls immediately.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c901a7cabe02125faf785892d5f34f07333471eeb8d765319f951bd8bc6c7c22",
+    "is_active": true
+  },
+  {
+    "id": "pandas-groupby-agg-easy-002",
+    "version": 1,
+    "skill": "Pandas",
+    "skill_normalized": "pandas",
+    "secondary_skills": [],
+    "topic": "GroupBy Agg",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do you compute both the mean and count of `revenue` per `region` cleanly in one expression?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`df.sort_values('region')`"
+      },
+      {
+        "id": "b",
+        "text": "`df.merge('region')`"
+      },
+      {
+        "id": "c",
+        "text": "`df.groupby('region')['revenue'].agg(['mean', 'count'])`"
+      },
+      {
+        "id": "d",
+        "text": "`df.pivot('revenue')`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`.agg()` accepts a list or dict of named aggregations for concise summary tables.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "99f54dfe2d8276cf86fd8300a6c04b88e2572133c963c0a4edf354793ce68705",
+    "is_active": true
+  },
+  {
+    "id": "pandas-copy-safety-easy-002",
+    "version": 1,
+    "skill": "Pandas",
+    "skill_normalized": "pandas",
+    "secondary_skills": [],
+    "topic": "Copy Safety",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is writing `df.loc[mask, 'flag'] = 1` preferred over chained indexing `df[mask]['flag'] = 1`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chained indexing deletes unrelated columns"
+      },
+      {
+        "id": "b",
+        "text": "`.loc` disables floating-point math"
+      },
+      {
+        "id": "c",
+        "text": "Chained indexing sorts rows randomly"
+      },
+      {
+        "id": "d",
+        "text": "Chained indexing may mutate a temporary copy instead of the original DataFrame (SettingWithCopyWarning)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Single `.loc[row_indexer, col_indexer]` guarantees clear, unambiguous assignment.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "febb642969f39cb3fdb90454cddee4c23563679e9da4d7241c7aa3f932f63820",
+    "is_active": true
+  },
+  {
+    "id": "pandas-merge-indicator-medium-002",
+    "version": 1,
+    "skill": "Pandas",
+    "skill_normalized": "pandas",
+    "secondary_skills": [],
+    "topic": "Merge Indicator",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does passing `indicator=True` to `pd.merge(left, right, how='outer', ...)` add to the result?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A `_merge` column labeling each row `'left_only'`, `'right_only'`, or `'both'` to audit unmatched join keys"
+      },
+      {
+        "id": "b",
+        "text": "A SQL execution plan"
+      },
+      {
+        "id": "c",
+        "text": "An automatic row index starting at 100"
+      },
+      {
+        "id": "d",
+        "text": "Duplicate key removal"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`_merge.value_counts()` immediately reveals unexpected missing or orphaned keys during ETL.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "52f88e5e60549ba03904f7c4e035df8737335f4e7e15324cc4f8a6408f485473",
+    "is_active": true
+  },
+  {
+    "id": "pandas-nullable-int-medium-002",
+    "version": 1,
+    "skill": "Pandas",
+    "skill_normalized": "pandas",
+    "secondary_skills": [],
+    "topic": "Nullable Int",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does a standard NumPy `int64` column in Pandas silently convert to `float64` when a single missing value (`NaN`) is introduced?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Integers cannot exceed 1000 in Pandas"
+      },
+      {
+        "id": "b",
+        "text": "Classic NumPy `NaN` is an IEEE float, whereas Pandas nullable `'Int64'` (capital I) supports `pd.NA` without float coercion"
+      },
+      {
+        "id": "c",
+        "text": "CSV files only contain floats"
+      },
+      {
+        "id": "d",
+        "text": "Pandas removes negative integers"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Using nullable dtypes (or Arrow-backed dtypes) preserves exact integer IDs alongside missing values.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fd97e2484f85d0b90b296d5ada340a65077fe86563e0387bf37140db1879345f",
+    "is_active": true
+  },
+  {
+    "id": "pandas-transform-vs-agg-medium-002",
+    "version": 1,
+    "skill": "Pandas",
+    "skill_normalized": "pandas",
+    "secondary_skills": [],
+    "topic": "Transform vs Agg",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `df.groupby('dept')['salary'].transform('mean')` differ from `.agg('mean')`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`.transform` deletes original rows"
+      },
+      {
+        "id": "b",
+        "text": "`.agg` mutates `df` in place"
+      },
+      {
+        "id": "c",
+        "text": "`.transform` returns a Series aligned to the original row index so you can compare each employee's salary to their department mean directly"
+      },
+      {
+        "id": "d",
+        "text": "They return identical lengths"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`transform` broadcasts group-level aggregates back to every original row.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7bd7c0992b5fb0d2aa4519861dbde11bd674d5a4cf28a874b2f2450d23cae114",
+    "is_active": true
+  },
+  {
+    "id": "pandas-memory-category-medium-002",
+    "version": 1,
+    "skill": "Pandas",
+    "skill_normalized": "pandas",
+    "secondary_skills": [],
+    "topic": "Memory Category",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can casting low-cardinality repeating string columns (like `country` or `status`) to `.astype('category')` dramatically shrink DataFrame RAM?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It deletes repeated rows"
+      },
+      {
+        "id": "b",
+        "text": "It compresses CSV headers on disk"
+      },
+      {
+        "id": "c",
+        "text": "It turns strings into random floats"
+      },
+      {
+        "id": "d",
+        "text": "It stores a small unique dictionary plus compact integer codes per row instead of millions of Python string objects"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Categorical encoding also speeds up `groupby` operations significantly.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9afdbd5ead3f94dbea051c0bcb559baf6d890bd5036112f499308d4e443b2fe5",
+    "is_active": true
+  },
+  {
+    "id": "pandas-merge-asof-hard-002",
+    "version": 1,
+    "skill": "Pandas",
+    "skill_normalized": "pandas",
+    "secondary_skills": [],
+    "topic": "Merge Asof",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When joining stock trades to the most recent prior quote timestamp (no exact timestamp match), which Pandas function is purpose-built?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`pd.merge_asof()`"
+      },
+      {
+        "id": "b",
+        "text": "`pd.concat()`"
+      },
+      {
+        "id": "c",
+        "text": "`pd.pivot_table()`"
+      },
+      {
+        "id": "d",
+        "text": "`pd.melt()`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`merge_asof` performs fast nearest-key (backward/forward) temporal joins on sorted timestamps.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5a6ad10eefda7fb88511a0a5ea80b219741aa3d4ebce75c87ffeb79e691a2353",
+    "is_active": true
+  },
+  {
+    "id": "pandas-index-alignment-hard-002",
+    "version": 1,
+    "skill": "Pandas",
+    "skill_normalized": "pandas",
+    "secondary_skills": [],
+    "topic": "Index Alignment",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What subtle bug happens if you add two Pandas Series `s1 + s2` that have the same length but different row indexes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pandas adds them strictly by integer position"
+      },
+      {
+        "id": "b",
+        "text": "Pandas aligns by *index label*, producing `NaN` wherever labels don't match rather than raising an error"
+      },
+      {
+        "id": "c",
+        "text": "Pandas drops the second Series"
+      },
+      {
+        "id": "d",
+        "text": "Pandas sorts both alphabetically first"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Always check index alignment or explicitly `.reset_index(drop=True)` when positional arithmetic is intended.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "26aa318e8ddb5b2f43975991f08b74702ee6a2fe59a668af76bf00771b606e53",
+    "is_active": true
+  },
+  {
+    "id": "pandas-groupby-observed-hard-002",
+    "version": 1,
+    "skill": "Pandas",
+    "skill_normalized": "pandas",
+    "secondary_skills": [],
+    "topic": "GroupBy Observed",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When grouping by a `category` dtype column in Pandas, why does `observed=True` matter?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It hides missing numeric values"
+      },
+      {
+        "id": "b",
+        "text": "It converts floats to integers"
+      },
+      {
+        "id": "c",
+        "text": "Without `observed=True`, legacy behavior creates rows for every unused category combination (Cartesian blowup across multiple categoricals)"
+      },
+      {
+        "id": "d",
+        "text": "It sorts groups in reverse order"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "With multiple high-cardinality categorical columns, `observed=False` can exhaust memory instantly.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "110afa2fa7a599fdf494155b4b00c0d76f9c519280062de3c0be573aa284826f",
+    "is_active": true
+  },
+  {
+    "id": "pandas-chained-memory-hard-002",
+    "version": 1,
+    "skill": "Pandas",
+    "skill_normalized": "pandas",
+    "secondary_skills": [],
+    "topic": "Chained Memory",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does reading a 10 GB CSV with `pd.read_csv()` fail on a 16 GB laptop, and what is the practical Pandas/data-stack fix?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CSV files cannot exceed 1 GB in Python"
+      },
+      {
+        "id": "b",
+        "text": "Increase `max_rows` display option"
+      },
+      {
+        "id": "c",
+        "text": "Call `df.reset_index()` before loading"
+      },
+      {
+        "id": "d",
+        "text": "Read in chunks (`chunksize`), select only needed `usecols` with compact dtypes, or use columnar Parquet/Polars/DuckDB"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "In-memory Pandas typically needs several times the raw CSV size during parsing and transformations.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ee5cd202d4e5c6db6d9451f382c1b78590af23722cf3a2bc9b7ead37e686de5d",
+    "is_active": true
+  }
+]

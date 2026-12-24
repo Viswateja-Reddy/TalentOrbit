@@ -1,0 +1,602 @@
+[
+  {
+    "id": "integration-testing-scope-easy-001",
+    "version": 1,
+    "skill": "Integration Testing",
+    "skill_normalized": "integration testing",
+    "secondary_skills": [],
+    "topic": "Scope",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does an integration test differ from a unit test?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Integration tests verify multiple real components interacting together (e.g., router + DB); unit tests isolate a single function"
+      },
+      {
+        "id": "b",
+        "text": "Unit tests require browsers"
+      },
+      {
+        "id": "c",
+        "text": "Integration tests ban assertions"
+      },
+      {
+        "id": "d",
+        "text": "They are identical"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Both complement each other inside the testing pyramid.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "730c099d166493346aaec291613a187017bd278184971b84503b146b8ef0d3ba",
+    "is_active": true
+  },
+  {
+    "id": "integration-testing-isolation-medium-001",
+    "version": 1,
+    "skill": "Integration Testing",
+    "skill_normalized": "integration testing",
+    "secondary_skills": [],
+    "topic": "Isolation",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should automated backend integration tests use an isolated test database rather than the developer's main DB?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Real DBs cannot run SQL"
+      },
+      {
+        "id": "b",
+        "text": "SQLite forbids tests"
+      },
+      {
+        "id": "c",
+        "text": "To slow CI"
+      },
+      {
+        "id": "d",
+        "text": "To stay deterministic, repeatable, and avoid polluting or destroying real user data"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Test isolation prevents flaky cross-test coupling and data loss.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "3dfb284ce1917a44b7fd5a334348141b03e01f2515bc9dbaa7c63f8d780406dc",
+    "is_active": true
+  },
+  {
+    "id": "integration-testing-determinism-hard-001",
+    "version": 1,
+    "skill": "Integration Testing",
+    "skill_normalized": "integration testing",
+    "secondary_skills": [],
+    "topic": "Determinism",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How should tests verify timeout/expiration logic reliably without sleeping for real minutes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Skip timeout tests"
+      },
+      {
+        "id": "b",
+        "text": "Disable dates"
+      },
+      {
+        "id": "c",
+        "text": "Inject/mock the clock or freeze timestamps and assert deterministic server-side transitions"
+      },
+      {
+        "id": "d",
+        "text": "Use time.sleep(600)"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Controlled time makes tests fast, accurate, and deterministic.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "1ee2448c1fe38b34e74ee84f6019de70f26d1c4538f784fe3cbfc22bc88b3dfe",
+    "is_active": true
+  },
+  {
+    "id": "integration-testing-db-verification-easy-002",
+    "version": 1,
+    "skill": "Integration Testing",
+    "skill_normalized": "integration testing",
+    "secondary_skills": [],
+    "topic": "DB Verification",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What can a database-backed integration test catch that a pure mocked unit test completely misses?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SQL syntax errors, schema mismatches, unique/foreign-key constraint bugs, and migration issues"
+      },
+      {
+        "id": "b",
+        "text": "Variable spelling inside comments"
+      },
+      {
+        "id": "c",
+        "text": "Browser CSS alignment"
+      },
+      {
+        "id": "d",
+        "text": "Git merge conflicts"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Mocks return whatever you tell them; real DB tests verify actual queries and constraints.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5a85a6ce64d7eeccc79ad933bebd759613e85ef72b2b9f403fb770f238749cf5",
+    "is_active": true
+  },
+  {
+    "id": "integration-testing-test-pyramid-easy-002",
+    "version": 1,
+    "skill": "Integration Testing",
+    "skill_normalized": "integration testing",
+    "secondary_skills": [],
+    "topic": "Test Pyramid",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In the classic testing pyramid, why are there typically fewer integration/E2E tests than fast unit tests?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Unit tests are impossible to automate"
+      },
+      {
+        "id": "b",
+        "text": "Integration tests are slower and costlier to maintain, though they provide higher confidence across real component boundaries"
+      },
+      {
+        "id": "c",
+        "text": "Integration tests cannot catch bugs"
+      },
+      {
+        "id": "d",
+        "text": "CI runners forbid more than 5 unit tests"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Balanced pyramids combine broad fast unit coverage with targeted high-value integration checks.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1fc552f3d9fd3bae9dff1756021fdb217c560442e0d9fe7981f4d5cc36e8d2f8",
+    "is_active": true
+  },
+  {
+    "id": "integration-testing-test-cleanup-easy-002",
+    "version": 1,
+    "skill": "Integration Testing",
+    "skill_normalized": "integration testing",
+    "secondary_skills": [],
+    "topic": "Test Cleanup",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens when integration tests leave inserted records behind in a shared test database without rollback or cleanup?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tests run faster over time"
+      },
+      {
+        "id": "b",
+        "text": "Database indexes compress automatically"
+      },
+      {
+        "id": "c",
+        "text": "Later tests fail unpredictably due to duplicate keys, stale counts, or order-dependent state"
+      },
+      {
+        "id": "d",
+        "text": "Memory leaks disappear"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Per-test transaction rollback or table truncation guarantees clean independent test runs.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "790efb1954bdb73265f3249095158e306ec22edf3a888a8fe71eaffcfd1fa18b",
+    "is_active": true
+  },
+  {
+    "id": "integration-testing-external-sandboxes-easy-002",
+    "version": 1,
+    "skill": "Integration Testing",
+    "skill_normalized": "integration testing",
+    "secondary_skills": [],
+    "topic": "External Sandboxes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should automated integration tests avoid calling live production third-party APIs (like billing or email)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HTTP forbids automated clients"
+      },
+      {
+        "id": "b",
+        "text": "Tests cannot parse JSON responses"
+      },
+      {
+        "id": "c",
+        "text": "Live APIs always return 200 OK"
+      },
+      {
+        "id": "d",
+        "text": "Live calls charge real money, send spam to users, leak secrets, hit rate limits, and make CI flaky"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Use local stubs, WireMock/MSW, sandbox environments, or recorded contract fakes instead.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d8a9c2f45d2a23d1b999d60531e51ece619193a4c08d9deedeb2ffd67e577350",
+    "is_active": true
+  },
+  {
+    "id": "integration-testing-testcontainers-medium-002",
+    "version": 1,
+    "skill": "Integration Testing",
+    "skill_normalized": "integration testing",
+    "secondary_skills": [],
+    "topic": "Testcontainers",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What problem do ephemeral containers (e.g., Testcontainers running real Postgres/Redis in CI) solve for integration testing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They guarantee tests run against the *exact* same database engine and version as production instead of quirky SQLite substitutes"
+      },
+      {
+        "id": "b",
+        "text": "They eliminate the need for SQL schemas"
+      },
+      {
+        "id": "c",
+        "text": "They make unit tests run in 0ms"
+      },
+      {
+        "id": "d",
+        "text": "They replace production backups"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "SQLite diverges from Postgres on JSONB, window functions, locking, and strict typing — real containers catch real bugs.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1d9799dcb5932ae97d7a2442e7f1771b5ace820ca6acac1acc81af63b4417ab4",
+    "is_active": true
+  },
+  {
+    "id": "integration-testing-migrations-test-medium-002",
+    "version": 1,
+    "skill": "Integration Testing",
+    "skill_normalized": "integration testing",
+    "secondary_skills": [],
+    "topic": "Migrations Test",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should CI run database migrations cleanly from scratch (and test upgrade paths) as part of integration testing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To lower Docker image size"
+      },
+      {
+        "id": "b",
+        "text": "To catch broken migration ordering, syntax errors, and non-nullable column failures before production deploys"
+      },
+      {
+        "id": "c",
+        "text": "To speed up frontend builds"
+      },
+      {
+        "id": "d",
+        "text": "To remove foreign keys"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Validating migrations in CI prevents catastrophic failed rollouts.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fa6e6c370bea7719611b59a597e87acea6e1077c7609e003e97605950228379b",
+    "is_active": true
+  },
+  {
+    "id": "integration-testing-auth-flows-medium-002",
+    "version": 1,
+    "skill": "Integration Testing",
+    "skill_normalized": "integration testing",
+    "secondary_skills": [],
+    "topic": "Auth Flows",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What should an authentication integration test verify across protected endpoints?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only that login returns a string"
+      },
+      {
+        "id": "b",
+        "text": "Only that passwords are lowercase"
+      },
+      {
+        "id": "c",
+        "text": "Valid token succeeds, expired/tampered token gets `401`, wrong role/tenant gets `403`, and logout/revocation invalidates access"
+      },
+      {
+        "id": "d",
+        "text": "That tokens never expire"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "End-to-end middleware + route checks catch missing auth decorators on new endpoints.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8f897ee20e64f96b0867cccd95c48869b6418580716cb235a9fdd70001ba7c28",
+    "is_active": true
+  },
+  {
+    "id": "integration-testing-fixtures-medium-002",
+    "version": 1,
+    "skill": "Integration Testing",
+    "skill_normalized": "integration testing",
+    "secondary_skills": [],
+    "topic": "Fixtures",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are small explicit test factory builders (e.g., `make_user(role='admin')`) preferred over one giant static seed dump shared by every test?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Static dumps cannot hold strings"
+      },
+      {
+        "id": "b",
+        "text": "Factories disable database constraints"
+      },
+      {
+        "id": "c",
+        "text": "SQL forbids more than 10 seed rows"
+      },
+      {
+        "id": "d",
+        "text": "Each test declares only the exact state it depends on, preventing cascading breakage when one test edits shared seed data"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Local self-contained fixtures keep tests readable and safe for parallel execution.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0d2535f6b940c62a7bbae3231eb971971ba7586e54a4b967db43123c6a2105e1",
+    "is_active": true
+  },
+  {
+    "id": "integration-testing-outbox-async-hard-002",
+    "version": 1,
+    "skill": "Integration Testing",
+    "skill_normalized": "integration testing",
+    "secondary_skills": [],
+    "topic": "Outbox & Async",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How should an integration test verify an async background workflow (e.g., publishing an event to a queue/outbox) reliably?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assert the event/job record is written atomically and poll with a bounded timeout/condition rather than relying on fragile `time.sleep(5)`"
+      },
+      {
+        "id": "b",
+        "text": "Always sleep 60 seconds after every request"
+      },
+      {
+        "id": "c",
+        "text": "Mock out the event completely and assert nothing"
+      },
+      {
+        "id": "d",
+        "text": "Skip async assertions in CI"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Deterministic polling or synchronous test-mode workers eliminate slow, flaky sleeps.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e3bc160740fa788dfdebdcbffd85f4de0e91cd9174ace4b14d955178e6a1f58b",
+    "is_active": true
+  },
+  {
+    "id": "integration-testing-parallel-safety-hard-002",
+    "version": 1,
+    "skill": "Integration Testing",
+    "skill_normalized": "integration testing",
+    "secondary_skills": [],
+    "topic": "Parallel Safety",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When running integration test suites in parallel across multiple CI workers, what prevents database collision failures?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sharing one single global schema and crossing fingers"
+      },
+      {
+        "id": "b",
+        "text": "Isolating each worker with its own dedicated database/schema (or strictly disjoint transaction scopes)"
+      },
+      {
+        "id": "c",
+        "text": "Disabling primary key constraints"
+      },
+      {
+        "id": "d",
+        "text": "Running tests twice sequentially"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Per-worker isolation unlocks fast parallel CI with zero cross-test interference.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "21c78be7aa4a75fad520ca1025f0541175b21e3829cfa22b16ce55ec4c0af782",
+    "is_active": true
+  },
+  {
+    "id": "integration-testing-network-faults-hard-002",
+    "version": 1,
+    "skill": "Integration Testing",
+    "skill_normalized": "integration testing",
+    "secondary_skills": [],
+    "topic": "Network Faults",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do resilient microservice integration tests inject simulated timeouts, 503 responses, and partial failures from downstream dependencies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To verify that HTTP uses TCP"
+      },
+      {
+        "id": "b",
+        "text": "To slow down CI pipelines intentionally"
+      },
+      {
+        "id": "c",
+        "text": "To confirm retry budgets, circuit breakers, timeouts, and graceful fallback responses work properly before real outages strike"
+      },
+      {
+        "id": "d",
+        "text": "To double test coverage numbers"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Testing only the happy path hides missing timeouts and cascading retry storms.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e84d65138a2112b1909aa1c87273bf8ac209551ca0c76f372f9a4106ba80e085",
+    "is_active": true
+  },
+  {
+    "id": "integration-testing-seed-determinism-hard-002",
+    "version": 1,
+    "skill": "Integration Testing",
+    "skill_normalized": "integration testing",
+    "secondary_skills": [],
+    "topic": "Seed Determinism",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "If an integration test generates randomized email addresses or timestamps using `faker` with no fixed seed, what maintenance issue arises?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Faker increases RAM by 50 GB"
+      },
+      {
+        "id": "b",
+        "text": "Databases reject random strings"
+      },
+      {
+        "id": "c",
+        "text": "JSON parsers fail on synthetic names"
+      },
+      {
+        "id": "d",
+        "text": "Failures become difficult to reproduce consistently unless the random seed is fixed or logged on failure"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Deterministic seeds let engineers reproduce rare edge-case inputs immediately.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "66eea8233f26433e40ac678f007159ddec442a462dddc4586b080c4f969040a4",
+    "is_active": true
+  }
+]

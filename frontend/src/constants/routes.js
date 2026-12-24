@@ -7,5 +7,13 @@ export const ROUTES = {
   PROFILE: '/profile',
   RESUME: '/resume',
   ASSISTANT: '/assistant',
+  SKILL_GAP: '/skill-gap',
+  ROADMAP: '/roadmap',
+  PRACTICE_TESTS: '/practice-tests',
+  PRACTICE_TESTS_CREATE: '/practice-tests/create',
+  PRACTICE_TESTS_HISTORY: '/practice-tests/history',
+  PRACTICE_TESTS_ANALYTICS: '/practice-tests/analytics',
+  PRACTICE_TESTS_SESSION: '/practice-tests/:id',
+  PRACTICE_TESTS_RESULTS: '/practice-tests/:id/results',
   SETTINGS: '/settings',
 }

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "embedded-linux-boot-easy-001",
+    "version": 1,
+    "skill": "Embedded Linux",
+    "skill_normalized": "embedded linux",
+    "secondary_skills": [],
+    "topic": "Boot",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the role of a bootloader like U-Boot in Embedded Linux?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rendering web CSS"
+      },
+      {
+        "id": "b",
+        "text": "Initializing minimal hardware and loading the Linux kernel and device tree into memory"
+      },
+      {
+        "id": "c",
+        "text": "Compiling Python"
+      },
+      {
+        "id": "d",
+        "text": "Serving SQL"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "U-Boot bridges reset vector hardware setup to kernel startup.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "8fa1d85248bd82fc39511db4092e612ef6b769451bff2e9af2e1ea375e2f8e29",
+    "is_active": true
+  },
+  {
+    "id": "embedded-linux-hardware-medium-001",
+    "version": 1,
+    "skill": "Embedded Linux",
+    "skill_normalized": "embedded linux",
+    "secondary_skills": [],
+    "topic": "Hardware",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a Device Tree (`.dts`/`.dtb`) used for on ARM Embedded Linux boards?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Formatting SD cards"
+      },
+      {
+        "id": "b",
+        "text": "Managing Wi-Fi passwords"
+      },
+      {
+        "id": "c",
+        "text": "Caching DNS"
+      },
+      {
+        "id": "d",
+        "text": "Describing board-specific hardware topology so a single kernel binary can run across different boards"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Device Trees decouple hardware layout from compiled kernel code.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "2aff728623cb35b8d93bea56f1be27139565257c045347addeaf7c821a176d1e",
+    "is_active": true
+  },
+  {
+    "id": "embedded-linux-userspace-hard-001",
+    "version": 1,
+    "skill": "Embedded Linux",
+    "skill_normalized": "embedded linux",
+    "secondary_skills": [],
+    "topic": "UserSpace",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `sysfs` / `libgpiod` allow userspace programs to interact with hardware peripherals safely?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By flashing ROM"
+      },
+      {
+        "id": "b",
+        "text": "By running JavaScript"
+      },
+      {
+        "id": "c",
+        "text": "Via standardized kernel-mediated interfaces rather than unchecked raw physical memory access"
+      },
+      {
+        "id": "d",
+        "text": "By disabling MMU"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Character-device interfaces like libgpiod supersede deprecated direct register hacks.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "503e5f99d809f862ec5c9af3fef7051a99d352c867501ac904805d51168f3f94",
+    "is_active": true
+  },
+  {
+    "id": "embedded-linux-boot-easy-002",
+    "version": 1,
+    "skill": "Embedded Linux",
+    "skill_normalized": "embedded linux",
+    "secondary_skills": [],
+    "topic": "Boot",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the typical high-level boot sequence of an Embedded Linux system?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ROM Bootloader -> Secondary Bootloader (e.g., U-Boot) -> Linux Kernel -> Root Filesystem & Init (systemd/BusyBox)"
+      },
+      {
+        "id": "b",
+        "text": "Init -> U-Boot -> ROM -> Kernel"
+      },
+      {
+        "id": "c",
+        "text": "Kernel -> BIOS -> CSS -> RootFS"
+      },
+      {
+        "id": "d",
+        "text": "Docker -> U-Boot -> ROM -> Bash"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Each stage initializes progressively more hardware (clocks, DRAM, storage) before handing control to the next stage.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b869c77c4e662807a885bdfdf9aa14be527e7dfff7829805d0a1295626c45a90",
+    "is_active": true
+  },
+  {
+    "id": "embedded-linux-userspace-easy-003",
+    "version": 1,
+    "skill": "Embedded Linux",
+    "skill_normalized": "embedded linux",
+    "secondary_skills": [],
+    "topic": "Userspace",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is *BusyBox* widely used in minimal Embedded Linux root filesystems?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It provides a graphical web browser"
+      },
+      {
+        "id": "b",
+        "text": "It replaces the Linux kernel scheduler"
+      },
+      {
+        "id": "c",
+        "text": "It bundles stripped-down versions of many common UNIX utilities into a single small executable to save Flash and RAM"
+      },
+      {
+        "id": "d",
+        "text": "It compiles C++ code at runtime on the MCU"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "BusyBox uses symlinks to expose tools like `ls`, `sh`, `mount`, and `ifconfig` from one compact binary.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2777ed5dbed337ee3decfd0e77971a4d332ea1c13a1054532327cd3bd0adff7a",
+    "is_active": true
+  },
+  {
+    "id": "embedded-linux-build-easy-004",
+    "version": 1,
+    "skill": "Embedded Linux",
+    "skill_normalized": "embedded linux",
+    "secondary_skills": [],
+    "topic": "Build",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do Embedded Linux developers typically *cross-compile* software on an x86_64 host PC?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ARM CPUs cannot execute compiled binaries"
+      },
+      {
+        "id": "b",
+        "text": "Target embedded boards have much slower CPUs and limited RAM/storage compared to desktop build machines"
+      },
+      {
+        "id": "c",
+        "text": "Linux forbids compiling C on embedded hardware by license"
+      },
+      {
+        "id": "d",
+        "text": "Cross-compiling eliminates the need for a root filesystem"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "A cross-toolchain runs on the fast host while targeting the board's architecture and ABI (e.g., `aarch64-linux-gnu-gcc`).",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0a0af2f46a023847aa572d4dd43988f2acd23df68373f814c8d09b5e55af9c52",
+    "is_active": true
+  },
+  {
+    "id": "embedded-linux-devices-easy-005",
+    "version": 1,
+    "skill": "Embedded Linux",
+    "skill_normalized": "embedded linux",
+    "secondary_skills": [],
+    "topic": "Devices",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Where do Linux character and block device nodes (such as `/dev/ttyS0` or `/dev/i2c-1`) normally appear?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In `/etc/shadow`"
+      },
+      {
+        "id": "b",
+        "text": "In `/var/log`"
+      },
+      {
+        "id": "c",
+        "text": "In `/boot/efi`"
+      },
+      {
+        "id": "d",
+        "text": "In the `/dev` directory"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Device nodes in `/dev` provide standard POSIX file interfaces to kernel drivers.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d054f9be81cdbb87d1cd7d3d69deb4deba730077714f1d05ce2dd403387f2557",
+    "is_active": true
+  },
+  {
+    "id": "embedded-linux-build-systems-medium-002",
+    "version": 1,
+    "skill": "Embedded Linux",
+    "skill_normalized": "embedded linux",
+    "secondary_skills": [],
+    "topic": "Build Systems",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do build systems like *Yocto Project* and *Buildroot* help Embedded Linux teams?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They reproducibly build custom toolchains, bootloaders, kernels, and minimal root filesystems tailored to exact target hardware"
+      },
+      {
+        "id": "b",
+        "text": "They act as consumer app stores"
+      },
+      {
+        "id": "c",
+        "text": "They run virtual machines inside an Arduino Uno"
+      },
+      {
+        "id": "d",
+        "text": "They replace hardware PCB layout tools"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Buildroot excels at fast simple images; Yocto scales to complex commercial distributions, layers, and SDKs.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3343da3edf5410f204b08850e6abd81621ea6956cae9b572c5684c7e18c247ab",
+    "is_active": true
+  },
+  {
+    "id": "embedded-linux-kernel-medium-003",
+    "version": 1,
+    "skill": "Embedded Linux",
+    "skill_normalized": "embedded linux",
+    "secondary_skills": [],
+    "topic": "Kernel",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the advantage of compiling a Linux driver as a loadable kernel module (`.ko`) during development vs. built-in (`=y`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Modules execute directly in userspace without kernel privileges"
+      },
+      {
+        "id": "b",
+        "text": "Built-in drivers cannot access hardware registers"
+      },
+      {
+        "id": "c",
+        "text": "Modules disable memory protection"
+      },
+      {
+        "id": "d",
+        "text": "Modules can be loaded and unloaded at runtime with `insmod`/`rmmod` without rebuilding or rebooting the entire kernel"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Dynamic modules accelerate driver iteration and keep unused drivers out of RAM when not needed.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e50cfb89caa36305218df37e85321da0e723868723cc082bb4387b1f0905358d",
+    "is_active": true
+  },
+  {
+    "id": "embedded-linux-storage-medium-004",
+    "version": 1,
+    "skill": "Embedded Linux",
+    "skill_normalized": "embedded linux",
+    "secondary_skills": [],
+    "topic": "Storage",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is mounting the root filesystem read-only (e.g., SquashFS) with a separate writable overlay or data partition common in embedded devices?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Read-only filesystems double CPU clock frequency"
+      },
+      {
+        "id": "b",
+        "text": "It protects the OS against filesystem corruption from sudden power loss and simplifies atomic firmware updates"
+      },
+      {
+        "id": "c",
+        "text": "SquashFS cannot be mounted by the Linux kernel"
+      },
+      {
+        "id": "d",
+        "text": "It prevents Ethernet drivers from loading"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Keeping OS binaries immutable ensures devices boot cleanly even after abrupt power cuts.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "873ce45f7120cea3f9abc2758538e472828c0817c893bfaa932e1bf562519aa9",
+    "is_active": true
+  },
+  {
+    "id": "embedded-linux-licensing-medium-005",
+    "version": 1,
+    "skill": "Embedded Linux",
+    "skill_normalized": "embedded linux",
+    "secondary_skills": [],
+    "topic": "Licensing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the role of `initramfs` during Linux boot?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A small compressed root filesystem loaded into RAM by the bootloader to run early setup and load drivers needed before mounting the real root partition"
+      },
+      {
+        "id": "b",
+        "text": "A network firewall daemon"
+      },
+      {
+        "id": "c",
+        "text": "A bootloader encryption key"
+      },
+      {
+        "id": "d",
+        "text": "A permanent replacement for DRAM"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`initramfs` decouples early boot tooling and driver loading from the final root storage device.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3f37884992860bc3cef4ba95db708aaee1bf2ad1f5b3bc4ee999d1301b894b1e",
+    "is_active": true
+  },
+  {
+    "id": "embedded-linux-real-time-hard-002",
+    "version": 1,
+    "skill": "Embedded Linux",
+    "skill_normalized": "embedded linux",
+    "secondary_skills": [],
+    "topic": "Real-Time",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the `PREEMPT_RT` patch set change in the standard Linux kernel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables virtual memory entirely"
+      },
+      {
+        "id": "b",
+        "text": "It converts Linux into a single-task bare-metal loop"
+      },
+      {
+        "id": "c",
+        "text": "It converts most spinlocks to preemptible mutexes and threads interrupt handlers to achieve bounded, low worst-case scheduling latency"
+      },
+      {
+        "id": "d",
+        "text": "It replaces POSIX threads with Python coroutines"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`PREEMPT_RT` enables soft/near-hard real-time responsiveness while preserving the Linux ecosystem.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b137317cdcc31ff4077e48e13b1bfdfecd5f2157169a7e7caa35ef0399ea445a",
+    "is_active": true
+  },
+  {
+    "id": "embedded-linux-updates-hard-003",
+    "version": 1,
+    "skill": "Embedded Linux",
+    "skill_normalized": "embedded linux",
+    "secondary_skills": [],
+    "topic": "Updates",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "In an A/B redundant Embedded Linux OTA update scheme (e.g., RAUC/SWUpdate/Mender), how does the bootloader prevent bricking if a newly flashed image fails to start?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It erases both slots and asks the user to re-solder Flash"
+      },
+      {
+        "id": "b",
+        "text": "A boot-attempt counter + hardware watchdog causes U-Boot to automatically roll back to the known-good inactive slot if userspace fails to confirm healthy boot"
+      },
+      {
+        "id": "c",
+        "text": "It boots directly into BIOS text mode over HDMI"
+      },
+      {
+        "id": "d",
+        "text": "It downloads source code and recompiles the kernel in ROM"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Atomic slot switching with health-checked rollback makes field updates resilient to power loss and bad releases.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "24a10e73b6d561c1b152e9d5e30728c2b123a29d47e1f2b2a85b0623af37af0b",
+    "is_active": true
+  },
+  {
+    "id": "embedded-linux-memory-hard-004",
+    "version": 1,
+    "skill": "Embedded Linux",
+    "skill_normalized": "embedded linux",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can't a userspace process simply dereference a physical peripheral register address (e.g., `0x40020000`) directly in Embedded Linux?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The MMU enforces virtual memory isolation; userspace must go through a kernel driver (or properly mapped interface like `libgpiod`/UIO) to access hardware safely"
+      },
+      {
+        "id": "b",
+        "text": "Linux disables pointers in C"
+      },
+      {
+        "id": "c",
+        "text": "ARM Cortex-A processors have no peripheral registers"
+      },
+      {
+        "id": "d",
+        "text": "Physical addresses are always encrypted"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Kernel drivers arbitrate concurrent access, handle interrupts, and protect memory boundaries.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f6c47d924fbd5522d22097432af2107fbbc1b183ab1c74eb12cd97f74079b1cb",
+    "is_active": true
+  },
+  {
+    "id": "embedded-linux-debugging-hard-005",
+    "version": 1,
+    "skill": "Embedded Linux",
+    "skill_normalized": "embedded linux",
+    "secondary_skills": [],
+    "topic": "Debugging",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "When a Linux application interacts with a hardware device driver and needs to wait efficiently for an interrupt-driven event without spinning at 100% CPU, what mechanism should the driver expose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A tight `while(1)` loop reading `/dev/zero`"
+      },
+      {
+        "id": "b",
+        "text": "Polling `dmesg` every millisecond from Bash"
+      },
+      {
+        "id": "c",
+        "text": "Blocking `read()` / `poll()` / `epoll()` backed by a kernel wait queue woken by the ISR"
+      },
+      {
+        "id": "d",
+        "text": "Calling `sleep(10)` inside the kernel ISR"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Wait queues put the userspace thread to sleep with zero CPU burn until the interrupt fires.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "368b30ba0ba3676cad02a6ce681b358fcdb44c2898d3640491ef55f38ef8df54",
+    "is_active": true
+  }
+]

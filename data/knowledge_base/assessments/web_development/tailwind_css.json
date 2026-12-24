@@ -1,0 +1,632 @@
+[
+  {
+    "id": "tailwind-css-utilities-easy-001",
+    "version": 1,
+    "skill": "Tailwind CSS",
+    "skill_normalized": "tailwind css",
+    "secondary_skills": [],
+    "topic": "Utilities",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Tailwind class applies responsive styling starting at the `md` breakpoint?",
+    "options": [
+      {
+        "id": "a",
+        "text": "md:flex"
+      },
+      {
+        "id": "b",
+        "text": "flex-md"
+      },
+      {
+        "id": "c",
+        "text": "@md(flex)"
+      },
+      {
+        "id": "d",
+        "text": "screen-md-flex"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Tailwind prefixes utility classes with responsive breakpoint modifiers like md:.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "2cf8dd6fb270700a4c3068088a342ff97b8bbaa15aa1e0480ca9b9d3f440a13e",
+    "is_active": true
+  },
+  {
+    "id": "tailwind-css-architecture-medium-001",
+    "version": 1,
+    "skill": "Tailwind CSS",
+    "skill_normalized": "tailwind css",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Tailwind keep production CSS bundles small?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It scans configured template files and emits only the utility classes actually used"
+      },
+      {
+        "id": "b",
+        "text": "It requires jQuery"
+      },
+      {
+        "id": "c",
+        "text": "It disables dark mode"
+      },
+      {
+        "id": "d",
+        "text": "It strips HTML comments"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Just-in-time scanning generates minimal CSS containing only referenced classes.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "786990e0e4ae61f14c9ee627fe616a9fdf2e4a183920ca9d10f741eb855d24a9",
+    "is_active": true
+  },
+  {
+    "id": "tailwind-css-theming-hard-001",
+    "version": 1,
+    "skill": "Tailwind CSS",
+    "skill_normalized": "tailwind css",
+    "secondary_skills": [],
+    "topic": "Theming",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are CSS custom properties (variables) useful alongside Tailwind for light/dark themes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They force inline styles"
+      },
+      {
+        "id": "b",
+        "text": "They remove browser reflows"
+      },
+      {
+        "id": "c",
+        "text": "They let semantic tokens switch values dynamically without duplicating utility class markup"
+      },
+      {
+        "id": "d",
+        "text": "They disable specificity"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Semantic CSS variables decouple component classes from active palette values.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "d46b75613bd09f48598a728aa25d981d07ab2e51999bc9cf0ee7a790af0b7f4d",
+    "is_active": true
+  },
+  {
+    "id": "tailwind-css-responsive-easy-001",
+    "version": 1,
+    "skill": "Tailwind CSS",
+    "skill_normalized": "tailwind css",
+    "secondary_skills": [],
+    "topic": "Responsive",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What responsive design approach does Tailwind CSS use for breakpoints like `sm:`, `md:`, `lg:`, and `xl:`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fixed pixel coordinates per device model"
+      },
+      {
+        "id": "b",
+        "text": "JavaScript `window.onresize` polling"
+      },
+      {
+        "id": "c",
+        "text": "Desktop-first (`max-width` media queries)"
+      },
+      {
+        "id": "d",
+        "text": "Mobile-first (`min-width` media queries): unprefixed utilities apply to all sizes, and prefixed utilities apply at that breakpoint and above"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "To target only small screens, style them unprefixed and override at `md:` or `lg:`.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8731669544e1c8ef8186663125966515d6406b2875cd2a72a918bd123b0d0e85",
+    "is_active": true
+  },
+  {
+    "id": "tailwind-css-states-easy-001",
+    "version": 1,
+    "skill": "Tailwind CSS",
+    "skill_normalized": "tailwind css",
+    "secondary_skills": [],
+    "topic": "States",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Tailwind CSS class changes a button's background color to darker blue only when the user hovers over it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`focus-only:bg-blue-700`"
+      },
+      {
+        "id": "b",
+        "text": "`onHover-blue-700`"
+      },
+      {
+        "id": "c",
+        "text": "`hover:bg-blue-700`"
+      },
+      {
+        "id": "d",
+        "text": "`bg-blue-700:mouse`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "State variants like `hover:`, `focus:`, `active:`, and `disabled:` compose cleanly with any utility class.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1681a403c83e17b76ee346190f7127865e4b4d8c45c48e2a22c1d31ba8343e10",
+    "is_active": true
+  },
+  {
+    "id": "tailwind-css-spacing-easy-001",
+    "version": 1,
+    "skill": "Tailwind CSS",
+    "skill_normalized": "tailwind css",
+    "secondary_skills": [],
+    "topic": "Spacing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Tailwind's default spacing scale, what does the class `p-4` apply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Padding of `1rem` (16px at default root font size) on all four sides"
+      },
+      {
+        "id": "b",
+        "text": "Margin of `4px` on the top only"
+      },
+      {
+        "id": "c",
+        "text": "Border width of `4rem`"
+      },
+      {
+        "id": "d",
+        "text": "Font size of `4em`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Default scale steps are `0.25rem` (`4px`), so `4` × `0.25rem` = `1rem`.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7f8b01d031dcbdc4ce696445005210aeb61b9633db0277e37c0ef43b4e79ee70",
+    "is_active": true
+  },
+  {
+    "id": "tailwind-css-layout-easy-001",
+    "version": 1,
+    "skill": "Tailwind CSS",
+    "skill_normalized": "tailwind css",
+    "secondary_skills": [],
+    "topic": "Layout",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which combination of Tailwind utilities centers a child horizontally and vertically inside a flex container?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`grid float-center`"
+      },
+      {
+        "id": "b",
+        "text": "`inline align-both`"
+      },
+      {
+        "id": "c",
+        "text": "`flex items-center justify-center`"
+      },
+      {
+        "id": "d",
+        "text": "`block text-center middle`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`items-center` aligns along the cross axis and `justify-center` along the main axis.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a0a80e02e65cc633defe23c29d9be27905b5b24ea0b64e35edecd26ba0c94836",
+    "is_active": true
+  },
+  {
+    "id": "tailwind-css-arbitrary-values-medium-001",
+    "version": 1,
+    "skill": "Tailwind CSS",
+    "skill_normalized": "tailwind css",
+    "secondary_skills": [],
+    "topic": "Arbitrary Values",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "How do you apply a one-off arbitrary width of exactly `417px` in Tailwind CSS without editing the theme config?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`w-custom-417`"
+      },
+      {
+        "id": "b",
+        "text": "`w-(417px)`"
+      },
+      {
+        "id": "c",
+        "text": "`width:417px`"
+      },
+      {
+        "id": "d",
+        "text": "`w-[417px]`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Square-bracket arbitrary value syntax (`bg-[#1da1f2]`, `grid-cols-[1fr_250px]`) handles precise one-off values.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "37fed4e8654ac9487e71ce652018c13062522c86aad644ddf32ac5e0960f0ca6",
+    "is_active": true
+  },
+  {
+    "id": "tailwind-css-group-peer-medium-001",
+    "version": 1,
+    "skill": "Tailwind CSS",
+    "skill_normalized": "tailwind css",
+    "secondary_skills": [],
+    "topic": "Group & Peer",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "When styling a child icon to shift right whenever its *parent card* is hovered, which Tailwind utility pattern is used?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use inline `onMouseEnter` state for CSS-only hovers"
+      },
+      {
+        "id": "b",
+        "text": "Add `group` to the parent and `group-hover:translate-x-1` to the child"
+      },
+      {
+        "id": "c",
+        "text": "Add `hover:child-shift` to the parent"
+      },
+      {
+        "id": "d",
+        "text": "Add `parent-hover` to the body tag"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`group` targets descendants based on parent state, while `peer` styles siblings based on a preceding input/element's state.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "55ff3dcceeda1c0e9ce4724c6363e1e5adf471e4e1496f9b6c69b814c5080e4c",
+    "is_active": true
+  },
+  {
+    "id": "tailwind-css-dark-mode-medium-001",
+    "version": 1,
+    "skill": "Tailwind CSS",
+    "skill_normalized": "tailwind css",
+    "secondary_skills": [],
+    "topic": "Dark Mode",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "What does adding `dark:bg-slate-900` to an element do in Tailwind CSS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Applies `bg-slate-900` when dark mode is active (via `prefers-color-scheme: dark` by default, or a configured class/attribute selector like `.dark`)"
+      },
+      {
+        "id": "b",
+        "text": "Forces the operating system into dark mode"
+      },
+      {
+        "id": "c",
+        "text": "Automatically inverts all images on the page"
+      },
+      {
+        "id": "d",
+        "text": "Only works inside Safari"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Class/selector strategy lets users toggle dark mode explicitly independent of OS preference.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cef5bf2bc18a0e54d4d0101f095f09edc03c4bb38b1c2eededd93ff0c96c1b94",
+    "is_active": true
+  },
+  {
+    "id": "tailwind-css-content-scanning-medium-001",
+    "version": 1,
+    "skill": "Tailwind CSS",
+    "skill_normalized": "tailwind css",
+    "secondary_skills": [],
+    "topic": "Content Scanning",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why does dynamically constructing a Tailwind class like `` `bg-${color}-500` `` fail to generate styles in production builds?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Browsers ignore template literals in JSX"
+      },
+      {
+        "id": "b",
+        "text": "Tailwind forbids hyphenated colors"
+      },
+      {
+        "id": "c",
+        "text": "Tailwind statically scans source files for complete class name tokens without executing JavaScript, so dynamic concatenations aren't detected"
+      },
+      {
+        "id": "d",
+        "text": "Only `text-` classes support colors"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Always map dynamic keys to complete literal class strings (e.g., `{ red: 'bg-red-500', green: 'bg-green-500' }`).",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "aba894ec69e997253900c7fe1d736c3f41d6b05ac9d15da73f015ac439b75e50",
+    "is_active": true
+  },
+  {
+    "id": "tailwind-css-specificity-hard-001",
+    "version": 1,
+    "skill": "Tailwind CSS",
+    "skill_normalized": "tailwind css",
+    "secondary_skills": [],
+    "topic": "Specificity",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "When passing a `className` prop override like `<Button className=\"bg-red-600\" />` to a component that already defines `bg-blue-600`, why doesn't CSS declaration order in the consumer JSX guarantee which color wins?",
+    "options": [
+      {
+        "id": "a",
+        "text": "React deletes the last class in `className`"
+      },
+      {
+        "id": "b",
+        "text": "CSS cascade follows the order of rules in the *generated stylesheet*, not the order class names appear in the HTML `class` attribute; tools like `tailwind-merge` resolve conflicting utilities cleanly"
+      },
+      {
+        "id": "c",
+        "text": "Tailwind strips all classes on custom components"
+      },
+      {
+        "id": "d",
+        "text": "Blue always has higher CSS specificity than red"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Combining `clsx` with `tailwind-merge` (`cn(...)`) eliminates conflicting utility overrides reliably.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "660394d80a3aa3ae3f78e04902295f4b44bbf61d2e6021df921125e21111e023",
+    "is_active": true
+  },
+  {
+    "id": "tailwind-css-architecture-hard-001",
+    "version": 1,
+    "skill": "Tailwind CSS",
+    "skill_normalized": "tailwind css",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the main trade-off of overusing `@apply` in custom CSS files compared to composing utilities directly inside reusable UI components?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`@apply` increases JavaScript runtime memory by 10x"
+      },
+      {
+        "id": "b",
+        "text": "`@apply` is forbidden in browsers"
+      },
+      {
+        "id": "c",
+        "text": "`@apply` disables responsive breakpoints"
+      },
+      {
+        "id": "d",
+        "text": "Overusing `@apply` recreates traditional custom stylesheet indirection, naming overhead, and larger CSS bundles—losing much of Tailwind's maintainability and reuse benefits"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Extract repeated UI patterns into React/Vue/template components rather than large `@apply` wrappers.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a7f6f48bc14717d46cc8a7927309be80246aea2ebb67f4384db48126e167b07d",
+    "is_active": true
+  },
+  {
+    "id": "tailwind-css-container-queries-hard-001",
+    "version": 1,
+    "skill": "Tailwind CSS",
+    "skill_normalized": "tailwind css",
+    "secondary_skills": [],
+    "topic": "Container Queries",
+    "difficulty": "hard",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "How do *container queries* (`@container` / `@md:flex-row`) differ from standard viewport breakpoints (`md:flex-row`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Container queries require JavaScript ResizeObserver polyfills in modern browsers"
+      },
+      {
+        "id": "b",
+        "text": "Container queries adapt a component's layout to the width of its *parent container* rather than the entire browser viewport—ideal for reusable sidebar/card widgets"
+      },
+      {
+        "id": "c",
+        "text": "Container queries only work inside Docker containers"
+      },
+      {
+        "id": "d",
+        "text": "Viewport breakpoints cannot change `flex-direction`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Container queries make components truly portable regardless of where they are placed on a page.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8f526a16293eb4c2a31e5713cfaa1d860174f0a2d254f99e6c4cab30eae88fc4",
+    "is_active": true
+  },
+  {
+    "id": "tailwind-css-css-cascade-hard-001",
+    "version": 1,
+    "skill": "Tailwind CSS",
+    "skill_normalized": "tailwind css",
+    "secondary_skills": [],
+    "topic": "CSS Cascade",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does Tailwind place its base resets (`Preflight`), component styles, and utility classes into separate cascade layers (`@layer base`, `@layer components`, `@layer utilities`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "So CSS variables only work inside `base`"
+      },
+      {
+        "id": "b",
+        "text": "So utility classes predictably override base resets and component defaults without needing `!important` or inflated selector specificity"
+      },
+      {
+        "id": "c",
+        "text": "So browsers skip downloading unused layers over HTTP"
+      },
+      {
+        "id": "d",
+        "text": "Because Chrome cannot parse unlayered CSS"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Cascade layers keep specificity flat and guarantee predictable override ordering.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "703e5de213ed3ecbb2c69ceb80fdfa46af29d4db7f479152d9d41dae9a3f3736",
+    "is_active": true
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "arduino-lifecycle-easy-001",
+    "version": 1,
+    "skill": "Arduino",
+    "skill_normalized": "arduino",
+    "secondary_skills": [],
+    "topic": "Lifecycle",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In an Arduino sketch, which function executes once after reset/power-on?",
+    "options": [
+      {
+        "id": "a",
+        "text": "setup()"
+      },
+      {
+        "id": "b",
+        "text": "main_loop()"
+      },
+      {
+        "id": "c",
+        "text": "init_all()"
+      },
+      {
+        "id": "d",
+        "text": "loop()"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "setup() initializes pins/peripherals once; loop() runs repeatedly.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "2802c926e4107128808e8507be2eed9ca18270fd4f886c2bad6c1c57e7ec091e",
+    "is_active": true
+  },
+  {
+    "id": "arduino-timing-medium-001",
+    "version": 1,
+    "skill": "Arduino",
+    "skill_normalized": "arduino",
+    "secondary_skills": [],
+    "topic": "Timing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `millis()`-based non-blocking timing preferred over long `delay()` calls?",
+    "options": [
+      {
+        "id": "a",
+        "text": "delay() breaks serial output"
+      },
+      {
+        "id": "b",
+        "text": "millis() resets RAM"
+      },
+      {
+        "id": "c",
+        "text": "delay() halts execution so buttons/sensors cannot be read concurrently"
+      },
+      {
+        "id": "d",
+        "text": "millis() doubles battery"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Non-blocking elapsed-time checks keep sketches responsive.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a40fc3277744e40f70253315852d08c6fbd3cf1d41d63615a5cca24e78c6ceae",
+    "is_active": true
+  },
+  {
+    "id": "arduino-hardware-hard-001",
+    "version": 1,
+    "skill": "Arduino",
+    "skill_normalized": "arduino",
+    "secondary_skills": [],
+    "topic": "Hardware",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do inputs using floating digital pins produce random HIGH/LOW readings?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Baud rate is wrong"
+      },
+      {
+        "id": "b",
+        "text": "Unconnected pins pick up electrical noise; internal or external pull-up/pull-down resistors define a deterministic idle level"
+      },
+      {
+        "id": "c",
+        "text": "Arduino RAM leaks"
+      },
+      {
+        "id": "d",
+        "text": "ADC disables GPIO"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Pull resistors eliminate undefined floating logic states.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "c0bcbb966dad8b0125e61ffd5abdf19baf8c2adbde8907ccfd15454dccee64b6",
+    "is_active": true
+  },
+  {
+    "id": "arduino-pwm-easy-002",
+    "version": 1,
+    "skill": "Arduino",
+    "skill_normalized": "arduino",
+    "secondary_skills": [],
+    "topic": "PWM",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What does `analogWrite(pin, 128)` actually output on most standard Arduino boards (such as Uno)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A true continuous 2.5V analog DC voltage"
+      },
+      {
+        "id": "b",
+        "text": "A serial UART message at 128 baud"
+      },
+      {
+        "id": "c",
+        "text": "An I2C stop condition"
+      },
+      {
+        "id": "d",
+        "text": "A PWM (Pulse-Width Modulation) square wave with roughly 50% duty cycle"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Classic AVR Arduinos lack a built-in DAC, so `analogWrite()` modulates a digital pin's duty cycle (0–255).",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "28188441125af23060506212d9af38998dc00b8c9369b219a27056ca6a269185",
+    "is_active": true
+  },
+  {
+    "id": "arduino-gpio-easy-003",
+    "version": 1,
+    "skill": "Arduino",
+    "skill_normalized": "arduino",
+    "secondary_skills": [],
+    "topic": "GPIO",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which `pinMode()` option enables the microcontroller's built-in internal pull-up resistor for a button wired to ground?",
+    "options": [
+      {
+        "id": "a",
+        "text": "INPUT_FLOATING"
+      },
+      {
+        "id": "b",
+        "text": "ANALOG_READ"
+      },
+      {
+        "id": "c",
+        "text": "OUTPUT_HIGH"
+      },
+      {
+        "id": "d",
+        "text": "INPUT_PULLUP"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`INPUT_PULLUP` holds the pin HIGH until the switch pulls it LOW to GND, eliminating an external pull-up resistor.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1687db76fecf56f8deba546733c132ed894217ba4d7e958fee5f7b27eeeecfb0",
+    "is_active": true
+  },
+  {
+    "id": "arduino-lifecycle-easy-004",
+    "version": 1,
+    "skill": "Arduino",
+    "skill_normalized": "arduino",
+    "secondary_skills": [],
+    "topic": "Lifecycle",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In an Arduino sketch, how does `loop()` execute after `setup()` finishes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It executes only when a button interrupt fires"
+      },
+      {
+        "id": "b",
+        "text": "It repeats continuously until power is removed or the board is reset"
+      },
+      {
+        "id": "c",
+        "text": "It runs exactly 10 times and halts"
+      },
+      {
+        "id": "d",
+        "text": "It runs before `setup()`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Arduino's generated `main()` invokes `setup()` once, then calls `loop()` inside an infinite loop.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "291d8cb21cc3190c73e390862a926b14729317523790e5b3b675d6295a5abd0c",
+    "is_active": true
+  },
+  {
+    "id": "arduino-adc-easy-005",
+    "version": 1,
+    "skill": "Arduino",
+    "skill_normalized": "arduino",
+    "secondary_skills": [],
+    "topic": "ADC",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What range of integers does `analogRead()` return on a standard 10-bit Arduino Uno ADC?",
+    "options": [
+      {
+        "id": "a",
+        "text": "-512 to 512"
+      },
+      {
+        "id": "b",
+        "text": "0 to 255"
+      },
+      {
+        "id": "c",
+        "text": "0 to 1023"
+      },
+      {
+        "id": "d",
+        "text": "0 to 4095"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "A 10-bit ADC provides 2^10 = 1024 discrete levels from 0 up to 1023.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1f78df1e03a8bb8a55e48b08a34067c4a0aebb75d2b96d65716adf3ca9c0b398",
+    "is_active": true
+  },
+  {
+    "id": "arduino-memory-medium-002",
+    "version": 1,
+    "skill": "Arduino",
+    "skill_normalized": "arduino",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "On memory-constrained AVR Arduinos (e.g., Uno with 2 KB SRAM), what does wrapping string literals in the `F(\"text\")` macro achieve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It keeps the string constant in Flash (PROGMEM) instead of copying it into scarce SRAM"
+      },
+      {
+        "id": "b",
+        "text": "It doubles the UART baud rate"
+      },
+      {
+        "id": "c",
+        "text": "It encrypts strings in EEPROM"
+      },
+      {
+        "id": "d",
+        "text": "It converts ASCII strings into floating-point arrays"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Moving constant strings into Flash prevents RAM exhaustion caused by long Serial debug messages.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "91bd5fbb9801c3e66e06e1f5ed6468682ef231b583df63fa7569cad770bdc388",
+    "is_active": true
+  },
+  {
+    "id": "arduino-timing-medium-003",
+    "version": 1,
+    "skill": "Arduino",
+    "skill_normalized": "arduino",
+    "secondary_skills": [],
+    "topic": "Timing",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "When writing non-blocking timing code with `millis()`, why should you check `(millis() - start) >= interval` instead of `millis() >= start + interval`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Unsigned subtraction handles the 32-bit `millis()` rollover (~49.7 days) cleanly without overflowing"
+      },
+      {
+        "id": "b",
+        "text": "It pauses hardware interrupts during comparison"
+      },
+      {
+        "id": "c",
+        "text": "Subtraction uses less Flash memory on ARM only"
+      },
+      {
+        "id": "d",
+        "text": "Addition is not supported on `unsigned long`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Modular arithmetic on `unsigned long` ensures elapsed-time comparisons remain exact across wraparound.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1f5274897f414f2bdd228bf817cb5bfdade8ef45ab4d1130a385283d0a2900c1",
+    "is_active": true
+  },
+  {
+    "id": "arduino-input-medium-004",
+    "version": 1,
+    "skill": "Arduino",
+    "skill_normalized": "arduino",
+    "secondary_skills": [],
+    "topic": "Input",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why do mechanical pushbuttons cause multiple false transitions when read directly in a fast `loop()`, and how is this solved?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ADC quantization noise; solve by raising VCC to 12V"
+      },
+      {
+        "id": "b",
+        "text": "I2C clock stretching; solve by disabling pull-ups"
+      },
+      {
+        "id": "c",
+        "text": "Contact bounce; solve with software debouncing (ignoring changes within ~10–50 ms) or an RC hardware filter"
+      },
+      {
+        "id": "d",
+        "text": "Flash wear; solve by adding `delay(5000)`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Physical switch contacts chatter for several milliseconds before settling; debouncing filters spurious edges.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3f52c508a1a7576edd2fba3ce0e2573a48944654d1bd3763177c6d8c458fc0cd",
+    "is_active": true
+  },
+  {
+    "id": "arduino-interrupts-medium-005",
+    "version": 1,
+    "skill": "Arduino",
+    "skill_normalized": "arduino",
+    "secondary_skills": [],
+    "topic": "Interrupts",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "In Arduino, why must a variable modified inside an `attachInterrupt()` ISR and read in `loop()` be declared `volatile`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To restrict the variable to 8 bits"
+      },
+      {
+        "id": "b",
+        "text": "So the compiler does not cache it in a CPU register and always reloads its latest value from memory"
+      },
+      {
+        "id": "c",
+        "text": "To store the variable in EEPROM automatically"
+      },
+      {
+        "id": "d",
+        "text": "To prevent negative numbers"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`volatile` informs the compiler that an external context (such as an ISR) can change the variable asynchronously.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a717dc19293886f78f574cf404bf1bb8b46b2024d3fd7b61b85df7b344a91d91",
+    "is_active": true
+  },
+  {
+    "id": "arduino-serial-hard-002",
+    "version": 1,
+    "skill": "Arduino",
+    "skill_normalized": "arduino",
+    "secondary_skills": [],
+    "topic": "Serial",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "On an Arduino Uno (ATmega328P), why can using Arduino's `String` class heavily in long-running loops cause sporadic crashes or resets?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`String` writes to EEPROM on every character append"
+      },
+      {
+        "id": "b",
+        "text": "Flash memory cannot hold ASCII characters"
+      },
+      {
+        "id": "c",
+        "text": "The `String` class disables the watchdog timer permanently"
+      },
+      {
+        "id": "d",
+        "text": "Dynamic heap allocation and concatenation fragment the tiny 2 KB SRAM until allocations fail or collide with the stack"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Fixed-size C character buffers (`char buf[]` with `snprintf`) give deterministic memory usage without heap fragmentation.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1281ccedeb0d6e3a3905beec5261b0e117053a89f2e3fc4f4a80f4806ef105a8",
+    "is_active": true
+  },
+  {
+    "id": "arduino-power-hard-003",
+    "version": 1,
+    "skill": "Arduino",
+    "skill_normalized": "arduino",
+    "secondary_skills": [],
+    "topic": "Power",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why does a stock Arduino Uno still draw tens of milliamps even when the ATmega328P enters deep sleep mode?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Always-on board components like the USB-to-serial chip, linear voltage regulator quiescent current, and power LED keep consuming current"
+      },
+      {
+        "id": "b",
+        "text": "Digital pins automatically short to ground in sleep"
+      },
+      {
+        "id": "c",
+        "text": "Deep sleep boosts CPU clock speed to 32 MHz"
+      },
+      {
+        "id": "d",
+        "text": "AVR microcontrollers cannot turn off SRAM"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Low-power battery designs use bare MCUs or minimal boards with efficient regulators and disabled LEDs/unused peripherals.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d2b1f61b94cf47f607ced199c22e4db39b1476bdc55bcc22a73923771b009d0f",
+    "is_active": true
+  },
+  {
+    "id": "arduino-concurrency-hard-004",
+    "version": 1,
+    "skill": "Arduino",
+    "skill_normalized": "arduino",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "When reading a multi-byte variable (e.g., `unsigned long` on an 8-bit AVR) that is updated inside an ISR, what race condition can occur and how is it prevented?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Baud rate drift on UART0"
+      },
+      {
+        "id": "b",
+        "text": "Brown-out reset from high voltage"
+      },
+      {
+        "id": "c",
+        "text": "A torn read if the ISR interrupts halfway between reading bytes; guard the read inside a brief critical section (`noInterrupts()` / `interrupts()`)"
+      },
+      {
+        "id": "d",
+        "text": "Stack overflow in Flash memory"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "8-bit MCUs access 32-bit values across multiple instructions, so temporarily masking interrupts ensures atomic snapshots.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "577c4eff49e03050261cdc90ce767d6d0e2a886fe2f861edb0f0ab3a1a0a2b30",
+    "is_active": true
+  },
+  {
+    "id": "arduino-hardware-hard-005",
+    "version": 1,
+    "skill": "Arduino",
+    "skill_normalized": "arduino",
+    "secondary_skills": [],
+    "topic": "Hardware",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens if you try to drive a high-current DC motor or relay coil directly from an Arduino GPIO pin?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Arduino automatically switches to SPI mode"
+      },
+      {
+        "id": "b",
+        "text": "The motor will run at double rated voltage safely"
+      },
+      {
+        "id": "c",
+        "text": "The built-in ADC absorbs the inductive spike safely"
+      },
+      {
+        "id": "d",
+        "text": "The pin's ~20–40 mA limit can be exceeded and inductive flyback voltage can permanently damage the MCU; use a transistor/MOSFET driver plus a flyback diode"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Microcontroller GPIOs are logic signals, not power outputs; inductive loads require drivers and snubber/flyback protection.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c026904adf2dd349c6ee7787e8f40c016f5772c97ab650937a77d3e607ea850b",
+    "is_active": true
+  }
+]

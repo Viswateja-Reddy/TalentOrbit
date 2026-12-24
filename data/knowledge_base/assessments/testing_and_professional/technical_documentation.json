@@ -1,0 +1,632 @@
+[
+  {
+    "id": "technical-documentation-quality-easy-001",
+    "version": 1,
+    "skill": "Technical Documentation",
+    "skill_normalized": "technical documentation",
+    "secondary_skills": [],
+    "topic": "Quality",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which element makes a project README immediately useful to a new developer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Long marketing buzzwords only"
+      },
+      {
+        "id": "b",
+        "text": "Missing install steps"
+      },
+      {
+        "id": "c",
+        "text": "Broken links"
+      },
+      {
+        "id": "d",
+        "text": "Clear overview, prerequisites, exact setup/run commands, and verification steps"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Actionable quickstarts minimize onboarding friction.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "979d4f5fed2bbb044ac59a088677d0fd9b4bea48498951331d5dcb11c8e3f1dc",
+    "is_active": true
+  },
+  {
+    "id": "technical-documentation-adrs-medium-001",
+    "version": 1,
+    "skill": "Technical Documentation",
+    "skill_normalized": "technical documentation",
+    "secondary_skills": [],
+    "topic": "ADRs",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of an Architecture Decision Record (ADR)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Logging every typo"
+      },
+      {
+        "id": "b",
+        "text": "Storing secrets"
+      },
+      {
+        "id": "c",
+        "text": "Capturing the context, chosen decision, alternatives considered, and consequences for future maintainers"
+      },
+      {
+        "id": "d",
+        "text": "Replacing unit tests"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ADRs preserve the *why* behind important design choices.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "8fcecb7b3c69f7d187fd910bf477df71dbed3a26b8b2bc5a6ad324886446ef4b",
+    "is_active": true
+  },
+  {
+    "id": "technical-documentation-maintenance-hard-001",
+    "version": 1,
+    "skill": "Technical Documentation",
+    "skill_normalized": "technical documentation",
+    "secondary_skills": [],
+    "topic": "Maintenance",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do teams prevent documentation from silently becoming stale?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Delete READMEs"
+      },
+      {
+        "id": "b",
+        "text": "Keep docs close to code, review doc updates inside feature PRs, and avoid duplicating facts generated automatically (e.g., OpenAPI)"
+      },
+      {
+        "id": "c",
+        "text": "Write docs once a decade"
+      },
+      {
+        "id": "d",
+        "text": "Store in unsearchable attachments"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Single-source-of-truth docs linked to code workflows stay trustworthy.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "6e36a9147f895161a81d53fc356bf0c26449c3cf11f9c14127039c751681563c",
+    "is_active": true
+  },
+  {
+    "id": "technical-documentation-runbooks-easy-002",
+    "version": 1,
+    "skill": "Technical Documentation",
+    "skill_normalized": "technical documentation",
+    "secondary_skills": [],
+    "topic": "Runbooks",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary purpose of an operational *runbook*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Giving on-call engineers clear step-by-step triage, mitigation, and escalation instructions during an alert or outage"
+      },
+      {
+        "id": "b",
+        "text": "Listing marketing slogans"
+      },
+      {
+        "id": "c",
+        "text": "Replacing source code comments"
+      },
+      {
+        "id": "d",
+        "text": "Tracking employee vacation days"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Under 3 AM incident stress, crisp copy-pasteable checks and rollback steps save critical minutes.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "19a8710f8ee52898ff787b98672cd6359d231a0ed7690b7650a8fd132a4b5407",
+    "is_active": true
+  },
+  {
+    "id": "technical-documentation-api-docs-easy-002",
+    "version": 1,
+    "skill": "Technical Documentation",
+    "skill_normalized": "technical documentation",
+    "secondary_skills": [],
+    "topic": "API Docs",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which detail is essential for every endpoint documented in an API reference?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Author's favorite keyboard"
+      },
+      {
+        "id": "b",
+        "text": "HTTP method, URL path, authentication requirement, request/response schema examples, and error status codes"
+      },
+      {
+        "id": "c",
+        "text": "Internal server CPU temperature"
+      },
+      {
+        "id": "d",
+        "text": "Raw git diff history"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Complete contract examples enable consumers to integrate without reading backend source code.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3e43bcaa3e6d2ffaf512dfff95f88bfe570596664b59b869fb4a3c41c548e2ba",
+    "is_active": true
+  },
+  {
+    "id": "technical-documentation-comments-why-easy-002",
+    "version": 1,
+    "skill": "Technical Documentation",
+    "skill_normalized": "technical documentation",
+    "secondary_skills": [],
+    "topic": "Comments Why",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In source code, what makes an inline comment genuinely valuable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Restating literally what the next line does (`i += 1  # increment i`)"
+      },
+      {
+        "id": "b",
+        "text": "Leaving commented-out dead code blocks forever"
+      },
+      {
+        "id": "c",
+        "text": "Explaining *why* a non-obvious workaround, invariant, or business rule exists"
+      },
+      {
+        "id": "d",
+        "text": "Writing long autobiographies"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Code already shows *what* happens; comments preserve *intent* and hidden constraints.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0ea326c125a29e26a90a7b10543f31eec42537bcb4c49597cf8d64ca10eb8df8",
+    "is_active": true
+  },
+  {
+    "id": "technical-documentation-structure-easy-002",
+    "version": 1,
+    "skill": "Technical Documentation",
+    "skill_normalized": "technical documentation",
+    "secondary_skills": [],
+    "topic": "Structure",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do clear headings, short paragraphs, code blocks, and tables improve technical docs dramatically?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They increase PDF file size"
+      },
+      {
+        "id": "b",
+        "text": "They hide incomplete sections"
+      },
+      {
+        "id": "c",
+        "text": "They replace automated testing"
+      },
+      {
+        "id": "d",
+        "text": "Readers scan documentation for answers rather than reading it like a novel"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Scannable formatting cuts time-to-answer drastically.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "023e10bb27adadd6e0810e9291f9944d28658119705039b02bf83a828f506a35",
+    "is_active": true
+  },
+  {
+    "id": "technical-documentation-openapi-medium-002",
+    "version": 1,
+    "skill": "Technical Documentation",
+    "skill_normalized": "technical documentation",
+    "secondary_skills": [],
+    "topic": "OpenAPI",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do engineering teams generate REST API documentation directly from OpenAPI/Swagger specs rather than hand-editing a wiki?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Single source of truth keeps docs synchronized with actual code schemas, enables interactive 'Try it' tools, and supports automated contract checks"
+      },
+      {
+        "id": "b",
+        "text": "Wikis cannot display tables"
+      },
+      {
+        "id": "c",
+        "text": "OpenAPI encrypts traffic automatically"
+      },
+      {
+        "id": "d",
+        "text": "Code comments run faster at runtime"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Generated docs eliminate the chronic drift between real endpoints and forgotten wiki pages.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8a484d804672e19d56e40ac0f292845e05984767d8de646c19b93dae4bfc565d",
+    "is_active": true
+  },
+  {
+    "id": "technical-documentation-diataxis-medium-002",
+    "version": 1,
+    "skill": "Technical Documentation",
+    "skill_normalized": "technical documentation",
+    "secondary_skills": [],
+    "topic": "Diataxis",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is separating *Tutorials* (learning-oriented), *How-to Guides* (task-oriented), *Reference* (specs), and *Explanation* (concepts) helpful?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It doubles page count intentionally"
+      },
+      {
+        "id": "b",
+        "text": "Different readers arrive with different goals; mixing dense reference tables into beginner onboarding overwhelms both audiences"
+      },
+      {
+        "id": "c",
+        "text": "Reference docs forbid examples"
+      },
+      {
+        "id": "d",
+        "text": "Tutorials cannot use code"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Purpose-built doc types keep every page concise and targeted to the reader's intent.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "51fcabcd48d8e840e7af489a1f8cd6714b419c45abafa130f6ad51d23acdbb7f",
+    "is_active": true
+  },
+  {
+    "id": "technical-documentation-changelog-medium-002",
+    "version": 1,
+    "skill": "Technical Documentation",
+    "skill_normalized": "technical documentation",
+    "secondary_skills": [],
+    "topic": "Changelog",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What makes a release changelog genuinely useful to downstream developers upgrading a library or API?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Listing only commit hashes with 'misc fixes'"
+      },
+      {
+        "id": "b",
+        "text": "Omitting breaking changes"
+      },
+      {
+        "id": "c",
+        "text": "Highlighting breaking changes, migration steps, deprecations, security fixes, and new features clearly by version"
+      },
+      {
+        "id": "d",
+        "text": "Pasting raw git merge logs"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Clear upgrade notes prevent painful surprise breakage during dependency bumps.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "18d9d0478322923e478077048aa53312c91d5d85995d86f32f5bafae56c012f5",
+    "is_active": true
+  },
+  {
+    "id": "technical-documentation-security-hygiene-medium-002",
+    "version": 1,
+    "skill": "Technical Documentation",
+    "skill_normalized": "technical documentation",
+    "secondary_skills": [],
+    "topic": "Security Hygiene",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What should NEVER be pasted into internal runbooks, wikis, or example curl commands?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Placeholder strings like `<API_TOKEN>`"
+      },
+      {
+        "id": "b",
+        "text": "Public documentation URLs"
+      },
+      {
+        "id": "c",
+        "text": "Example JSON shapes with fake data"
+      },
+      {
+        "id": "d",
+        "text": "Live production API keys, passwords, private certificates, or unredacted customer PII"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Documentation platforms often have broad read access and long retention — always use sanitized placeholders.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "119daf51df8a10b96a88e6dae96b0ce96ba0f4bfd817eddd25f6e357c9b78e2e",
+    "is_active": true
+  },
+  {
+    "id": "technical-documentation-fresh-setup-test-hard-002",
+    "version": 1,
+    "skill": "Technical Documentation",
+    "skill_normalized": "technical documentation",
+    "secondary_skills": [],
+    "topic": "Fresh Setup Test",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the most reliable way to verify that a 'Getting Started' guide actually works?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Have a newcomer (or fresh automated container) follow every command literally from scratch without tribal help and fix every friction point"
+      },
+      {
+        "id": "b",
+        "text": "Read it quickly yourself on your pre-configured laptop"
+      },
+      {
+        "id": "c",
+        "text": "Check spellcheck only"
+      },
+      {
+        "id": "d",
+        "text": "Verify the README has badges"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Authors unconsciously skip implicit env vars and tools already installed on their own machines.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fa87cc76a0e5ccf4642157ea064eacbebef9648d04a239888217c8d5e6972b96",
+    "is_active": true
+  },
+  {
+    "id": "technical-documentation-threat-model-docs-hard-002",
+    "version": 1,
+    "skill": "Technical Documentation",
+    "skill_normalized": "technical documentation",
+    "secondary_skills": [],
+    "topic": "Threat Model Docs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In security documentation, what does a concise threat model capture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only firewall IP addresses"
+      },
+      {
+        "id": "b",
+        "text": "Assets, trust boundaries, entry points, realistic threat scenarios (e.g., STRIDE), and prioritized mitigations with residual risk"
+      },
+      {
+        "id": "c",
+        "text": "Annual software license renewals"
+      },
+      {
+        "id": "d",
+        "text": "IDE plugin shortcuts"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Living threat models keep security reviews grounded in architecture rather than generic checklists.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "91750791543029bfb2e90b54b031b6868287933068e862ef194f9f5dd385ce34",
+    "is_active": true
+  },
+  {
+    "id": "technical-documentation-deprecation-guides-hard-002",
+    "version": 1,
+    "skill": "Technical Documentation",
+    "skill_normalized": "technical documentation",
+    "secondary_skills": [],
+    "topic": "Deprecation Guides",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When deprecating a widely used internal service or API field, what documentation ensures smooth migration?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Silently delete it on a Friday"
+      },
+      {
+        "id": "b",
+        "text": "Add only the word 'old' in a code comment"
+      },
+      {
+        "id": "c",
+        "text": "Explicit sunset date, clear replacement mapping, runnable before/after migration examples, and contact channel for blockers"
+      },
+      {
+        "id": "d",
+        "text": "Send a single chat message with no timeline"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Predictable deprecation guidance prevents urgent breakages across consuming teams.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "64be85c024043cd66ceb90496879b01cf3d640be4d7b9f0e9dc99b8e5660ca03",
+    "is_active": true
+  },
+  {
+    "id": "technical-documentation-doc-ownership-hard-002",
+    "version": 1,
+    "skill": "Technical Documentation",
+    "skill_normalized": "technical documentation",
+    "secondary_skills": [],
+    "topic": "Doc Ownership",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do mature engineering teams stop critical operational docs from becoming abandoned?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assign documentation to a separate team with no code access"
+      },
+      {
+        "id": "b",
+        "text": "Write docs once per year in December"
+      },
+      {
+        "id": "c",
+        "text": "Never delete obsolete pages"
+      },
+      {
+        "id": "d",
+        "text": "Assign clear doc owners, require doc updates in the same PR as behavior changes, and display 'last verified' dates on runbooks"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Co-locating docs with code (`docs-as-code`) makes keeping them accurate part of the normal review workflow.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9aacf874ae97caa35ed1bac15abc00da74b2ba63668c1e1a2935873458ca92fd",
+    "is_active": true
+  }
+]

@@ -1,0 +1,1937 @@
+[
+  {
+    "id": "node-js-runtime-easy-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Runtime",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which JavaScript engine powers Node.js?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chakra"
+      },
+      {
+        "id": "b",
+        "text": "SpiderMonkey"
+      },
+      {
+        "id": "c",
+        "text": "V8"
+      },
+      {
+        "id": "d",
+        "text": "JavaScriptCore"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Node.js executes JavaScript on Google's V8 engine.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "2422ebc9c2aa7258e8304a8e5af38a4cbd845265237ba7360a208110611486b8",
+    "is_active": true
+  },
+  {
+    "id": "node-js-modules-easy-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Modules",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which file defines a Node.js project's metadata, scripts, and dependencies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "node.config.xml"
+      },
+      {
+        "id": "b",
+        "text": "package.json"
+      },
+      {
+        "id": "c",
+        "text": "requirements.txt"
+      },
+      {
+        "id": "d",
+        "text": "npm.yml"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "package.json declares project metadata, npm scripts, and dependency ranges.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "4869fef6c872131e650dece137064137c14407e43fcf08e4758e1f2cd372c945",
+    "is_active": true
+  },
+  {
+    "id": "node-js-event-loop-medium-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Event Loop",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Node.js handle thousands of concurrent HTTP I/O connections on a single JavaScript thread?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Via non-blocking asynchronous I/O powered by libuv's event loop"
+      },
+      {
+        "id": "b",
+        "text": "By rejecting connections beyond 10"
+      },
+      {
+        "id": "c",
+        "text": "By writing all requests to SQLite first"
+      },
+      {
+        "id": "d",
+        "text": "By spawning a full JVM per request"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "libuv delegates asynchronous I/O to OS kernels or its threadpool and invokes callbacks on completion.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "37e236120400a6709907577daf2fb4c0f3988f5c5294f64284a14ed588282274",
+    "is_active": true
+  },
+  {
+    "id": "node-js-streams-medium-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Streams",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are Node.js streams preferred when serving large multi-gigabyte files?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Streams bypass TCP"
+      },
+      {
+        "id": "b",
+        "text": "Streams eliminate disk reads"
+      },
+      {
+        "id": "c",
+        "text": "Streams compress files automatically to 1 byte"
+      },
+      {
+        "id": "d",
+        "text": "Streams process chunks incrementally instead of buffering the entire file in memory"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Streaming keeps memory usage bounded and improves time-to-first-byte.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "34415b78131e1995e1ef9c5e101d8f2841122d0fa4f347354caeef9d1eadf9ff",
+    "is_active": true
+  },
+  {
+    "id": "node-js-microtasks-hard-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Microtasks",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Node.js, which queue runs before resolved `Promise` microtasks within the nextTick/microtask transition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "fs.watch"
+      },
+      {
+        "id": "b",
+        "text": "setInterval"
+      },
+      {
+        "id": "c",
+        "text": "process.nextTick()"
+      },
+      {
+        "id": "d",
+        "text": "setImmediate()"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "process.nextTick callbacks drain before standard Promise microtask callbacks in Node.js.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "1d3d96c23554aef1914dc32d35eee2226f74f515ba56b39ef960ee6183b1ac18",
+    "is_active": true
+  },
+  {
+    "id": "node-js-backpressure-hard-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Backpressure",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What problem does `readable.pipe(writable)` handle automatically for Node.js streams?",
+    "options": [
+      {
+        "id": "a",
+        "text": "TLS certificate rotation"
+      },
+      {
+        "id": "b",
+        "text": "Backpressure by pausing reading when the writable buffer fills up"
+      },
+      {
+        "id": "c",
+        "text": "SQL injection escaping"
+      },
+      {
+        "id": "d",
+        "text": "Cluster load balancing"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "pipe() listens for drain events to pause/resume reading so slow consumers do not exhaust memory.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "925ffab1927004e74176fb01756542b6fb2f32525db33c7a46b1de916e18e3b1",
+    "is_active": true
+  },
+  {
+    "id": "node-js-modules-easy-002",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Modules",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In CommonJS modules, which object is used to expose functions or values from a file?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`global.require`"
+      },
+      {
+        "id": "b",
+        "text": "`process.export`"
+      },
+      {
+        "id": "c",
+        "text": "`window.exports`"
+      },
+      {
+        "id": "d",
+        "text": "`module.exports`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "In CommonJS, assigning to `module.exports` defines the value returned when another file calls `require()` on that module.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bce713d3176f907d896765ec3c8d267c298d19d53b79de380e24d2d9d2dd410a",
+    "is_active": true
+  },
+  {
+    "id": "node-js-modules-easy-003",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Modules",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do you enable native ES Module (`import`/`export`) syntax for `.js` files in a Node.js package?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Set `\"type\": \"module\"` in `package.json`"
+      },
+      {
+        "id": "b",
+        "text": "Place an empty `.esm` file in the root directory"
+      },
+      {
+        "id": "c",
+        "text": "Add `\"esm\": true` in `package-lock.json`"
+      },
+      {
+        "id": "d",
+        "text": "Pass `--strict` to `node`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Setting `\"type\": \"module\"` instructs Node.js to parse `.js` files in that package scope as ES Modules instead of CommonJS.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1f2ee70d5521bc9a753193b41d052f0195a405b56be066eb82662bae229f73f9",
+    "is_active": true
+  },
+  {
+    "id": "node-js-env-easy-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Runtime",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which built-in object provides access to environment variables in a Node.js process?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`module.env`"
+      },
+      {
+        "id": "b",
+        "text": "`os.vars`"
+      },
+      {
+        "id": "c",
+        "text": "`process.env`"
+      },
+      {
+        "id": "d",
+        "text": "`global.config`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`process.env` exposes the key-value mapping of the user environment inherited by the Node.js process.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7dea92bd419b3dd722c78eed6dfac497ac490910d7254d38fae33c578d2442c1",
+    "is_active": true
+  },
+  {
+    "id": "node-js-path-easy-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Core Modules",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should you use `path.join()` instead of string concatenation with `'/'` when building file paths in Node.js?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It compresses path strings to save heap memory"
+      },
+      {
+        "id": "b",
+        "text": "It normalizes separators and works consistently across POSIX and Windows operating systems"
+      },
+      {
+        "id": "c",
+        "text": "It automatically creates missing directories on disk"
+      },
+      {
+        "id": "d",
+        "text": "It encrypts relative paths to prevent directory listing"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`path.join()` uses the platform's path separator and resolves redundant slashes or `..` segments cleanly.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5b0e5773a8f23a32b958f5b5b9a61fd6373834be9c3039c789d8a7ac72a5af9b",
+    "is_active": true
+  },
+  {
+    "id": "node-js-fs-easy-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "File System",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `fs.readFileSync()` generally discouraged inside an HTTP request handler in Node.js?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It blocks the single JavaScript thread until disk I/O completes, delaying all other requests"
+      },
+      {
+        "id": "b",
+        "text": "It deletes the file after reading its contents"
+      },
+      {
+        "id": "c",
+        "text": "It cannot read UTF-8 encoded text files"
+      },
+      {
+        "id": "d",
+        "text": "It always leaks a file descriptor even on success"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Synchronous I/O stalls the event loop, so concurrent connections cannot be processed while the disk read finishes.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "946f1d654154834376c321f7a2c1c916a96d3fbf7685b7cf0490026b81d4b40e",
+    "is_active": true
+  },
+  {
+    "id": "node-js-npm-easy-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "NPM",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of `package-lock.json`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It encrypts source code before publishing to npm"
+      },
+      {
+        "id": "b",
+        "text": "It stores runtime application secrets like database passwords"
+      },
+      {
+        "id": "c",
+        "text": "It defines ESLint formatting rules for the project"
+      },
+      {
+        "id": "d",
+        "text": "It records the exact resolved dependency tree and versions for reproducible installs"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`package-lock.json` ensures every developer and CI environment installs the exact same dependency versions and integrity hashes.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "89e19dc21ee02d3dc5594f70bbb2ae9d68c2245fb6a110426752d7ea1f968ed6",
+    "is_active": true
+  },
+  {
+    "id": "node-js-npm-easy-002",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "NPM",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do `dependencies` and `devDependencies` differ in `package.json`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`devDependencies` are installed globally instead of inside `node_modules`"
+      },
+      {
+        "id": "b",
+        "text": "`devDependencies` are automatically updated on every server restart"
+      },
+      {
+        "id": "c",
+        "text": "`devDependencies` are only needed during development, testing, or building, not at production runtime"
+      },
+      {
+        "id": "d",
+        "text": "`dependencies` cannot be imported in ES Module files"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Tools like test runners, linters, and bundlers belong in `devDependencies` so production installs can omit them with `--omit=dev`.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2a92915fc1256be00eb0a78484c18aba7c3740a1134724fcea799b3618d8d2bc",
+    "is_active": true
+  },
+  {
+    "id": "node-js-async-easy-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Async Patterns",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the traditional Node.js error-first callback signature?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`(err, result) => { ... }` where `err` is `null` or `undefined` on success"
+      },
+      {
+        "id": "b",
+        "text": "`(result, err) => { ... }` where `err` is always an integer exit code"
+      },
+      {
+        "id": "c",
+        "text": "`(callback, timeout) => { ... }` with no error parameter"
+      },
+      {
+        "id": "d",
+        "text": "`(status, headers, body) => { ... }` for every async function"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Passing the error as the first argument enforces explicit error checking before using the result.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fb17330f5a2ea26ccdd1d5a57c8d23c4ed602a59c85026c997bddc4059e69b0f",
+    "is_active": true
+  },
+  {
+    "id": "node-js-events-easy-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Events",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which class in Node.js core provides the foundation for publish/subscribe event handling via `.on()` and `.emit()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`EventLoop` from `node:libuv`"
+      },
+      {
+        "id": "b",
+        "text": "`StreamHub` from `node:http`"
+      },
+      {
+        "id": "c",
+        "text": "`MessagePort` from `node:path`"
+      },
+      {
+        "id": "d",
+        "text": "`EventEmitter` from `node:events`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Many core objects (streams, HTTP servers, sockets) inherit from `EventEmitter` to emit lifecycle and data events.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0228772f672a9090663f685bf423c43ad32badaec0b4e8bfe2ce1ff6343726a4",
+    "is_active": true
+  },
+  {
+    "id": "node-js-buffer-easy-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Buffers",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does a Node.js `Buffer` represent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A JavaScript array that only accepts floating-point numbers"
+      },
+      {
+        "id": "b",
+        "text": "A fixed-length sequence of raw binary bytes outside normal JS string encoding"
+      },
+      {
+        "id": "c",
+        "text": "A dynamically resized SQL table stored in RAM"
+      },
+      {
+        "id": "d",
+        "text": "An HTTP redirect cache maintained by V8"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`Buffer` is a subclass of `Uint8Array` used for handling binary data from files, sockets, and cryptographic APIs.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "51c001ae46f80763f2241466201e2d89c8ee377f1cea011f3eba5113cbeeea2f",
+    "is_active": true
+  },
+  {
+    "id": "node-js-http-easy-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "HTTP",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which core module lets you create a basic HTTP server in Node.js without third-party frameworks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`node:zlib`"
+      },
+      {
+        "id": "b",
+        "text": "`node:dns`"
+      },
+      {
+        "id": "c",
+        "text": "`node:fs`"
+      },
+      {
+        "id": "d",
+        "text": "`http` (or `node:http`)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`http.createServer((req, res) => ...)` creates a server listening for incoming HTTP requests.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f06759ea98fd9654da7ec78334983650de0c274eadfff8ea4e7e7e4bce9a1ed8",
+    "is_active": true
+  },
+  {
+    "id": "node-js-process-easy-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Runtime",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `process.argv` contain in a Node.js CLI script?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An array of command-line arguments starting with the Node executable path and script path"
+      },
+      {
+        "id": "b",
+        "text": "Only the flags passed after `--`"
+      },
+      {
+        "id": "c",
+        "text": "The contents of the current working directory"
+      },
+      {
+        "id": "d",
+        "text": "The JSON body of the last HTTP request"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`process.argv[0]` is the Node binary, `process.argv[1]` is the script path, and user arguments begin at index `2`.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1555742765faf928437b4bda03ef6a134dbd0f2e032f232af3a9a50531d7f29a",
+    "is_active": true
+  },
+  {
+    "id": "node-js-runtime-easy-002",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Runtime",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which browser API is intentionally NOT part of the Node.js runtime?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`Promise` and `async`/`await`"
+      },
+      {
+        "id": "b",
+        "text": "`JSON.parse` and `JSON.stringify`"
+      },
+      {
+        "id": "c",
+        "text": "The DOM (`document` / `window`)"
+      },
+      {
+        "id": "d",
+        "text": "`setTimeout` and `setInterval`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Node.js runs outside the browser on servers/CLIs, so there is no HTML DOM, `document`, or `window` object.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "91cc5bce2ce64dfd5b3b8b1cbc288b696edcb83338f8d83d53c94fe9b64e9ae8",
+    "is_active": true
+  },
+  {
+    "id": "node-js-event-loop-medium-002",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Event Loop",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the default size of libuv's threadpool (`UV_THREADPOOL_SIZE`) used for operations like `fs` and `crypto`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1 thread"
+      },
+      {
+        "id": "b",
+        "text": "4 threads"
+      },
+      {
+        "id": "c",
+        "text": "64 threads"
+      },
+      {
+        "id": "d",
+        "text": "16 threads"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "libuv defaults to 4 worker threads; CPU/IO-heavy apps using `fs` or `crypto.pbkdf2` can tune it via `UV_THREADPOOL_SIZE`.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f0d8bc685e4894bfced8177dd971e0f48a920b382b6087c0afdea20765943b90",
+    "is_active": true
+  },
+  {
+    "id": "node-js-event-loop-medium-003",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Event Loop",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which type of asynchronous operation in Node.js typically bypasses the libuv threadpool and uses OS kernel primitives directly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`dns.lookup()` hostname resolution"
+      },
+      {
+        "id": "b",
+        "text": "Non-blocking TCP/HTTP network socket I/O (via epoll/kqueue/IOCP)"
+      },
+      {
+        "id": "c",
+        "text": "`zlib.gzip()` compression"
+      },
+      {
+        "id": "d",
+        "text": "Asynchronous file reads via `fs.readFile`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Network sockets are multiplexed directly by the OS kernel; file I/O, `dns.lookup`, and async `crypto`/`zlib` use the libuv threadpool.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8b929be59f73faf0e96c477463188ce2c24921908e042a73542647287f89994f",
+    "is_active": true
+  },
+  {
+    "id": "node-js-streams-medium-002",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Streams",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which are the four fundamental stream types in Node.js?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Readable, Writable, Duplex, and Transform"
+      },
+      {
+        "id": "b",
+        "text": "Sync, Async, Parallel, and Sequential"
+      },
+      {
+        "id": "c",
+        "text": "Input, Output, Buffered, and Unbuffered"
+      },
+      {
+        "id": "d",
+        "text": "HTTP, TCP, UDP, and File"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Transform streams are a specialized kind of Duplex stream whose output is computed from their input (e.g., `zlib.createGzip()`).",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "911fbf01f854e5bba6555c4b264a47e7b5d5fc2d4c7e90c219cc71f3a65c6cb7",
+    "is_active": true
+  },
+  {
+    "id": "node-js-streams-medium-003",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Streams",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why is `stream.pipeline()` generally preferred over chaining `.pipe()` calls in production?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`pipeline()` automatically retries failed TCP connections three times"
+      },
+      {
+        "id": "b",
+        "text": "`pipeline()` bypasses backpressure for maximum speed"
+      },
+      {
+        "id": "c",
+        "text": "`.pipe()` only supports `Buffer` objects under 1 KB"
+      },
+      {
+        "id": "d",
+        "text": "`pipeline()` properly forwards errors and destroys all streams in the chain when any stage fails or closes"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`.pipe()` does not propagate error events or clean up upstream streams on failure, which can silently leak file descriptors.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a21be4f7c7d6991734409c852a0226b2acd64c694ede802b705ec757a5346121",
+    "is_active": true
+  },
+  {
+    "id": "node-js-errors-medium-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Events",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What happens in Node.js if an `EventEmitter` emits an `'error'` event with no listener attached?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is converted into an HTTP 500 response"
+      },
+      {
+        "id": "b",
+        "text": "It is automatically retried on the next event loop tick"
+      },
+      {
+        "id": "c",
+        "text": "Node.js throws the error as an uncaught exception, which normally crashes the process"
+      },
+      {
+        "id": "d",
+        "text": "The error is silently ignored"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`EventEmitter` treats `'error'` specially: without at least one registered `'error'` listener, the process throws immediately.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b0997f17a2f8f96f62eab21135d65c302150c76333942cc45bb74703749e00a1",
+    "is_active": true
+  },
+  {
+    "id": "node-js-modules-medium-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Modules",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens when the same CommonJS module is passed to `require()` in two different files?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Node.js executes the module file from scratch on every `require()` call"
+      },
+      {
+        "id": "b",
+        "text": "Node.js throws a circular dependency error immediately"
+      },
+      {
+        "id": "c",
+        "text": "Node.js spawns a separate child process for each importer"
+      },
+      {
+        "id": "d",
+        "text": "Node.js caches the module after its first load and returns the cached `module.exports` object"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Module caching avoids redundant disk reads and initialization work, keyed by the resolved absolute filename in `require.cache`.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fc86ed13c830e1b4753889193107207e1d05a63d651f14e0c37d16306a4bdf21",
+    "is_active": true
+  },
+  {
+    "id": "node-js-async-medium-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Async Patterns",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `util.promisify()` do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It turns an ES Module into a CommonJS module"
+      },
+      {
+        "id": "b",
+        "text": "It automatically catches rejected Promises globally"
+      },
+      {
+        "id": "c",
+        "text": "It converts a callback-based error-first function into a function that returns a `Promise`"
+      },
+      {
+        "id": "d",
+        "text": "It converts synchronous loops into multi-threaded worker jobs"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`util.promisify` bridges legacy Node.js `(err, value)` callback APIs with modern `async`/`await` code.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0b000abe66265d037322c1972c99637f15db0cf1e5a719d58ba688cacec0a9d1",
+    "is_active": true
+  },
+  {
+    "id": "node-js-worker-medium-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When should you reach for `worker_threads` in Node.js?",
+    "options": [
+      {
+        "id": "a",
+        "text": "For CPU-bound JavaScript tasks (such as image processing or heavy parsing) that would block the event loop"
+      },
+      {
+        "id": "b",
+        "text": "To share DOM elements across browser tabs"
+      },
+      {
+        "id": "c",
+        "text": "To replace all `async`/`await` network calls"
+      },
+      {
+        "id": "d",
+        "text": "For every incoming HTTP GET request that queries a database"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Worker threads execute JS in parallel V8 isolates, keeping the main event loop responsive for I/O while offloading heavy computation.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a1d1400c8815d5778fa04186e9c44bef766ecdcd6cbbcebf13f1ce2365099e8f",
+    "is_active": true
+  },
+  {
+    "id": "node-js-cluster-medium-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Scaling",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does the `cluster` module allow a single Node.js HTTP server to utilize multiple CPU cores?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It enables multi-threaded garbage collection on a single V8 isolate"
+      },
+      {
+        "id": "b",
+        "text": "It forks multiple worker processes that can share the same listening server port"
+      },
+      {
+        "id": "c",
+        "text": "It splits a single HTTP request across multiple TCP ports"
+      },
+      {
+        "id": "d",
+        "text": "It compiles JavaScript into native C++ threads automatically"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "A primary process distributes incoming connections across forked worker processes, each running its own V8 and event loop.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3027f9b1b46a5620cbf661bbc59d71c5cc69f33945e5fdf5ec4bdcf100d561e8",
+    "is_active": true
+  },
+  {
+    "id": "node-js-signals-medium-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Process Lifecycle",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do you implement graceful shutdown in a Node.js HTTP server receiving `SIGTERM`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Call `process.exit(0)` immediately inside the `SIGTERM` handler"
+      },
+      {
+        "id": "b",
+        "text": "Delete `node_modules` before exiting"
+      },
+      {
+        "id": "c",
+        "text": "Stop accepting new connections with `server.close()`, finish in-flight requests, close DB pools, and exit"
+      },
+      {
+        "id": "d",
+        "text": "Ignore `SIGTERM` completely so the container never stops"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Graceful shutdown prevents dropped client requests and corrupt writes during rolling deployments or container orchestration restarts.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2940f3a00f9f56f904462a087f3d7faed6b75308eb732d95f30180a28a641f8b",
+    "is_active": true
+  },
+  {
+    "id": "node-js-express-medium-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Middleware",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Connect/Express-style Node.js middleware `(req, res, next)`, what happens if a middleware neither sends a response nor calls `next()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The HTTP request hangs indefinitely until the client or proxy times out"
+      },
+      {
+        "id": "b",
+        "text": "Node.js automatically sends a `204 No Content` response after 50ms"
+      },
+      {
+        "id": "c",
+        "text": "The server skips to the last registered route handler"
+      },
+      {
+        "id": "d",
+        "text": "Express throws a synchronous syntax error on startup"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Every middleware must either terminate the request-response cycle or delegate control by invoking `next()` (or `next(err)`).",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "67f9694f4ef361bbd910bedad7dc28644689730b58253b00aad8cf7885937745",
+    "is_active": true
+  },
+  {
+    "id": "node-js-timers-medium-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Event Loop",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When calling `setTimeout(fn, 0)` and `setImmediate(fn)` inside an I/O callback (like `fs.readFile`), which runs first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They execute simultaneously on separate CPU threads"
+      },
+      {
+        "id": "b",
+        "text": "`setTimeout(fn, 0)` always runs before `setImmediate(fn)`"
+      },
+      {
+        "id": "c",
+        "text": "Neither runs until the next HTTP request arrives"
+      },
+      {
+        "id": "d",
+        "text": "`setImmediate(fn)` always runs before `setTimeout(fn, 0)` inside an I/O callback"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "I/O callbacks execute in the poll phase; the immediately following phase is the check phase (`setImmediate`), before looping back to timers.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "54a9d07ff590537e42f1ce0e74dfbcb0c34c6806221b797e6f66a8d170f1d7f3",
+    "is_active": true
+  },
+  {
+    "id": "node-js-crypto-medium-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should you use `crypto.timingSafeEqual()` when comparing secret tokens or HMAC signatures?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It compresses buffers before comparing them"
+      },
+      {
+        "id": "b",
+        "text": "It runs in constant time relative to input length, mitigating timing side-channel attacks"
+      },
+      {
+        "id": "c",
+        "text": "It converts UTF-8 strings to Base64 safely"
+      },
+      {
+        "id": "d",
+        "text": "It automatically hashes plaintext strings with bcrypt"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Standard equality (`===`) can short-circuit on the first mismatched byte, leaking prefix information through response latency.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5b249e04ce568ec6d2f79edb94a2807306dfc2959c564d319db352df74189cfe",
+    "is_active": true
+  },
+  {
+    "id": "node-js-event-loop-hard-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Event Loop",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What happens if a function recursively schedules `process.nextTick()` on every invocation without a termination condition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It runs in parallel inside the libuv threadpool"
+      },
+      {
+        "id": "b",
+        "text": "It triggers garbage collection immediately and pauses safely"
+      },
+      {
+        "id": "c",
+        "text": "Node.js automatically promotes it to the timers phase after 100 calls"
+      },
+      {
+        "id": "d",
+        "text": "It starves the event loop so I/O, timers, and `setImmediate` callbacks never execute"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The `nextTick` queue drains completely before the event loop can advance to the next phase, so unbounded recursion starves I/O.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4156cff715e567f9eaa2a60c370c9d6cdfdbb7380d08d26fc63776be441dc231",
+    "is_active": true
+  },
+  {
+    "id": "node-js-event-loop-hard-002",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Event Loop",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In what order do the major libuv event loop phases execute in each iteration?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Poll → Timers → Microtasks → Close callbacks → Check"
+      },
+      {
+        "id": "b",
+        "text": "Check → Close callbacks → Timers → Poll → Pending callbacks"
+      },
+      {
+        "id": "c",
+        "text": "Timers → Pending callbacks → Poll → Check → Close callbacks"
+      },
+      {
+        "id": "d",
+        "text": "Pending callbacks → Check → Timers → Poll → Close callbacks"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Each tick moves through timers, pending I/O callbacks, idle/prepare (internal), poll, check (`setImmediate`), and close callbacks.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c0b0df84a1daec8da134327109af84b22e63c73c2a2feb55a5632177709c393f",
+    "is_active": true
+  },
+  {
+    "id": "node-js-backpressure-hard-002",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Streams",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "When manually calling `writable.write(chunk)` in a tight loop, what does a return value of `false` signify?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The data was written synchronously straight to disk"
+      },
+      {
+        "id": "b",
+        "text": "The internal buffer reached its `highWaterMark`; you should wait for the `'drain'` event before writing more"
+      },
+      {
+        "id": "c",
+        "text": "The writable stream has closed due to a fatal network error"
+      },
+      {
+        "id": "d",
+        "text": "The chunk was permanently dropped and must be retried immediately"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Ignoring `false` causes unbounded memory buffering when the producer outpaces the consumer; pause and resume on `'drain'`.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a7f0c63cfb5510c818567c4e1868750bdc4ab8f1faca49e0161ce2570941d3bd",
+    "is_active": true
+  },
+  {
+    "id": "node-js-memory-hard-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Memory Management",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Which pattern is a classic cause of a memory leak in a long-running Node.js server?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accumulating entries in a module-level `Map`/array or forgetting to remove listeners from a persistent `EventEmitter`"
+      },
+      {
+        "id": "b",
+        "text": "Declaring local `const` variables inside an HTTP route handler"
+      },
+      {
+        "id": "c",
+        "text": "Using `async`/`await` instead of nested callbacks"
+      },
+      {
+        "id": "d",
+        "text": "Calling `JSON.parse()` on incoming request bodies"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Objects referenced by long-lived globals or unremoved event listeners remain reachable from GC roots and are never reclaimed.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "806ea701abeb78b35e969d74eb52305993509395246eb589b8c3361180e00ec2",
+    "is_active": true
+  },
+  {
+    "id": "node-js-buffer-hard-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Buffers",
+    "difficulty": "hard",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "Why is `Buffer.allocUnsafe(size)` risky compared to `Buffer.alloc(size)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It throws an exception whenever `size` exceeds 16 bytes"
+      },
+      {
+        "id": "b",
+        "text": "It allocates memory on the browser client instead of the server"
+      },
+      {
+        "id": "c",
+        "text": "It does not zero-fill the allocated memory, so it may expose stale sensitive data from previous allocations"
+      },
+      {
+        "id": "d",
+        "text": "It automatically writes the buffer contents to `stdout`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Only use `Buffer.allocUnsafe()` when you immediately overwrite every byte; otherwise use `Buffer.alloc()` to prevent information leakage.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cf57dac136282bc06def3e01031b9bd9d670ddda10a8d265653ecf8e997b86e6",
+    "is_active": true
+  },
+  {
+    "id": "node-js-modules-hard-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Modules",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do CommonJS and ES Modules differ when two files have a circular dependency?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CommonJS exports a snapshot of `module.exports` as populated so far; ESM exposes live read-only bindings (subject to TDZ)"
+      },
+      {
+        "id": "b",
+        "text": "ESM executes modules twice in separate threads to break the cycle"
+      },
+      {
+        "id": "c",
+        "text": "CommonJS forbids circular dependencies at parse time while ESM ignores them"
+      },
+      {
+        "id": "d",
+        "text": "Both copy exported values deeply by serialization before execution"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "ESM live bindings stay connected to the exporting module's variable slots, whereas CommonJS hands back the current `exports` reference.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "714f29b53d194441851fcb53d8ae7eb3308294b712198ab9dc2c7c1ad088e90f",
+    "is_active": true
+  },
+  {
+    "id": "node-js-async-hooks-hard-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Observability",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary use case for `AsyncLocalStorage` in `node:async_hooks`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scheduling recurring cron jobs across a cluster"
+      },
+      {
+        "id": "b",
+        "text": "Propagating request-scoped context (such as trace IDs or user metadata) across asynchronous boundaries without passing parameters everywhere"
+      },
+      {
+        "id": "c",
+        "text": "Persisting key-value pairs to browser `localStorage`"
+      },
+      {
+        "id": "d",
+        "text": "Caching compiled V8 bytecode across server restarts"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`AsyncLocalStorage` tracks context automatically through Promises, timers, and I/O callbacks for structured logging and tracing.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "87922fbb263b55679f7fac456a8a9742f98811ee85965fe300a7fdc14577ac02",
+    "is_active": true
+  },
+  {
+    "id": "node-js-dns-hard-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Networking",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "Why can heavy outbound HTTP traffic using `dns.lookup()` suddenly stall unrelated `fs.readFile()` calls in Node.js?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`fs.readFile()` always performs a DNS lookup before opening local files"
+      },
+      {
+        "id": "b",
+        "text": "`dns.lookup()` locks the main V8 heap during garbage collection"
+      },
+      {
+        "id": "c",
+        "text": "Node.js shares a single TCP socket for both DNS and disk reads"
+      },
+      {
+        "id": "d",
+        "text": "`dns.lookup()` uses the OS resolver inside the shared libuv threadpool, competing with file I/O threads"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Unlike `dns.resolve*()` (which speaks DNS over async network sockets), `dns.lookup()` calls synchronous `getaddrinfo` on the libuv threadpool.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "abe38393c34571c2bc6fae379274dcbdd2a18781697a8c4e92d93e3b7d94264c",
+    "is_active": true
+  },
+  {
+    "id": "node-js-child-process-hard-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "Why is `child_process.execFile(cmd, args)` safer than `child_process.exec(string)` when passing user-supplied arguments?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`execFile` executes the binary directly without spawning a shell, preventing shell command injection"
+      },
+      {
+        "id": "b",
+        "text": "`execFile` encrypts all arguments with TLS before execution"
+      },
+      {
+        "id": "c",
+        "text": "`execFile` runs the subprocess inside a Docker container automatically"
+      },
+      {
+        "id": "d",
+        "text": "`execFile` only allows read-only filesystem access"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Passing untrusted input into `exec()` allows shell metacharacters (`;`, `&&`, backticks) to execute arbitrary commands.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "47a25995454572586d32907cbcd2d7850f3aa7870ad75bcde2e7709b3a394c90",
+    "is_active": true
+  },
+  {
+    "id": "node-js-streams-hard-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Streams",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens to a Node.js `Readable` stream when `readable.setEncoding('utf8')` is used vs. reading raw `Buffer` chunks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It buffers the entire stream until EOF before emitting any `'data'` event"
+      },
+      {
+        "id": "b",
+        "text": "It strips all non-ASCII characters from the stream"
+      },
+      {
+        "id": "c",
+        "text": "It forces the stream into synchronous blocking mode"
+      },
+      {
+        "id": "d",
+        "text": "It handles multi-byte UTF-8 characters split across chunk boundaries so corrupted replacement characters are avoided"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Without `StringDecoder`/`setEncoding`, splitting a multi-byte UTF-8 code point across two raw `Buffer` chunks produces invalid decoded glyphs.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "89e216195b5cfebfd1f20496a9530e8f6c964ea810d7084a8c79b862c789d5a7",
+    "is_active": true
+  },
+  {
+    "id": "node-js-v8-hard-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Runtime",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "What effect does setting `--max-old-space-size` on the Node.js CLI have?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It increases the maximum size of a single TCP packet"
+      },
+      {
+        "id": "b",
+        "text": "It sets the number of libuv threadpool workers"
+      },
+      {
+        "id": "c",
+        "text": "It configures the upper memory limit of V8's old-generation JavaScript heap"
+      },
+      {
+        "id": "d",
+        "text": "It limits the number of lines in `package-lock.json`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Tuning `--max-old-space-size` helps match V8's heap limit to container memory limits so GC runs before an OS OOM kill.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2c6b0d7c1d158e9135a8a49adb3b8a838f0e4a1dd06c199bf4d58001daf218ba",
+    "is_active": true
+  },
+  {
+    "id": "node-js-rejection-hard-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Async Patterns",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "In modern Node.js (v15+), what is the default behavior for an `unhandledRejection` event?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It only prints a warning in `NODE_ENV=development`"
+      },
+      {
+        "id": "b",
+        "text": "The process crashes with a non-zero exit code by default (throw mode)"
+      },
+      {
+        "id": "c",
+        "text": "It is silently dropped with zero output"
+      },
+      {
+        "id": "d",
+        "text": "It retries the rejected Promise indefinitely"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Starting with Node.js 15, unhandled Promise rejections terminate the process to avoid leaving servers in undefined or leaked states.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3debec6f0ac45a7027ea7c858e578de7adc939f34c54e43b3ef7b233dde2aace",
+    "is_active": true
+  },
+  {
+    "id": "node-js-worker-hard-001",
+    "version": 1,
+    "skill": "Node.js",
+    "skill_normalized": "node.js",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How can you transfer a large `ArrayBuffer` to a Node.js `worker_threads` worker without copying its bytes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Write it to `process.env` and read it from the worker"
+      },
+      {
+        "id": "b",
+        "text": "Store it in a CommonJS module cache"
+      },
+      {
+        "id": "c",
+        "text": "Serialize it with `JSON.stringify()` first"
+      },
+      {
+        "id": "d",
+        "text": "Include the buffer in the `transferList` argument of `postMessage()` to transfer ownership"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Transferring detaches the `ArrayBuffer` from the sender and moves ownership to the worker in O(1) time with zero copy.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "01a400ed8e2ec7dd28f9c1855daeb9665b97d92fa317350f3d9ec77e7af54ced",
+    "is_active": true
+  }
+]

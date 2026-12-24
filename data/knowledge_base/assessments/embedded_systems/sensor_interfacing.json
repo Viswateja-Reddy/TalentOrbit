@@ -1,0 +1,632 @@
+[
+  {
+    "id": "sensor-interfacing-noise-easy-001",
+    "version": 1,
+    "skill": "Sensor Interfacing",
+    "skill_normalized": "sensor interfacing",
+    "secondary_skills": [],
+    "topic": "Noise",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What simple software technique smooths high-frequency random noise from a sensor reading?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increasing baud rate"
+      },
+      {
+        "id": "b",
+        "text": "Moving average or exponential low-pass filter"
+      },
+      {
+        "id": "c",
+        "text": "Multiplying by 100"
+      },
+      {
+        "id": "d",
+        "text": "Deleting samples randomly"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Filtering attenuates transient spikes while preserving slower physical trends.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "c9da38db0f83d4b0d212057776d0081942106de6a1f38798abefa498cd3f6717",
+    "is_active": true
+  },
+  {
+    "id": "sensor-interfacing-calibration-medium-001",
+    "version": 1,
+    "skill": "Sensor Interfacing",
+    "skill_normalized": "sensor interfacing",
+    "secondary_skills": [],
+    "topic": "Calibration",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is sensor calibration important even when reading exact raw ADC counts?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Manufacturing tolerances, offset drift, and non-linearity mean raw counts must map accurately to physical units"
+      },
+      {
+        "id": "b",
+        "text": "ADCs output strings"
+      },
+      {
+        "id": "c",
+        "text": "Noise is zero"
+      },
+      {
+        "id": "d",
+        "text": "Units never change"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Calibration aligns measured output against known reference points.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "29ef36a74911678a1be7d96ec97052020eaf101c5dc4318c3dfc920f73d2e594",
+    "is_active": true
+  },
+  {
+    "id": "sensor-interfacing-sampling-hard-001",
+    "version": 1,
+    "skill": "Sensor Interfacing",
+    "skill_normalized": "sensor interfacing",
+    "secondary_skills": [],
+    "topic": "Sampling",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the Nyquist–Shannon sampling theorem require to avoid aliasing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sample once per hour"
+      },
+      {
+        "id": "b",
+        "text": "Always use 8-bit ADC"
+      },
+      {
+        "id": "c",
+        "text": "Disable filtering"
+      },
+      {
+        "id": "d",
+        "text": "Sample strictly faster than twice the highest frequency component present in the signal"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Undersampling folds high frequencies into misleading low-frequency aliases.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ebdaa6a8e9efe521d94d421392dc03c604f385c8acba0d011ab96507c596e6d7",
+    "is_active": true
+  },
+  {
+    "id": "sensor-interfacing-analog-easy-002",
+    "version": 1,
+    "skill": "Sensor Interfacing",
+    "skill_normalized": "sensor interfacing",
+    "secondary_skills": [],
+    "topic": "Analog",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "If you interface a sensor outputting 0–5V analog to a 3.3V microcontroller ADC that is NOT 5V-tolerant, what simple passive circuit scales the signal safely down?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A bare inductor to ground"
+      },
+      {
+        "id": "b",
+        "text": "An LED in reverse"
+      },
+      {
+        "id": "c",
+        "text": "A resistive voltage divider"
+      },
+      {
+        "id": "d",
+        "text": "A 1000 µF series capacitor"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "A properly chosen resistor divider scales 5V down to <=3.3V while staying within the ADC source impedance spec.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "50742464d2e241758ee4de5e6afd0babb8429954f1c6a129b0040839b61d1bff",
+    "is_active": true
+  },
+  {
+    "id": "sensor-interfacing-sensors-easy-003",
+    "version": 1,
+    "skill": "Sensor Interfacing",
+    "skill_normalized": "sensor interfacing",
+    "secondary_skills": [],
+    "topic": "Sensors",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What physical property changes in an *NTC thermistor* as temperature increases?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Its supply voltage doubles"
+      },
+      {
+        "id": "b",
+        "text": "It outputs a digital I2C packet directly"
+      },
+      {
+        "id": "c",
+        "text": "Its resistance increases linearly to infinity"
+      },
+      {
+        "id": "d",
+        "text": "Its electrical resistance decreases nonlinearly"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "NTC (Negative Temperature Coefficient) thermistors are read via voltage dividers and converted using lookup tables or the Steinhart–Hart equation.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a38b2e4708708b41096a21c8f41bad02f804554be9ef6ea1235f025cf81594cc",
+    "is_active": true
+  },
+  {
+    "id": "sensor-interfacing-digital-easy-004",
+    "version": 1,
+    "skill": "Sensor Interfacing",
+    "skill_normalized": "sensor interfacing",
+    "secondary_skills": [],
+    "topic": "Digital",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which common bus interface allows many digital MEMS sensors (accelerometers, IMUs, pressure sensors) to share two wires?",
+    "options": [
+      {
+        "id": "a",
+        "text": "RS-232"
+      },
+      {
+        "id": "b",
+        "text": "HDMI"
+      },
+      {
+        "id": "c",
+        "text": "I2C"
+      },
+      {
+        "id": "d",
+        "text": "PWM"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "I2C keeps pin count minimal across multi-sensor PCBs; SPI is chosen when higher sampling bandwidth is required.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "da2fb9f9d2727911991057e4b349c7012e87208101ecc587e619e07e55e2f3f5",
+    "is_active": true
+  },
+  {
+    "id": "sensor-interfacing-calibration-easy-005",
+    "version": 1,
+    "skill": "Sensor Interfacing",
+    "skill_normalized": "sensor interfacing",
+    "secondary_skills": [],
+    "topic": "Calibration",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a *zero-offset* error in a sensor measurement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Random Gaussian white noise"
+      },
+      {
+        "id": "b",
+        "text": "A constant baseline bias where the sensor reports a non-zero value even when the true physical input is zero"
+      },
+      {
+        "id": "c",
+        "text": "A disconnected power wire"
+      },
+      {
+        "id": "d",
+        "text": "An integer overflow in Flash"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Subtracting the measured baseline offset corrects zero-offset bias.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "40ee39ca336edfb7c6c6e9d9b716c36799bfd8da179c51525f3acb8e725ba0e2",
+    "is_active": true
+  },
+  {
+    "id": "sensor-interfacing-filtering-medium-002",
+    "version": 1,
+    "skill": "Sensor Interfacing",
+    "skill_normalized": "sensor interfacing",
+    "secondary_skills": [],
+    "topic": "Filtering",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why is an *RC low-pass anti-aliasing filter* placed before an ADC input?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To attenuate high-frequency noise above half the sampling rate (Nyquist frequency) before digitization, since aliasing cannot be undone in software"
+      },
+      {
+        "id": "b",
+        "text": "To convert digital SPI signals to analog"
+      },
+      {
+        "id": "c",
+        "text": "To amplify 60 Hz mains hum"
+      },
+      {
+        "id": "d",
+        "text": "To double the ADC bit resolution automatically"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Once high-frequency signals fold down into the baseband during sampling, digital filters cannot distinguish them from real data.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1c05532afbb605cf079b1ca9c1e5734e4e9a88d8894d04ff2f1ac17ac29d4ddb",
+    "is_active": true
+  },
+  {
+    "id": "sensor-interfacing-analog-medium-003",
+    "version": 1,
+    "skill": "Sensor Interfacing",
+    "skill_normalized": "sensor interfacing",
+    "secondary_skills": [],
+    "topic": "Analog",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the *LSB voltage resolution* of a 12-bit ADC with a 3.3V reference?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3.3V / 12 ≈ 275 mV per step"
+      },
+      {
+        "id": "b",
+        "text": "3.3V / 4096 ≈ 0.806 mV per step"
+      },
+      {
+        "id": "c",
+        "text": "3.3V / 1024 ≈ 3.22 mV per step"
+      },
+      {
+        "id": "d",
+        "text": "3.3V / 256 ≈ 12.9 mV per step"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "12 bits yield 2^12 = 4096 quantization levels, giving sub-millivolt step size at 3.3V reference.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "43b2d323c69abf76ed02648c8ccb8659cbd0f32838eee4cd8dc424779fbeb2b5",
+    "is_active": true
+  },
+  {
+    "id": "sensor-interfacing-conditioning-medium-004",
+    "version": 1,
+    "skill": "Sensor Interfacing",
+    "skill_normalized": "sensor interfacing",
+    "secondary_skills": [],
+    "topic": "Conditioning",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is a *Wheatstone bridge* paired with an instrumentation amplifier widely used for strain gauges and load cells?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It powers motors directly from the sensor"
+      },
+      {
+        "id": "b",
+        "text": "It eliminates the need for calibration weights"
+      },
+      {
+        "id": "c",
+        "text": "It replaces the microcontroller ADC completely"
+      },
+      {
+        "id": "d",
+        "text": "It converts tiny millivolt resistance changes into a balanced differential signal while rejecting common-mode noise and temperature drift"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Differential amplification extracts weak transducer signals accurately amidst electromagnetic interference.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9adefaf07fa7b66df8bbcae7a7cc9a7d28e2b96b11339366291ecbdf5649a1ec",
+    "is_active": true
+  },
+  {
+    "id": "sensor-interfacing-filtering-medium-005",
+    "version": 1,
+    "skill": "Sensor Interfacing",
+    "skill_normalized": "sensor interfacing",
+    "secondary_skills": [],
+    "topic": "Filtering",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "When a sensor occasionally outputs extreme isolated glitch spikes, which simple software filter rejects outliers better than a plain moving average?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Doubling the gain"
+      },
+      {
+        "id": "b",
+        "text": "Arithmetic sum"
+      },
+      {
+        "id": "c",
+        "text": "Median filter"
+      },
+      {
+        "id": "d",
+        "text": "Truncating to 4 bits"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "A moving average gets pulled heavily by single spikes, whereas a median filter completely discards isolated outliers.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ff66dcc9c517e7b8320006cbf54c9186bb88a82b12147d509d8e1e94e91d6029",
+    "is_active": true
+  },
+  {
+    "id": "sensor-interfacing-adc-hard-002",
+    "version": 1,
+    "skill": "Sensor Interfacing",
+    "skill_normalized": "sensor interfacing",
+    "secondary_skills": [],
+    "topic": "ADC",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why can sampling a high-impedance analog sensor directly with a successive-approximation (SAR) MCU ADC cause inaccurate, drifting readings?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The ADC's internal sample-and-hold capacitor fails to fully charge within the brief acquisition window; buffer with an op-amp or extend sample time"
+      },
+      {
+        "id": "b",
+        "text": "SAR ADCs ignore voltages above 1.0V"
+      },
+      {
+        "id": "c",
+        "text": "The reference voltage becomes negative"
+      },
+      {
+        "id": "d",
+        "text": "High impedance doubles the clock frequency"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Matching source impedance with adequate sampling time or a unity-gain op-amp buffer ensures settled conversions.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b25b5c79c7ea8bcf1483b0706805e30fb51359143de43d29027f0b590479f312",
+    "is_active": true
+  },
+  {
+    "id": "sensor-interfacing-fusion-hard-003",
+    "version": 1,
+    "skill": "Sensor Interfacing",
+    "skill_normalized": "sensor interfacing",
+    "secondary_skills": [],
+    "topic": "Fusion",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do IMUs combine an accelerometer and a gyroscope via sensor fusion (e.g., complementary or Kalman filter)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gyroscopes cannot measure rotation rate"
+      },
+      {
+        "id": "b",
+        "text": "Gyroscopes track fast rotation smoothly but drift over time; accelerometers measure absolute gravity reference without long-term drift but are noisy under linear vibration"
+      },
+      {
+        "id": "c",
+        "text": "Fusion doubles the I2C bus clock speed"
+      },
+      {
+        "id": "d",
+        "text": "Accelerometers only work in total darkness"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Complementary/Kalman filters blend high-frequency gyro precision with low-frequency accelerometer stability.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4bedfd98b8835c0798b3b1b1759a04cd66ede09af9bf684f62acaccf6d1cb3bb",
+    "is_active": true
+  },
+  {
+    "id": "sensor-interfacing-noise-hard-004",
+    "version": 1,
+    "skill": "Sensor Interfacing",
+    "skill_normalized": "sensor interfacing",
+    "secondary_skills": [],
+    "topic": "Noise",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What causes *50/60 Hz mains hum* contamination in sensitive low-level sensor wiring, and how is it mitigated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Capacitive/inductive coupling from AC power lines; mitigate with twisted-pair/shielded cables, proper grounding, differential sensing, and notch filtering"
+      },
+      {
+        "id": "b",
+        "text": "Too high an I2C baud rate"
+      },
+      {
+        "id": "c",
+        "text": "Excessive Flash erase cycles"
+      },
+      {
+        "id": "d",
+        "text": "ADC bit widths larger than 8 bits"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Clean analog layout, star grounding, and differential front-ends sharply improve SNR.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d23d0a11aea288bc94e5217ad05d65d38476da295d18d94c9e997d35c43b9833",
+    "is_active": true
+  },
+  {
+    "id": "sensor-interfacing-reference-hard-005",
+    "version": 1,
+    "skill": "Sensor Interfacing",
+    "skill_normalized": "sensor interfacing",
+    "secondary_skills": [],
+    "topic": "Reference",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does an unstable or noisy ADC reference voltage (`V_REF`) affect measurement accuracy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It affects only the lowest single bit"
+      },
+      {
+        "id": "b",
+        "text": "It only affects SPI clock polarity"
+      },
+      {
+        "id": "c",
+        "text": "It causes zero change because ADCs measure absolute ohms"
+      },
+      {
+        "id": "d",
+        "text": "Every ADC reading is ratioed against `V_REF`, so any supply droop or noise on `V_REF` directly scales into false measurement errors across all channels"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Precision designs use a dedicated low-drift voltage reference IC rather than a noisy digital 3.3V rail.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "caa50754e331bddc0d1247ecde12a3c4c9107b2e849206585d503c28fa170128",
+    "is_active": true
+  }
+]

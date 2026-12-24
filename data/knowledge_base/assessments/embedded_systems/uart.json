@@ -1,0 +1,647 @@
+[
+  {
+    "id": "uart-core-easy-001",
+    "version": 1,
+    "skill": "UART",
+    "skill_normalized": "uart",
+    "secondary_skills": [],
+    "topic": "Core",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do UART devices require no shared clock wire?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They share CS"
+      },
+      {
+        "id": "b",
+        "text": "They run only synchronously"
+      },
+      {
+        "id": "c",
+        "text": "Both ends agree beforehand on a baud rate and synchronize per byte using start/stop bits"
+      },
+      {
+        "id": "d",
+        "text": "They use Wi-Fi"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Asynchronous framing relies on matching baud rates.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "af200a239134da9fc71fc2caa53eb2d522dfd693a6756750d3906e8611d1df19",
+    "is_active": true
+  },
+  {
+    "id": "uart-wiring-medium-001",
+    "version": 1,
+    "skill": "UART",
+    "skill_normalized": "uart",
+    "secondary_skills": [],
+    "topic": "Wiring",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When connecting two UART devices directly, how are TX and RX wired?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Through a pull-up"
+      },
+      {
+        "id": "b",
+        "text": "TX to TX and RX to RX"
+      },
+      {
+        "id": "c",
+        "text": "Crossed: TX of device A to RX of device B, and RX of A to TX of B (plus common GND)"
+      },
+      {
+        "id": "d",
+        "text": "Only TX connected"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Transmit outputs must feed receive inputs with a shared reference ground.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "df498e76425c2d9155112a121d27492b945cc25dc3aaf1f0b7eca86243ae3339",
+    "is_active": true
+  },
+  {
+    "id": "uart-framing-hard-001",
+    "version": 1,
+    "skill": "UART",
+    "skill_normalized": "uart",
+    "secondary_skills": [],
+    "topic": "Framing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What causes a UART *framing error*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Expected stop bit was not detected at the correct logic level, often due to mismatched baud rates or line noise"
+      },
+      {
+        "id": "b",
+        "text": "Cable too short"
+      },
+      {
+        "id": "c",
+        "text": "JSON syntax error"
+      },
+      {
+        "id": "d",
+        "text": "Full disk"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Baud mismatch shifts bit sampling times past the stop bit.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "0386c75ff54fd97da18dc0476ed5ec1ef869c133ab886328b033f87525cef9fd",
+    "is_active": true
+  },
+  {
+    "id": "uart-frames-easy-002",
+    "version": 1,
+    "skill": "UART",
+    "skill_normalized": "uart",
+    "secondary_skills": [],
+    "topic": "Frames",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In the common UART configuration notation `8N1`, what does each character stand for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "8-byte buffer, No clock, 1 wire"
+      },
+      {
+        "id": "b",
+        "text": "8 MHz clock, Negative logic, 1 Mbaud"
+      },
+      {
+        "id": "c",
+        "text": "8 stop bits, 1 start bit, Normal voltage"
+      },
+      {
+        "id": "d",
+        "text": "8 data bits, No parity bit, 1 stop bit"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`8N1` (plus 1 start bit) transmits 10 bits total per byte frame.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "94bb6ea7c3593bfa91509c0a55f58bbe19b856684e21007ad59f45d54197680a",
+    "is_active": true
+  },
+  {
+    "id": "uart-parameters-easy-003",
+    "version": 1,
+    "skill": "UART",
+    "skill_normalized": "uart",
+    "secondary_skills": [],
+    "topic": "Parameters",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What must both communicating UART devices agree upon in advance for reliable decoding?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A CAN termination resistance value"
+      },
+      {
+        "id": "b",
+        "text": "Baud rate, data bits, parity setting, and stop bits (e.g., 115200 8N1)"
+      },
+      {
+        "id": "c",
+        "text": "An active-low Chip Select pin"
+      },
+      {
+        "id": "d",
+        "text": "A shared 7-bit I2C device address"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Because UART is asynchronous with no shared clock, mismatched framing parameters produce garbled bytes.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c3b8a8bbf037e583ce70ef9fafd7c03b365c2448a628344484d869bd4f33ab29",
+    "is_active": true
+  },
+  {
+    "id": "uart-electrical-easy-004",
+    "version": 1,
+    "skill": "UART",
+    "skill_normalized": "uart",
+    "secondary_skills": [],
+    "topic": "Electrical",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What idle logic level does a standard TTL/CMOS UART TX line sit at when no data is being transmitted?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HIGH (mark / logic `1`), dropping LOW for 1 bit period to signal the Start bit"
+      },
+      {
+        "id": "b",
+        "text": "Alternating 1 kHz square wave"
+      },
+      {
+        "id": "c",
+        "text": "High-impedance (`Hi-Z`)"
+      },
+      {
+        "id": "d",
+        "text": "LOW (0V) continuously"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A HIGH-to-LOW transition guarantees a sharp start edge for the receiver to synchronize its sampling clock.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "56313a7aa4285d917e6d7f0be54b8c511717c2760ca8fad3015901a18e251b91",
+    "is_active": true
+  },
+  {
+    "id": "uart-topology-easy-005",
+    "version": 1,
+    "skill": "UART",
+    "skill_normalized": "uart",
+    "secondary_skills": [],
+    "topic": "Topology",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What essential reference wire must be connected between two UART devices in addition to TX and RX?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shared Clock (SCLK)"
+      },
+      {
+        "id": "b",
+        "text": "Chip Select (CS)"
+      },
+      {
+        "id": "c",
+        "text": "Termination Resistor (120 Ω)"
+      },
+      {
+        "id": "d",
+        "text": "Common Ground (GND)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Single-ended voltage levels have no meaning without a shared ground reference.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0383dd649b4baef6101df703725e23f87f39dd6ed18c705ddb6bb58789db25bd",
+    "is_active": true
+  },
+  {
+    "id": "uart-error-detection-medium-002",
+    "version": 1,
+    "skill": "UART",
+    "skill_normalized": "uart",
+    "secondary_skills": [],
+    "topic": "Error Detection",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What type of error can a UART *parity bit* detect, and what can it NOT reliably detect?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It authenticates the sender cryptographically"
+      },
+      {
+        "id": "b",
+        "text": "It detects single-bit (odd-number) errors within a byte, but fails to detect even numbers of flipped bits (e.g., 2-bit errors)"
+      },
+      {
+        "id": "c",
+        "text": "It detects missing cables before power-on"
+      },
+      {
+        "id": "d",
+        "text": "It corrects all corrupted bytes automatically"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Robust serial protocols wrap UART payloads in frames with CRCs or checksums rather than relying solely on parity.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "999cb9f72794db9613ba2b3dd113548206d7381b4c8233dc18e192b1caca4f94",
+    "is_active": true
+  },
+  {
+    "id": "uart-flow-control-medium-003",
+    "version": 1,
+    "skill": "UART",
+    "skill_normalized": "uart",
+    "secondary_skills": [],
+    "topic": "Flow Control",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does hardware flow control (`RTS` / `CTS`) prevent buffer overrun on high-speed UART links?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It lowers the baud rate automatically mid-byte"
+      },
+      {
+        "id": "b",
+        "text": "It switches the link to I2C temporarily"
+      },
+      {
+        "id": "c",
+        "text": "A receiver asserts/deasserts its flow-control line to pause the transmitter whenever its RX buffer nears full"
+      },
+      {
+        "id": "d",
+        "text": "It discards the oldest bytes silently"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`RTS/CTS` prevents dropped characters without wasting bandwidth or colliding with binary payloads like software `XON/XOFF`.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "68b4b1cafa4ba4e8186487c766f4155f7b62c607b99045c5819cb374a6095fb7",
+    "is_active": true
+  },
+  {
+    "id": "uart-electrical-medium-004",
+    "version": 1,
+    "skill": "UART",
+    "skill_normalized": "uart",
+    "secondary_skills": [],
+    "topic": "Electrical",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does *RS-232* differ electrically from standard 3.3V/5V MCU *UART* logic?",
+    "options": [
+      {
+        "id": "a",
+        "text": "RS-232 uses higher inverted bipolar voltages (typically ±3V to ±15V); connecting RS-232 directly to MCU UART pins can destroy them without a transceiver (e.g., MAX3232)"
+      },
+      {
+        "id": "b",
+        "text": "RS-232 uses the exact same 3.3V non-inverted levels"
+      },
+      {
+        "id": "c",
+        "text": "RS-232 is wireless Bluetooth"
+      },
+      {
+        "id": "d",
+        "text": "RS-232 requires a separate clock wire"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Always verify voltage levels (TTL 3.3V vs 5V vs RS-232 vs differential RS-485) before connecting serial cables.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "90f1caa18860887ed6701e56f991cd6ec5557319efb4ceebbc3679438c75875e",
+    "is_active": true
+  },
+  {
+    "id": "uart-throughput-medium-005",
+    "version": 1,
+    "skill": "UART",
+    "skill_normalized": "uart",
+    "secondary_skills": [],
+    "topic": "Throughput",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "At `115200` baud using `8N1` framing, roughly what is the maximum raw *byte* throughput per second?",
+    "options": [
+      {
+        "id": "a",
+        "text": "115,200 bytes/sec"
+      },
+      {
+        "id": "b",
+        "text": "~11,520 bytes/sec (115,200 bits/sec ÷ 10 bits per frame)"
+      },
+      {
+        "id": "c",
+        "text": "14,400 bytes/sec"
+      },
+      {
+        "id": "d",
+        "text": "1,152 bytes/sec"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Every 8 data bits require 1 start bit + 1 stop bit = 10 wire bits per byte.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "47fa10dd77623690a592818b1a262a06d2db73c5f563fb22fe73857da469d899",
+    "is_active": true
+  },
+  {
+    "id": "uart-timing-hard-002",
+    "version": 1,
+    "skill": "UART",
+    "skill_normalized": "uart",
+    "secondary_skills": [],
+    "topic": "Timing",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why do internal RC oscillators sometimes cause intermittent UART errors at high baud rates (e.g., 115200+), especially across temperature extremes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "UART requires exactly 100 MHz CPU clock"
+      },
+      {
+        "id": "b",
+        "text": "RC oscillators invert the start bit"
+      },
+      {
+        "id": "c",
+        "text": "Internal oscillators disable the stop bit"
+      },
+      {
+        "id": "d",
+        "text": "Clock frequency drift accumulates across the 10-bit frame until sampling drifts past bit boundaries; crystal/ceramic resonators keep combined error well within ~±2%"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Most UART receivers oversample at 16x and tolerate only ~2–3% total combined transmitter+receiver baud mismatch.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f215c4c013d413a6680af1da336635d786bb465d1f51b9ae41bf01d98e9d7915",
+    "is_active": true
+  },
+  {
+    "id": "uart-error-handling-hard-003",
+    "version": 1,
+    "skill": "UART",
+    "skill_normalized": "uart",
+    "secondary_skills": [],
+    "topic": "Error Handling",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What causes a UART *overrun error* (`ORE`) in microcontroller firmware?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A new received byte arrives before firmware (or DMA) reads the previous byte out of the receive data register/FIFO, causing data loss"
+      },
+      {
+        "id": "b",
+        "text": "Using an even parity bit"
+      },
+      {
+        "id": "c",
+        "text": "Transmitting lowercase ASCII"
+      },
+      {
+        "id": "d",
+        "text": "Connecting TX to TX accidentally"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Using interrupt-driven ring buffers or DMA with larger FIFOs eliminates overrun drops under heavy CPU load.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2a068e46e7920f2f62108b39d77180385b8d7035d1ae0f792749d8c9db9195bd",
+    "is_active": true
+  },
+  {
+    "id": "uart-distance-hard-004",
+    "version": 1,
+    "skill": "UART",
+    "skill_normalized": "uart",
+    "secondary_skills": [],
+    "topic": "Distance",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is *RS-485* preferred over plain TTL UART or RS-232 for industrial serial links spanning hundreds of meters?",
+    "options": [
+      {
+        "id": "a",
+        "text": "RS-485 runs without any ground or shield"
+      },
+      {
+        "id": "b",
+        "text": "RS-485 disables baud rates completely"
+      },
+      {
+        "id": "c",
+        "text": "RS-485 uses optical fibers exclusively"
+      },
+      {
+        "id": "d",
+        "text": "RS-485 uses differential twisted-pair signaling rejecting common-mode noise, supporting long cable runs (up to ~1200 m) and multi-drop buses"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Protocols like Modbus RTU commonly run over half-duplex RS-485 in noisy factory environments.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b818a90ae8e49590c8e6b4d4d8e1846d523f9acace7e91757d8d07846d40c463",
+    "is_active": true
+  },
+  {
+    "id": "uart-framing-hard-005",
+    "version": 1,
+    "skill": "UART",
+    "skill_normalized": "uart",
+    "secondary_skills": [],
+    "topic": "Framing",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "When sending arbitrary binary packets over a raw UART stream, what problem does *COBS* (Consistent Overhead Byte Stuffing) or SLIP framing solve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Converting 3.3V logic to 5V"
+      },
+      {
+        "id": "b",
+        "text": "Unambiguously marking packet start/end boundaries even when payload bytes naturally contain the delimiter byte value, without confusing binary data with framing"
+      },
+      {
+        "id": "c",
+        "text": "Eliminating the need for stop bits"
+      },
+      {
+        "id": "d",
+        "text": "Encrypting bytes with SHA-256"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Raw UART is an unstructured byte stream; byte stuffing or length-prefixed framing with CRC lets receivers resynchronize cleanly after glitches.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4f18894e6c0e98034f33591a9d3ac5866deca5845cd8eca8d56c6ef98ef4756a",
+    "is_active": true
+  }
+]

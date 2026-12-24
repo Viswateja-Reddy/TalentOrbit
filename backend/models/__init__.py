@@ -1,10 +1,15 @@
 """Central export of all TalentOrbit ORM models for Alembic metadata discovery."""
 
+from models.assessment_extensions import (
+    AssessmentBankQuestion,
+    AssessmentQuestionReport,
+)
 from models.auth_session import AuthSession
 from models.base import Base
 from models.career_role import CareerRole, RoleSkillRequirement
 from models.career_twin import CareerTwin, SkillEvidence
 from models.company import Company, CompanyRole
+from models.company_requirements import CompanyRequirementCache
 from models.interview import Interview, InterviewResponse
 from models.knowledge import (
     InterviewQuestion,
@@ -16,6 +21,11 @@ from models.practice_test import PracticeTest, PracticeTestQuestion
 from models.readiness import ReadinessHistory
 from models.resume import Resume
 from models.roadmap import Roadmap, RoadmapProgress, RoadmapTopic
+from models.roadmap_extensions import (
+    RoadmapMilestone,
+    RoadmapTask,
+    RoadmapVersion,
+)
 from models.scenario import CareerScenario
 from models.skill import Skill, UserSkill
 from models.skill_gap import SkillGapAnalysis
@@ -31,13 +41,19 @@ __all__ = [
     "Company",
     "CareerRole",
     "CompanyRole",
+    "CompanyRequirementCache",
     "RoleSkillRequirement",
     "SkillGapAnalysis",
     "Roadmap",
     "RoadmapTopic",
     "RoadmapProgress",
+    "RoadmapTask",
+    "RoadmapMilestone",
+    "RoadmapVersion",
     "PracticeTest",
     "PracticeTestQuestion",
+    "AssessmentBankQuestion",
+    "AssessmentQuestionReport",
     "Interview",
     "InterviewResponse",
     "LearningResource",

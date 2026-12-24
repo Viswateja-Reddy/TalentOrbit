@@ -1,0 +1,1937 @@
+[
+  {
+    "id": "operating-systems-processes-easy-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Processes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do threads within the same process differ from separate processes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Threads cannot execute concurrently"
+      },
+      {
+        "id": "b",
+        "text": "Processes share identical stacks"
+      },
+      {
+        "id": "c",
+        "text": "Threads share the process's virtual address space; processes have isolated address spaces"
+      },
+      {
+        "id": "d",
+        "text": "Processes cannot use CPUs"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Shared address space makes thread creation/communication lighter but requires synchronization.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f8611dc05ce594e3b313355582b01fc0f9bda6820e2f70ec6ecab233a4996ebd",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-deadlock-medium-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Deadlock",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which four Coffman conditions must all hold simultaneously for deadlock?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fork, exec, wait, exit"
+      },
+      {
+        "id": "b",
+        "text": "Mutual exclusion, hold and wait, no preemption, circular wait"
+      },
+      {
+        "id": "c",
+        "text": "Paging, swapping, thrashing, starvation"
+      },
+      {
+        "id": "d",
+        "text": "Polling, interrupt, DMA, trap"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Breaking any one of the four Coffman conditions prevents deadlock.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "0ed0b0f0d182c28c9b9aa1d36cb454e73be2a9d194ba0c29b8d41835f2bdfce1",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-virtual-memory-hard-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Virtual Memory",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *thrashing* in a virtual-memory operating system?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CPU running at 0% utilization"
+      },
+      {
+        "id": "b",
+        "text": "Excessive paging between RAM and disk so the OS spends more time swapping pages than executing work"
+      },
+      {
+        "id": "c",
+        "text": "Disk encryption completing"
+      },
+      {
+        "id": "d",
+        "text": "Garbage collection succeeding"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "When the working set exceeds physical RAM, constant page faults collapse throughput.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "0338001fde42dede43b538c8daa55732a1f67cd864a318f572d7378316cebfe5",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-processes-easy-002",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Processes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a Process Control Block (PCB)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A kernel data structure storing a process's metadata such as PID, state, registers, program counter, and memory mappings"
+      },
+      {
+        "id": "b",
+        "text": "A hardware circuit inside the ALU"
+      },
+      {
+        "id": "c",
+        "text": "A user-level JSON config file for CLI apps"
+      },
+      {
+        "id": "d",
+        "text": "A CPU cache line holding compiled instructions"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "The OS uses the PCB to pause, track, and resume processes during scheduling and context switches.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2c485c52ecb4180ad4d36a2f4a7f41e95362e385fbb3101603186da2b03cc388",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-processes-easy-003",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Processes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which process state represents a process that has all required resources except the CPU and is waiting to be scheduled?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Terminated"
+      },
+      {
+        "id": "b",
+        "text": "New"
+      },
+      {
+        "id": "c",
+        "text": "Blocked / Waiting"
+      },
+      {
+        "id": "d",
+        "text": "Ready"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Ready processes sit in the scheduler's ready queue until dispatched onto a CPU core.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6d73aa25734d52bb91ae84f137118705ec320155ddd0b5ec7d82d3f44e989ca7",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-processes-easy-004",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Processes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the main purpose of a context switch in an operating system?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Encrypting network packets at the socket layer"
+      },
+      {
+        "id": "b",
+        "text": "Compiling source code into machine code"
+      },
+      {
+        "id": "c",
+        "text": "Formatting a disk partition"
+      },
+      {
+        "id": "d",
+        "text": "Saving the CPU state of the current process/thread and restoring the state of the next one to run"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Context switching enables multitasking by multiplexing CPU cores across runnable tasks.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2c1de721f687f5a8d9da89e301ee7de6520fe15ebad17ea598032d0a48d618dc",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-system-calls-easy-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "System Calls",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do user-space applications issue system calls to interact with hardware or files?",
+    "options": [
+      {
+        "id": "a",
+        "text": "System calls avoid all memory usage"
+      },
+      {
+        "id": "b",
+        "text": "User programs cannot execute arithmetic instructions directly"
+      },
+      {
+        "id": "c",
+        "text": "User mode lacks privileges for direct hardware access, so syscalls safely transition execution to kernel mode"
+      },
+      {
+        "id": "d",
+        "text": "Kernel mode runs without a CPU clock"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Dual-mode operation (user/kernel) protects system stability and isolation.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5ba503b2ffb3deef68c667769a2199b1d96f4fb2618fe74ef963977be483ee1d",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-cpu-scheduling-easy-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "CPU Scheduling",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the main difference between preemptive and non-preemptive CPU scheduling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Preemptive scheduling can forcibly interrupt a running process (e.g., on timer expiration); non-preemptive lets it run until it yields or blocks"
+      },
+      {
+        "id": "b",
+        "text": "Preemptive scheduling only works on batch systems"
+      },
+      {
+        "id": "c",
+        "text": "Non-preemptive scheduling uses shorter time quanta"
+      },
+      {
+        "id": "d",
+        "text": "Non-preemptive scheduling requires multiple CPUs"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Modern interactive OSes rely on preemption so no single compute-bound process starves others.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "812d8de39d157626a0febfa7e44ea137e321ca3b11e934370b47983b1ea24834",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-cpu-scheduling-easy-002",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "CPU Scheduling",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which scheduling algorithm assigns each ready process a fixed time slice (quantum) in cyclic order?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Highest Response Ratio Next"
+      },
+      {
+        "id": "b",
+        "text": "Round Robin (RR)"
+      },
+      {
+        "id": "c",
+        "text": "First-Come, First-Served (FCFS)"
+      },
+      {
+        "id": "d",
+        "text": "Shortest Job First (SJF)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Round Robin provides fair responsiveness across interactive tasks.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7d956cd6d49c8cb2bc1e50b5485d4c426a1ce37a586df7db6a73f90f864230c8",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-cpu-scheduling-easy-003",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "CPU Scheduling",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the 'convoy effect' in First-Come, First-Served (FCFS) scheduling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Short CPU-bound jobs get stuck waiting behind one long-running process, increasing average waiting time"
+      },
+      {
+        "id": "b",
+        "text": "Too many short jobs exhaust kernel stack space"
+      },
+      {
+        "id": "c",
+        "text": "I/O interrupts are dropped under high load"
+      },
+      {
+        "id": "d",
+        "text": "Processes migrate randomly between NUMA nodes"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Because FCFS is non-preemptive, one lengthy burst delays every process behind it.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "da99c89022fe0ea21dfb0d0b1940b51beca27532d7dd0a433a2f36a13f56e230",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-memory-management-easy-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Memory Management",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between physical memory and virtual memory?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Physical memory is accessible only from Python"
+      },
+      {
+        "id": "b",
+        "text": "Virtual memory disables process isolation"
+      },
+      {
+        "id": "c",
+        "text": "Virtual memory is strictly faster than RAM"
+      },
+      {
+        "id": "d",
+        "text": "Physical memory is actual RAM; virtual memory is an abstracted per-process address space mapped to RAM or secondary storage by the OS/MMU"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Virtual memory gives each process a private contiguous view of memory independent of physical layout.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "500ccaf7d2f487eeb52072cc742024aacbb129e0403d9fbffe770a5fdf0c0526",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-memory-management-easy-002",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Memory Management",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a page fault?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A stack overflow inside the kernel scheduler"
+      },
+      {
+        "id": "b",
+        "text": "A permanent defect in a RAM chip"
+      },
+      {
+        "id": "c",
+        "text": "A hardware trap raised when a process accesses a virtual page that is not currently mapped to a physical RAM frame"
+      },
+      {
+        "id": "d",
+        "text": "A syntax error in pointer arithmetic"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "The OS page fault handler either loads the page from disk/swap or terminates invalid accesses with SIGSEGV.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c1027ffce726048159b935daca48420f38664f36caa39671b7bba5e88a7bc0d8",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-synchronization-easy-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Synchronization",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a race condition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Two processes competing for the fastest network route"
+      },
+      {
+        "id": "b",
+        "text": "A bug where program correctness depends on the unpredictable interleaving or timing of concurrent threads accessing shared state"
+      },
+      {
+        "id": "c",
+        "text": "A CPU overheating under turbo boost"
+      },
+      {
+        "id": "d",
+        "text": "A disk drive reaching 100% capacity"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Race conditions occur when shared mutable data is accessed without proper synchronization.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6ffcce52b15a92f1a11821ef75b71e989ab93e9d036b704000df555732a101a0",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-synchronization-easy-002",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Synchronization",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a mutex (mutual exclusion lock)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A pointer referencing the parent process"
+      },
+      {
+        "id": "b",
+        "text": "A hardware timer for CPU preemption"
+      },
+      {
+        "id": "c",
+        "text": "A synchronization primitive ensuring at most one thread executes inside a critical section at a time"
+      },
+      {
+        "id": "d",
+        "text": "A buffer that doubles the speed of disk writes"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "A mutex enforces ownership so only the locking thread unlocks it.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1f74b07233fd42a749edb88ac7abedd89327dea071e270f3654823f8fc26f103",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-deadlock-easy-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Deadlock",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is starvation in OS scheduling or synchronization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A disk partition loses its superblock"
+      },
+      {
+        "id": "b",
+        "text": "A process crashes due to running out of RAM"
+      },
+      {
+        "id": "c",
+        "text": "Two processes wait forever on each other's locks"
+      },
+      {
+        "id": "d",
+        "text": "A runnable process or thread is indefinitely postponed from getting CPU or resources while others repeatedly proceed"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Unlike deadlock, the system keeps making progress in starvation, just not for the neglected task.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ef1c536ebfa7ba092881d8d3f226e7aa841e5b4a35051d6f8741e66f1b9e5419",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-file-systems-easy-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "File Systems",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is an inode in Unix-like file systems?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A metadata structure storing file attributes (size, permissions, timestamps, owner) and pointers to data blocks, separate from the filename"
+      },
+      {
+        "id": "b",
+        "text": "A temporary swap file in RAM"
+      },
+      {
+        "id": "c",
+        "text": "A cached DNS entry for network mounts"
+      },
+      {
+        "id": "d",
+        "text": "The executable header inside an ELF binary"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Directory entries map filenames to inode numbers, enabling hard links.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7941fe8ac6c6a4a5a420e879df5c255e118c273978e72cc9a2ae1e8d308dd4ba",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-ipc-easy-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "IPC",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which inter-process communication (IPC) mechanism is typically fastest for transferring large data volumes between processes on the same host?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pipes"
+      },
+      {
+        "id": "b",
+        "text": "Shared memory"
+      },
+      {
+        "id": "c",
+        "text": "Message queues via disk"
+      },
+      {
+        "id": "d",
+        "text": "TCP loopback sockets"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Shared memory maps the same physical pages into both address spaces, avoiding kernel copy overhead on each read/write.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f25ba706f1071cb8e347ab2a667b627bc0fa71bea385dfbc766b74b5cbba5c5c",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-processes-medium-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Processes",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a zombie process in Unix/Linux systems?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A process orphaned and adopted by PID 1"
+      },
+      {
+        "id": "b",
+        "text": "A process running with zero virtual memory"
+      },
+      {
+        "id": "c",
+        "text": "A daemon stuck in an infinite I/O loop"
+      },
+      {
+        "id": "d",
+        "text": "A process that has finished executing but still holds an entry in the process table because its parent has not yet called wait() to reap its exit status"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Zombies consume no CPU or user memory, only a PID/process-table slot until reaped.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0c2f619b8575dd9873a6d9c48ad64f43c66fcb75bdf2158f3686482157f5911b",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-processes-medium-002",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Processes",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does copy-on-write (COW) optimize during a Unix `fork()` system call?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It skips copying the parent's file descriptors entirely"
+      },
+      {
+        "id": "b",
+        "text": "It compiles the child binary ahead of time"
+      },
+      {
+        "id": "c",
+        "text": "Parent and child initially share read-only physical memory pages; a page is duplicated only when either process attempts to write to it"
+      },
+      {
+        "id": "d",
+        "text": "It forces both processes onto the same CPU register bank"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "COW makes fork()+exec() fast because read-only and unmodified pages never need copying.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cb1a9243107943ab9d1a12cdac664d7a4d1b9e04933e408aa7fba1a7e2461dbc",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-memory-management-medium-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Memory Management",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the role of the TLB (Translation Lookaside Buffer)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A small, fast hardware cache storing recent virtual-to-physical page translations to speed up address translation"
+      },
+      {
+        "id": "b",
+        "text": "A software table storing open network sockets"
+      },
+      {
+        "id": "c",
+        "text": "A compiler register allocator"
+      },
+      {
+        "id": "d",
+        "text": "A disk queue buffering dirty filesystem blocks"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "On a TLB hit, the CPU avoids walking multi-level page tables in main memory.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "66cb78023397a274dec3be1616161747d0f6d9f807f6ec3612b88525ce99c7b5",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-memory-management-medium-002",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Memory Management",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between internal fragmentation and external fragmentation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They are identical terms for memory leaks"
+      },
+      {
+        "id": "b",
+        "text": "Internal is wasted space inside an allocated block/page; external is free space scattered in small non-contiguous gaps between allocations"
+      },
+      {
+        "id": "c",
+        "text": "Internal occurs only on SSDs while external occurs only in RAM"
+      },
+      {
+        "id": "d",
+        "text": "External happens inside fixed-size pages while internal happens only in segmentation"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Paging eliminates external fragmentation but introduces internal fragmentation in the final page of an allocation.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "09f6a509bb35754670130dcfb5df69095a0726bc9b1f37c3147cebeb29a1eb4d",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-memory-management-medium-003",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Memory Management",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is Belady's anomaly in page replacement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increasing the number of allocated physical frames can paradoxically cause *more* page faults under FIFO replacement"
+      },
+      {
+        "id": "b",
+        "text": "LRU always runs slower than FIFO on sequential scans"
+      },
+      {
+        "id": "c",
+        "text": "Doubling TLB size slows down context switches"
+      },
+      {
+        "id": "d",
+        "text": "Increasing swap space deletes active pages"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Stack algorithms like LRU and Optimal (MIN) are immune to Belady's anomaly, whereas FIFO is not.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ae80ba375df955310869e49aaaa0ca5fda40c38b3554c74b686b88727bbbdc4d",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-memory-management-medium-004",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Memory Management",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do modern 64-bit operating systems use multi-level page tables instead of a single flat page table?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Flat page tables cannot store permission bits"
+      },
+      {
+        "id": "b",
+        "text": "Multi-level tables require no TLB"
+      },
+      {
+        "id": "c",
+        "text": "Multi-level tables eliminate page faults permanently"
+      },
+      {
+        "id": "d",
+        "text": "A flat table covering a huge sparse virtual address space would waste gigabytes per process; multi-level tables allocate page-table pages only for mapped regions"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Hierarchical page tables turn unused address ranges into null top-level entries.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "faabc3846764717c9d3c7ac10be5c8e72bb87c780c80e34b6821ec88daccc77e",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-cpu-scheduling-medium-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "CPU Scheduling",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which scheduling algorithm minimizes average waiting time for a known set of job burst times?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Priority scheduling without aging"
+      },
+      {
+        "id": "b",
+        "text": "Round Robin with small quantum"
+      },
+      {
+        "id": "c",
+        "text": "Shortest Job First (SJF) / Shortest Remaining Time First (SRTF)"
+      },
+      {
+        "id": "d",
+        "text": "First-Come, First-Served (FCFS)"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Executing shorter jobs first keeps fewer jobs waiting behind long bursts, though exact burst times must be estimated in practice.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fb07b60a5ce23b50627e49b60992613d75251fccf5f4df680ee290e21b6da440",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-cpu-scheduling-medium-002",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "CPU Scheduling",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a Multi-Level Feedback Queue (MLFQ) scheduler favor interactive jobs without knowing burst lengths ahead of time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It permanently pins all jobs to the lowest queue"
+      },
+      {
+        "id": "b",
+        "text": "New jobs start at high priority with short quanta; CPU-bound jobs demote downward after using full quanta while I/O-bound jobs stay high"
+      },
+      {
+        "id": "c",
+        "text": "It disables preemption for CPU-bound processes"
+      },
+      {
+        "id": "d",
+        "text": "It inspects source code comments for hints"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "MLFQ learns task behavior dynamically and often adds periodic priority boosts to prevent starvation.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "366a148e5d97b8be4c81f0fbd12a9dee0d20d0f1fa79f761fb400203c5d8aaf4",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-synchronization-medium-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Synchronization",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a counting semaphore differ from a mutex?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A mutex cannot block a waiting thread"
+      },
+      {
+        "id": "b",
+        "text": "A semaphore executes without atomic hardware instructions"
+      },
+      {
+        "id": "c",
+        "text": "A counting semaphore maintains an integer count allowing up to N threads to access a resource pool and has no strict thread ownership; a mutex is binary with ownership"
+      },
+      {
+        "id": "d",
+        "text": "A semaphore only works across different machines over TCP"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Semaphores generalize mutual exclusion to signaling and bounded resource pools (e.g., producer-consumer).",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "59decb576e776ff35af7121a3f7f14a9d519475c679da1ac0ba8b9508034db47",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-synchronization-medium-002",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Synchronization",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is priority inversion?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A deadlock between two equal-priority daemons"
+      },
+      {
+        "id": "b",
+        "text": "A scheduler running threads in reverse PID order"
+      },
+      {
+        "id": "c",
+        "text": "A thread voluntarily dropping its priority to zero"
+      },
+      {
+        "id": "d",
+        "text": "A high-priority task is blocked waiting for a lock held by a low-priority task, which itself is preempted by a medium-priority task"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Priority inheritance mitigates this by temporarily boosting the lock holder's priority to match the blocked high-priority waiter.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1c32c2d2034ec0bd04d4f5202dd3a884eb7d761f43f0249031d479f8a7e8ba13",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-deadlock-medium-002",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Deadlock",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does imposing a strict global lock acquisition ordering prevent deadlock?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It breaks the circular wait Coffman condition"
+      },
+      {
+        "id": "b",
+        "text": "It breaks the mutual exclusion condition"
+      },
+      {
+        "id": "c",
+        "text": "It eliminates all context switches"
+      },
+      {
+        "id": "d",
+        "text": "It allows multiple writers inside critical sections"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "If every thread acquires locks in strictly increasing ID order, no cycle can ever form in the wait-for graph.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "67b3b35378df46c20f5f501f3eddbc69b0ad3125d3745a5f26765af659cf3567",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-deadlock-medium-003",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Deadlock",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the main requirement of the Banker's Algorithm for deadlock avoidance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disabling virtual memory paging"
+      },
+      {
+        "id": "b",
+        "text": "Knowing the maximum resource demand of every process in advance to check whether granting a request leaves the system in a safe state"
+      },
+      {
+        "id": "c",
+        "text": "Allowing only one process to exist in the system"
+      },
+      {
+        "id": "d",
+        "text": "Killing the newest process every 10 seconds"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "While theoretically sound, advance knowledge of max claims makes it impractical for general-purpose OSes.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1b9c3b9528b756e14dca988503ca2379d61299a5bea0efd2bf678473faa30586",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-file-systems-medium-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "File Systems",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between a hard link and a symbolic (soft) link in Unix?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Symbolic links share the exact same inode number as the target"
+      },
+      {
+        "id": "b",
+        "text": "Hard links work across different mounted filesystems while symlinks cannot"
+      },
+      {
+        "id": "c",
+        "text": "Deleting the original filename immediately invalidates hard links"
+      },
+      {
+        "id": "d",
+        "text": "A hard link is another directory entry pointing to the same inode; a symbolic link is a separate file storing a pathname target"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A file's data blocks persist until its inode's hard-link count drops to zero and no process holds it open.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2fdd7ab9d33e1a08f02b83846e6137089215401b89f252dc346e90dfce712875",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-file-systems-medium-002",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "File Systems",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What problem does journaling solve in file systems like ext4 or NTFS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It eliminates the need for permissions checks"
+      },
+      {
+        "id": "b",
+        "text": "It doubles maximum RAM capacity"
+      },
+      {
+        "id": "c",
+        "text": "It preserves filesystem metadata (or data) consistency across sudden crashes by recording intended updates in a log before applying them"
+      },
+      {
+        "id": "d",
+        "text": "It converts HDD platters into solid-state memory"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "After a crash, replaying the journal quickly restores consistent metadata instead of scanning the entire disk with fsck.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "87b2d017c581f508cd99c8ab0ce5cb593244e57257ac4153906e7dede0a79656",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-virtual-memory-hard-002",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Virtual Memory",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does the Working Set model help an OS prevent thrashing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It estimates the set of pages actively referenced within a recent time window Δ and ensures each runnable process receives enough frames, suspending others if total demand exceeds RAM"
+      },
+      {
+        "id": "b",
+        "text": "It disables swap space and kills the kernel"
+      },
+      {
+        "id": "c",
+        "text": "It forces every process to share one stack"
+      },
+      {
+        "id": "d",
+        "text": "It pins every single page of all processes permanently in RAM"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Limiting multiprogramming degree to keep Σ WS_i <= physical frames prevents constant page-fault storms.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f4976b92942bf9a2dfdd8e6df00283dd3363e12acbd1eac055d483dd780527f1",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-virtual-memory-hard-003",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Virtual Memory",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does the Clock (Second-Chance) page replacement algorithm approximate LRU cheaply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It requires a B+ tree inside the CPU cache"
+      },
+      {
+        "id": "b",
+        "text": "It scans frames in a circular buffer clearing reference bits of recently used pages once and evicting the first page found with reference bit 0"
+      },
+      {
+        "id": "c",
+        "text": "It sorts all RAM bytes by timestamp on every memory read"
+      },
+      {
+        "id": "d",
+        "text": "It replaces pages strictly in random order"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Using a single hardware-set reference bit avoids maintaining an exact timestamped LRU list on every access.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d2603222d69ed32fe9c705f089e31b187191dfbabb36b62db0aecacbeb4f158d",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-virtual-memory-hard-004",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Virtual Memory",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What causes TLB shootdown on a multicore processor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When one core modifies or unmaps a shared page-table entry, it must send inter-processor interrupts (IPIs) telling other cores executing the same address space to invalidate stale TLB entries"
+      },
+      {
+        "id": "b",
+        "text": "When a single-core CPU runs out of registers"
+      },
+      {
+        "id": "c",
+        "text": "When a thread calls sleep(1)"
+      },
+      {
+        "id": "d",
+        "text": "When disk DMA bypasses the page cache"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "TLB shootdowns ensure memory coherency across cores but carry significant synchronization cost at high core counts.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d75c935616107f778de0a8cb69ccbaf5a48b9eb1e1d9d8e29bc3206f6d2459d9",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-virtual-memory-hard-005",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Virtual Memory",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the Effective Access Time (EAT) formula for a system with TLB hit ratio h, TLB lookup time t, and memory access time m (ignoring page faults)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "t + h * m"
+      },
+      {
+        "id": "b",
+        "text": "2m - h * t"
+      },
+      {
+        "id": "c",
+        "text": "h * t + (1 - h) * m"
+      },
+      {
+        "id": "d",
+        "text": "h * (t + m) + (1 - h) * (t + 2m)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A hit takes one TLB lookup plus one RAM read (t + m); a miss takes TLB lookup plus page-table read plus data read (t + 2m).",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fad5800a44fc0879d9df6a8db1b186d0c24c00024fcc8e0063b99eeddea4eb29",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-synchronization-hard-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Synchronization",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a spinlock compare to a sleeping (blocking) mutex on a multicore system?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Spinlocks cannot protect kernel data structures"
+      },
+      {
+        "id": "b",
+        "text": "A spinlock is strictly optimal on a single-core CPU without preemption"
+      },
+      {
+        "id": "c",
+        "text": "A spinlock busy-waits in a loop avoiding context-switch overhead for very short critical sections, whereas a mutex sleeps and yields the CPU for longer waits"
+      },
+      {
+        "id": "d",
+        "text": "A mutex always uses more CPU cycles while waiting than a spinlock"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Spinning wastes cycles if the holder is preempted or holds the lock long, so spinlocks suit tiny non-preemptible critical sections.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ef3bfb090a9562f69cd6c1c693b3e22dbd367eb7b65b6e8ca137e53d82f30b70",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-synchronization-hard-002",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Synchronization",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the ABA problem in lock-free programming using Compare-And-Swap (CAS)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Two threads deadlocking on a mutex hierarchy"
+      },
+      {
+        "id": "b",
+        "text": "A shared location changes from A to B and back to A between read and CAS, causing CAS to succeed even though intermediate state changed"
+      },
+      {
+        "id": "c",
+        "text": "A cache line bouncing between cores forever"
+      },
+      {
+        "id": "d",
+        "text": "An integer overflowing past 64 bits"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Tagged pointers (version counters) or hazard pointers prevent CAS from misinterpreting recycled addresses.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d55e8b39e1fa7976978062bceddb1778ded2a49f0ecec560a9642938b4ce791d",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-synchronization-hard-003",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Synchronization",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is 'false sharing' on multicore CPUs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A race condition caused by missing mutex locks"
+      },
+      {
+        "id": "b",
+        "text": "Reading uninitialized heap memory from another process"
+      },
+      {
+        "id": "c",
+        "text": "Two threads on different cores modify independent variables that happen to reside on the same CPU cache line, triggering repeated cache-coherency invalidations"
+      },
+      {
+        "id": "d",
+        "text": "Two processes accidentally sharing the same PID"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Aligning or padding hot per-thread variables to cache-line boundaries (typically 64 bytes) eliminates false sharing.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a036f4e5df42664ecaea49aea366758f7a2f930892cc91e04695afe2ec93de19",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-synchronization-hard-004",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Synchronization",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do hardware atomic operations like Compare-And-Swap or Test-and-Set require special CPU support instead of plain C load/store?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Atomic ops bypass RAM completely and use disk"
+      },
+      {
+        "id": "b",
+        "text": "Plain loads cannot read integers larger than 8 bits"
+      },
+      {
+        "id": "c",
+        "text": "C compilers forbid reading global variables inside loops"
+      },
+      {
+        "id": "d",
+        "text": "They execute the read-modify-write atomically across cores using cache-coherency protocols or bus locks, preventing interleaved updates"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Without atomic RMW instructions, two cores could simultaneously observe lock==0 and both enter the critical section.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "28e654b8ab13f1e6057ed2e9564412b378251fd27817e25de36c25b4dd66bb1d",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-kernel-scheduling-hard-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Kernel & Scheduling",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the core idea behind Linux's Completely Fair Scheduler (CFS)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Track each task's virtual runtime (vruntime) weighted by nice value and always pick the runnable task with the smallest vruntime (traditionally from a red-black tree)"
+      },
+      {
+        "id": "b",
+        "text": "Run tasks strictly in alphabetical order of executable name"
+      },
+      {
+        "id": "c",
+        "text": "Give every process an immutable 1-second slice regardless of load"
+      },
+      {
+        "id": "d",
+        "text": "Execute only real-time threads and ignore normal tasks"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "CFS aims to approximate ideal fair CPU sharing across runnable tasks with O(log n) selection.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "33da8ffa4a9c5d13e4f8c3980cca1e84d33d9ec519f2c10d02020248d44c9161",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-kernel-scheduling-hard-002",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Kernel & Scheduling",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does user-level threading (M:1) differ from kernel-level threading (1:1)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1:1 threads cannot share heap memory"
+      },
+      {
+        "id": "b",
+        "text": "M:1 threads switch cheaply in user space without syscalls, but one blocking syscall blocks the whole process and cannot use multiple cores; 1:1 supports true parallelism and independent blocking"
+      },
+      {
+        "id": "c",
+        "text": "M:1 requires kernel patches for every thread creation"
+      },
+      {
+        "id": "d",
+        "text": "M:1 runs on multiple CPU cores simultaneously while 1:1 runs on one core"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Most modern OSes use 1:1 native threads, while runtimes layer M:N green threads/coroutines on top for massive concurrency.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c0795649a387fc538909366a1bb693d487425ea9313a3b0ef7ac055294b5ad91",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-i-o-hardware-hard-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "I/O & Hardware",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What advantage does Direct Memory Access (DMA) provide over programmed I/O (PIO)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DMA encrypts all PCIe transfers using RSA-4096"
+      },
+      {
+        "id": "b",
+        "text": "DMA bypasses virtual memory permissions for arbitrary user code"
+      },
+      {
+        "id": "c",
+        "text": "DMA eliminates the need for RAM completely"
+      },
+      {
+        "id": "d",
+        "text": "A DMA controller transfers bulk data directly between an I/O device and RAM without tying up the CPU for every byte/word, raising an interrupt only upon completion"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Offloading bulk copying frees CPU cores to execute useful computation during disk or network transfers.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e8437c945052fda31bca13ddd050303861133b04c5d955c9fd2ab0609afec0f7",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-i-o-hardware-hard-002",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "I/O & Hardware",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Linux, what key advantage does `epoll` have over `select()` for handling tens of thousands of mostly idle sockets?",
+    "options": [
+      {
+        "id": "a",
+        "text": "epoll requires no TCP handshake"
+      },
+      {
+        "id": "b",
+        "text": "select() works only on UDP sockets"
+      },
+      {
+        "id": "c",
+        "text": "epoll tracks readiness in kernel space via callbacks so waiting scales with the number of *active* events O(ready), avoiding O(N) descriptor-set scanning on every call"
+      },
+      {
+        "id": "d",
+        "text": "epoll automatically spawns a thread per socket"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Avoiding linear rescans and per-call fd_set copying enables C10K-scale event loops.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e58ba105688cfafd29f8a246bea042f11115f47430e682d2e089476b2713598e",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-file-systems-hard-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "File Systems",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is a copy-on-write filesystem (e.g., ZFS or Btrfs) immune to certain partial-write corruption scenarios?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Updates are written to new unallocated blocks and committed atomically by updating the root tree pointer, leaving the previous consistent state intact until commit completes"
+      },
+      {
+        "id": "b",
+        "text": "It stores only one file per partition"
+      },
+      {
+        "id": "c",
+        "text": "It forbids deleting files"
+      },
+      {
+        "id": "d",
+        "text": "It disables disk caches on all hardware"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Atomic root-pointer swaps also make instant zero-copy snapshots straightforward.",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "be81a9d41f4d6404b9f482a95c823107b0e5d3f924ef47be46d5e9ef48b71e5c",
+    "is_active": true
+  },
+  {
+    "id": "operating-systems-memory-management-hard-001",
+    "version": 1,
+    "skill": "Operating Systems",
+    "skill_normalized": "operating systems",
+    "secondary_skills": [],
+    "topic": "Memory Management",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a system with an inverted page table, what determines the total size of the page table?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Always fixed at 4 KB per CPU core"
+      },
+      {
+        "id": "b",
+        "text": "The number of physical RAM frames, rather than the number of virtual pages across all processes"
+      },
+      {
+        "id": "c",
+        "text": "The total disk swap size multiplied by active PIDs"
+      },
+      {
+        "id": "d",
+        "text": "The number of open files in the kernel"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Because there is one entry per physical frame across the whole machine, inverted tables stay compact for huge 64-bit virtual address spaces (using hashing for lookup).",
+    "career_roles": [
+      "Cybersecurity Analyst",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8059b3407aa87d15648b5eea7674d6150637486cb646efb42c726ad65aedea70",
+    "is_active": true
+  }
+]

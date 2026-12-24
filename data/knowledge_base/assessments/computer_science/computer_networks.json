@@ -1,0 +1,2072 @@
+[
+  {
+    "id": "computer-networks-osi-model-easy-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "OSI Model",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "At which layer of the OSI model do IP addresses operate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Layer 2 (Data Link)"
+      },
+      {
+        "id": "b",
+        "text": "Layer 3 (Network)"
+      },
+      {
+        "id": "c",
+        "text": "Layer 7 (Application)"
+      },
+      {
+        "id": "d",
+        "text": "Layer 1 (Physical)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "IP handles logical addressing and routing at the Network layer (Layer 3).",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "3a7db5eaa6af16de8d10e475958f2695834ddb1cb9137393135567402b05a664",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-tcp-vs-udp-medium-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "TCP vs UDP",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is UDP commonly preferred over TCP for live voice or video conferencing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "UDP encrypts payloads automatically"
+      },
+      {
+        "id": "b",
+        "text": "TCP cannot traverse NAT"
+      },
+      {
+        "id": "c",
+        "text": "UDP guarantees lossless delivery"
+      },
+      {
+        "id": "d",
+        "text": "UDP avoids retransmission and head-of-line blocking delays where timely packets matter more than perfection"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Real-time media tolerates minor packet loss better than stalling for TCP retransmissions.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "0da10f776e058993a6d68b938d4366b1e70d91c36b4aa05f18be3ce26518f53f",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-tcp-handshake-hard-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "TCP Handshake",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the exact sequence of control flags in a standard TCP three-way handshake?",
+    "options": [
+      {
+        "id": "a",
+        "text": "FIN -> ACK -> SYN"
+      },
+      {
+        "id": "b",
+        "text": "ACK -> SYN -> FIN"
+      },
+      {
+        "id": "c",
+        "text": "SYN -> SYN-ACK -> ACK"
+      },
+      {
+        "id": "d",
+        "text": "SYN -> ACK -> RST"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Client sends SYN, server replies SYN-ACK, client completes with ACK.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "7ae18dee7770b5d04f7f86394922250f6928e9282d9bf02912216e9afe212a18",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-osi-model-easy-002",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "OSI Model",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which OSI layer is responsible for end-to-end process communication using port numbers (e.g., TCP and UDP)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Layer 4 (Transport)"
+      },
+      {
+        "id": "b",
+        "text": "Layer 3 (Network)"
+      },
+      {
+        "id": "c",
+        "text": "Layer 2 (Data Link)"
+      },
+      {
+        "id": "d",
+        "text": "Layer 5 (Session)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Transport protocols multiplex and demultiplex application streams via source and destination ports.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1903ad77e81f5f971b9fb9cea18c95529f96a2ae1b0e5e17efa3269d25c497cd",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-osi-model-easy-003",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "OSI Model",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "At which OSI layer do MAC addresses and Ethernet switches primarily operate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Layer 3 (Network)"
+      },
+      {
+        "id": "b",
+        "text": "Layer 2 (Data Link)"
+      },
+      {
+        "id": "c",
+        "text": "Layer 7 (Application)"
+      },
+      {
+        "id": "d",
+        "text": "Layer 1 (Physical)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Ethernet switches forward frames on a local network segment based on destination MAC addresses.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f9edea22a3441c21b7d2cf9f6963d7f6f332cade8a77742945a4fb39e4f754f5",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-addressing-easy-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Addressing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How many bits are in an IPv4 address versus an IPv6 address?",
+    "options": [
+      {
+        "id": "a",
+        "text": "32 bits for IPv4 and 64 bits for IPv6"
+      },
+      {
+        "id": "b",
+        "text": "16 bits for IPv4 and 64 bits for IPv6"
+      },
+      {
+        "id": "c",
+        "text": "48 bits for IPv4 and 128 bits for IPv6"
+      },
+      {
+        "id": "d",
+        "text": "32 bits for IPv4 and 128 bits for IPv6"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "IPv6 expands address space dramatically from ~4.3 billion to ~3.4 × 10^38 addresses.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "48ae0c7fe1e671e5e5f60e06b43e70fadddd6815259d81f5598526be6aa6f734",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-addressing-easy-002",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Addressing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary purpose of DNS (Domain Name System)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Encrypting HTTP bodies between browser and server"
+      },
+      {
+        "id": "b",
+        "text": "Assigning MAC addresses to Ethernet NICs"
+      },
+      {
+        "id": "c",
+        "text": "Translating human-readable domain names into IP addresses (and related records)"
+      },
+      {
+        "id": "d",
+        "text": "Compressing images before download"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "DNS acts as the distributed directory mapping names like example.com to IP addresses.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a70dc7c5702d5aee06303ffee81f25fd20e0d37b673058731ce50db93a47a6e8",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-addressing-easy-003",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Addressing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which protocol dynamically assigns IP addresses, subnet masks, and default gateways to hosts joining a network?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DHCP"
+      },
+      {
+        "id": "b",
+        "text": "ARP"
+      },
+      {
+        "id": "c",
+        "text": "ICMP"
+      },
+      {
+        "id": "d",
+        "text": "DNS"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "DHCP automates host network configuration so devices do not require manual static addressing.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8974768d54e9513d90f6557128dc4592174fec895284ade72683e3eb23c1bb9d",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-addressing-easy-004",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Addressing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the role of ARP (Address Resolution Protocol) on an IPv4 LAN?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Checking TCP port reachability across the internet"
+      },
+      {
+        "id": "b",
+        "text": "Resolving a known local IPv4 address to its corresponding Layer 2 MAC address"
+      },
+      {
+        "id": "c",
+        "text": "Mapping domain names to public IPv6 addresses"
+      },
+      {
+        "id": "d",
+        "text": "Establishing encrypted VPN tunnels"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Hosts broadcast an ARP request to learn the link-layer MAC address for an IPv4 neighbor.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1e26826f81848643e8463456dc9084d5b8574c4faa17986d567bfa31bcb9132a",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-http-easy-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "HTTP",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which HTTP status code indicates that a requested resource was not found on the server?",
+    "options": [
+      {
+        "id": "a",
+        "text": "404 Not Found"
+      },
+      {
+        "id": "b",
+        "text": "401 Unauthorized"
+      },
+      {
+        "id": "c",
+        "text": "500 Internal Server Error"
+      },
+      {
+        "id": "d",
+        "text": "301 Moved Permanently"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "4xx codes signify client-side request issues; 404 means no matching resource exists at the URL.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "efa1b6b6b743de92e95638128a254f3720a75a7ddaf788e8d003ee9661a8c261",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-http-easy-002",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "HTTP",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which HTTP status code family indicates a server-side failure while handling a valid request?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3xx"
+      },
+      {
+        "id": "b",
+        "text": "4xx"
+      },
+      {
+        "id": "c",
+        "text": "2xx"
+      },
+      {
+        "id": "d",
+        "text": "5xx (e.g., 500, 502, 503)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "5xx responses signal errors on the server or upstream gateway.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e4327d0dd380401f2969bcb4a80dfadd1e6fe5e847d13ad085025d70eb0ab674",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-http-easy-003",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "HTTP",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which HTTP method is defined as safe and idempotent for retrieving a resource representation without side effects?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CONNECT"
+      },
+      {
+        "id": "b",
+        "text": "POST"
+      },
+      {
+        "id": "c",
+        "text": "GET"
+      },
+      {
+        "id": "d",
+        "text": "PATCH"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "GET requests retrieve data and should not mutate server state.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8a362816aedb168e133b869a3c5d2ec3964865654242f7a98a5c4533d7a5ccc8",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-http-easy-004",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "HTTP",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What default TCP port is used by HTTPS (HTTP over TLS)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "80"
+      },
+      {
+        "id": "b",
+        "text": "443"
+      },
+      {
+        "id": "c",
+        "text": "22"
+      },
+      {
+        "id": "d",
+        "text": "53"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Plain HTTP uses port 80; HTTPS defaults to port 443.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9923a1a3b9d4594c44058757dcc7c3052ff40886e075d93717d90019e6a1ab33",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-security-easy-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What core security properties does TLS provide for HTTPS connections?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatic SQL injection immunity"
+      },
+      {
+        "id": "b",
+        "text": "Unlimited bandwidth across routers"
+      },
+      {
+        "id": "c",
+        "text": "Confidentiality (encryption), integrity (tamper detection), and server authentication"
+      },
+      {
+        "id": "d",
+        "text": "Guaranteed zero packet loss"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "TLS encrypts traffic, authenticates endpoints with certificates, and validates record MACs/AEAD tags.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d1ed9174aa83c0061f73b092f0f657154529694b8a8fe2ac56490aef2c9e3a64",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-transport-layer-easy-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Transport Layer",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which protocol does the `ping` utility use to test host reachability and round-trip time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SMTP"
+      },
+      {
+        "id": "b",
+        "text": "TCP"
+      },
+      {
+        "id": "c",
+        "text": "UDP"
+      },
+      {
+        "id": "d",
+        "text": "ICMP (Echo Request / Echo Reply)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "ICMP provides network-layer diagnostic and error messaging.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6634677b0b69f8d68f5a873975e08f68df561c7c1925b3ea92d3b2bfca636a4b",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-routing-easy-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Routing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the role of a default gateway in a host's routing configuration?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is the local router IP to which packets are sent when the destination lies outside the local subnet"
+      },
+      {
+        "id": "b",
+        "text": "It stores cached HTML pages for the subnet"
+      },
+      {
+        "id": "c",
+        "text": "It replaces TLS certificates for internal apps"
+      },
+      {
+        "id": "d",
+        "text": "It assigns DNS records to external domains"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Non-local traffic must be forwarded via the default gateway router.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b5086194cf175a8c1273b0e48b155b6c8af0a3fa9616258659d55d5340b1a41e",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-application-layer-easy-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Application Layer",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which default port is used by SSH (Secure Shell) for encrypted remote terminal access?",
+    "options": [
+      {
+        "id": "a",
+        "text": "25"
+      },
+      {
+        "id": "b",
+        "text": "22"
+      },
+      {
+        "id": "c",
+        "text": "443"
+      },
+      {
+        "id": "d",
+        "text": "21"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "SSH typically listens on TCP port 22, replacing unencrypted Telnet (23).",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "634259727a1ab6c19f9f83dbf8dc664996d1a5cf8544596c62be2038a86353be",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-subnetting-medium-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Subnetting",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How many *usable* host IPv4 addresses are available in a `/24` subnet (255.255.255.0)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "252"
+      },
+      {
+        "id": "b",
+        "text": "256"
+      },
+      {
+        "id": "c",
+        "text": "255"
+      },
+      {
+        "id": "d",
+        "text": "254"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A /24 has 2^8 = 256 addresses; excluding the network and broadcast addresses leaves 254 usable host IPs.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cfbdb590f136080831b2dce50451fa5389e0b635d0bda302cf093b9cc25bf285",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-subnetting-medium-002",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Subnetting",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the subnet mask corresponding to CIDR prefix `/26`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "255.255.255.128"
+      },
+      {
+        "id": "b",
+        "text": "255.255.255.224"
+      },
+      {
+        "id": "c",
+        "text": "255.255.255.192"
+      },
+      {
+        "id": "d",
+        "text": "255.255.255.240"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "26 leading 1-bits leave 2 bits in the last octet: 128 + 64 = 192.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "44a94d855e7101a912bd3ec8f548f8b382cc2baef3cb7aa975c7c85cde29aa95",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-nat-medium-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "NAT",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does NAPT (Network Address Port Translation / PAT) allow many private LAN devices to share one public IPv4 address?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It rewrites each outbound flow's source IP and source port, tracking the mapping in a translation table to route replies back correctly"
+      },
+      {
+        "id": "b",
+        "text": "It encrypts private IPs inside DNS queries"
+      },
+      {
+        "id": "c",
+        "text": "It assigns each device a unique MAC address on the public internet"
+      },
+      {
+        "id": "d",
+        "text": "It merges all devices' packets into one TCP stream"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "By mapping (private IP, port) <-> (public IP, ephemeral port), routers multiplex thousands of private connections.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "248fcc35beade5f595405ee8af84aae96e68dc80cea81daadc84fc4259a560b3",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-tcp-medium-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "TCP",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of TCP's TIME_WAIT state after closing a connection?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Allowing firewalls to inspect TLS plaintext"
+      },
+      {
+        "id": "b",
+        "text": "Ensuring delayed duplicate packets from the old connection do not corrupt a new connection reusing the same 4-tuple and guaranteeing the final ACK can be retransmitted if lost"
+      },
+      {
+        "id": "c",
+        "text": "Compressing remaining application data before exit"
+      },
+      {
+        "id": "d",
+        "text": "Waiting for DNS cache expiration"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "TIME_WAIT typically lasts 2 × MSL (Maximum Segment Lifetime) on the endpoint performing the active close.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "728f560aa724303688481de0e3bdce0ee92bfba3157c2ea415b25423446ff0fc",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-tcp-medium-002",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "TCP",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does TCP flow control differ from TCP congestion control?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Flow control prevents a sender from overwhelming the receiver's buffer (via rwnd); congestion control prevents overwhelming the intermediate network (via cwnd)"
+      },
+      {
+        "id": "b",
+        "text": "Flow control applies only to UDP while congestion control applies to TCP"
+      },
+      {
+        "id": "c",
+        "text": "Congestion control uses receiver buffer size while flow control measures router CPU"
+      },
+      {
+        "id": "d",
+        "text": "They are identical names for the 3-way handshake"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A TCP sender caps in-flight bytes at min(rwnd, cwnd).",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6f2439269dce5b80d5462d587068c25f5a0cb6d4b3e5df5aee0d3b5ab06884d9",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-tcp-medium-003",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "TCP",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is a TCP connection uniquely identified by a 4-tuple?",
+    "options": [
+      {
+        "id": "a",
+        "text": "TCP does not include IP addresses in routing"
+      },
+      {
+        "id": "b",
+        "text": "A 4-tuple is required for MAC address forwarding"
+      },
+      {
+        "id": "c",
+        "text": "Two clients can never share the same destination port 443"
+      },
+      {
+        "id": "d",
+        "text": "(source IP, source port, destination IP, destination port) allows multiple concurrent connections between the same client and server"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Distinct client ephemeral ports distinguish concurrent sessions hitting the same server IP:port.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "63da56189a2dbb91b503cc75a37182fc5746000c64c6f06f394afbe4286a7725",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-http-medium-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "HTTP",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the key architectural improvement of HTTP/2 over HTTP/1.1?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Requiring one fresh TCP connection per image"
+      },
+      {
+        "id": "b",
+        "text": "Replacing TCP with raw Ethernet frames"
+      },
+      {
+        "id": "c",
+        "text": "Binary framing with multiplexing allows multiple concurrent requests and responses over a single TCP connection without HTTP-level head-of-line blocking"
+      },
+      {
+        "id": "d",
+        "text": "Disabling TLS encryption by default"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "HTTP/2 also adds HPACK header compression and stream prioritization.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "33804de537c76b8efb7dd4a7303dac052def1c5d82a320f7806f106669e0076f",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-http-medium-002",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "HTTP",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary difference between HTTP 301 (Moved Permanently) and HTTP 302 (Found / Temporary Redirect)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "301 encrypts the target URL while 302 does not"
+      },
+      {
+        "id": "b",
+        "text": "301 signals a permanent move that browsers and search engines may cache long-term; 302 signals a temporary redirect"
+      },
+      {
+        "id": "c",
+        "text": "302 deletes cookies automatically"
+      },
+      {
+        "id": "d",
+        "text": "301 only works for POST requests"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Using 302 avoids stale permanent caches when a redirect is temporary.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0e2c4f32d611e91c32b3c947c70ce4407d261198da37599eb0783f21437eb58c",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-http-medium-003",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "HTTP",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does CORS (Cross-Origin Resource Sharing) control in web browsers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Whether TLS 1.3 certificates are trusted"
+      },
+      {
+        "id": "b",
+        "text": "How TCP segments are reordered on the wire"
+      },
+      {
+        "id": "c",
+        "text": "Whether scripts loaded from one origin (scheme + host + port) are permitted to read responses from a different origin via server-sent HTTP headers"
+      },
+      {
+        "id": "d",
+        "text": "How fast DNS records propagate across ISPs"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "CORS relaxes the browser's Same-Origin Policy safely when servers explicitly opt in (e.g., Access-Control-Allow-Origin).",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ad7a8122aed4b8f34f59628b968e76cbfec6953776b4447f9537a918f67a6432",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-http-medium-004",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "HTTP",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of an `ETag` HTTP header?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disabling browser JavaScript execution"
+      },
+      {
+        "id": "b",
+        "text": "Storing OAuth bearer tokens in plaintext"
+      },
+      {
+        "id": "c",
+        "text": "Setting the maximum TCP segment size"
+      },
+      {
+        "id": "d",
+        "text": "Acting as a version identifier for conditional requests (`If-None-Match`) so servers can return `304 Not Modified` without resending unchanged bodies"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "ETags save bandwidth by validating cached responses cheaply.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d4ff6d2f27e831762ebce73cd697b79a69f7e7a5dbb8ead24986c4cc4cb85047",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-dns-medium-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "DNS",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between a DNS `A` record and a `CNAME` record?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An A record maps a domain directly to an IPv4 address; a CNAME aliases a domain name to another canonical domain name"
+      },
+      {
+        "id": "b",
+        "text": "A records are for IPv6 while CNAME records are for IPv4"
+      },
+      {
+        "id": "c",
+        "text": "CNAME records store mail server priorities"
+      },
+      {
+        "id": "d",
+        "text": "A records cannot be cached"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Resolving a CNAME requires following the target name to obtain its A/AAAA record.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "602b0ee066c7a601e03c123f87f7e842db6584223421eda2d5009c3ec9320222",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-dns-medium-002",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "DNS",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does a DNS record's TTL (Time To Live) specify?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The expiration date of a domain registration"
+      },
+      {
+        "id": "b",
+        "text": "How many seconds recursive resolvers and clients may cache the record before re-querying authoritative servers"
+      },
+      {
+        "id": "c",
+        "text": "The encryption key rotation interval"
+      },
+      {
+        "id": "d",
+        "text": "The maximum number of router hops before a packet drops"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Lower TTL speeds up failover propagation at the cost of higher DNS query load.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d84b5812200094ae4ae34d3351f56d10012252577b6cd794bb7baa8c41654824",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-tls-medium-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "TLS",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does TLS use asymmetric cryptography during the handshake and symmetric cryptography for bulk data transfer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Symmetric keys are publicly broadcast in plaintext"
+      },
+      {
+        "id": "b",
+        "text": "Symmetric encryption cannot protect HTTP headers"
+      },
+      {
+        "id": "c",
+        "text": "Asymmetric encryption only works over UDP"
+      },
+      {
+        "id": "d",
+        "text": "Asymmetric crypto solves key exchange and authentication without a pre-shared secret, while symmetric ciphers are orders of magnitude faster for encrypting payload streams"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "This hybrid design combines secure key establishment with high-throughput record encryption.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8168ff550d5d03ab2543d2f5eeedea0c7c5530f9ae825e85dfbb2b993d2b0115",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-switching-medium-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Switching",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary purpose of a VLAN (Virtual LAN)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Doubling the physical clock speed of Ethernet cables"
+      },
+      {
+        "id": "b",
+        "text": "Replacing IPv4 with MAC-only routing globally"
+      },
+      {
+        "id": "c",
+        "text": "Logically partitioning a physical switch infrastructure into separate broadcast domains for security, traffic isolation, and organization"
+      },
+      {
+        "id": "d",
+        "text": "Eliminating the need for firewalls between the LAN and internet"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Hosts in different VLANs cannot communicate directly at Layer 2 and require a router or Layer 3 switch.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ccf41183dba1b09db116d1b8b272b2e2d0d9990df77e5af15aeae774c4d04df7",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-tcp-hard-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "TCP",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In classic TCP Reno congestion control, how does the congestion window (`cwnd`) grow during Slow Start versus Congestion Avoidance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Exponentially (+1 MSS per ACK, roughly doubling per RTT) during Slow Start, and linearly (+1 MSS per RTT) during Congestion Avoidance after reaching `ssthresh`"
+      },
+      {
+        "id": "b",
+        "text": "Fixed at 1 MSS until packet loss occurs"
+      },
+      {
+        "id": "c",
+        "text": "Randomly scaled by router MAC address"
+      },
+      {
+        "id": "d",
+        "text": "Linearly in Slow Start and exponentially in Congestion Avoidance"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Slow Start probes available capacity rapidly; AIMD (Additive Increase, Multiplicative Decrease) stabilizes around fair share.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "88d73e6a99f2ba7126dddb19d6fddc02443ead0dc79438daaf1bf177d31c4b02",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-tcp-hard-002",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "TCP",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does TCP distinguish a mild packet loss (3 duplicate ACKs) from a severe timeout (RTO) in Reno?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It ignores duplicate ACKs completely"
+      },
+      {
+        "id": "b",
+        "text": "On 3 duplicate ACKs it enters Fast Recovery, halving `cwnd` and retransmitting immediately; on RTO timeout it resets `cwnd` back to 1 MSS and restarts Slow Start"
+      },
+      {
+        "id": "c",
+        "text": "On 3 duplicate ACKs it closes the connection with RST"
+      },
+      {
+        "id": "d",
+        "text": "On timeout it doubles `cwnd` to finish faster"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Receiving duplicate ACKs proves later packets are still arriving, signaling less severe congestion than a complete stall.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c65ee84c8f44c12979d2788c3a915cdf4a91b2ed20b82da74f63344db86ae058",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-tcp-hard-003",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "TCP",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the Bandwidth-Delay Product (BDP) and why does it matter for high-speed long-distance TCP transfers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "BDP = Bandwidth × RTT represents the amount of unacknowledged data in flight needed to fully saturate the link; TCP window scaling must exceed BDP to avoid underutilization"
+      },
+      {
+        "id": "b",
+        "text": "BDP equals the maximum Ethernet MTU minus IP header"
+      },
+      {
+        "id": "c",
+        "text": "BDP measures CPU usage of TLS handshakes"
+      },
+      {
+        "id": "d",
+        "text": "BDP forces UDP packets to fragment at 576 bytes"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "If the receive/congestion window is smaller than BDP, the sender spends time idle waiting for ACKs.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8414b7923aac93afaf12882627d34b552d1c91e1c4acdfb976df476bebb856ac",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-http-quic-hard-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "HTTP & QUIC",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does HTTP/3 (over QUIC/UDP) eliminate transport-layer head-of-line blocking that still affects HTTP/2?",
+    "options": [
+      {
+        "id": "a",
+        "text": "QUIC opens 50 separate TCP connections per tab"
+      },
+      {
+        "id": "b",
+        "text": "QUIC disables encryption to save latency"
+      },
+      {
+        "id": "c",
+        "text": "QUIC removes all retransmission and accepts permanently lost HTML"
+      },
+      {
+        "id": "d",
+        "text": "QUIC multiplexes independent streams directly over UDP so packet loss on one stream pauses only that stream instead of stalling all other streams on the connection"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Because TCP enforces a single global ordered byte stream, one dropped packet stalls every HTTP/2 stream sharing that socket.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e8f370cc42d307b97cf3957734684ed3a50de5009be6e5945e7492b38adf3e87",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-tls-hard-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "TLS",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What key latency improvement does TLS 1.3 introduce over TLS 1.2 for full handshakes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It embeds DNS queries inside TCP SYN packets"
+      },
+      {
+        "id": "b",
+        "text": "It eliminates certificates entirely"
+      },
+      {
+        "id": "c",
+        "text": "It reduces the standard full handshake from 2-RTT to 1-RTT (and offers optional 0-RTT resumption) while removing legacy insecure cipher suites"
+      },
+      {
+        "id": "d",
+        "text": "It forces every connection to use RSA key transport"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Sending key shares directly in the first flight cuts one full round trip from connection setup.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a51e6a82caa1729c3edcdfdb27e2db87ad6119ec7303b156ba76f54211505aab",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-tls-hard-002",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "TLS",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does Perfect Forward Secrecy (PFS) guarantee in TLS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Certificates never expire"
+      },
+      {
+        "id": "b",
+        "text": "Compromising a server's long-term private key later does not allow decrypting previously captured session traffic because each session uses ephemeral key-exchange secrets (e.g., ECDHE)"
+      },
+      {
+        "id": "c",
+        "text": "Private keys are stored in client cookies"
+      },
+      {
+        "id": "d",
+        "text": "DDoS attacks cannot reach port 443"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Ephemeral Diffie-Hellman keys are discarded after each session, protecting historical recordings.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "29ad6cd06c254647427cba168a8a34f7a3f2522cf9760f19fe540f6729527504",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-routing-hard-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Routing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does BGP (Border Gateway Protocol) differ from interior routing protocols like OSPF?",
+    "options": [
+      {
+        "id": "a",
+        "text": "OSPF is the sole routing protocol used between ISPs worldwide"
+      },
+      {
+        "id": "b",
+        "text": "BGP uses UDP broadcasts while OSPF uses HTTP"
+      },
+      {
+        "id": "c",
+        "text": "BGP is a path-vector inter-domain protocol exchanging AS-path reachability based on policy between Autonomous Systems; OSPF is a link-state intra-domain protocol using Dijkstra's shortest path"
+      },
+      {
+        "id": "d",
+        "text": "BGP operates only inside a single Ethernet VLAN"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "BGP emphasizes administrative policy and loop prevention via AS_PATH rather than pure link cost.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "091ea7c55e1b5d205e0ae3614db767c9d1a2e1c584ef26cac672f498a30d6079",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-routing-hard-002",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Routing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Longest Prefix Match (LPM) resolve overlapping routes in an IP router's forwarding table?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It chooses whichever next-hop IP is numerically smallest"
+      },
+      {
+        "id": "b",
+        "text": "It selects the route inserted most recently"
+      },
+      {
+        "id": "c",
+        "text": "It picks the shortest prefix (0.0.0.0/0) first"
+      },
+      {
+        "id": "d",
+        "text": "It selects the matching entry with the largest CIDR prefix length (most specific subnet mask)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "For example, 10.1.2.5 matches both 10.0.0.0/8 and 10.1.2.0/24; LPM forwards via the /24 route.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "639b7fcf40f16da7f1d2a56feacc6cf31b0b51fb2fb353ac7b070f6a6b4ba15c",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-routing-hard-003",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Routing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is Anycast routing and why is it widely used for global DNS root servers and CDNs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multiple geographically dispersed servers advertise the same IP prefix via BGP so routers naturally direct each client to the topologically nearest healthy instance"
+      },
+      {
+        "id": "b",
+        "text": "A single server listens on 256 different IP addresses simultaneously"
+      },
+      {
+        "id": "c",
+        "text": "Packets are duplicated to every server on the internet"
+      },
+      {
+        "id": "d",
+        "text": "Clients manually pick a continent from a dropdown in TCP"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Anycast improves latency and absorbs DDoS/failover seamlessly at the routing layer.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5ab92470ea3dc7903a9789c555480aaf9398235b903b95c91c0e39fc6713f9d5",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-network-layer-hard-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Network Layer",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens when an IPv4 packet exceeds the MTU of an outgoing link and has the Don't Fragment (DF) bit set?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The router ignores DF and splits the packet anyway"
+      },
+      {
+        "id": "b",
+        "text": "The router drops the packet and sends back an ICMP 'Fragmentation Needed' error, enabling Path MTU Discovery (PMTUD) to reduce segment size"
+      },
+      {
+        "id": "c",
+        "text": "The destination host doubles its NIC MTU"
+      },
+      {
+        "id": "d",
+        "text": "The router compresses the payload with gzip automatically"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "PMTUD relies on those ICMP feedback messages; blocking them indiscriminately creates 'MTU black holes'.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b1af978900ebb2f85be732fcd168da2c17cf2b042ce2574bcd35c9eacabd1a39",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-dns-hard-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "DNS",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What security gap does DNSSEC close, and what does it *not* provide?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DNSSEC prevents all DDoS attacks on port 53"
+      },
+      {
+        "id": "b",
+        "text": "DNSSEC encrypts DNS queries and stops ISP visibility of queried domains"
+      },
+      {
+        "id": "c",
+        "text": "DNSSEC replaces TLS certificates on web servers"
+      },
+      {
+        "id": "d",
+        "text": "DNSSEC cryptographically signs DNS records to prevent spoofing and cache poisoning (integrity/authenticity), but does *not* encrypt DNS queries for confidentiality"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "DNS-over-HTTPS (DoH) or DNS-over-TLS (DoT) is needed for query confidentiality.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e5bb68349f3765562baef45b33191e0ed12ad035fe0eb38b16ce7bf7dcf26e8b",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-security-hard-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a TCP SYN flood attack exhaust a server, and how do SYN cookies mitigate it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SYN floods fill disk space with log files; cookies compress logs"
+      },
+      {
+        "id": "b",
+        "text": "SYN cookies block all UDP traffic on port 53"
+      },
+      {
+        "id": "c",
+        "text": "Flooding forged SYN packets fills the half-open connection backlog; SYN cookies encode connection parameters cryptographically into the server's initial sequence number so no state is allocated until the final ACK arrives"
+      },
+      {
+        "id": "d",
+        "text": "SYN cookies disable TCP sequence numbers entirely"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Stateless validation ensures illegitimate SYNs consume zero backlog memory.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2a8375f56939b660cf3774481db75e9cf3690945f66a1305b4a4376dff2cc811",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-link-layer-hard-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Link Layer",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What problem does Spanning Tree Protocol (STP) solve in redundant Layer 2 Ethernet networks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It detects redundant switch links and logically blocks select ports to form a loop-free tree, preventing broadcast storms and MAC-table flapping"
+      },
+      {
+        "id": "b",
+        "text": "It assigns public IPv6 addresses to switches"
+      },
+      {
+        "id": "c",
+        "text": "It load-balances HTTP traffic across backend pods"
+      },
+      {
+        "id": "d",
+        "text": "It encrypts Ethernet frames between switches"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Without STP, Ethernet lacks a TTL field, so flooded broadcast frames loop endlessly.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "290a89f3a2837f4490453ec45d4a76f7eed35118e8a2493d3de3e065fa9dbd1a",
+    "is_active": true
+  },
+  {
+    "id": "computer-networks-transport-layer-hard-001",
+    "version": 1,
+    "skill": "Computer Networks",
+    "skill_normalized": "computer networks",
+    "secondary_skills": [],
+    "topic": "Transport Layer",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the 'Nagle's algorithm + Delayed ACK' interaction problem in interactive TCP applications?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It prevents TLS handshakes from finishing on port 443"
+      },
+      {
+        "id": "b",
+        "text": "Nagle holds back small writes waiting for an ACK while Delayed ACK pauses briefly hoping to piggyback an ACK with return data, introducing artificial 40–200 ms latency spikes"
+      },
+      {
+        "id": "c",
+        "text": "It causes TCP checksums to fail on IPv6"
+      },
+      {
+        "id": "d",
+        "text": "It drops packets whenever MTU exceeds 1500 bytes"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Latency-sensitive protocols often disable Nagle with `TCP_NODELAY`.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer",
+      "IoT Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9eeb38e1240b086a7c88feea5986d3d13dd04b0f07d8486a56b77497d92f96e5",
+    "is_active": true
+  }
+]

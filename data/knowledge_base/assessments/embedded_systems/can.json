@@ -1,0 +1,632 @@
+[
+  {
+    "id": "can-protocol-easy-001",
+    "version": 1,
+    "skill": "CAN",
+    "skill_normalized": "can",
+    "secondary_skills": [],
+    "topic": "Protocol",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In what domain is the CAN (Controller Area Network) bus most famously used?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Web browser styling"
+      },
+      {
+        "id": "b",
+        "text": "Automotive and industrial embedded systems requiring noise-resistant differential communication"
+      },
+      {
+        "id": "c",
+        "text": "Email delivery"
+      },
+      {
+        "id": "d",
+        "text": "Cloud DNS"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "CAN excels in noisy real-time control networks across vehicles and machinery.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "1e788158be860c99b9f72da5a9f8d96ac697a1e87135ee84b56c7c3cae004f7a",
+    "is_active": true
+  },
+  {
+    "id": "can-arbitration-medium-001",
+    "version": 1,
+    "skill": "CAN",
+    "skill_normalized": "can",
+    "secondary_skills": [],
+    "topic": "Arbitration",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does CAN resolve two nodes transmitting at the exact same instant?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Randomly drops the entire bus"
+      },
+      {
+        "id": "b",
+        "text": "Reboots ECUs"
+      },
+      {
+        "id": "c",
+        "text": "Uses TCP backoff"
+      },
+      {
+        "id": "d",
+        "text": "Non-destructive bitwise arbitration where the lower numeric message ID (dominant 0 bit) wins"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Priority-based arbitration avoids data corruption of the winning frame.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "675822c799eeb4fc95f3870f503aeb877d27fb94bb9fdc91640169c72c147a9e",
+    "is_active": true
+  },
+  {
+    "id": "can-physical-hard-001",
+    "version": 1,
+    "skill": "CAN",
+    "skill_normalized": "can",
+    "secondary_skills": [],
+    "topic": "Physical",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are termination resistors (typically 120 Ω) placed at both ends of a CAN bus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To power ECUs"
+      },
+      {
+        "id": "b",
+        "text": "To store firmware"
+      },
+      {
+        "id": "c",
+        "text": "To prevent signal reflections that corrupt high-speed differential frames"
+      },
+      {
+        "id": "d",
+        "text": "To double voltage"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Matched impedance absorbs traveling wave reflections on the twisted pair.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "cb24e286b15855ff24cb58d2dc09911eeaef18c879a4842cd0bbc97e24b8ade9",
+    "is_active": true
+  },
+  {
+    "id": "can-physical-easy-002",
+    "version": 1,
+    "skill": "CAN",
+    "skill_normalized": "can",
+    "secondary_skills": [],
+    "topic": "Physical",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which two differential signaling wires carry data on a standard high-speed CAN bus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CAN_H and CAN_L"
+      },
+      {
+        "id": "b",
+        "text": "TX and RX"
+      },
+      {
+        "id": "c",
+        "text": "MOSI and MISO"
+      },
+      {
+        "id": "d",
+        "text": "SDA and SCL"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Differential signaling rejects common-mode electromagnetic noise prevalent in automotive and industrial environments.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "335dee25ee10c3150bea9a486856029deb6abc749f4406446e15e6363a3eaf9e",
+    "is_active": true
+  },
+  {
+    "id": "can-topology-easy-003",
+    "version": 1,
+    "skill": "CAN",
+    "skill_normalized": "can",
+    "secondary_skills": [],
+    "topic": "Topology",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Does the CAN protocol require a single centralized master node to poll all peripherals?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes — it uses a dedicated clock wire from the master"
+      },
+      {
+        "id": "b",
+        "text": "No — CAN is a multi-master broadcast bus where any node may transmit when the bus is idle"
+      },
+      {
+        "id": "c",
+        "text": "No — nodes communicate only in point-to-point pairs"
+      },
+      {
+        "id": "d",
+        "text": "Yes — only the ECU labeled Node 0 can initiate frames"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Any CAN node can start transmitting messages identified by message ID rather than destination node address.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1e9e358b10e7bc2cfff08d97f0f78f2467e56e8bfcf5503ca11fd7fdba1d443e",
+    "is_active": true
+  },
+  {
+    "id": "can-frames-easy-004",
+    "version": 1,
+    "skill": "CAN",
+    "skill_normalized": "can",
+    "secondary_skills": [],
+    "topic": "Frames",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How many data bytes can a classic CAN 2.0 frame carry in its payload?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Exactly 32 bytes"
+      },
+      {
+        "id": "b",
+        "text": "0 to 64 bytes"
+      },
+      {
+        "id": "c",
+        "text": "0 to 8 bytes"
+      },
+      {
+        "id": "d",
+        "text": "Up to 1500 bytes"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Classic CAN supports up to 8 payload bytes; CAN FD extends payload capacity up to 64 bytes.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "01a1f857f42e6132e677cc30d85569492b3a96054026a7af00e5f6daaedc0332",
+    "is_active": true
+  },
+  {
+    "id": "can-addressing-easy-005",
+    "version": 1,
+    "skill": "CAN",
+    "skill_normalized": "can",
+    "secondary_skills": [],
+    "topic": "Addressing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In CAN, what does a frame's Arbitration ID (11-bit standard or 29-bit extended) identify?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The physical length of the twisted-pair cable"
+      },
+      {
+        "id": "b",
+        "text": "The sender's MAC address"
+      },
+      {
+        "id": "c",
+        "text": "The baud rate in kbps"
+      },
+      {
+        "id": "d",
+        "text": "The meaning/priority of the message rather than a specific target hardware address"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Because CAN is message-based broadcast, receivers use acceptance filters to select relevant message IDs.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4ae645b674d22be8c26a78964e53c03201c9ad2a2d781142ea11b93c8bc1e28c",
+    "is_active": true
+  },
+  {
+    "id": "can-physical-medium-002",
+    "version": 1,
+    "skill": "CAN",
+    "skill_normalized": "can",
+    "secondary_skills": [],
+    "topic": "Physical",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "On a CAN bus, what are *dominant* and *recessive* logic levels?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dominant (0) overrides recessive (1) when driven simultaneously; on high-speed CAN dominant drives CAN_H high and CAN_L low"
+      },
+      {
+        "id": "b",
+        "text": "Both levels carry 12V single-ended pulses"
+      },
+      {
+        "id": "c",
+        "text": "Dominant means the bus is unpowered"
+      },
+      {
+        "id": "d",
+        "text": "Recessive (1) always overrides dominant (0)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Wired-AND behavior enables lossless bitwise arbitration and error signaling.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "98389cac089aa4b224a106cd2ac53880ae6e67e11a3f5ec182ceaa01b4aee412",
+    "is_active": true
+  },
+  {
+    "id": "can-arbitration-medium-003",
+    "version": 1,
+    "skill": "CAN",
+    "skill_normalized": "can",
+    "secondary_skills": [],
+    "topic": "Arbitration",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Between two standard CAN frames with IDs `0x100` and `0x200` transmitted simultaneously, which wins bus arbitration?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both frames are permanently corrupted and dropped"
+      },
+      {
+        "id": "b",
+        "text": "`0x100` (numerically lower ID has higher priority because dominant `0` beats recessive `1`)"
+      },
+      {
+        "id": "c",
+        "text": "`0x200` (numerically higher ID wins)"
+      },
+      {
+        "id": "d",
+        "text": "The physically closer node always wins"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Safety-critical messages (such as braking) are assigned lower numeric IDs so they win arbitration immediately.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cb59f61386ac49780cbbef1627d1cec76b0aaf9bf908536f23c32efdc5c9d676",
+    "is_active": true
+  },
+  {
+    "id": "can-reliability-medium-004",
+    "version": 1,
+    "skill": "CAN",
+    "skill_normalized": "can",
+    "secondary_skills": [],
+    "topic": "Reliability",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which mechanisms help classic CAN detect transmission errors reliably?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CRC (15-bit), bit stuffing checks, frame format checks, ACK slot monitoring, and transmit bit readback"
+      },
+      {
+        "id": "b",
+        "text": "TCP retransmissions with 3-way handshake"
+      },
+      {
+        "id": "c",
+        "text": "SHA-256 HMAC authentication on every frame"
+      },
+      {
+        "id": "d",
+        "text": "Manual parity jumpers on terminators"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Multiple hardware-enforced checks give CAN very high error detection coverage in noisy environments.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7b345e78c94077735e5aa8f92c634b6bc4de53c7cc5dcaf71255cf83e9dff382",
+    "is_active": true
+  },
+  {
+    "id": "can-evolution-medium-005",
+    "version": 1,
+    "skill": "CAN",
+    "skill_normalized": "can",
+    "secondary_skills": [],
+    "topic": "Evolution",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What major improvement does *CAN FD* (Flexible Data-Rate) provide over classic CAN 2.0?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Built-in asymmetric TLS encryption"
+      },
+      {
+        "id": "b",
+        "text": "Wireless Bluetooth transport"
+      },
+      {
+        "id": "c",
+        "text": "Larger payloads up to 64 bytes and a higher bit rate during the data phase after arbitration"
+      },
+      {
+        "id": "d",
+        "text": "Elimination of differential signaling"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "CAN FD boosts throughput for modern ECU flashing and rich sensor data while preserving arbitration robustness.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0949b593bc11500485d9e5b30b4141aa03ab4ba5538a7dbe9ce529eed040193e",
+    "is_active": true
+  },
+  {
+    "id": "can-fault-handling-hard-002",
+    "version": 1,
+    "skill": "CAN",
+    "skill_normalized": "can",
+    "secondary_skills": [],
+    "topic": "Fault Handling",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does CAN prevent a single faulty/babbling node from bringing down the entire bus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Other nodes ignore all IDs below `0x500`"
+      },
+      {
+        "id": "b",
+        "text": "The CAN transceiver blows an internal glass fuse"
+      },
+      {
+        "id": "c",
+        "text": "The master node physically cuts power to the node"
+      },
+      {
+        "id": "d",
+        "text": "Internal Transmit/Receive Error Counters (TEC/REC) transition the node from Error Active to Error Passive and finally Bus-Off"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Fault confinement isolates failing transceivers in Bus-Off state so healthy nodes continue communicating.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b352c894e42c90398b67624fa00dbb5b821c5ca96ee7447eba352d23a448860c",
+    "is_active": true
+  },
+  {
+    "id": "can-physical-hard-003",
+    "version": 1,
+    "skill": "CAN",
+    "skill_normalized": "can",
+    "secondary_skills": [],
+    "topic": "Physical",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does a CAN bus enforce strict bit stuffing (inserting an opposite bit after 5 consecutive identical bits)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To match UART stop bits"
+      },
+      {
+        "id": "b",
+        "text": "To encrypt payload bytes"
+      },
+      {
+        "id": "c",
+        "text": "To double the maximum frame size to 16 bytes"
+      },
+      {
+        "id": "d",
+        "text": "To guarantee enough signal edges for receiver clock resynchronization in the absence of a separate clock line"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Frequent transitions keep distributed node oscillators phase-locked during long frames.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b7d4b953d9cdc1ff59c0bf39a283bc1342bf75796421ba9f28ba437753fa0dd0",
+    "is_active": true
+  },
+  {
+    "id": "can-timing-hard-004",
+    "version": 1,
+    "skill": "CAN",
+    "skill_normalized": "can",
+    "secondary_skills": [],
+    "topic": "Timing",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "If you measure ~120 Ω between CAN_H and CAN_L when powered off instead of ~60 Ω on a linear bus, what is the most likely wiring fault?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One of the two 120 Ω termination resistors is missing or disconnected"
+      },
+      {
+        "id": "b",
+        "text": "The ECU has entered Bus-Off mode"
+      },
+      {
+        "id": "c",
+        "text": "Both termination resistors are shorted to ground"
+      },
+      {
+        "id": "d",
+        "text": "The baud rate is misconfigured in firmware"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Two 120 Ω end terminators wired in parallel measure approximately 60 Ω; seeing 120 Ω indicates only one terminator is present.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ca62e9de4c3611c334102941c640f8b46ff0903614b36e14ce481c558b843a11",
+    "is_active": true
+  },
+  {
+    "id": "can-security-hard-005",
+    "version": 1,
+    "skill": "CAN",
+    "skill_normalized": "can",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does raw classic CAN lack native cybersecurity protections against spoofed frames?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only diagnostic tools can read CAN_H"
+      },
+      {
+        "id": "b",
+        "text": "CAN prevents any node from transmitting arbitrary IDs in hardware"
+      },
+      {
+        "id": "c",
+        "text": "CAN frames contain no built-in cryptographic authentication or sender identity verification; systems rely on gateways, SecOC/MACs, or anomaly detection"
+      },
+      {
+        "id": "d",
+        "text": "CAN frames use uncrackable AES-128 by default"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Automotive architectures add authenticated gateways and standards like AUTOSAR SecOC to mitigate bus injection risks.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bc8afd2b3cd23408cfa8408f76aa56bd88b0dd0b43b999ce23883547856e9aae",
+    "is_active": true
+  }
+]

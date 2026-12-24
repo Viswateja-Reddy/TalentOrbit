@@ -1,0 +1,2942 @@
+[
+  {
+    "id": "python-functions-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Functions",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does a Python function return when it reaches the end without executing a return statement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "0"
+      },
+      {
+        "id": "b",
+        "text": "None"
+      },
+      {
+        "id": "c",
+        "text": "False"
+      },
+      {
+        "id": "d",
+        "text": "An empty tuple"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "In Python, functions without an explicit return value implicitly return None.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "e9312284c09a19729724a904c6f66bc535142447fb5b33424d448bfb6131f5e2",
+    "is_active": true
+  },
+  {
+    "id": "python-data-types-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Data Types",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which of the following built-in Python types is immutable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "dict"
+      },
+      {
+        "id": "b",
+        "text": "set"
+      },
+      {
+        "id": "c",
+        "text": "tuple"
+      },
+      {
+        "id": "d",
+        "text": "list"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Tuples cannot be modified after creation, whereas lists, dicts, and sets are mutable.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "c1a226e1a22509f1cbb9d02c6281a55bfb4abb0bc08042c71c5763de64340281",
+    "is_active": true
+  },
+  {
+    "id": "python-strings-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Strings",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What is the output of `len('TalentOrbit'.split('o'))` in Python?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3"
+      },
+      {
+        "id": "b",
+        "text": "0"
+      },
+      {
+        "id": "c",
+        "text": "1"
+      },
+      {
+        "id": "d",
+        "text": "2"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "str.split is case-sensitive. 'TalentOrbit' contains uppercase 'O', not lowercase 'o', so split returns ['TalentOrbit'] with length 1.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "8eefec89565a4cd558d4e1ff2fb46ca49128f962de39c6d5cb598cf42bbf29c8",
+    "is_active": true
+  },
+  {
+    "id": "python-lists-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Lists",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `[1, 2, 3][-1]` evaluate to in Python?",
+    "options": [
+      {
+        "id": "a",
+        "text": "IndexError"
+      },
+      {
+        "id": "b",
+        "text": "1"
+      },
+      {
+        "id": "c",
+        "text": "2"
+      },
+      {
+        "id": "d",
+        "text": "3"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Negative index -1 accesses the last element of a sequence, which is 3.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a06d56df1be193e4deb20e2e7a87b3ed3da335ceb8f4726b2d7cc8cae175a78f",
+    "is_active": true
+  },
+  {
+    "id": "python-control-flow-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Control Flow",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which keyword exits only the current iteration of a loop and proceeds to the next iteration?",
+    "options": [
+      {
+        "id": "a",
+        "text": "break"
+      },
+      {
+        "id": "b",
+        "text": "pass"
+      },
+      {
+        "id": "c",
+        "text": "continue"
+      },
+      {
+        "id": "d",
+        "text": "return"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "continue skips the remainder of the current loop body and moves to the next iteration.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "21102c5fef1cf19f5fd5bab4faa4402167c4b7d81f103b7c76f078f561c10019",
+    "is_active": true
+  },
+  {
+    "id": "python-mutable-defaults-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Mutable Defaults",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why is `def add_item(x, items=[]): items.append(x); return items` usually considered a bug?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The default list object is created once at definition time and shared across calls"
+      },
+      {
+        "id": "b",
+        "text": "append() returns None in Python"
+      },
+      {
+        "id": "c",
+        "text": "Default arguments are always copied by value"
+      },
+      {
+        "id": "d",
+        "text": "Lists cannot be passed as default arguments"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Python evaluates default argument expressions once when the function is defined, so calls reuse the same list unless None is used as a sentinel.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "e0cf26ad90e2230e20c1335c1f23db67fc8b6de92efb38c58c8b201c07cf1290",
+    "is_active": true
+  },
+  {
+    "id": "python-comprehensions-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Comprehensions",
+    "difficulty": "medium",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `{x: x*x for x in range(3)}` produce?",
+    "options": [
+      {
+        "id": "a",
+        "text": "[(0, 0), (1, 1), (2, 4)]"
+      },
+      {
+        "id": "b",
+        "text": "{1: 1, 2: 4, 3: 9}"
+      },
+      {
+        "id": "c",
+        "text": "{0, 1, 4}"
+      },
+      {
+        "id": "d",
+        "text": "{0: 0, 1: 1, 2: 4}"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "range(3) yields 0, 1, 2; the dictionary comprehension maps each key x to x*x.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ce232a2ea15363569e61bd2447be4d49208c8a5ca5f609a3cb16176a5f958701",
+    "is_active": true
+  },
+  {
+    "id": "python-generators-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Generators",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary memory advantage of a generator expression over a list comprehension?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Generators bypass Python's garbage collector"
+      },
+      {
+        "id": "b",
+        "text": "Generators store items sorted on disk"
+      },
+      {
+        "id": "c",
+        "text": "Generators yield items lazily one at a time instead of materializing the whole sequence"
+      },
+      {
+        "id": "d",
+        "text": "Generators run automatically on multiple CPU cores"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Generators produce each element on demand via the iterator protocol, avoiding allocation of the full list in memory.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "88edb74565d27239704d42996c6ed45058d6474be661ba0defe387162792b27a",
+    "is_active": true
+  },
+  {
+    "id": "python-exceptions-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Exceptions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a `try / except / else / finally` block, when does the `else` clause execute?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only when an exception is raised"
+      },
+      {
+        "id": "b",
+        "text": "Always, even if return is executed in try"
+      },
+      {
+        "id": "c",
+        "text": "Only when the try block completes without raising an exception"
+      },
+      {
+        "id": "d",
+        "text": "Only when finally raises an exception"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "The else block runs strictly when no exception occurred in the try block.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "8fa5c470cc73a59a022464278afc397bd5691b05ebdda357d8e067d02f80a118",
+    "is_active": true
+  },
+  {
+    "id": "python-copying-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Copying",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between `copy.copy()` and `copy.deepcopy()` on nested lists?",
+    "options": [
+      {
+        "id": "a",
+        "text": "copy.copy() creates a new outer container sharing references to inner objects, while deepcopy clones inner objects too"
+      },
+      {
+        "id": "b",
+        "text": "deepcopy() only works on tuples"
+      },
+      {
+        "id": "c",
+        "text": "They behave identically for all containers"
+      },
+      {
+        "id": "d",
+        "text": "copy.copy() clones nested objects recursively"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A shallow copy copies only the top-level container; nested mutable objects remain shared unless deepcopy is used.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "d6710b0316f2fd1cdd7cd9f8cf825c850a75c36d2a10a9ff2db7a0694c33ebcb",
+    "is_active": true
+  },
+  {
+    "id": "python-gil-hard-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "GIL",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In standard CPython, why do multiple threads generally fail to speed up pure CPU-bound Python loops?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CPU-bound code cannot allocate memory inside threads"
+      },
+      {
+        "id": "b",
+        "text": "Python threads execute sequentially by FIFO queue regardless of I/O"
+      },
+      {
+        "id": "c",
+        "text": "Python lacks operating-system thread support"
+      },
+      {
+        "id": "d",
+        "text": "The Global Interpreter Lock (GIL) allows only one thread to execute Python bytecode at a time"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "CPython's GIL serializes execution of Python bytecode across threads, so multiprocessing or native extensions are typically used for CPU parallelism.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "23b63b2c5fdb0eb605b814d767ce343d32309e8962d45b7927b1f5a1a7ef8ff9",
+    "is_active": true
+  },
+  {
+    "id": "python-descriptors-hard-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Descriptors",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What distinguishes a data descriptor from a non-data descriptor in Python's attribute lookup order?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Data descriptors only work with dataclasses"
+      },
+      {
+        "id": "b",
+        "text": "A data descriptor defines __get__ only"
+      },
+      {
+        "id": "c",
+        "text": "A data descriptor defines __set__ or __delete__ in addition to __get__, giving it priority over instance __dict__"
+      },
+      {
+        "id": "d",
+        "text": "A non-data descriptor cannot be used on classes"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Data descriptors define __set__ and/or __delete__ and take precedence over entries in an instance's __dict__.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "4568ec688b22f77d5c80eb2737745283b212b22f8984afd39fd6fb14d8f57934",
+    "is_active": true
+  },
+  {
+    "id": "python-asyncio-hard-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Asyncio",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens when you call `time.sleep(5)` directly inside an `async def` coroutine on the main asyncio event loop?",
+    "options": [
+      {
+        "id": "a",
+        "text": "asyncio automatically offloads it to a thread pool"
+      },
+      {
+        "id": "b",
+        "text": "It blocks the entire event loop for 5 seconds, preventing other coroutines from running"
+      },
+      {
+        "id": "c",
+        "text": "It raises a RuntimeError immediately"
+      },
+      {
+        "id": "d",
+        "text": "It yields control to pending tasks just like asyncio.sleep(5)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "time.sleep is synchronous and blocks the event loop thread; await asyncio.sleep(5) should be used instead.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "15227c309ef61ed202ef95ec5f3f3cd13388aad85391d684e7fe44dbd93b1a90",
+    "is_active": true
+  },
+  {
+    "id": "python-decorators-hard-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Decorators",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `@functools.wraps(func)` commonly applied to a decorator's wrapper function?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It preserves the wrapped function's metadata such as __name__ and __doc__"
+      },
+      {
+        "id": "b",
+        "text": "It prevents the wrapper from accepting *args and **kwargs"
+      },
+      {
+        "id": "c",
+        "text": "It converts synchronous functions to coroutines"
+      },
+      {
+        "id": "d",
+        "text": "It caches return values automatically"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "functools.wraps copies metadata attributes from the wrapped function onto the wrapper, aiding introspection and debugging.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "522e6c2dc9ab8020035f44b31bfaffc27d199b2eb130b4f448b64f51399a0a5a",
+    "is_active": true
+  },
+  {
+    "id": "python-memory-model-hard-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Memory Model",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which statement accurately describes CPython's primary memory reclamation mechanism alongside cyclic GC?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Objects are freed only when the process exits"
+      },
+      {
+        "id": "b",
+        "text": "Generational GC replaces reference counting entirely"
+      },
+      {
+        "id": "c",
+        "text": "Mark-and-sweep runs after every line of code"
+      },
+      {
+        "id": "d",
+        "text": "Reference counting frees objects immediately when their count drops to zero, while cyclic GC collects reference cycles"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "CPython uses immediate reference counting plus a generational cyclic garbage collector to reclaim unreachable reference cycles.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a24d65de24f904f93d54a3b38b21b766e0362b227214fddb1aa163b79dd5b5c5",
+    "is_active": true
+  },
+  {
+    "id": "python-dictionaries-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Dictionaries",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `{'a': 1, 'b': 2}.get('c', 10)` return in Python?",
+    "options": [
+      {
+        "id": "a",
+        "text": "KeyError"
+      },
+      {
+        "id": "b",
+        "text": "10"
+      },
+      {
+        "id": "c",
+        "text": "None"
+      },
+      {
+        "id": "d",
+        "text": "0"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "dict.get(key, default) returns the default value when the key is absent instead of raising KeyError.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b06cc515b61a1ba53374a5f39871a0f50a888002380d8d5600f4ab6f8efa6ca7",
+    "is_active": true
+  },
+  {
+    "id": "python-slicing-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Slicing",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What is the result of `'abcdef'[1:4]` in Python?",
+    "options": [
+      {
+        "id": "a",
+        "text": "'bcd'"
+      },
+      {
+        "id": "b",
+        "text": "'cde'"
+      },
+      {
+        "id": "c",
+        "text": "'bcde'"
+      },
+      {
+        "id": "d",
+        "text": "'abc'"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Python slicing is start-inclusive and stop-exclusive, so indices 1, 2, and 3 produce 'bcd'.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "89d94d253ea66d98f7749f1b4d334f81e71789d5f868a553de2750869ead8853",
+    "is_active": true
+  },
+  {
+    "id": "python-booleans-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Truthiness",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which of the following values evaluates to `True` in a boolean context in Python?",
+    "options": [
+      {
+        "id": "a",
+        "text": "''"
+      },
+      {
+        "id": "b",
+        "text": "[0]"
+      },
+      {
+        "id": "c",
+        "text": "0"
+      },
+      {
+        "id": "d",
+        "text": "[]"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Any non-empty container evaluates to True, even if its sole element is falsy.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f6cf989755bc1295c5543f15d8e300a4b08d3d38d4a611b691a9fb72e4a380fc",
+    "is_active": true
+  },
+  {
+    "id": "python-sets-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Sets",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `len({1, 2, 2, 3, 3, 3})` evaluate to in Python?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3"
+      },
+      {
+        "id": "b",
+        "text": "2"
+      },
+      {
+        "id": "c",
+        "text": "1"
+      },
+      {
+        "id": "d",
+        "text": "6"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Sets store only unique elements, so duplicates are removed leaving {1, 2, 3}.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9bd340c2795002c8fa2801b3869a218273d40527f3ae699573f431982b4fd501",
+    "is_active": true
+  },
+  {
+    "id": "python-operators-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Operators",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What is the result of `7 // 2` in Python 3?",
+    "options": [
+      {
+        "id": "a",
+        "text": "4"
+      },
+      {
+        "id": "b",
+        "text": "3"
+      },
+      {
+        "id": "c",
+        "text": "3.5"
+      },
+      {
+        "id": "d",
+        "text": "1"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "The // operator performs floor division, returning the largest integer less than or equal to 3.5.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d5bc2ab31f0f7fc9ceb0cf97bd590a7fd7f0905ebcf7da88247bba9c7acc1bc8",
+    "is_active": true
+  },
+  {
+    "id": "python-loops-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Loops",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "Which values are produced by `list(range(2, 8, 2))`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "[2, 4, 6, 8]"
+      },
+      {
+        "id": "b",
+        "text": "[0, 2, 4, 6]"
+      },
+      {
+        "id": "c",
+        "text": "[2, 3, 4, 5, 6, 7]"
+      },
+      {
+        "id": "d",
+        "text": "[2, 4, 6]"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "range(start, stop, step) starts at 2, increments by 2, and stops before 8.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "807ff2ac9eae6e86d8cc4388eb691aefa0fee04835f55e165399c90ab3145baa",
+    "is_active": true
+  },
+  {
+    "id": "python-enumerate-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Built-ins",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which built-in function yields `(index, value)` pairs when iterating over a sequence?",
+    "options": [
+      {
+        "id": "a",
+        "text": "enumerate()"
+      },
+      {
+        "id": "b",
+        "text": "map()"
+      },
+      {
+        "id": "c",
+        "text": "range()"
+      },
+      {
+        "id": "d",
+        "text": "zip()"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "enumerate() wraps an iterable and returns pairs of the counter index and item.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "536d4ab35fa9829aa0dfe28c464146836830f33817505fd97c5138cb2603fb80",
+    "is_active": true
+  },
+  {
+    "id": "python-exceptions-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Exceptions",
+    "difficulty": "easy",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Which exception is raised when attempting `int('hello')` in Python?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SyntaxError"
+      },
+      {
+        "id": "b",
+        "text": "ValueError"
+      },
+      {
+        "id": "c",
+        "text": "KeyError"
+      },
+      {
+        "id": "d",
+        "text": "TypeError"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "The argument is a string (valid type) but its content cannot be parsed as a base-10 integer, raising ValueError.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "35875f5dbece20ddd9f5254e653f252bfeb3d66d00401ecd9e4db160dca10da2",
+    "is_active": true
+  },
+  {
+    "id": "python-fstrings-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Strings",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `f'{3.14159:.2f}'` evaluate to in Python?",
+    "options": [
+      {
+        "id": "a",
+        "text": "'3.1'"
+      },
+      {
+        "id": "b",
+        "text": "'3.14159'"
+      },
+      {
+        "id": "c",
+        "text": "'3.142'"
+      },
+      {
+        "id": "d",
+        "text": "'3.14'"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The :.2f format specifier formats the floating-point number to two digits after the decimal point.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "603ef0b972712f81de9b22e7e02984b9c632f6e8a5bb858e492b11de24fdd3b8",
+    "is_active": true
+  },
+  {
+    "id": "python-tuples-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Tuples",
+    "difficulty": "easy",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "How do you create a valid single-element tuple containing the integer `5`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "(5,)"
+      },
+      {
+        "id": "b",
+        "text": "tuple(5)"
+      },
+      {
+        "id": "c",
+        "text": "(5)"
+      },
+      {
+        "id": "d",
+        "text": "[5,]"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A trailing comma is required to distinguish a 1-tuple from a parenthesized expression.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6f3a2ec68ca6839739d3618f134f632554b97a4e216e0815904772e6161182b4",
+    "is_active": true
+  },
+  {
+    "id": "python-fileio-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "File IO",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is using `with open('data.txt') as f:` preferred over calling `open()` alone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It loads the entire file into GPU memory"
+      },
+      {
+        "id": "b",
+        "text": "It automatically closes the file when leaving the block, even if an exception occurs"
+      },
+      {
+        "id": "c",
+        "text": "It parses JSON automatically"
+      },
+      {
+        "id": "d",
+        "text": "It locks the file permanently against deletion"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "The with statement uses a context manager to guarantee proper resource cleanup.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d49ab984f4f1f813996abc4c97572aeb8a409ad912db70d94496eb3b5213c497",
+    "is_active": true
+  },
+  {
+    "id": "python-imports-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Modules",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of `if __name__ == '__main__':` in a Python script?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To speed up bytecode compilation"
+      },
+      {
+        "id": "b",
+        "text": "To make module-level variables private"
+      },
+      {
+        "id": "c",
+        "text": "To run code only when the file is executed directly rather than imported as a module"
+      },
+      {
+        "id": "d",
+        "text": "To declare the entry point required by Python syntax"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "__name__ equals '__main__' only for the top-level script being executed.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "976d52325739b528c972840c180dd92f41a7033bbb21f19f98c268d6daeddcb4",
+    "is_active": true
+  },
+  {
+    "id": "python-lists-easy-002",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Lists",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What is the difference between `a.append([4, 5])` and `a.extend([4, 5])` when `a = [1, 2, 3]`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "append sorts the list; extend reverses it"
+      },
+      {
+        "id": "b",
+        "text": "append modifies in place; extend returns a new list"
+      },
+      {
+        "id": "c",
+        "text": "They produce the exact same list"
+      },
+      {
+        "id": "d",
+        "text": "append adds [4, 5] as one nested element; extend adds 4 and 5 individually"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "append inserts its argument as a single element, while extend iterates over the argument and appends each item.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "84475d909cca47e932ec8a0fc82eaf13e069ed32ee4fa7085e7609611081faee",
+    "is_active": true
+  },
+  {
+    "id": "python-strings-easy-002",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Strings",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `'-'.join(['a', 'b', 'c'])` return?",
+    "options": [
+      {
+        "id": "a",
+        "text": "'a-b-c'"
+      },
+      {
+        "id": "b",
+        "text": "'a-b-c-'"
+      },
+      {
+        "id": "c",
+        "text": "'-a-b-c'"
+      },
+      {
+        "id": "d",
+        "text": "['a-', 'b-', 'c-']"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "str.join() places the separator string strictly between elements of the iterable.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b4e1f09d03bfad6d749289e6633f25ec0a75c8f3eefde0762ce5f85a2c74862c",
+    "is_active": true
+  },
+  {
+    "id": "python-equality-easy-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Identity vs Equality",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between the `==` and `is` operators in Python?",
+    "options": [
+      {
+        "id": "a",
+        "text": "is checks value equality, while == checks memory address"
+      },
+      {
+        "id": "b",
+        "text": "== checks value equality, while is checks whether two references point to the exact same object"
+      },
+      {
+        "id": "c",
+        "text": "is only works on integers and strings"
+      },
+      {
+        "id": "d",
+        "text": "They are completely interchangeable in Python 3"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Use == for value comparison and is for identity checks such as `x is None`.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c76aac5da756af94c3938fcb40b7c6f443af409e745fcde845acc19889ad58cf",
+    "is_active": true
+  },
+  {
+    "id": "python-comprehensions-medium-002",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Comprehensions",
+    "difficulty": "medium",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `[x for x in range(6) if x % 2 == 0]` evaluate to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "[2, 4, 6]"
+      },
+      {
+        "id": "b",
+        "text": "[0, 2, 4, 6]"
+      },
+      {
+        "id": "c",
+        "text": "[0, 2, 4]"
+      },
+      {
+        "id": "d",
+        "text": "[1, 3, 5]"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "range(6) gives 0..5, and the filter keeps even numbers: 0, 2, and 4.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "97d107c2fc7c8b32df91de4b9c6fedbc5762e6f6ff4bd5c21cc3d7063ccf07e1",
+    "is_active": true
+  },
+  {
+    "id": "python-args-kwargs-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Functions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Inside a function signature `def fn(a, *args, **kwargs):`, what types are `args` and `kwargs`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "args is a tuple and kwargs is a set"
+      },
+      {
+        "id": "b",
+        "text": "args is a dict and kwargs is a tuple"
+      },
+      {
+        "id": "c",
+        "text": "args is a list and kwargs is a dict"
+      },
+      {
+        "id": "d",
+        "text": "args is a tuple and kwargs is a dict"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Python packs extra positional arguments into a tuple and extra keyword arguments into a dictionary.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ca4fce11aee21e17d2b2d36d06a5edb74d6376e04244d93f7c39ae118db379ab",
+    "is_active": true
+  },
+  {
+    "id": "python-scoping-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Scoping",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why does assigning `count = count + 1` inside a function raise `UnboundLocalError` if `count` is a module global?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assigning inside a function marks count as local unless declared global, so reading it before local assignment fails"
+      },
+      {
+        "id": "b",
+        "text": "Python requires nonlocal for all module globals"
+      },
+      {
+        "id": "c",
+        "text": "Integers cannot be incremented inside functions"
+      },
+      {
+        "id": "d",
+        "text": "Global variables are deleted when a function starts"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Without a `global count` declaration, Python treats any assigned name in a function body as local.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c8fb1b6bdde93b087461bd65ef6bb29a780fdf4c7ac9b2930b1323e9038c8a3e",
+    "is_active": true
+  },
+  {
+    "id": "python-closures-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Closures",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "In `funcs = [lambda: i for i in range(3)]`, what does `[f() for f in funcs]` return?",
+    "options": [
+      {
+        "id": "a",
+        "text": "NameError"
+      },
+      {
+        "id": "b",
+        "text": "[2, 2, 2]"
+      },
+      {
+        "id": "c",
+        "text": "[0, 0, 0]"
+      },
+      {
+        "id": "d",
+        "text": "[0, 1, 2]"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Closures are late-binding: all lambdas capture the same loop variable `i`, whose final value is 2.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "51521de47d00872a2fe34b93378bf7c79b71e421fc23a3c07f520b8dc2750e61",
+    "is_active": true
+  },
+  {
+    "id": "python-dict-views-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Dictionaries",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens to an existing `keys = d.keys()` view object when a new key is inserted into `d`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It automatically converts into a list"
+      },
+      {
+        "id": "b",
+        "text": "It remains a static snapshot from when d.keys() was called"
+      },
+      {
+        "id": "c",
+        "text": "The view reflects the newly added key dynamically"
+      },
+      {
+        "id": "d",
+        "text": "It raises RuntimeError immediately"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "In Python 3, dict.keys(), dict.values(), and dict.items() return live view objects.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a3c204f6844c01f26372a30ae34120b82525df6b65e9cfb0949c804e0a6f1571",
+    "is_active": true
+  },
+  {
+    "id": "python-iterators-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Iterators",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does calling `next()` on an exhausted iterator raise?",
+    "options": [
+      {
+        "id": "a",
+        "text": "IndexError"
+      },
+      {
+        "id": "b",
+        "text": "ValueError"
+      },
+      {
+        "id": "c",
+        "text": "EOFError"
+      },
+      {
+        "id": "d",
+        "text": "StopIteration"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Python's iterator protocol signals exhaustion by raising StopIteration.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "899adaee138a2de74b5413f60fa9dc12feff453bb87dd69e0ac2ef379c70ba21",
+    "is_active": true
+  },
+  {
+    "id": "python-unpacking-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Unpacking",
+    "difficulty": "medium",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "After executing `first, *middle, last = [10, 20, 30, 40, 50]`, what is `middle`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "[20, 30, 40]"
+      },
+      {
+        "id": "b",
+        "text": "[20, 30, 40, 50]"
+      },
+      {
+        "id": "c",
+        "text": "30"
+      },
+      {
+        "id": "d",
+        "text": "(20, 30, 40)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Starred unpacking always collects remaining elements into a list.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6d0dfca9d2ab4c8b1297cbb532c93893b2382dddd16dbe7c208c30df378d4282",
+    "is_active": true
+  },
+  {
+    "id": "python-dataclasses-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Dataclasses",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why must a mutable default value like a list be configured with `field(default_factory=list)` in a `@dataclass`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To make the list automatically immutable"
+      },
+      {
+        "id": "b",
+        "text": "To prevent all instances from sharing the same list object (and avoid ValueError)"
+      },
+      {
+        "id": "c",
+        "text": "Because dataclasses only support tuples by default"
+      },
+      {
+        "id": "d",
+        "text": "To enable JSON serialization"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Python dataclasses reject mutable literal defaults and require default_factory so each instance gets a fresh object.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ae8195321fda1cb5be21e47b07a32623d705b46ab7b96b36822b23bbc02bcd97",
+    "is_active": true
+  },
+  {
+    "id": "python-sorting-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Sorting",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What guarantee does Python's built-in `sorted()` (Timsort) provide regarding equal keys?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It mutates the original list in place"
+      },
+      {
+        "id": "b",
+        "text": "It sorts in O(n) worst-case time for all inputs"
+      },
+      {
+        "id": "c",
+        "text": "It is stable, preserving the original relative order of elements with equal keys"
+      },
+      {
+        "id": "d",
+        "text": "It always sorts elements in descending order"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Timsort is guaranteed to be stable, making multi-pass sorting by secondary then primary keys reliable.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2df0359391891225052b64e4d2a163c2a9d338e5c13a081ecc05567d9095ee76",
+    "is_active": true
+  },
+  {
+    "id": "python-collections-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Standard Library",
+    "difficulty": "medium",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "You need to implement a FIFO queue with O(1) appends and pops from both ends in Python. Which structure is best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "list"
+      },
+      {
+        "id": "b",
+        "text": "dict"
+      },
+      {
+        "id": "c",
+        "text": "set"
+      },
+      {
+        "id": "d",
+        "text": "collections.deque"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "list.pop(0) is O(n) due to shifting, whereas deque provides O(1) append/pop at both ends.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "78264b85d96a40e5fc21099d73c43731d5011d8f639831e2b82cf99c124d1de5",
+    "is_active": true
+  },
+  {
+    "id": "python-counter-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Standard Library",
+    "difficulty": "medium",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `collections.Counter('banana').most_common(1)` return?",
+    "options": [
+      {
+        "id": "a",
+        "text": "[('a', 3)]"
+      },
+      {
+        "id": "b",
+        "text": "('a', 3)"
+      },
+      {
+        "id": "c",
+        "text": "{'a': 3}"
+      },
+      {
+        "id": "d",
+        "text": "[('n', 2)]"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "most_common(n) returns a list of the n most common (element, count) tuples.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "122bb3f5ea5568490cf3e4a2fc30e18a02907993eae9bb8156a344a0cb8d4268",
+    "is_active": true
+  },
+  {
+    "id": "python-oop-dunder-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "OOP",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the recommended distinction between `__repr__` and `__str__` on a Python class?",
+    "options": [
+      {
+        "id": "a",
+        "text": "__repr__ must always return a dict"
+      },
+      {
+        "id": "b",
+        "text": "__repr__ targets unambiguous debugging representations; __str__ targets readable end-user output"
+      },
+      {
+        "id": "c",
+        "text": "__str__ is only used inside tracebacks"
+      },
+      {
+        "id": "d",
+        "text": "They cannot both be defined on the same class"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "repr() aids developers and ideally could recreate the object; str() produces a friendly display string.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b32ba0b27d174de4e5fc5603c23b7d0c7621373085460fef1bae9065000bdfe7",
+    "is_active": true
+  },
+  {
+    "id": "python-regex-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Strings & Regex",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `re.match()` differ from `re.search()` in Python?",
+    "options": [
+      {
+        "id": "a",
+        "text": "re.search() is case-insensitive by default"
+      },
+      {
+        "id": "b",
+        "text": "re.match() returns all matches as a list"
+      },
+      {
+        "id": "c",
+        "text": "re.match() checks only at the beginning of the string, while re.search() scans the entire string"
+      },
+      {
+        "id": "d",
+        "text": "re.match() only works with compiled patterns"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "re.match() is anchored at index 0; re.search() finds the first match anywhere in the string.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c48433ea92964196d57464c68ae17add198052bd024eb6050bcd5507085abb66",
+    "is_active": true
+  },
+  {
+    "id": "python-slicing-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Slicing",
+    "difficulty": "medium",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What is `a = [1, 2, 3, 4]; b = a[:]; b.append(5); print(len(a), len(b))`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "4 4"
+      },
+      {
+        "id": "b",
+        "text": "5 4"
+      },
+      {
+        "id": "c",
+        "text": "5 5"
+      },
+      {
+        "id": "d",
+        "text": "4 5"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Slicing with [:] creates a shallow copy of the list, so appending to b does not change a.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e3afc22858224689bc624f26ef378bcddd43964d20617503868c656b143bd4b3",
+    "is_active": true
+  },
+  {
+    "id": "python-contextlib-medium-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Context Managers",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which two special methods must a class implement to work with Python's `with` statement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "__enter__ and __exit__"
+      },
+      {
+        "id": "b",
+        "text": "__iter__ and __next__"
+      },
+      {
+        "id": "c",
+        "text": "__open__ and __close__"
+      },
+      {
+        "id": "d",
+        "text": "__init__ and __del__"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "The context management protocol requires __enter__ (setup) and __exit__ (teardown/exception handling).",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c46e01e27e3df394dddfe304e5b47633ced989694daf7e22e69f151270a2a3c9",
+    "is_active": true
+  },
+  {
+    "id": "python-mro-hard-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "OOP & Inheritance",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which algorithm does Python 3 use to compute a class's Method Resolution Order (MRO) under multiple inheritance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Breadth-first shortest path"
+      },
+      {
+        "id": "b",
+        "text": "C3 linearization"
+      },
+      {
+        "id": "c",
+        "text": "Topological hash sort"
+      },
+      {
+        "id": "d",
+        "text": "Depth-first left-to-right only"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Python uses C3 linearization to preserve local precedence order and monotonicity in multiple inheritance hierarchies.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f2d99ca89c6abcbe9867c33d0bbafd7dcc98f653a0d98a501f86207444b4d99c",
+    "is_active": true
+  },
+  {
+    "id": "python-slots-hard-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Memory Model",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary trade-off of defining `__slots__ = ('x', 'y')` on a Python class?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatic thread safety in exchange for slower creation"
+      },
+      {
+        "id": "b",
+        "text": "Eliminating inheritance support in exchange for faster GC"
+      },
+      {
+        "id": "c",
+        "text": "Lower per-instance memory and faster attribute access by omitting __dict__, at the cost of disallowing arbitrary dynamic attributes"
+      },
+      {
+        "id": "d",
+        "text": "Full immutability of attributes in exchange for larger memory"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "__slots__ replaces the per-instance hash dictionary with a fixed-size descriptor array.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c6d6da5e0cbea086856c12cb0fbd32cc091df8231848100f2895ed7771bc27e0",
+    "is_active": true
+  },
+  {
+    "id": "python-metaclasses-hard-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Metaclasses",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Python, what is the default metaclass of standard classes defined with `class Foo:`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "object"
+      },
+      {
+        "id": "b",
+        "text": "ClassType"
+      },
+      {
+        "id": "c",
+        "text": "ABCMeta"
+      },
+      {
+        "id": "d",
+        "text": "type"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Every class object in Python is an instance of `type` by default (unless another metaclass is specified).",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f9bdb927789dcfad4ccc8ef1dc5dc0cde649024ad45f2035ecc88e5d6c5c1e99",
+    "is_active": true
+  },
+  {
+    "id": "python-asyncio-hard-002",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Asyncio",
+    "difficulty": "hard",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "You want to run 10 independent async HTTP requests concurrently and collect all their results in order. Which call is most appropriate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "await asyncio.gather(*coros)"
+      },
+      {
+        "id": "b",
+        "text": "time.sleep(0) after each call"
+      },
+      {
+        "id": "c",
+        "text": "asyncio.run(coros)"
+      },
+      {
+        "id": "d",
+        "text": "[await c for c in coros]"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "awaiting inside a list comprehension runs coroutines sequentially; asyncio.gather schedules them concurrently and preserves result order.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "372d4409fba0385358733950df67342903342329a1f294c9aad8f033e4cbac87",
+    "is_active": true
+  },
+  {
+    "id": "python-asyncio-hard-003",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Asyncio",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What happens if you create a task with `asyncio.create_task(work())` and never keep a reference to it in Python?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It raises SyntaxError at compile time"
+      },
+      {
+        "id": "b",
+        "text": "The event loop holds only a weak reference, so the task may be garbage-collected mid-execution"
+      },
+      {
+        "id": "c",
+        "text": "It automatically runs in a separate OS process"
+      },
+      {
+        "id": "d",
+        "text": "It blocks the main thread until finished"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Always retain strong references to background tasks (e.g., in a set) until they finish.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c6c0f70f97a89b77dcbab4ed8282bb022f27cd6054ebacff7299db955db8caea",
+    "is_active": true
+  },
+  {
+    "id": "python-generators-hard-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Generators",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `yield from subgen` do in addition to yielding each value produced by `subgen`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It caches all yielded values in memory"
+      },
+      {
+        "id": "b",
+        "text": "It runs subgen in a background thread"
+      },
+      {
+        "id": "c",
+        "text": "It delegates send(), throw(), and close() calls directly to subgen and captures its return value"
+      },
+      {
+        "id": "d",
+        "text": "It silently ignores all exceptions inside subgen"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "PEP 380's `yield from` establishes a transparent two-way delegation channel to the subgenerator.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "feb42e21c216da50c58bab11f7d07815f59b5abe0b39698fd019f1af90ba34d7",
+    "is_active": true
+  },
+  {
+    "id": "python-lru-cache-hard-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Decorators & Caching",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why does calling a `@functools.lru_cache`-decorated function with a `list` argument raise `TypeError`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lists exceed the default maxsize of 128"
+      },
+      {
+        "id": "b",
+        "text": "lru_cache only accepts integer arguments"
+      },
+      {
+        "id": "c",
+        "text": "Decorators cannot inspect positional arguments"
+      },
+      {
+        "id": "d",
+        "text": "Cache keys are stored in a dictionary and must be hashable, which mutable lists are not"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Use immutable hashable types like tuples instead of lists when passing arguments to lru_cache.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "97e46419330c6a9a450e914458f5c96eea7eb3371d926ab26f2a084bab1e7b45",
+    "is_active": true
+  },
+  {
+    "id": "python-gil-hard-002",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "Which approach is best suited for speeding up 200 concurrent I/O-bound REST API calls in CPython?",
+    "options": [
+      {
+        "id": "a",
+        "text": "asyncio or ThreadPoolExecutor, because the GIL is released during blocking I/O waits"
+      },
+      {
+        "id": "b",
+        "text": "Busy-waiting in a single while loop"
+      },
+      {
+        "id": "c",
+        "text": "Spawning 200 separate Docker containers"
+      },
+      {
+        "id": "d",
+        "text": "Using multiprocessing purely to bypass GIL during network sleep"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "I/O-bound tasks release the GIL while waiting on sockets, so threads or async I/O provide high concurrency with low overhead.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c281db7598fdf85dac25f284c785a84e5ed66b6d9884a0ffecc346b0e0d17085",
+    "is_active": true
+  },
+  {
+    "id": "python-weakref-hard-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Memory Model",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are `weakref.WeakKeyDictionary` or `weakref.WeakValueDictionary` used in Python caches?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To persist caches to disk automatically"
+      },
+      {
+        "id": "b",
+        "text": "To allow cached objects to be garbage-collected when no strong references remain elsewhere"
+      },
+      {
+        "id": "c",
+        "text": "To make dictionary lookups O(log n)"
+      },
+      {
+        "id": "d",
+        "text": "To bypass Python's hashability requirement"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Weak references do not increment an object's reference count, preventing unintentional memory leaks.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fc80387a1dd14ca8e530271f54fa3bd0b23c13a06a0650622aefff0a9991c1e9",
+    "is_active": true
+  },
+  {
+    "id": "python-new-vs-init-hard-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "OOP",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When subclassing an immutable built-in type like `str` or `tuple`, why must customization happen in `__new__` rather than `__init__`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immutable classes prohibit defining __init__"
+      },
+      {
+        "id": "b",
+        "text": "__new__ is always faster than __init__"
+      },
+      {
+        "id": "c",
+        "text": "__new__ creates and returns the immutable instance before __init__ runs, so __init__ is too late to alter its value"
+      },
+      {
+        "id": "d",
+        "text": "__init__ is never called on subclasses of built-ins"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "By the time __init__ executes, the immutable object has already been constructed.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f627dac769b6ae16d33d2fa10c8d0358959cbc201d95b5dcaac7ac742db6426e",
+    "is_active": true
+  },
+  {
+    "id": "python-int-interning-hard-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Internals",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why can `a = 1000; b = 1000; a is b` evaluate to `False` in separate REPL statements even though `5 is 5` is `True`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Python deletes integers over 256 after comparison"
+      },
+      {
+        "id": "b",
+        "text": "Only floats support identity comparison"
+      },
+      {
+        "id": "c",
+        "text": "The is operator performs subtraction on large integers"
+      },
+      {
+        "id": "d",
+        "text": "CPython interns small integers (-5 to 256) by default, whereas larger integers may be distinct objects"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Small integer caching is a CPython optimization; value equality should always use `==`.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9a7af88288d42cca735ec333f3c8004fd296baa9456f39d956efc61f572e97cb",
+    "is_active": true
+  },
+  {
+    "id": "python-dict-order-hard-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Internals",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Since Python 3.7, what is guaranteed about the iteration order of a standard `dict`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It preserves key insertion order as part of the language specification"
+      },
+      {
+        "id": "b",
+        "text": "Order is randomized on every iteration"
+      },
+      {
+        "id": "c",
+        "text": "Keys are always iterated in sorted alphabetical order"
+      },
+      {
+        "id": "d",
+        "text": "Order is preserved only when keys are strings"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "CPython 3.6 introduced compact ordered dicts as an implementation detail, and Python 3.7 made insertion order a language guarantee.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "02908b1094c2c60e47de97e960dfb35cdde10d972f6ebd4fd251b72b2572ab1b",
+    "is_active": true
+  },
+  {
+    "id": "python-typing-protocol-hard-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Typing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `typing.Protocol` enable in Python static type checking?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Runtime enforcement of strict parameter types"
+      },
+      {
+        "id": "b",
+        "text": "Structural subtyping (static duck typing), where a class satisfies an interface by having matching attributes/methods without inheriting from it"
+      },
+      {
+        "id": "c",
+        "text": "Automatic conversion of JSON payloads to objects"
+      },
+      {
+        "id": "d",
+        "text": "Compiling Python functions to C extensions"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "PEP 544 Protocols let type checkers verify compatibility structurally rather than via explicit inheritance.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "625432e1232dbc40c4739c37b70cd0dea184ec9abc166e28c448ab3ec6b32de8",
+    "is_active": true
+  },
+  {
+    "id": "python-exception-groups-hard-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Exceptions",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Python 3.11+, how do you selectively handle specific exception types inside an `ExceptionGroup`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using `try ... match:` blocks"
+      },
+      {
+        "id": "b",
+        "text": "Using `catch_all(ValueError)`"
+      },
+      {
+        "id": "c",
+        "text": "Using `except* ValueError as eg:` syntax"
+      },
+      {
+        "id": "d",
+        "text": "Using `except ValueError | ExceptionGroup:`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "PEP 654 introduced `except*` to split and handle matching sub-exceptions raised concurrently (e.g., by asyncio.TaskGroup).",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "02680b152ed8f1bf3d1ad506907e80d52f8aabe03a7a98136c83b60397e6bde1",
+    "is_active": true
+  },
+  {
+    "id": "python-contextvars-hard-001",
+    "version": 1,
+    "skill": "Python",
+    "skill_normalized": "python",
+    "secondary_skills": [],
+    "topic": "Asyncio",
+    "difficulty": "hard",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "You need per-request correlation IDs that stay isolated across concurrent `asyncio` tasks without passing them to every function. What should you use?",
+    "options": [
+      {
+        "id": "a",
+        "text": "os.environ"
+      },
+      {
+        "id": "b",
+        "text": "A module-level global string"
+      },
+      {
+        "id": "c",
+        "text": "threading.local()"
+      },
+      {
+        "id": "d",
+        "text": "contextvars.ContextVar"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "threading.local() is shared across tasks running on the same event loop thread, whereas ContextVar isolates state per async task.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "IoT Developer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "25c20892fe0b2e59c22889d18bc461f16e84d7cc3bcaf648837cf59c034bc23b",
+    "is_active": true
+  }
+]

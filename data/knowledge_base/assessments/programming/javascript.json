@@ -1,0 +1,2582 @@
+[
+  {
+    "id": "javascript-variables-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Variables",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the scope of a variable declared with `let` in JavaScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Module export scope only"
+      },
+      {
+        "id": "b",
+        "text": "Global scope only"
+      },
+      {
+        "id": "c",
+        "text": "Function scope"
+      },
+      {
+        "id": "d",
+        "text": "Block scope"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Both let and const are block-scoped, unlike var which is function-scoped.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "45301d632bb85d6ad2d23b8a291ddd16d6a6f58066ea56e343f95d39fda4fc88",
+    "is_active": true
+  },
+  {
+    "id": "javascript-equality-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Equality",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `0 === '0'` evaluate to in JavaScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "true"
+      },
+      {
+        "id": "b",
+        "text": "false"
+      },
+      {
+        "id": "c",
+        "text": "undefined"
+      },
+      {
+        "id": "d",
+        "text": "TypeError"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Strict equality (===) compares both value and type without coercion; number 0 !== string '0'.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "428fd158020e8bceecc59a56132d6bcb17693e0072fda3f65a46c26bc2a526a2",
+    "is_active": true
+  },
+  {
+    "id": "javascript-arrays-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which array method creates a new array containing only elements that satisfy a predicate callback?",
+    "options": [
+      {
+        "id": "a",
+        "text": "filter()"
+      },
+      {
+        "id": "b",
+        "text": "reduce()"
+      },
+      {
+        "id": "c",
+        "text": "forEach()"
+      },
+      {
+        "id": "d",
+        "text": "map()"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "filter() returns a shallow new array containing elements for which the callback returns truthy.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "b0d89bd5743d89065029981eb574de8d73f01373fe70f738f7bc1e81c6402eae",
+    "is_active": true
+  },
+  {
+    "id": "javascript-hoisting-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Hoisting",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the Temporal Dead Zone (TDZ) for `let` and `const` declarations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Delay before setTimeout executes"
+      },
+      {
+        "id": "b",
+        "text": "Memory area for deleted object keys"
+      },
+      {
+        "id": "c",
+        "text": "Time after a module is garbage collected"
+      },
+      {
+        "id": "d",
+        "text": "Period between entering a block scope and the declaration being initialized, where accessing the variable throws ReferenceError"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Accessing a let/const binding before its declaration line in the same scope throws a ReferenceError.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "b81dede455d3acd16bfca48434641979049c7722fe25ac2c57d53826ad3efb54",
+    "is_active": true
+  },
+  {
+    "id": "javascript-closures-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Closures",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a closure in JavaScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An immutable copy of window"
+      },
+      {
+        "id": "b",
+        "text": "A syntax rule requiring semicolons"
+      },
+      {
+        "id": "c",
+        "text": "A function bundled together with references to its surrounding lexical environment"
+      },
+      {
+        "id": "d",
+        "text": "A method that closes HTTP connections"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Closures allow inner functions to retain access to outer lexical variables even after the outer function has returned.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a49d0af909ad1eed5fb2c5e65dd95ba2d483a29ce35d5fb76d9889da39cde77d",
+    "is_active": true
+  },
+  {
+    "id": "javascript-promises-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Promises",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which static Promise method resolves as soon as the *first* promise fulfills, ignoring earlier rejections unless all reject?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Promise.all()"
+      },
+      {
+        "id": "b",
+        "text": "Promise.allSettled()"
+      },
+      {
+        "id": "c",
+        "text": "Promise.any()"
+      },
+      {
+        "id": "d",
+        "text": "Promise.race()"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Promise.any() fulfills with the first fulfilled promise and only rejects with AggregateError if every promise rejects.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f0c7f986dc9d0b4dfe22f187c75157145cfc4f60694839cfe9222a2493a147b5",
+    "is_active": true
+  },
+  {
+    "id": "javascript-event-loop-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Event Loop",
+    "difficulty": "hard",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "In browsers and Node.js, what order does `console.log('1'); setTimeout(()=>console.log('2'),0); Promise.resolve().then(()=>console.log('3')); console.log('4');` print?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1, 4, 2, 3"
+      },
+      {
+        "id": "b",
+        "text": "1, 4, 3, 2"
+      },
+      {
+        "id": "c",
+        "text": "1, 3, 4, 2"
+      },
+      {
+        "id": "d",
+        "text": "1, 2, 3, 4"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Synchronous logs (1, 4) run first, then microtasks (Promise .then -> 3), then macrotasks (setTimeout -> 2).",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "6ca3694a76e5623c508a2af0b7485a906bbfcc51390df3f75e7f2c07586e5dde",
+    "is_active": true
+  },
+  {
+    "id": "javascript-this-binding-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "this Binding",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does an arrow function determine the value of `this`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lexically from its enclosing non-arrow scope at definition time"
+      },
+      {
+        "id": "b",
+        "text": "It is always undefined"
+      },
+      {
+        "id": "c",
+        "text": "From the object left of the dot at call time"
+      },
+      {
+        "id": "d",
+        "text": "From the new keyword only"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Arrow functions do not have their own this binding; they capture this lexically from the outer scope.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "879abdfadb37bfd799db5378cfb3d619090d1d5eaff73294982edc697522cdc5",
+    "is_active": true
+  },
+  {
+    "id": "javascript-prototypes-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Prototypes",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When a property is accessed on an object and not found directly on it, what happens next?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It triggers a network lookup"
+      },
+      {
+        "id": "b",
+        "text": "JavaScript returns false immediately"
+      },
+      {
+        "id": "c",
+        "text": "JavaScript walks the object's prototype chain until the property is found or null is reached"
+      },
+      {
+        "id": "d",
+        "text": "It copies the property from Object.keys"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Property resolution traverses [[Prototype]] links up to Object.prototype and stops at null.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "489e4aea87d0f73e5f0ba37e9762d2064676646bc8d40e4091829fda111461be",
+    "is_active": true
+  },
+  {
+    "id": "javascript-modules-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Modules",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do ES Modules (`import`/`export`) differ from CommonJS (`require`) regarding bindings?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ES module imports are live read-only bindings to exported values"
+      },
+      {
+        "id": "b",
+        "text": "ES modules cannot be statically analyzed"
+      },
+      {
+        "id": "c",
+        "text": "CommonJS only runs in browsers"
+      },
+      {
+        "id": "d",
+        "text": "ES modules copy primitive exports by JSON serialization"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "ES module named imports reflect live bindings updated by the exporting module, enabling static analysis and tree shaking.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "c1a5a501932e2c697f51592ac94a1e7aec734e222929a3b0b1b1c689387d4507",
+    "is_active": true
+  },
+  {
+    "id": "javascript-const-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Variables",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens when you try to reassign a variable declared with `const` in JavaScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The assignment is silently ignored"
+      },
+      {
+        "id": "b",
+        "text": "A TypeError is thrown at runtime"
+      },
+      {
+        "id": "c",
+        "text": "It converts to let automatically"
+      },
+      {
+        "id": "d",
+        "text": "The variable becomes undefined"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`const` creates a binding that cannot be reassigned after initialization.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "063c7c8af297d2184ee7fc56cfabcc2f87af4feeecd485a6b4495934b2925394",
+    "is_active": true
+  },
+  {
+    "id": "javascript-typeof-null-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Data Types",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `typeof null` evaluate to in JavaScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "'boolean'"
+      },
+      {
+        "id": "b",
+        "text": "'null'"
+      },
+      {
+        "id": "c",
+        "text": "'undefined'"
+      },
+      {
+        "id": "d",
+        "text": "'object'"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "For historical reasons from the earliest version of JavaScript, `typeof null` returns 'object'.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "16048d948327ee9d9c7bb3b428dc5cff6b633eca382557559acf9e4b689afabc",
+    "is_active": true
+  },
+  {
+    "id": "javascript-arrays-map-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which array method transforms every element and returns a new array of the same length?",
+    "options": [
+      {
+        "id": "a",
+        "text": "map()"
+      },
+      {
+        "id": "b",
+        "text": "some()"
+      },
+      {
+        "id": "c",
+        "text": "find()"
+      },
+      {
+        "id": "d",
+        "text": "forEach()"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "map() creates a new array populated with the results of calling the callback on every element.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "749d00268864269a5b55a80a299c299d30f6f19e0de68e331198fab49295d841",
+    "is_active": true
+  },
+  {
+    "id": "javascript-json-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "JSON",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which method parses a JSON string into a JavaScript value or object?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Object.parse()"
+      },
+      {
+        "id": "b",
+        "text": "JSON.parse()"
+      },
+      {
+        "id": "c",
+        "text": "JSON.decode()"
+      },
+      {
+        "id": "d",
+        "text": "JSON.stringify()"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "JSON.parse() converts JSON text into JS values; JSON.stringify() does the reverse.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d98186237cba7d3a4527407ac8d9555dfce996e33fa561131d7414e88e32b02e",
+    "is_active": true
+  },
+  {
+    "id": "javascript-template-literals-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Strings",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "Which syntax embeds an expression `name` inside a JavaScript template literal?",
+    "options": [
+      {
+        "id": "a",
+        "text": "'Hello {name}'"
+      },
+      {
+        "id": "b",
+        "text": "`Hello #{name}`"
+      },
+      {
+        "id": "c",
+        "text": "`Hello ${name}`"
+      },
+      {
+        "id": "d",
+        "text": "\"Hello ${name}\""
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Template literals use backticks and `${expression}` placeholders.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a6db645eb3690eb22f57b07a136f40ea7c7513a9dff5e87906a2d2999ad08ee1",
+    "is_active": true
+  },
+  {
+    "id": "javascript-undefined-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Data Types",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What is the value of a declared but uninitialized variable `let x;` in JavaScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "false"
+      },
+      {
+        "id": "b",
+        "text": "NaN"
+      },
+      {
+        "id": "c",
+        "text": "null"
+      },
+      {
+        "id": "d",
+        "text": "undefined"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Variables declared without an initializer receive the value `undefined`.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c85e21f11114097db70c398e72ae76c5084523eb80e75e7d512f5b735f1f4166",
+    "is_active": true
+  },
+  {
+    "id": "javascript-arrays-push-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `['a', 'b'].push('c')` return?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3"
+      },
+      {
+        "id": "b",
+        "text": "'c'"
+      },
+      {
+        "id": "c",
+        "text": "undefined"
+      },
+      {
+        "id": "d",
+        "text": "['a', 'b', 'c']"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Array.prototype.push() mutates the array and returns the new length.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1c30242755cd65c43411644d647c0e87732eb9c6a622700e19b468f6c56af4b8",
+    "is_active": true
+  },
+  {
+    "id": "javascript-truthy-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Type Coercion",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which of the following values is *falsy* in JavaScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "{}"
+      },
+      {
+        "id": "b",
+        "text": "'' (empty string)"
+      },
+      {
+        "id": "c",
+        "text": "'0'"
+      },
+      {
+        "id": "d",
+        "text": "[]"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Falsy values in JS are false, 0, -0, 0n, '', null, undefined, and NaN. Empty arrays/objects and '0' are truthy.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "52549e60d04ea22c3e9b8c374cffbdabdabe779c16e9db0e46b6f0e84a0ca1e8",
+    "is_active": true
+  },
+  {
+    "id": "javascript-objects-keys-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Objects",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which method returns an array of an object's own enumerable string-keyed property names?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Object.values(obj)"
+      },
+      {
+        "id": "b",
+        "text": "Array.from(obj)"
+      },
+      {
+        "id": "c",
+        "text": "Object.keys(obj)"
+      },
+      {
+        "id": "d",
+        "text": "obj.keys()"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Object.keys() returns an array of own enumerable property names.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "eb0072dbce7d8ceeb7fb6cb3e006499499bb5f7b33de3fbe368002358557b289",
+    "is_active": true
+  },
+  {
+    "id": "javascript-spread-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "ES6 Syntax",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `[...[1, 2], ...[3, 4]]` evaluate to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "TypeError"
+      },
+      {
+        "id": "b",
+        "text": "[[1, 2], [3, 4]]"
+      },
+      {
+        "id": "c",
+        "text": "10"
+      },
+      {
+        "id": "d",
+        "text": "[1, 2, 3, 4]"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Spread syntax expands iterable elements into the surrounding array literal.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "480590db8306fac91b6350ffae7f645291c8fe7a8de3efb8e706c49e0e757cac",
+    "is_active": true
+  },
+  {
+    "id": "javascript-default-params-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Functions",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "Given `function greet(name = 'Guest') { return name; }`, what does `greet(undefined)` return?",
+    "options": [
+      {
+        "id": "a",
+        "text": "'Guest'"
+      },
+      {
+        "id": "b",
+        "text": "undefined"
+      },
+      {
+        "id": "c",
+        "text": "TypeError"
+      },
+      {
+        "id": "d",
+        "text": "null"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Default parameters trigger when the argument is omitted or explicitly `undefined`, not `null`.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8ff24189d2f4e77a011b0964129fb4b6628e5481b670c90fa8b0ab7a28da148e",
+    "is_active": true
+  },
+  {
+    "id": "javascript-includes-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `[1, NaN, 3].includes(NaN)` return in JavaScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "NaN"
+      },
+      {
+        "id": "b",
+        "text": "true"
+      },
+      {
+        "id": "c",
+        "text": "false"
+      },
+      {
+        "id": "d",
+        "text": "TypeError"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Array.prototype.includes() uses SameValueZero comparison, so it correctly finds `NaN`.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8ec10a19275a07f91ae277f77c693c576b4b7e20849b15622b860db19fea53b5",
+    "is_active": true
+  },
+  {
+    "id": "javascript-destructuring-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "ES6 Syntax",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "After `const { a, b = 5 } = { a: 2 };`, what are `a` and `b`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "a is undefined and b is 5"
+      },
+      {
+        "id": "b",
+        "text": "a is 2 and b is undefined"
+      },
+      {
+        "id": "c",
+        "text": "a is 2 and b is 5"
+      },
+      {
+        "id": "d",
+        "text": "SyntaxError"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Object destructuring supports default values when the property is undefined.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fda990edda61d25e37b1dc979e0c17224b54c881f74f3d7ef940303f70879f9f",
+    "is_active": true
+  },
+  {
+    "id": "javascript-ternary-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Operators",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `null ?? 'fallback'` evaluate to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "null"
+      },
+      {
+        "id": "b",
+        "text": "undefined"
+      },
+      {
+        "id": "c",
+        "text": "false"
+      },
+      {
+        "id": "d",
+        "text": "'fallback'"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The nullish coalescing operator (`??`) returns the right-hand operand when the left-hand side is null or undefined.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fb78907d992a375b5de49ae9b1288287e4cf2f6f5c0595e38c49416ba7e37232",
+    "is_active": true
+  },
+  {
+    "id": "javascript-optional-chain-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Operators",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `const u = {}; u?.profile?.name` evaluate to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "undefined"
+      },
+      {
+        "id": "b",
+        "text": "null"
+      },
+      {
+        "id": "c",
+        "text": "''"
+      },
+      {
+        "id": "d",
+        "text": "TypeError"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Optional chaining short-circuits and returns `undefined` instead of throwing when an intermediate reference is nullish.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1d4a4d1d890506c66f059b2649da98de762c639b600914e9c7eec08816543ed2",
+    "is_active": true
+  },
+  {
+    "id": "javascript-nan-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Numbers",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `NaN === NaN` evaluate to in JavaScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "TypeError"
+      },
+      {
+        "id": "b",
+        "text": "false"
+      },
+      {
+        "id": "c",
+        "text": "true"
+      },
+      {
+        "id": "d",
+        "text": "undefined"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Per IEEE 754, NaN is never equal to anything, including itself; use `Number.isNaN()` to test for it.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ba1302cbeff82db2aadbdede187cf6154b25c82b710886f24807a77df489a7bf",
+    "is_active": true
+  },
+  {
+    "id": "javascript-dom-easy-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "DOM",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which DOM method attaches an event handler without overwriting existing handlers for the same event?",
+    "options": [
+      {
+        "id": "a",
+        "text": "element.attach()"
+      },
+      {
+        "id": "b",
+        "text": "document.on()"
+      },
+      {
+        "id": "c",
+        "text": "element.addEventListener()"
+      },
+      {
+        "id": "d",
+        "text": "element.onclick ="
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "addEventListener allows multiple listeners on the same element and event type.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "acb3d0b54d54f7beb85d622deb28bec70adb6cb4c9804afc988f87bb0907a729",
+    "is_active": true
+  },
+  {
+    "id": "javascript-coercion-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Type Coercion",
+    "difficulty": "medium",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `console.log(1 + '2' + 3, 1 + 2 + '3')` print?",
+    "options": [
+      {
+        "id": "a",
+        "text": "'123' '123'"
+      },
+      {
+        "id": "b",
+        "text": "'15' '33'"
+      },
+      {
+        "id": "c",
+        "text": "'6' '6'"
+      },
+      {
+        "id": "d",
+        "text": "'123' '33'"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Left-to-right evaluation turns `1 + '2'` into '12', then '123'. In `1 + 2 + '3'`, `1 + 2` is 3, then '33'.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4a2a1adc2dd81b5b79a59dde95ee4e915977a03a877b8291d3cf847f640f744f",
+    "is_active": true
+  },
+  {
+    "id": "javascript-closures-medium-002",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Closures",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What does `for (var i = 0; i < 3; i++) { setTimeout(() => console.log(i), 0); }` print?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3, 3, 3"
+      },
+      {
+        "id": "b",
+        "text": "1, 2, 3"
+      },
+      {
+        "id": "c",
+        "text": "0, 1, 2"
+      },
+      {
+        "id": "d",
+        "text": "0, 0, 0"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`var` is function-scoped, so all callbacks share one binding whose value is 3 after the loop finishes. Using `let` prints 0, 1, 2.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3dd14bf4016d8d0c7796924f25043ca2c4ec1cb32a093385e24bddec9e07fa91",
+    "is_active": true
+  },
+  {
+    "id": "javascript-nullish-vs-or-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Operators",
+    "difficulty": "medium",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What is the result of `0 || 10` compared to `0 ?? 10`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "10 and 10"
+      },
+      {
+        "id": "b",
+        "text": "10 and 0"
+      },
+      {
+        "id": "c",
+        "text": "0 and 10"
+      },
+      {
+        "id": "d",
+        "text": "0 and 0"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`||` treats any falsy value (including 0) as needing a fallback, while `??` only falls back on null or undefined.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "20e64541c472cb0c5d692bc63ca8d954998b08fc4832f20b1a25d3150cad49c7",
+    "is_active": true
+  },
+  {
+    "id": "javascript-reduce-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "medium",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `[1, 2, 3, 4].reduce((acc, n) => acc + n, 10)` return?",
+    "options": [
+      {
+        "id": "a",
+        "text": "14"
+      },
+      {
+        "id": "b",
+        "text": "24"
+      },
+      {
+        "id": "c",
+        "text": "20"
+      },
+      {
+        "id": "d",
+        "text": "10"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "The initial accumulator value is 10, so it computes 10 + 1 + 2 + 3 + 4 = 20.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3da311a4137ef52ab1afa4830f9c03354dc43d0355ee5bbd2b4dbb9bdb2bdc4c",
+    "is_active": true
+  },
+  {
+    "id": "javascript-shallow-copy-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Objects",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Given `const a = { user: { name: 'A' } }; const b = { ...a }; b.user.name = 'B';`, what is `a.user.name`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "TypeError"
+      },
+      {
+        "id": "b",
+        "text": "'A'"
+      },
+      {
+        "id": "c",
+        "text": "undefined"
+      },
+      {
+        "id": "d",
+        "text": "'B'"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Object spread performs a shallow copy, so `a.user` and `b.user` still reference the same nested object.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "44eaed8824807165413892d3cfdd28b4b82fbb0718f5e30165528e9c0b14783d",
+    "is_active": true
+  },
+  {
+    "id": "javascript-promise-race-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Promises",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `Promise.race()` behave if the first promise to settle *rejects*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Promise.race() immediately rejects with that rejection reason"
+      },
+      {
+        "id": "b",
+        "text": "It waits for all promises to finish"
+      },
+      {
+        "id": "c",
+        "text": "It resolves to undefined"
+      },
+      {
+        "id": "d",
+        "text": "It ignores rejections and waits for the first fulfilled promise"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Promise.race() settles (fulfills OR rejects) with the first promise to settle; Promise.any() waits for the first fulfillment.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2f2d3076e6f0671a1e5d4d27a84ed901fac660b0c38c4952fd53a0a4e246caef",
+    "is_active": true
+  },
+  {
+    "id": "javascript-promise-allsettled-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Promises",
+    "difficulty": "medium",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "You dispatch 5 independent API calls and need every outcome (both successes and failures) without short-circuiting. Which method fits best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Promise.any()"
+      },
+      {
+        "id": "b",
+        "text": "Promise.allSettled()"
+      },
+      {
+        "id": "c",
+        "text": "Promise.all()"
+      },
+      {
+        "id": "d",
+        "text": "Promise.race()"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Promise.allSettled() waits for all promises to complete and returns status objects for each.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "87ec54975e93aeeb541ad5545285ff9d8be7e7b473a1a97788a00e6d4187ae93",
+    "is_active": true
+  },
+  {
+    "id": "javascript-async-await-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Async/Await",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "If you write `try { return fetchUser(); } catch (e) { handle(e); }` inside an `async` function without `await`, what happens if `fetchUser()` rejects?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The catch block catches the rejection automatically"
+      },
+      {
+        "id": "b",
+        "text": "A SyntaxError is thrown"
+      },
+      {
+        "id": "c",
+        "text": "The catch block is skipped because the returned Promise is not awaited inside the try block"
+      },
+      {
+        "id": "d",
+        "text": "JavaScript pauses the whole process"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Without `await` inside `try`, returning a rejected promise bypasses the local catch block.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "166b168d1f3c5aa7fb5101d8d28dcce6e0e86edefcba23d3a70162b402dd8712",
+    "is_active": true
+  },
+  {
+    "id": "javascript-debounce-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Patterns",
+    "difficulty": "medium",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "You want a search input to fire an API request only after the user stops typing for 300ms. Which technique should you apply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tree shaking"
+      },
+      {
+        "id": "b",
+        "text": "Currying"
+      },
+      {
+        "id": "c",
+        "text": "Memoization"
+      },
+      {
+        "id": "d",
+        "text": "Debouncing"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Debouncing resets a timer on every event and invokes the callback only after a quiet period.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "825efe66808df3968cdce5f6d9571879c85d5abc82adacefa8a4d1f633f789bb",
+    "is_active": true
+  },
+  {
+    "id": "javascript-map-vs-object-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Data Structures",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What advantage does `Map` have over a plain object `{}` for dynamic key-value stores?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keys can be any type (including objects and functions) and insertion order and `.size` are built in"
+      },
+      {
+        "id": "b",
+        "text": "Map keys are automatically persisted to localStorage"
+      },
+      {
+        "id": "c",
+        "text": "Map is strictly immutable"
+      },
+      {
+        "id": "d",
+        "text": "Plain objects cannot be iterated"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Plain objects coerce keys to strings/symbols; Map supports arbitrary keys and frequent add/delete workloads cleanly.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "82550a6c637953f3be913b32825f29a1fee6103521656d2f9545690da1d82423",
+    "is_active": true
+  },
+  {
+    "id": "javascript-event-delegation-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "DOM",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *event delegation* in browser JavaScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Calling stopPropagation() on every button"
+      },
+      {
+        "id": "b",
+        "text": "Attaching a single listener to a parent element and inspecting event.target to handle events bubbling up from children"
+      },
+      {
+        "id": "c",
+        "text": "Preventing all events from firing inside iframes"
+      },
+      {
+        "id": "d",
+        "text": "Running DOM listeners inside a Web Worker"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Event delegation reduces listener count and automatically handles dynamically added child elements.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fc24cfc88c88d5f1686177b7af347a637c2a73fed425a8f5d724f93892a12360",
+    "is_active": true
+  },
+  {
+    "id": "javascript-sort-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What does `[10, 2, 1].sort()` return in JavaScript when no comparator is provided?",
+    "options": [
+      {
+        "id": "a",
+        "text": "TypeError"
+      },
+      {
+        "id": "b",
+        "text": "[1, 2, 10]"
+      },
+      {
+        "id": "c",
+        "text": "[1, 10, 2]"
+      },
+      {
+        "id": "d",
+        "text": "[10, 2, 1]"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "By default, Array.prototype.sort() converts elements to strings and sorts lexicographically by UTF-16 code units.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "db6795349411f79a0eaf11b0d3335eda42d62dd3ed581a3bd8479942922fef9b",
+    "is_active": true
+  },
+  {
+    "id": "javascript-const-array-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Variables",
+    "difficulty": "medium",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "Given `const nums = [1, 2]; nums.push(3);`, what happens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "nums stays [1, 2]"
+      },
+      {
+        "id": "b",
+        "text": "TypeError because const arrays are deeply frozen"
+      },
+      {
+        "id": "c",
+        "text": "push() returns a new array"
+      },
+      {
+        "id": "d",
+        "text": "nums becomes [1, 2, 3] because const protects the binding, not the array's internal contents"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Use Object.freeze() if you want shallow immutability on an array or object.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ec16c5a80dab270033beb2e4dcf345d57677018920ba1bba6de8c78b0f3b6a7c",
+    "is_active": true
+  },
+  {
+    "id": "javascript-this-lost-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "this Binding",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "When a method `const fn = obj.greet; fn();` is detached and called standalone in strict mode, what is `this` inside `greet`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "undefined"
+      },
+      {
+        "id": "b",
+        "text": "obj"
+      },
+      {
+        "id": "c",
+        "text": "globalThis"
+      },
+      {
+        "id": "d",
+        "text": "window"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "In strict mode, calling a detached regular function leaves `this` as `undefined` unless bound with `.bind(obj)`.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6eb234b0093f8c9cc5a10dbf993bc4eece901157b83834725d120ea56a30b611",
+    "is_active": true
+  },
+  {
+    "id": "javascript-set-dedup-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Data Structures",
+    "difficulty": "medium",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `[...new Set([3, 1, 2, 1, 3])]` evaluate to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "[1, 2, 3]"
+      },
+      {
+        "id": "b",
+        "text": "[3, 1, 2]"
+      },
+      {
+        "id": "c",
+        "text": "[3, 1, 2, 1, 3]"
+      },
+      {
+        "id": "d",
+        "text": "Set(3)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Set removes duplicates while preserving first-insertion order.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "aa8d8f8265b72d967df5aeb53b2ccd0907ac03b0340c30c16e65282ee5bc86af",
+    "is_active": true
+  },
+  {
+    "id": "javascript-strict-mode-medium-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Language Fundamentals",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which effect does `'use strict'` have in JavaScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It enforces TypeScript static types at runtime"
+      },
+      {
+        "id": "b",
+        "text": "It makes all variables block-scoped"
+      },
+      {
+        "id": "c",
+        "text": "It turns silent errors (such as assigning to undeclared variables) into thrown errors"
+      },
+      {
+        "id": "d",
+        "text": "It disables async/await"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Strict mode catches accidental globals, duplicate parameters, and invalid assignments early.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c18551a3f7a9fa55202e9c150c5f6c046e6c6d9ef4f986251d70d01ba6beed50",
+    "is_active": true
+  },
+  {
+    "id": "javascript-event-loop-hard-002",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Event Loop",
+    "difficulty": "hard",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "In an async function `async function f() { console.log('A'); await null; console.log('B'); } f(); console.log('C');`, what is printed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "C, A, B"
+      },
+      {
+        "id": "b",
+        "text": "B, A, C"
+      },
+      {
+        "id": "c",
+        "text": "A, B, C"
+      },
+      {
+        "id": "d",
+        "text": "A, C, B"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Code before `await` runs synchronously ('A'), then the continuation ('B') is queued as a microtask after synchronous 'C'.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e69faa48ac2d609a933340c5e76c86a16e3a7b6aee19dbb4fb554f5a86701862",
+    "is_active": true
+  },
+  {
+    "id": "javascript-weakmap-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Memory & GC",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can `WeakMap` keys ONLY be objects (or non-registered symbols) and not be iterated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Weak references allow keys to be garbage-collected when unreachable, so exposing size or iteration would leak nondeterministic GC timing"
+      },
+      {
+        "id": "b",
+        "text": "Strings are too large to hash in WeakMap"
+      },
+      {
+        "id": "c",
+        "text": "WeakMap stores data directly inside the DOM"
+      },
+      {
+        "id": "d",
+        "text": "Iteration is disabled only for security policies"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "WeakMap prevents memory leaks for per-object metadata without blocking garbage collection.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f1dd40b8c31736e0e80531249b43bffd9abbe6c508be0ea0d82aa37d8cb069e4",
+    "is_active": true
+  },
+  {
+    "id": "javascript-proxy-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Metaprogramming",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the ES6 `Proxy` object allow you to do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compile JS directly to WebAssembly"
+      },
+      {
+        "id": "b",
+        "text": "Intercept and customize fundamental operations on an object such as property get, set, has, and delete"
+      },
+      {
+        "id": "c",
+        "text": "Run JavaScript code on multiple OS threads"
+      },
+      {
+        "id": "d",
+        "text": "Bypass browser CORS restrictions"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Proxy wraps a target object with handler traps (commonly paired with `Reflect` to preserve default behavior).",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7d406795a69d879265506b16cbd8b04b723e97416ac2571ebced8d047fcc0cd3",
+    "is_active": true
+  },
+  {
+    "id": "javascript-call-apply-bind-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "this Binding",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `fn.bind(ctx)` differ from `fn.call(ctx)` and `fn.apply(ctx)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "bind() works on arrow functions to override lexical this"
+      },
+      {
+        "id": "b",
+        "text": "apply() accepts comma-separated arguments while call() requires an array"
+      },
+      {
+        "id": "c",
+        "text": "bind() returns a new function with `this` permanently bound without invoking it immediately; call/apply invoke immediately"
+      },
+      {
+        "id": "d",
+        "text": "bind() mutates the original function in place"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "call() passes args individually and invokes; apply() passes an args array and invokes; bind() returns a bound function.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "56ebb37274000ae016dd842e4781f27fe737d8e7898abac0e249b62b7b2ebd8e",
+    "is_active": true
+  },
+  {
+    "id": "javascript-microtask-starvation-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Event Loop",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What happens if a browser script recursively schedules `Promise.resolve().then(loop)` indefinitely?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It executes once per animation frame safely"
+      },
+      {
+        "id": "b",
+        "text": "setTimeout callbacks take higher priority and preempt it"
+      },
+      {
+        "id": "c",
+        "text": "The browser automatically moves it to a Web Worker"
+      },
+      {
+        "id": "d",
+        "text": "Microtask queue starvation freezes rendering and macrotasks (clicks, timers) because the microtask queue must drain before the next frame"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Unlike setTimeout, continuously enqueueing microtasks prevents the event loop from advancing to painting or I/O.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e5d52096b8733022989579ffd7cd4e72fd2b8fb5e6adab0e06b2742f310dac87",
+    "is_active": true
+  },
+  {
+    "id": "javascript-gc-cycles-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Memory & GC",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do modern JavaScript engines like V8 reclaim two objects that reference only each other but are unreachable from GC roots?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mark-and-sweep garbage collection traces reachability from roots and collects unreachable cycles"
+      },
+      {
+        "id": "b",
+        "text": "Pure reference counting collects them immediately"
+      },
+      {
+        "id": "c",
+        "text": "They can never be collected and always leak"
+      },
+      {
+        "id": "d",
+        "text": "The developer must call delete on both objects"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Tracing GC (mark-and-sweep) handles cyclic references effortlessly because neither object is reachable from roots.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e6759ce7cb07202d803d8955d21070cb33fc169a32ba7f889f45feeb0afea8e8",
+    "is_active": true
+  },
+  {
+    "id": "javascript-generators-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Iterators & Generators",
+    "difficulty": "hard",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `function* g() { const x = yield 1; return x + 2; } const it = g(); it.next(); it.next(10);` return on the second call?",
+    "options": [
+      {
+        "id": "a",
+        "text": "{ value: 1, done: false }"
+      },
+      {
+        "id": "b",
+        "text": "{ value: 12, done: true }"
+      },
+      {
+        "id": "c",
+        "text": "{ value: 10, done: false }"
+      },
+      {
+        "id": "d",
+        "text": "{ value: NaN, done: true }"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Passing 10 to the second next() resumes the generator with `x = 10`, returning 12 and marking done: true.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "24b6add710aee851bbce33a3e0fbd3329061d996b26960b349adcb915e22026d",
+    "is_active": true
+  },
+  {
+    "id": "javascript-prototype-pollute-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Security & Prototypes",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is unsafely merging untrusted JSON containing `__proto__` into a plain object considered a serious vulnerability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It exposes source maps to clients"
+      },
+      {
+        "id": "b",
+        "text": "It freezes the browser UI permanently"
+      },
+      {
+        "id": "c",
+        "text": "Prototype pollution can modify Object.prototype, affecting property lookups across the entire application"
+      },
+      {
+        "id": "d",
+        "text": "It deletes localStorage entries automatically"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Guard merges by blocking __proto__, constructor, and prototype keys or using Object.create(null) / Map.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "310a7fdb7ca618e1e79f28b0da64c1a5f6d2d8e3f71a8adcff5aa6a8d7f7384c",
+    "is_active": true
+  },
+  {
+    "id": "javascript-null-proto-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Prototypes",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the result of creating a dictionary object with `const dict = Object.create(null)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An object that cannot accept new properties"
+      },
+      {
+        "id": "b",
+        "text": "An immutable frozen object"
+      },
+      {
+        "id": "c",
+        "text": "A deep clone of Object.prototype"
+      },
+      {
+        "id": "d",
+        "text": "An object with no prototype chain, so inherited keys like toString or constructor do not collide with user keys"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Null-prototype objects avoid prototype key collisions when used as plain lookup maps.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6a76001191b899db1edbd6cb4bb158038a4147345136d1f0e900350bebd3f9f9",
+    "is_active": true
+  },
+  {
+    "id": "javascript-temporal-freeze-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Async/Await",
+    "difficulty": "hard",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "In JavaScript, you have three independent async calls (`a()`, `b()`, `c()`). Why is `await Promise.all([a(), b(), c()])` faster than awaiting each line separately?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Promise.all starts all three promises concurrently so total latency approaches the slowest call rather than their sum"
+      },
+      {
+        "id": "b",
+        "text": "Promise.all runs JavaScript bytecode in parallel on 3 CPU cores"
+      },
+      {
+        "id": "c",
+        "text": "Separate awaits create three event loops"
+      },
+      {
+        "id": "d",
+        "text": "Promise.all disables TLS encryption overhead"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Sequential awaits serialize I/O waits, whereas Promise.all overlaps independent asynchronous operations.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6ff535662a2a5fdb7c6a0047e1863b48d89bcb0875972ad0c1f065dec8dd539a",
+    "is_active": true
+  },
+  {
+    "id": "javascript-symbol-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Data Types",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `Symbol('id')` behave when used as an object property key?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Two Symbol('id') calls are strictly equal"
+      },
+      {
+        "id": "b",
+        "text": "Each Symbol() call is guaranteed unique, and symbol-keyed properties are excluded from `for...in` and `JSON.stringify`"
+      },
+      {
+        "id": "c",
+        "text": "Symbols are automatically converted to integers"
+      },
+      {
+        "id": "d",
+        "text": "Symbols are global across all browser tabs"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Symbols prevent property name collisions and hide metadata from standard string-key enumeration.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "71e78fb9e8e897c7484493365af929dc7cc432d8bbc59e7cea7a1f1a9a59a67e",
+    "is_active": true
+  },
+  {
+    "id": "javascript-module-cycle-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Modules",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do ES Modules handle circular dependencies during execution?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One module is silently ignored"
+      },
+      {
+        "id": "b",
+        "text": "Circular imports always cause an immediate SyntaxError"
+      },
+      {
+        "id": "c",
+        "text": "Bindings are hoisted/linked before evaluation, so modules see live bindings (which may be uninitialized/TDZ if accessed too early)"
+      },
+      {
+        "id": "d",
+        "text": "Modules are concatenated alphabetically"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Understanding live bindings and TDZ helps avoid initialization-order bugs in circular ESM graphs.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b59e9558d2d7e4677d74faacce7d68de31d6b200b1aaed6db0107cfd9c874495",
+    "is_active": true
+  },
+  {
+    "id": "javascript-descriptors-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Objects",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When defining a property with `Object.defineProperty(obj, 'x', { value: 42 })`, what are `writable`, `enumerable`, and `configurable` by default?",
+    "options": [
+      {
+        "id": "a",
+        "text": "writable is true, others are false"
+      },
+      {
+        "id": "b",
+        "text": "All three default to true"
+      },
+      {
+        "id": "c",
+        "text": "enumerable is true, others are false"
+      },
+      {
+        "id": "d",
+        "text": "All three default to false"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Unlike normal assignment, Object.defineProperty creates non-writable, non-enumerable, non-configurable properties unless specified.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9e770d20ef665fe61f8634936a3d92f98becb1a69388ccbcc402acfe6cd29eb5",
+    "is_active": true
+  },
+  {
+    "id": "javascript-structured-clone-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Objects",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What advantage does `structuredClone(obj)` have over `JSON.parse(JSON.stringify(obj))` for deep cloning?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It handles circular references, Date, Map, Set, RegExp, and ArrayBuffer without silently dropping or stringifying them"
+      },
+      {
+        "id": "b",
+        "text": "It clones functions and DOM nodes cleanly"
+      },
+      {
+        "id": "c",
+        "text": "It runs only in Internet Explorer"
+      },
+      {
+        "id": "d",
+        "text": "It mutates the original object in place"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "structuredClone implements the HTML structured clone algorithm natively in browsers and modern Node.js.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "89dbca64701a3fd2af5302e1a130003dc3e7140fcd1496255db3daf3f70fac10",
+    "is_active": true
+  },
+  {
+    "id": "javascript-big-o-closure-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Memory & GC",
+    "difficulty": "hard",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "A single-page app registers a `window.addEventListener('resize', handler)` inside a component mount but forgets to remove it on unmount. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CSS styles stop applying"
+      },
+      {
+        "id": "b",
+        "text": "The handler and its closure retain references to detached component state, causing a memory leak across mounts"
+      },
+      {
+        "id": "c",
+        "text": "The browser blocks future resize events"
+      },
+      {
+        "id": "d",
+        "text": "V8 deletes the listener automatically after 10 seconds"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Global event listeners hold strong references to callbacks; always pair addEventListener with removeEventListener or AbortSignal.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c64b1d5c9fa89c9da194456dfd98c1681b60656032e55e56256c99b4ce856570",
+    "is_active": true
+  },
+  {
+    "id": "javascript-numeric-precision-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Numbers",
+    "difficulty": "hard",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "Why does `0.1 + 0.2 === 0.3` evaluate to `false` in JavaScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The + operator concatenates floats loosely"
+      },
+      {
+        "id": "b",
+        "text": "0.3 is parsed as a string"
+      },
+      {
+        "id": "c",
+        "text": "JavaScript Numbers are IEEE 754 binary64 floating-point values where 0.1 and 0.2 cannot be represented exactly"
+      },
+      {
+        "id": "d",
+        "text": "JavaScript rounds floats down by default"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Binary floating-point representation leaves a tiny rounding residual (0.30000000000000004).",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7cd180816e8b68d0658bde5cc3fe3eba67e594445d69ba92df0f770629628ceb",
+    "is_active": true
+  },
+  {
+    "id": "javascript-class-fields-hard-001",
+    "version": 1,
+    "skill": "JavaScript",
+    "skill_normalized": "javascript",
+    "secondary_skills": [],
+    "topic": "Classes",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between a true private class field (`#secret`) and a TypeScript `private secret` field at JavaScript runtime?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They behave identically at runtime"
+      },
+      {
+        "id": "b",
+        "text": "TS `private` encrypts values in memory"
+      },
+      {
+        "id": "c",
+        "text": "`#secret` is only a naming convention with no enforcement"
+      },
+      {
+        "id": "d",
+        "text": "`#secret` is enforced at runtime by the JS engine and inaccessible outside the class; TS `private` is erased after compilation"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "ECMAScript private fields provide hard runtime encapsulation.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "04b85ee05fdf5ac2a904f91ff923a788061f733fd7577304f8f1e2b2062dfcd2",
+    "is_active": true
+  }
+]

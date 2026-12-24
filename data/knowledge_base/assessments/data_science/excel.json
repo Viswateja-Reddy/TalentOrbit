@@ -1,0 +1,632 @@
+[
+  {
+    "id": "excel-formulas-easy-001",
+    "version": 1,
+    "skill": "Excel",
+    "skill_normalized": "excel",
+    "secondary_skills": [],
+    "topic": "Formulas",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Excel, what does `$A$1` signify inside a formula?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Currency formatting"
+      },
+      {
+        "id": "b",
+        "text": "An absolute cell reference that stays fixed when copied"
+      },
+      {
+        "id": "c",
+        "text": "A hidden sheet"
+      },
+      {
+        "id": "d",
+        "text": "A syntax error"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Dollar signs lock the column and/or row during fill-down copying.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "0b7c659b69e3da93062f1954952158009e89e20a55bcaca7849885e5f62f8bb8",
+    "is_active": true
+  },
+  {
+    "id": "excel-lookup-medium-001",
+    "version": 1,
+    "skill": "Excel",
+    "skill_normalized": "excel",
+    "secondary_skills": [],
+    "topic": "Lookup",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `XLOOKUP` (or `INDEX/MATCH`) generally preferred over `VLOOKUP`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "XLOOKUP disables sorting"
+      },
+      {
+        "id": "b",
+        "text": "VLOOKUP cannot read strings"
+      },
+      {
+        "id": "c",
+        "text": "INDEX/MATCH only works on Mac"
+      },
+      {
+        "id": "d",
+        "text": "VLOOKUP can only look to the right and breaks when columns are inserted"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "XLOOKUP searches any direction, defaults to exact match, and tolerates column insertion.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "948bf7b66db60f29a3a27f853d0410e59c7a041993a992eb1c948be4ffd5c678",
+    "is_active": true
+  },
+  {
+    "id": "excel-analysis-hard-001",
+    "version": 1,
+    "skill": "Excel",
+    "skill_normalized": "excel",
+    "secondary_skills": [],
+    "topic": "Analysis",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary advantage of structured Excel Tables with PivotTables?",
+    "options": [
+      {
+        "id": "a",
+        "text": "PivotTables delete raw rows"
+      },
+      {
+        "id": "b",
+        "text": "They replace SQL servers"
+      },
+      {
+        "id": "c",
+        "text": "Tables auto-expand ranges as new rows arrive, keeping PivotTable sources accurate after refresh"
+      },
+      {
+        "id": "d",
+        "text": "Tables disable formulas"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Structured references prevent stale hardcoded cell ranges.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "6a26763269b67527e75d4829833c4acecfe98a7de1541e2ee5bdf632fb3655bb",
+    "is_active": true
+  },
+  {
+    "id": "excel-conditional-agg-easy-002",
+    "version": 1,
+    "skill": "Excel",
+    "skill_normalized": "excel",
+    "secondary_skills": [],
+    "topic": "Conditional Agg",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Excel function sums values in a range that meet multiple criteria across different columns?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`SUMIFS`"
+      },
+      {
+        "id": "b",
+        "text": "`SUM`"
+      },
+      {
+        "id": "c",
+        "text": "`VLOOKUP`"
+      },
+      {
+        "id": "d",
+        "text": "`COUNTIF`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`SUMIFS(sum_range, criteria_range1, criteria1, ...)` cleanly handles multiple AND conditions.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "94d73496a3c59f0f98c232c3b833403e57d717ccb70dac94a7c98d0272a343f5",
+    "is_active": true
+  },
+  {
+    "id": "excel-error-handling-easy-002",
+    "version": 1,
+    "skill": "Excel",
+    "skill_normalized": "excel",
+    "secondary_skills": [],
+    "topic": "Error Handling",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does wrapping a formula in `IFERROR(formula, 0)` accomplish?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fixes circular references permanently"
+      },
+      {
+        "id": "b",
+        "text": "Returns `0` cleanly instead of displaying `#DIV/0!`, `#N/A`, or `#VALUE!` errors"
+      },
+      {
+        "id": "c",
+        "text": "Converts text dates to numbers"
+      },
+      {
+        "id": "d",
+        "text": "Locks the worksheet password"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Note: use carefully so genuine bugs aren't silently masked as zeros when `\"\"` or explicit missing markers are more honest.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1623325851fe9e3fb4be8a33c8e6bca722536ce34f0f63a5f6794dc674079815",
+    "is_active": true
+  },
+  {
+    "id": "excel-relative-ref-easy-002",
+    "version": 1,
+    "skill": "Excel",
+    "skill_normalized": "excel",
+    "secondary_skills": [],
+    "topic": "Relative Ref",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When you drag the formula `=A1+B1` down one row in Excel, what does it automatically adjust to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`=$A$1+$B$1`"
+      },
+      {
+        "id": "b",
+        "text": "`=A1+B2`"
+      },
+      {
+        "id": "c",
+        "text": "`=A2+B2`"
+      },
+      {
+        "id": "d",
+        "text": "`=B1+C1`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Relative references shift along with the copy direction unless anchored with `$`.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "125926100c33d0aa849a461a997f13b5a9922c3a0624c9d76046933051dfa78d",
+    "is_active": true
+  },
+  {
+    "id": "excel-data-validation-easy-002",
+    "version": 1,
+    "skill": "Excel",
+    "skill_normalized": "excel",
+    "secondary_skills": [],
+    "topic": "Data Validation",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of Excel's Data Validation dropdown list on an input column?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To encrypt cell contents"
+      },
+      {
+        "id": "b",
+        "text": "To auto-refresh SQL tables"
+      },
+      {
+        "id": "c",
+        "text": "To run VBA macros on open"
+      },
+      {
+        "id": "d",
+        "text": "To restrict user entry to approved values, reducing typos and inconsistent categories"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Preventing messy data at entry time keeps downstream SUMIFS and PivotTables accurate.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "819d6b29274744078b15080c1b77f8eda9f7afa532c23bac08f7ab248ea24147",
+    "is_active": true
+  },
+  {
+    "id": "excel-mixed-reference-medium-002",
+    "version": 1,
+    "skill": "Excel",
+    "skill_normalized": "excel",
+    "secondary_skills": [],
+    "topic": "Mixed Reference",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a multiplication/sensitivity table formula `=$A2*B$1`, what does dragging across both rows and columns keep fixed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Column A stays fixed when dragging horizontally, and Row 1 stays fixed when dragging vertically"
+      },
+      {
+        "id": "b",
+        "text": "Both A2 and B1 stay completely frozen"
+      },
+      {
+        "id": "c",
+        "text": "Only cell A1 stays fixed"
+      },
+      {
+        "id": "d",
+        "text": "Nothing stays fixed"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Mixed references make two-dimensional scenario tables concise and drag-safe.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "19483116e35efd939644760d5b091bdc02ff5544c2324a3df4647fce91cb99e4",
+    "is_active": true
+  },
+  {
+    "id": "excel-sumproduct-medium-002",
+    "version": 1,
+    "skill": "Excel",
+    "skill_normalized": "excel",
+    "secondary_skills": [],
+    "topic": "SUMPRODUCT",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When is `SUMPRODUCT(prices, quantities)` especially useful in Excel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "For sorting text alphabetically"
+      },
+      {
+        "id": "b",
+        "text": "For computing weighted sums or totals directly without creating an extra helper column"
+      },
+      {
+        "id": "c",
+        "text": "For importing JSON files"
+      },
+      {
+        "id": "d",
+        "text": "For protecting sheet tabs"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`SUMPRODUCT` multiplies corresponding elements across aligned arrays and sums the products cleanly.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3e0f02aa00ece1d53cfff384e0f31f536ce0d4d625230ec58b1befa931585795",
+    "is_active": true
+  },
+  {
+    "id": "excel-power-query-medium-002",
+    "version": 1,
+    "skill": "Excel",
+    "skill_normalized": "excel",
+    "secondary_skills": [],
+    "topic": "Power Query",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What major advantage does Power Query (Get & Transform) offer over manual copy-paste data cleaning in Excel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It permanently deletes original source files"
+      },
+      {
+        "id": "b",
+        "text": "It disables formulas in workbooks"
+      },
+      {
+        "id": "c",
+        "text": "It records repeatable, refreshable ETL steps (split, unpivot, merge, filter) that re-run in one click on new files"
+      },
+      {
+        "id": "d",
+        "text": "It replaces PivotTables with pie charts"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Power Query turns fragile manual spreadsheet prep into an auditable repeatable pipeline.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5f4af29ba256fcd8e8b601fcd6b233696336024486bfab377204404d0afcd1ca",
+    "is_active": true
+  },
+  {
+    "id": "excel-countifs-vs-counta-medium-002",
+    "version": 1,
+    "skill": "Excel",
+    "skill_normalized": "excel",
+    "secondary_skills": [],
+    "topic": "COUNTIFS vs COUNTA",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `COUNTBLANK` / `COUNTIFS` differ from `COUNTA`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`COUNTA` only counts numbers"
+      },
+      {
+        "id": "b",
+        "text": "`COUNTIFS` deletes empty rows"
+      },
+      {
+        "id": "c",
+        "text": "`COUNTA` ignores text strings"
+      },
+      {
+        "id": "d",
+        "text": "`COUNTA` counts all non-empty cells (including text), while `COUNTIFS` counts only rows matching specified criteria"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Remember that formulas returning empty string `\"\"` are still counted as non-empty by `COUNTA`.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "854f6261e00ebe1878d7dcebb0baebd6842ca27659d30a0478a5414187f069a0",
+    "is_active": true
+  },
+  {
+    "id": "excel-volatile-functions-hard-002",
+    "version": 1,
+    "skill": "Excel",
+    "skill_normalized": "excel",
+    "secondary_skills": [],
+    "topic": "Volatile Functions",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can heavy use of volatile functions like `OFFSET`, `INDIRECT`, or `TODAY()` slow down large Excel workbooks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They force recalculation on every single workbook change even when their direct inputs did not change"
+      },
+      {
+        "id": "b",
+        "text": "They disable multi-threaded CPU execution forever"
+      },
+      {
+        "id": "c",
+        "text": "They convert `.xlsx` files to `.csv`"
+      },
+      {
+        "id": "d",
+        "text": "They break PivotTable formatting"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Replacing `OFFSET`/`INDIRECT` with `INDEX` or structured table references restores fast incremental recalculation.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e65e33833a397e383b080052221240d96f33e7b9fe726aa2678df495296a5f9f",
+    "is_active": true
+  },
+  {
+    "id": "excel-pivot-unpivot-hard-002",
+    "version": 1,
+    "skill": "Excel",
+    "skill_normalized": "excel",
+    "secondary_skills": [],
+    "topic": "Pivot Unpivot",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should wide monthly spreadsheets (`Jan | Feb | Mar | ...` columns) usually be unpivoted into tidy long format (`Date | Metric`) before building PivotTables?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Excel forbids more than 12 columns"
+      },
+      {
+        "id": "b",
+        "text": "PivotTables, slicers, and time-series calculations work far more reliably when values sit in a single date column rather than spread across column headers"
+      },
+      {
+        "id": "c",
+        "text": "Unpivoting encrypts headers"
+      },
+      {
+        "id": "d",
+        "text": "Wide tables cannot use `SUM`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Tidy long-format data enables automatic date grouping, YoY comparisons, and dynamic new-month refreshes.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "795433a93182acc8a86f2c62b42e8a83559194f6cf6ffe054670cb54ac8128aa",
+    "is_active": true
+  },
+  {
+    "id": "excel-floating-point-hard-002",
+    "version": 1,
+    "skill": "Excel",
+    "skill_normalized": "excel",
+    "secondary_skills": [],
+    "topic": "Floating Point",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can `=0.1+0.2=0.3` or subtracting two seemingly equal decimals occasionally yield `1.11E-16` in Excel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Excel stores decimals in base 12"
+      },
+      {
+        "id": "b",
+        "text": "Excel randomly adds noise for security"
+      },
+      {
+        "id": "c",
+        "text": "Excel uses IEEE-754 binary floating-point arithmetic where some base-10 fractions cannot be represented exactly"
+      },
+      {
+        "id": "d",
+        "text": "It only happens with PivotTables"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Use explicit `ROUND(..., 2)` for exact financial equality checks rather than raw binary float comparisons.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5d43737576051fc2e40cce2735d7a27187108c2ec7e833f6a67075cbe0d85a6b",
+    "is_active": true
+  },
+  {
+    "id": "excel-xlookup-exact-match-hard-002",
+    "version": 1,
+    "skill": "Excel",
+    "skill_normalized": "excel",
+    "secondary_skills": [],
+    "topic": "XLOOKUP Exact Match",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What silent mistake occurs with legacy `VLOOKUP(key, table, 2)` when the 4th argument (`range_lookup`) is omitted?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It returns `#REF!` immediately"
+      },
+      {
+        "id": "b",
+        "text": "It deletes unmatched rows"
+      },
+      {
+        "id": "c",
+        "text": "It converts text keys to uppercase"
+      },
+      {
+        "id": "d",
+        "text": "It defaults to *approximate* match on assumed-sorted data, silently returning wrong neighboring values on unsorted tables"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`XLOOKUP` defaults safely to exact match, avoiding one of Excel's most notorious silent errors.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d8053a5a2f6aab0c8726e8040f163b5bda6d2906e8c54fd7541bf7e275bd3928",
+    "is_active": true
+  }
+]

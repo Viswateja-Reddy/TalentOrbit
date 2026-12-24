@@ -1,0 +1,632 @@
+[
+  {
+    "id": "google-cloud-storage-easy-001",
+    "version": 1,
+    "skill": "Google Cloud",
+    "skill_normalized": "google cloud",
+    "secondary_skills": [],
+    "topic": "Storage",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Google Cloud service is designed for durable unstructured object storage?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cloud SQL"
+      },
+      {
+        "id": "b",
+        "text": "Cloud Storage (GCS)"
+      },
+      {
+        "id": "c",
+        "text": "Cloud Run"
+      },
+      {
+        "id": "d",
+        "text": "Pub/Sub"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "GCS stores objects across buckets with configurable storage classes.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "e319938be15d2f6e0d98d86e1a2dd5c38c27983f8e5ec180aed1e6eaac882629",
+    "is_active": true
+  },
+  {
+    "id": "google-cloud-compute-medium-001",
+    "version": 1,
+    "skill": "Google Cloud",
+    "skill_normalized": "google cloud",
+    "secondary_skills": [],
+    "topic": "Compute",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What makes Cloud Run well-suited for containerized HTTP APIs with spiky traffic?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It requires manual VM patching"
+      },
+      {
+        "id": "b",
+        "text": "It supports only static HTML"
+      },
+      {
+        "id": "c",
+        "text": "It disables HTTPS"
+      },
+      {
+        "id": "d",
+        "text": "It auto-scales stateless containers based on demand, including scaling down to zero"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Cloud Run abstracts cluster management while preserving container portability.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "aa19b8bcf69f37a5f75176f4345b8abafa0e6b6b60235d191951dd774a4f8bab",
+    "is_active": true
+  },
+  {
+    "id": "google-cloud-iam-hard-001",
+    "version": 1,
+    "skill": "Google Cloud",
+    "skill_normalized": "google cloud",
+    "secondary_skills": [],
+    "topic": "IAM",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Workload Identity Federation reduce risk for external CI/CD pipelines accessing GCP?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables audit logs"
+      },
+      {
+        "id": "b",
+        "text": "It makes buckets public"
+      },
+      {
+        "id": "c",
+        "text": "It exchanges short-lived OIDC tokens for temporary GCP credentials instead of long-lived JSON service-account keys"
+      },
+      {
+        "id": "d",
+        "text": "It embeds keys in Git"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Keyless federation avoids static credential theft.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "6e8193559d233158a7f909797e7086cbd67cbce42599fbdb8eca9727d311d3a8",
+    "is_active": true
+  },
+  {
+    "id": "google-cloud-compute-easy-002",
+    "version": 1,
+    "skill": "Google Cloud",
+    "skill_normalized": "google cloud",
+    "secondary_skills": [],
+    "topic": "Compute",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Google Cloud service provides customizable Infrastructure-as-a-Service virtual machines?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compute Engine"
+      },
+      {
+        "id": "b",
+        "text": "BigQuery"
+      },
+      {
+        "id": "c",
+        "text": "Cloud Pub/Sub"
+      },
+      {
+        "id": "d",
+        "text": "Cloud Functions"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Compute Engine hosts Linux and Windows VMs with configurable machine types, disks, and VPC networking.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4c98908f4b30000bce48e4dfc6e6ed31168e9edcb8f4ddb2669e1945d6a6071f",
+    "is_active": true
+  },
+  {
+    "id": "google-cloud-analytics-easy-003",
+    "version": 1,
+    "skill": "Google Cloud",
+    "skill_normalized": "google cloud",
+    "secondary_skills": [],
+    "topic": "Analytics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which GCP service is a serverless enterprise data warehouse for fast SQL analytics over petabyte-scale datasets?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cloud Build"
+      },
+      {
+        "id": "b",
+        "text": "Cloud Storage"
+      },
+      {
+        "id": "c",
+        "text": "Cloud Armor"
+      },
+      {
+        "id": "d",
+        "text": "BigQuery"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "BigQuery separates storage and compute to run distributed SQL queries without managing database servers.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "adbe6ea0b1dd4ba3b19c3d1bb11f418b1213305d6f00f270cf2e55fb1c4766f3",
+    "is_active": true
+  },
+  {
+    "id": "google-cloud-messaging-easy-004",
+    "version": 1,
+    "skill": "Google Cloud",
+    "skill_normalized": "google cloud",
+    "secondary_skills": [],
+    "topic": "Messaging",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Google Cloud service provides asynchronous, scalable publish/subscribe messaging between distributed services?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cloud NAT"
+      },
+      {
+        "id": "b",
+        "text": "Cloud DNS"
+      },
+      {
+        "id": "c",
+        "text": "Cloud Pub/Sub"
+      },
+      {
+        "id": "d",
+        "text": "Artifact Registry"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Pub/Sub decouples publishers and subscribers with durable at-least-once event delivery.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8e7b29b002883fb4de8c60926b8f2d38d400503665cfbf03e5db43de20c8b702",
+    "is_active": true
+  },
+  {
+    "id": "google-cloud-kubernetes-easy-005",
+    "version": 1,
+    "skill": "Google Cloud",
+    "skill_normalized": "google cloud",
+    "secondary_skills": [],
+    "topic": "Kubernetes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is Google Cloud's managed Kubernetes service?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cloud Scheduler"
+      },
+      {
+        "id": "b",
+        "text": "Google Kubernetes Engine (GKE)"
+      },
+      {
+        "id": "c",
+        "text": "Cloud Spanner"
+      },
+      {
+        "id": "d",
+        "text": "App Engine Flexible"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "GKE manages Kubernetes control planes, node upgrades, and autoscaling on Google Cloud infrastructure.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9f72cb26b76b2c0584a54b7851685dccf436f4397c56839620e6ad76a4e42694",
+    "is_active": true
+  },
+  {
+    "id": "google-cloud-networking-medium-002",
+    "version": 1,
+    "skill": "Google Cloud",
+    "skill_normalized": "google cloud",
+    "secondary_skills": [],
+    "topic": "Networking",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a Google Cloud VPC differ from a typical AWS VPC regarding regional scope?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A GCP VPC is a global resource whose subnets are regional"
+      },
+      {
+        "id": "b",
+        "text": "A GCP VPC is limited to a single Availability Zone"
+      },
+      {
+        "id": "c",
+        "text": "GCP subnets span the entire globe without CIDR ranges"
+      },
+      {
+        "id": "d",
+        "text": "GCP VPCs require peering to route between two subnets inside the same VPC"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "In GCP, VPCs are global while subnets are regional, allowing resources across regions in one VPC to communicate privately by default.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f82fd7892ce6d3d1fdeb6f872050ebd1c6432ffc5b159f7dddc4dddea762224e",
+    "is_active": true
+  },
+  {
+    "id": "google-cloud-databases-medium-003",
+    "version": 1,
+    "skill": "Google Cloud",
+    "skill_normalized": "google cloud",
+    "secondary_skills": [],
+    "topic": "Databases",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which GCP relational database offers horizontal scaling and strong global consistency for mission-critical OLTP workloads?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cloud Storage"
+      },
+      {
+        "id": "b",
+        "text": "Cloud Memorystore"
+      },
+      {
+        "id": "c",
+        "text": "Firestore"
+      },
+      {
+        "id": "d",
+        "text": "Cloud Spanner"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Cloud Spanner combines relational SQL semantics with distributed transactions and synchronous multi-region replication.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "721eb3225a9ca8ab11adbebf8718415b7d856556cb38041a7c1e678450abe8ef",
+    "is_active": true
+  },
+  {
+    "id": "google-cloud-iam-medium-004",
+    "version": 1,
+    "skill": "Google Cloud",
+    "skill_normalized": "google cloud",
+    "secondary_skills": [],
+    "topic": "IAM",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why should workloads running on Compute Engine or GKE use attached Service Accounts with predefined/custom roles instead of downloading JSON key files?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Short-lived tokens obtained from the metadata server avoid static long-lived secrets that can leak"
+      },
+      {
+        "id": "b",
+        "text": "JSON key files cannot authenticate to BigQuery"
+      },
+      {
+        "id": "c",
+        "text": "Service Accounts bypass all firewall rules"
+      },
+      {
+        "id": "d",
+        "text": "Attached Service Accounts grant Owner access by default"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Static service-account JSON keys pose major leakage risk; workload-attached identities automatically mint short-lived OAuth tokens.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d502a7e1cac269bb8ca1818fee5e6acacde1ce70e1a41ce5cf886278bd835969",
+    "is_active": true
+  },
+  {
+    "id": "google-cloud-storage-medium-005",
+    "version": 1,
+    "skill": "Google Cloud",
+    "skill_normalized": "google cloud",
+    "secondary_skills": [],
+    "topic": "Storage",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Cloud Storage, which storage class is lowest cost for regulatory archives accessed less than once a year?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nearline"
+      },
+      {
+        "id": "b",
+        "text": "Archive"
+      },
+      {
+        "id": "c",
+        "text": "Coldline"
+      },
+      {
+        "id": "d",
+        "text": "Standard"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Cloud Storage Archive offers the lowest storage price with higher retrieval fees, suited for data accessed under once per year.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "12b75d1c2285539fb142b984cf21f318128385b66f12c8f62e2007d318054929",
+    "is_active": true
+  },
+  {
+    "id": "google-cloud-networking-hard-002",
+    "version": 1,
+    "skill": "Google Cloud",
+    "skill_normalized": "google cloud",
+    "secondary_skills": [],
+    "topic": "Networking",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "In GCP, how do VPC Firewall Rules attach to VM instances when you need to scope a rule to only backend database servers inside a shared subnet?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only by configuring `/etc/hosts` inside every VM"
+      },
+      {
+        "id": "b",
+        "text": "Via Cloud Storage bucket ACLs"
+      },
+      {
+        "id": "c",
+        "text": "Via target network tags or target Service Accounts"
+      },
+      {
+        "id": "d",
+        "text": "By assigning public ephemeral IPs to each database server"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "GCP firewall rules support target tags or Service Accounts (with Service Accounts preferred for IAM-enforced identity security).",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6c605bf36bdb94f94653a636dc0a08f039703226bdd24d93a4aa6f641044948e",
+    "is_active": true
+  },
+  {
+    "id": "google-cloud-gke-hard-003",
+    "version": 1,
+    "skill": "Google Cloud",
+    "skill_normalized": "google cloud",
+    "secondary_skills": [],
+    "topic": "GKE",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "How does GKE Workload Identity allow a Kubernetes Pod to securely call Google Cloud APIs without exporting service-account keys?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It encodes IAM credentials inside ConfigMaps"
+      },
+      {
+        "id": "b",
+        "text": "It mounts the node's root SSH key into every container"
+      },
+      {
+        "id": "c",
+        "text": "It binds a Kubernetes Service Account (KSA) to a GCP IAM Service Account (GSA) via IAM federation so pods receive short-lived tokens"
+      },
+      {
+        "id": "d",
+        "text": "It disables TLS verification on Google APIs"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Workload Identity maps Kubernetes identities to GCP IAM Service Accounts, eliminating static credentials in Secrets.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5d43a2956e8cb2a319288956784c17e5271d89fa7f868181e7c7fb0b68b2d303",
+    "is_active": true
+  },
+  {
+    "id": "google-cloud-architecture-hard-004",
+    "version": 1,
+    "skill": "Google Cloud",
+    "skill_normalized": "google cloud",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "When sharing a centralized VPC network managed by a platform/security team across multiple application GCP projects, which feature is used?",
+    "options": [
+      {
+        "id": "a",
+        "text": "VPC Serverless Connector only"
+      },
+      {
+        "id": "b",
+        "text": "Shared VPC"
+      },
+      {
+        "id": "c",
+        "text": "Cloud NAT"
+      },
+      {
+        "id": "d",
+        "text": "Cloud Endpoints"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Shared VPC lets a host project centrally administer subnets, firewalls, and routes while service projects attach compute resources.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e15c77fe35ce69b8da95afc9969bb72c8e9ef02c416442500d0ebe75d0ea0006",
+    "is_active": true
+  },
+  {
+    "id": "google-cloud-operations-hard-005",
+    "version": 1,
+    "skill": "Google Cloud",
+    "skill_normalized": "google cloud",
+    "secondary_skills": [],
+    "topic": "Operations",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is the role of Google Cloud's Private Google Access on a subnet?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It grants external internet users SSH access to private VMs"
+      },
+      {
+        "id": "b",
+        "text": "It creates a VPN tunnel to AWS automatically"
+      },
+      {
+        "id": "c",
+        "text": "It caches DNS queries inside Cloud Memorystore"
+      },
+      {
+        "id": "d",
+        "text": "It allows VMs with only internal IP addresses to reach Google APIs and services without traversing the public internet"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Private Google Access routes traffic from internal-only VMs to Google APIs over Google's private network.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "281c771d0d7c3054c278c847f0aaf18a1b5cf5e79e81679e6e850b6903ec7b7d",
+    "is_active": true
+  }
+]

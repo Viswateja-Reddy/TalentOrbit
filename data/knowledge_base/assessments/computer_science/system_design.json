@@ -1,0 +1,647 @@
+[
+  {
+    "id": "system-design-scaling-easy-001",
+    "version": 1,
+    "skill": "System Design",
+    "skill_normalized": "system design",
+    "secondary_skills": [],
+    "topic": "Scaling",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does horizontal scaling differ from vertical scaling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vertical adds more regions"
+      },
+      {
+        "id": "b",
+        "text": "Horizontal works only on SQLite"
+      },
+      {
+        "id": "c",
+        "text": "They are identical"
+      },
+      {
+        "id": "d",
+        "text": "Horizontal adds more machines/instances; vertical upgrades CPU/RAM on a single machine"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Horizontal scale-out distributes load across nodes, improving fault tolerance and capacity ceilings.",
+    "career_roles": [
+      "Backend Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "8c8af9790180e32f88e22b6bd9b575d639e6987f55581a1f2994726962a33462",
+    "is_active": true
+  },
+  {
+    "id": "system-design-reliability-medium-001",
+    "version": 1,
+    "skill": "System Design",
+    "skill_normalized": "system design",
+    "secondary_skills": [],
+    "topic": "Reliability",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of a Circuit Breaker pattern in distributed microservices?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sorting logs alphabetically"
+      },
+      {
+        "id": "b",
+        "text": "Compressing SQL rows"
+      },
+      {
+        "id": "c",
+        "text": "Encrypting TLS traffic"
+      },
+      {
+        "id": "d",
+        "text": "Temporarily stopping calls to a failing downstream service to prevent cascading timeouts and aid recovery"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Tripping open fails fast instead of exhausting threads waiting on an unhealthy dependency.",
+    "career_roles": [
+      "Backend Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "c7721e3288683700238f2c00ff86575ddf6cd3db01834d712f5ea8eaebfba3a2",
+    "is_active": true
+  },
+  {
+    "id": "system-design-cap-theorem-hard-001",
+    "version": 1,
+    "skill": "System Design",
+    "skill_normalized": "system design",
+    "secondary_skills": [],
+    "topic": "CAP Theorem",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "During a network partition (P), what fundamental trade-off does the CAP theorem state a distributed data store must make?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CPU vs disk"
+      },
+      {
+        "id": "b",
+        "text": "Speed vs cost"
+      },
+      {
+        "id": "c",
+        "text": "Consistency (C) vs Availability (A)"
+      },
+      {
+        "id": "d",
+        "text": "SQL vs NoSQL"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "When a partition occurs, nodes must either reject/delay requests (CP) or serve potentially stale responses (AP).",
+    "career_roles": [
+      "Backend Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a6a1a49fb6412c15a31790988077e99cbb3154549c4ae9181b471d06826f5442",
+    "is_active": true
+  },
+  {
+    "id": "system-design-load-balancing-easy-001",
+    "version": 1,
+    "skill": "System Design",
+    "skill_normalized": "system design",
+    "secondary_skills": [],
+    "topic": "Load Balancing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary responsibility of a load balancer in front of a pool of web servers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Distributing incoming client requests across healthy backend instances to improve capacity and availability"
+      },
+      {
+        "id": "b",
+        "text": "Permanently storing relational tables in memory"
+      },
+      {
+        "id": "c",
+        "text": "Generating client-side CSS stylesheets"
+      },
+      {
+        "id": "d",
+        "text": "Compiling application code during deployment"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Load balancers route traffic across multiple nodes, perform health checks, and prevent single instances from becoming overloaded.",
+    "career_roles": [
+      "Backend Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "55bcac9db395ae6c3e1875df432f9ae8c5e0e228c62fdd60b91db7bfc29a9962",
+    "is_active": true
+  },
+  {
+    "id": "system-design-caching-easy-001",
+    "version": 1,
+    "skill": "System Design",
+    "skill_normalized": "system design",
+    "secondary_skills": [],
+    "topic": "Caching",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a Content Delivery Network (CDN) primarily used for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Running ACID database transactions across continents"
+      },
+      {
+        "id": "b",
+        "text": "Caching and serving static or cacheable content from edge locations close to users to reduce latency and origin load"
+      },
+      {
+        "id": "c",
+        "text": "Replacing DNS resolution entirely"
+      },
+      {
+        "id": "d",
+        "text": "Encrypting internal microservice-to-microservice RPCs"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "CDNs reduce round-trip time by serving assets from geographically distributed edge PoPs instead of routing every request to the origin.",
+    "career_roles": [
+      "Backend Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ddfdfa4a98e5a30bc8a576ebbfbb64ed8e4e1cbcd6b2c009bd44f503164bbb30",
+    "is_active": true
+  },
+  {
+    "id": "system-design-messaging-easy-001",
+    "version": 1,
+    "skill": "System Design",
+    "skill_normalized": "system design",
+    "secondary_skills": [],
+    "topic": "Messaging",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What main advantage does placing a message queue (e.g., RabbitMQ, SQS) between a producer and consumer service provide?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It guarantees zero network latency between regions"
+      },
+      {
+        "id": "b",
+        "text": "It decouples producer and consumer, buffers traffic spikes, and enables asynchronous processing with retries"
+      },
+      {
+        "id": "c",
+        "text": "It replaces the need for database backups"
+      },
+      {
+        "id": "d",
+        "text": "It makes HTTP responses synchronous across all services"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Queues absorb bursts and allow slow or temporarily unavailable consumers to catch up without blocking upstream producers.",
+    "career_roles": [
+      "Backend Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "45630c35a81556cd9ab7df70dc1c481632e050ce7e8bc4582eade9c506f07382",
+    "is_active": true
+  },
+  {
+    "id": "system-design-availability-easy-001",
+    "version": 1,
+    "skill": "System Design",
+    "skill_normalized": "system design",
+    "secondary_skills": [],
+    "topic": "Availability",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Approximately how much total downtime per year is allowed by a service targeting 99.9% ('three nines') availability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "About 3.65 days"
+      },
+      {
+        "id": "b",
+        "text": "About 36 minutes"
+      },
+      {
+        "id": "c",
+        "text": "About 5.26 minutes"
+      },
+      {
+        "id": "d",
+        "text": "About 8.76 hours"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "0.1% of 365 days = 0.365 days ≈ 8.76 hours per year (whereas 99.99% allows ~52.6 minutes).",
+    "career_roles": [
+      "Backend Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "30b8bfdc32a5fe34f001c12381e7e82b8d61eb42becc0d1846c3511cec537367",
+    "is_active": true
+  },
+  {
+    "id": "system-design-rate-limiting-medium-001",
+    "version": 1,
+    "skill": "System Design",
+    "skill_normalized": "system design",
+    "secondary_skills": [],
+    "topic": "Rate Limiting",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does the *Token Bucket* rate-limiting algorithm allow short bursts while enforcing a steady average rate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tokens accumulate at a steady rate up to a bucket capacity; each request consumes a token, allowing bursts up to the current bucket balance"
+      },
+      {
+        "id": "b",
+        "text": "It blocks all traffic for an entire hour after any single spike"
+      },
+      {
+        "id": "c",
+        "text": "It routes excess traffic to a second database master"
+      },
+      {
+        "id": "d",
+        "text": "It drops requests randomly regardless of rate"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Token buckets smoothly enforce a sustained refill rate while gracefully permitting brief bursts up to bucket capacity.",
+    "career_roles": [
+      "Backend Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "acd23ad71344490316811f6cfaa616b95deb0d83a07119ee4c99ba189b185c0c",
+    "is_active": true
+  },
+  {
+    "id": "system-design-sharding-medium-001",
+    "version": 1,
+    "skill": "System Design",
+    "skill_normalized": "system design",
+    "secondary_skills": [],
+    "topic": "Sharding",
+    "difficulty": "medium",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "What is a major downside of *range-based* database sharding (e.g., sharding by signup timestamp)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It forces all tables to use eventual consistency"
+      },
+      {
+        "id": "b",
+        "text": "Hotspotting: recent timestamps concentrate writes and reads onto the newest shard while older shards sit mostly idle"
+      },
+      {
+        "id": "c",
+        "text": "Range queries become impossible to execute"
+      },
+      {
+        "id": "d",
+        "text": "It prevents creating primary keys"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Time-based ranges direct all active inserts to a single shard; hash-based or composite keys usually distribute write load more evenly.",
+    "career_roles": [
+      "Backend Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c497865a43cf1a0e0d9b27db4c82ab03649bc912fc6e2b104cbc18509aee4a4c",
+    "is_active": true
+  },
+  {
+    "id": "system-design-hashing-medium-001",
+    "version": 1,
+    "skill": "System Design",
+    "skill_normalized": "system design",
+    "secondary_skills": [],
+    "topic": "Hashing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is *consistent hashing* preferred over simple `hash(key) % N` in distributed caches?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It eliminates hash collisions completely"
+      },
+      {
+        "id": "b",
+        "text": "It compresses cached values by 50%"
+      },
+      {
+        "id": "c",
+        "text": "When a node is added or removed, only roughly `K/N` keys need to be remapped instead of nearly all keys"
+      },
+      {
+        "id": "d",
+        "text": "It guarantees strict serializability across shards"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Simple modulo remaps almost every key when `N` changes, triggering massive cache misses; consistent hashing localizes remapping to neighboring ring segments.",
+    "career_roles": [
+      "Backend Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6d75a2af79b0deafac82ff4ff5e5bc8693ed763155ca1ecac0e98db258325322",
+    "is_active": true
+  },
+  {
+    "id": "system-design-replication-medium-001",
+    "version": 1,
+    "skill": "System Design",
+    "skill_normalized": "system design",
+    "secondary_skills": [],
+    "topic": "Replication",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What user-visible anomaly can happen with asynchronous leader–follower database replication when a user writes a comment and immediately refreshes the page?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Permanent loss of the leader's primary key index"
+      },
+      {
+        "id": "b",
+        "text": "A deadlock inside the CDN edge node"
+      },
+      {
+        "id": "c",
+        "text": "Automatic downgrade from HTTPS to HTTP"
+      },
+      {
+        "id": "d",
+        "text": "Read-after-write inconsistency (stale read) if the read hits a follower that has not yet replicated the write"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Replication lag can briefly hide a user's own write; routing that user's immediate reads to the leader or tracking replication positions mitigates it.",
+    "career_roles": [
+      "Backend Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ee87be72ed01a3f51abb1e1e07774e66eedaf87ff13d13bf2711c1ccc91b8d3a",
+    "is_active": true
+  },
+  {
+    "id": "system-design-distributed-transactions-hard-001",
+    "version": 1,
+    "skill": "System Design",
+    "skill_normalized": "system design",
+    "secondary_skills": [],
+    "topic": "Distributed Transactions",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "In microservices architectures, why is the *Saga* pattern often preferred over Two-Phase Commit (2PC) across independent services?",
+    "options": [
+      {
+        "id": "a",
+        "text": "2PC holds locks across services and blocks on coordinator failure, whereas Sagas use local transactions with compensating actions for eventual consistency"
+      },
+      {
+        "id": "b",
+        "text": "2PC cannot work over TCP/IP"
+      },
+      {
+        "id": "c",
+        "text": "Sagas guarantee strict isolation with zero rollback logic"
+      },
+      {
+        "id": "d",
+        "text": "Sagas run all microservices inside a single shared JVM process"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Long-lived distributed locks reduce availability and throughput; Sagas trade strict atomicity for higher availability via explicit compensation steps.",
+    "career_roles": [
+      "Backend Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b982d484a80521546d1f12032ce6bca90ccc9e41b2c5ad06330bc1d5da2e2235",
+    "is_active": true
+  },
+  {
+    "id": "system-design-reliability-hard-001",
+    "version": 1,
+    "skill": "System Design",
+    "skill_normalized": "system design",
+    "secondary_skills": [],
+    "topic": "Reliability",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "What problem does the *Transactional Outbox* pattern solve when a service updates a database and publishes an event to Kafka?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compressing JSON payloads into Protobuf"
+      },
+      {
+        "id": "b",
+        "text": "Encrypting Kafka topics with TLS 1.3"
+      },
+      {
+        "id": "c",
+        "text": "Dual-write inconsistency where the DB commit succeeds but the broker publish fails (or vice versa)"
+      },
+      {
+        "id": "d",
+        "text": "Eliminating the need for consumer idempotency"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Writing the event to an `outbox` table inside the same local DB transaction guarantees atomic capture; a relay then publishes it to the broker (at-least-once).",
+    "career_roles": [
+      "Backend Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c8774056de649541038c22d775e54488d58ffa94a80778fef8be1050e9493100",
+    "is_active": true
+  },
+  {
+    "id": "system-design-consensus-hard-001",
+    "version": 1,
+    "skill": "System Design",
+    "skill_normalized": "system design",
+    "secondary_skills": [],
+    "topic": "Consensus",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do Raft and Paxos clusters typically require an odd number of voting nodes (e.g., 3 or 5) to tolerate failures?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Odd numbers eliminate all network partitions"
+      },
+      {
+        "id": "b",
+        "text": "Raft requires every node to be a leader simultaneously"
+      },
+      {
+        "id": "c",
+        "text": "A quorum is `floor(N/2) + 1`, so 4 nodes tolerate the same 1 failure as 3 nodes while increasing replication cost and election ties"
+      },
+      {
+        "id": "d",
+        "text": "Even-numbered clusters cannot use TCP ports"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Both 3 and 4 nodes tolerate only 1 failure (`quorum = 2` vs `3`), so adding a 4th node provides no extra fault tolerance.",
+    "career_roles": [
+      "Backend Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a599b67b66de30504ae5ecf8fc3bebe0f27cc5d5723baef585bed595af021d56",
+    "is_active": true
+  },
+  {
+    "id": "system-design-backpressure-hard-001",
+    "version": 1,
+    "skill": "System Design",
+    "skill_normalized": "system design",
+    "secondary_skills": [],
+    "topic": "Backpressure",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "When retries are enabled across multiple layers of microservices during an outage, what failure mode can *exponential backoff without jitter* still trigger?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatic deletion of DNS records"
+      },
+      {
+        "id": "b",
+        "text": "Synchronized retry storms (thundering herd) where failed clients retry in lockstep spikes"
+      },
+      {
+        "id": "c",
+        "text": "Zero memory allocation on the server"
+      },
+      {
+        "id": "d",
+        "text": "Silent conversion of GET requests into DELETE requests"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Adding randomized jitter spreads retry attempts over time, preventing synchronized waves from repeatedly overwhelming recovering services.",
+    "career_roles": [
+      "Backend Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "93187dae374ce37c0f24b92a4276464a2be922fa7bcf7f235b025813c05fa7dc",
+    "is_active": true
+  }
+]

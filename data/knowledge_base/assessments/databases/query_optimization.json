@@ -1,0 +1,632 @@
+[
+  {
+    "id": "query-optimization-plans-easy-001",
+    "version": 1,
+    "skill": "Query Optimization",
+    "skill_normalized": "query optimization",
+    "secondary_skills": [],
+    "topic": "Plans",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which SQL command shows how a database engine plans to execute a query (and actually executes it in PostgreSQL)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DESCRIBE TABLE"
+      },
+      {
+        "id": "b",
+        "text": "EXPLAIN ANALYZE"
+      },
+      {
+        "id": "c",
+        "text": "SHOW GRANTS"
+      },
+      {
+        "id": "d",
+        "text": "VACUUM"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "EXPLAIN ANALYZE executes the query and reports actual row counts and timings per node.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "759969f17cd95753e4bca34b7c3f4b41401800bb414cbfae1a21b7a6aadcd9b3",
+    "is_active": true
+  },
+  {
+    "id": "query-optimization-pagination-medium-001",
+    "version": 1,
+    "skill": "Query Optimization",
+    "skill_normalized": "query optimization",
+    "secondary_skills": [],
+    "topic": "Pagination",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is keyset (cursor) pagination preferred over large `OFFSET 100000` pagination?",
+    "options": [
+      {
+        "id": "a",
+        "text": "OFFSET sorts alphabetically"
+      },
+      {
+        "id": "b",
+        "text": "Keyset disables indexes"
+      },
+      {
+        "id": "c",
+        "text": "OFFSET cannot return JSON"
+      },
+      {
+        "id": "d",
+        "text": "OFFSET still scans and discards preceding rows, whereas keyset seeks directly using an indexed boundary value"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Large offsets scale linearly with skipped rows; keyset stays near O(log n + page_size).",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "703869c4d35f67132a2f371b6e26e7c61afc30839fd2700637ad86c5556c3279",
+    "is_active": true
+  },
+  {
+    "id": "query-optimization-joins-hard-001",
+    "version": 1,
+    "skill": "Query Optimization",
+    "skill_normalized": "query optimization",
+    "secondary_skills": [],
+    "topic": "Joins",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which join algorithm works well for joining two large *unsorted* tables on an equality condition when memory permits?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cartesian product"
+      },
+      {
+        "id": "b",
+        "text": "Full text scan"
+      },
+      {
+        "id": "c",
+        "text": "Hash Join"
+      },
+      {
+        "id": "d",
+        "text": "Nested Loop without index"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Hash join builds an in-memory hash table on the smaller input and probes with the larger input in linear time.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "1ac8805b677cc9a83f1ad623d73b4339134c67bec4e593aa78a561bd8208ec7e",
+    "is_active": true
+  },
+  {
+    "id": "query-optimization-indexes-easy-001",
+    "version": 1,
+    "skill": "Query Optimization",
+    "skill_normalized": "query optimization",
+    "secondary_skills": [],
+    "topic": "Indexes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a *covering index* (or index-only scan)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An index that duplicates every table into a separate database"
+      },
+      {
+        "id": "b",
+        "text": "An index that includes all columns needed by a query so the database satisfies it without fetching full table rows (heap lookups)"
+      },
+      {
+        "id": "c",
+        "text": "An index that disables `WHERE` clause filtering"
+      },
+      {
+        "id": "d",
+        "text": "An index created on the primary key of every view"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Avoiding random table lookups dramatically lowers I/O for frequent read queries.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7f7b115ba2d7b5199780e2cc7959438cdda7ad7abba698e155b006232e955ed5",
+    "is_active": true
+  },
+  {
+    "id": "query-optimization-query-writing-easy-001",
+    "version": 1,
+    "skill": "Query Optimization",
+    "skill_normalized": "query optimization",
+    "secondary_skills": [],
+    "topic": "Query Writing",
+    "difficulty": "easy",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "Why is `SELECT *` generally discouraged in performance-sensitive production queries?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It transfers unnecessary columns over the network, increases memory usage, and can prevent index-only scans"
+      },
+      {
+        "id": "b",
+        "text": "It always forces a cross join"
+      },
+      {
+        "id": "c",
+        "text": "SQL engines cannot execute `ORDER BY` with `SELECT *`"
+      },
+      {
+        "id": "d",
+        "text": "It bypasses foreign key constraints"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Selecting only required columns reduces serialization, network, and buffer overhead and lets covering indexes work.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "da36b0b1129357b616351bb450d1c042deb054c4315637a239b3dac544f531ef",
+    "is_active": true
+  },
+  {
+    "id": "query-optimization-selectivity-easy-001",
+    "version": 1,
+    "skill": "Query Optimization",
+    "skill_normalized": "query optimization",
+    "secondary_skills": [],
+    "topic": "Selectivity",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "For which column is a standard single-column B-tree index usually *least* selective and least helpful on its own?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A `boolean` column like `is_active` where 98% of rows are `true`"
+      },
+      {
+        "id": "b",
+        "text": "A `created_at` timestamp queried for a single hour"
+      },
+      {
+        "id": "c",
+        "text": "A high-cardinality `order_number` column"
+      },
+      {
+        "id": "d",
+        "text": "A unique `email` column"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Low selectivity means the index still matches nearly every row, so the optimizer often prefers a sequential scan.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b6bf63c35e39cded26178f53754a74429796b0be54b84ced6d7bc3453c69a62b",
+    "is_active": true
+  },
+  {
+    "id": "query-optimization-statistics-easy-001",
+    "version": 1,
+    "skill": "Query Optimization",
+    "skill_normalized": "query optimization",
+    "secondary_skills": [],
+    "topic": "Statistics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do relational query optimizers rely on table statistics (such as row counts and column value distributions)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To encrypt backups automatically"
+      },
+      {
+        "id": "b",
+        "text": "To format JSON output"
+      },
+      {
+        "id": "c",
+        "text": "To enforce NOT NULL constraints"
+      },
+      {
+        "id": "d",
+        "text": "To estimate selectivity and choose lower-cost join orders, join algorithms, and scan types"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Stale statistics (missing `ANALYZE`) lead to bad cardinality estimates and suboptimal execution plans.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bbfdb396c2cf5a408c5680a71f9435e910e112cdfdcf31ef611a8b4c1beefee7",
+    "is_active": true
+  },
+  {
+    "id": "query-optimization-subqueries-medium-001",
+    "version": 1,
+    "skill": "Query Optimization",
+    "skill_normalized": "query optimization",
+    "secondary_skills": [],
+    "topic": "Subqueries",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "Why can `WHERE EXISTS (SELECT 1 FROM orders o WHERE o.user_id = u.id)` outperform `WHERE u.id IN (SELECT o.user_id FROM orders o)` on some schemas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`EXISTS` disables all index usage"
+      },
+      {
+        "id": "b",
+        "text": "`EXISTS` stops scanning as soon as the first matching row is found (semi-join) and handles `NULL`s safely without `NOT IN` traps"
+      },
+      {
+        "id": "c",
+        "text": "`IN` always executes on the client application"
+      },
+      {
+        "id": "d",
+        "text": "`IN` cannot be used with integer columns"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Semi-join semantics let the engine short-circuit on the first match, and `NOT EXISTS` avoids the subtle `NULL` empty-result trap of `NOT IN`.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "36b47dbb2ee95623640cf691148d9e33b5faf95827afdd81e68f40299bd6cc4d",
+    "is_active": true
+  },
+  {
+    "id": "query-optimization-sorting-medium-001",
+    "version": 1,
+    "skill": "Query Optimization",
+    "skill_normalized": "query optimization",
+    "secondary_skills": [],
+    "topic": "Sorting",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "When executing `EXPLAIN ANALYZE` in PostgreSQL, what does `Sort Method: external merge  Disk: 48200kB` indicate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The query used a covering index with zero sorting"
+      },
+      {
+        "id": "b",
+        "text": "The database used a GPU for sorting"
+      },
+      {
+        "id": "c",
+        "text": "The table is completely empty"
+      },
+      {
+        "id": "d",
+        "text": "The sort exceeded `work_mem` and spilled temporary runs to disk, hurting latency"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Spilling sorts or hash tables to disk is much slower than in-memory execution; adding a matching index or tuning `work_mem` helps.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c0afe49cc6c6813f97eb9b67133772a915899b8457c61ffa9747a90140e00bef",
+    "is_active": true
+  },
+  {
+    "id": "query-optimization-sargability-medium-001",
+    "version": 1,
+    "skill": "Query Optimization",
+    "skill_normalized": "query optimization",
+    "secondary_skills": [],
+    "topic": "Sargability",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Which rewrite makes `WHERE LOWER(email) = 'alice@example.com'` able to use an index without changing application logic?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replacing `=` with `LIKE '%alice%'`"
+      },
+      {
+        "id": "b",
+        "text": "Adding `ORDER BY email DESC`"
+      },
+      {
+        "id": "c",
+        "text": "Creating an expression/functional index on `LOWER(email)` (or using a case-insensitive collation/type like `citext`)"
+      },
+      {
+        "id": "d",
+        "text": "Wrapping the query in `DISTINCT`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Expression indexes store precomputed `LOWER(email)` keys so the optimizer can seek directly in O(log n).",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dafde3f14e839bc12b1967606b39ac5d4510f0c90ffc5ad29e0434b5f0838329",
+    "is_active": true
+  },
+  {
+    "id": "query-optimization-n-1-medium-001",
+    "version": 1,
+    "skill": "Query Optimization",
+    "skill_normalized": "query optimization",
+    "secondary_skills": [],
+    "topic": "N+1",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "An endpoint fetches 100 orders in 1 query and then runs 1 query per order to fetch its customer. How many database round trips occur, and how should you optimize it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "100 queries; disable connection pooling"
+      },
+      {
+        "id": "b",
+        "text": "2 queries; add `LIMIT 1` to the outer query"
+      },
+      {
+        "id": "c",
+        "text": "1 query; the ORM automatically merges them into HTTP/2"
+      },
+      {
+        "id": "d",
+        "text": "101 queries; consolidate using a `JOIN` or a batched `WHERE id IN (...)` query"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Fixing N+1 patterns eliminates latency amplification caused by sequential round trips.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e22adb7053b958a7626e71d6021b9eb9594f50be57dd55073a1dc8c0ec7468b1",
+    "is_active": true
+  },
+  {
+    "id": "query-optimization-joins-hard-002",
+    "version": 1,
+    "skill": "Query Optimization",
+    "skill_normalized": "query optimization",
+    "secondary_skills": [],
+    "topic": "Joins",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When does a *Merge Join* (Sort-Merge Join) tend to be especially efficient?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only for `CROSS JOIN` queries"
+      },
+      {
+        "id": "b",
+        "text": "When one table has 1 row and the other is unindexed"
+      },
+      {
+        "id": "c",
+        "text": "When both inputs are already sorted on the join key (e.g., via indexes), streaming the equality join in a single linear pass"
+      },
+      {
+        "id": "d",
+        "text": "When joining on a `LIKE '%abc%'` wildcard condition"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Pre-sorted inputs avoid building a hash table or repeating index probes, yielding O(N + M) streaming join execution.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e7524dbdca2280b048181b2970d247bd192e2fb827160e912fcbb9ea76f77ae2",
+    "is_active": true
+  },
+  {
+    "id": "query-optimization-write-amplification-hard-001",
+    "version": 1,
+    "skill": "Query Optimization",
+    "skill_normalized": "query optimization",
+    "secondary_skills": [],
+    "topic": "Write Amplification",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "What is the main downside of adding 15 redundant indexes to a write-heavy OLTP table?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Redundant indexes break foreign key constraints"
+      },
+      {
+        "id": "b",
+        "text": "`SELECT` queries stop returning rows once a table exceeds 10 indexes"
+      },
+      {
+        "id": "c",
+        "text": "Every `INSERT`, `UPDATE`, and `DELETE` must maintain all affected indexes, inflating write latency, WAL volume, and buffer pool pressure"
+      },
+      {
+        "id": "d",
+        "text": "Indexes are only allowed on read-only views"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Indexes accelerate reads at the expense of write amplification and storage overhead; periodically prune unused indexes via stats views.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "11a64cc72ee9ce72ebc48383d59dc615bf9fb19a07b4e57f4266a38d2cd99373",
+    "is_active": true
+  },
+  {
+    "id": "query-optimization-correlation-hard-001",
+    "version": 1,
+    "skill": "Query Optimization",
+    "skill_normalized": "query optimization",
+    "secondary_skills": [],
+    "topic": "Correlation",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why can an optimizer badly underestimate row counts for `WHERE country = 'US' AND city = 'Austin'` when it only has single-column statistics?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It always divides the table size by 1,000,000"
+      },
+      {
+        "id": "b",
+        "text": "It assumes column independence (`P(US) * P(Austin)`), ignoring strong correlation between `country` and `city`"
+      },
+      {
+        "id": "c",
+        "text": "It skips checking indexes on `VARCHAR` columns"
+      },
+      {
+        "id": "d",
+        "text": "It refuses to combine two equality predicates"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Extended/multivariate statistics (like PostgreSQL `CREATE STATISTICS`) capture correlated columns so cardinality estimates stay accurate.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bba4c37a457f6694d0e8c0fe6e5c6dfe2888c5de7bc6d9d162ca7bbb147aeca8",
+    "is_active": true
+  },
+  {
+    "id": "query-optimization-cardinality-hard-001",
+    "version": 1,
+    "skill": "Query Optimization",
+    "skill_normalized": "query optimization",
+    "secondary_skills": [],
+    "topic": "Cardinality",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "Why does a `LIKE '%substring%'` query defeat a standard B-tree index?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A leading wildcard prevents ordering-based prefix seeking; trigram (GIN/GiST `pg_trgm`) or full-text search indexes are needed instead"
+      },
+      {
+        "id": "b",
+        "text": "B-tree indexes cannot store lowercase ASCII characters"
+      },
+      {
+        "id": "c",
+        "text": "`LIKE` always disables the query planner"
+      },
+      {
+        "id": "d",
+        "text": "Wildcards work only on integer columns"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "B-trees sort strings from left to right, so only prefix matches (`'abc%'`) can perform range scans.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e11addee74ee81371fa7273dcb705b09f8c59cc93ef3d8aa6bdc01b6bdaeed4d",
+    "is_active": true
+  }
+]

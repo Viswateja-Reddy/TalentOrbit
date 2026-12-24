@@ -1,0 +1,3872 @@
+[
+  {
+    "id": "data-structures-and-algorithms-complexity-easy-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Complexity",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the time complexity of binary search on a sorted array of length n?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "b",
+        "text": "O(1)"
+      },
+      {
+        "id": "c",
+        "text": "O(log n)"
+      },
+      {
+        "id": "d",
+        "text": "O(n)"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Binary search halves the remaining search interval at each comparison, giving O(log n) time.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "dab427a307bfb1cd44b0baba7f23aafe18e83af48f99339a00daed8b05850ffb",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-stacks-easy-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Stacks",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which ordering principle does a stack data structure follow?",
+    "options": [
+      {
+        "id": "a",
+        "text": "FIFO (First In, First Out)"
+      },
+      {
+        "id": "b",
+        "text": "LIFO (Last In, First Out)"
+      },
+      {
+        "id": "c",
+        "text": "Priority ordering"
+      },
+      {
+        "id": "d",
+        "text": "Random access ordering"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Elements pushed last onto a stack are popped first (LIFO).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "15dfd896dfb7c1af13cc73d1711e26b6c2eab7e2236a4dd9087e86f149eeb915",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-hash-maps-easy-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Hash Maps",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the average-case time complexity for lookup in a well-sized hash table?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(log n)"
+      },
+      {
+        "id": "b",
+        "text": "O(n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "d",
+        "text": "O(1)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A good hash function with low load factor distributes keys evenly for O(1) expected lookup.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "263509ef960de745e6fdf455c6d39a87cec56c5b09c6427eea729b12c3012dd3",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-trees-medium-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Trees",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which traversal of a Binary Search Tree (BST) yields its values in sorted ascending order?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Postorder"
+      },
+      {
+        "id": "b",
+        "text": "Level-order (BFS)"
+      },
+      {
+        "id": "c",
+        "text": "Preorder"
+      },
+      {
+        "id": "d",
+        "text": "Inorder"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Inorder traversal visits left subtree, node, then right subtree, producing sorted keys for a BST.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "e75a41f337344af11064108e5b1863bb43aaed716bae169d0c25659191fb6ad7",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-sorting-medium-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Sorting",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which sorting algorithm guarantees O(n log n) worst-case time complexity and is stable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Insertion Sort"
+      },
+      {
+        "id": "b",
+        "text": "Quick Sort (naive pivot)"
+      },
+      {
+        "id": "c",
+        "text": "Merge Sort"
+      },
+      {
+        "id": "d",
+        "text": "Selection Sort"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Merge Sort splits and merges evenly in O(n log n) worst-case time while preserving equal-element order.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "9df0580a8b890f864d9824271e0d76ab991f7d865e80ff43d341ffaa45a239d9",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-graphs-medium-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Graphs",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which algorithm finds the shortest path in an *unweighted* graph?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Depth-First Search (DFS)"
+      },
+      {
+        "id": "b",
+        "text": "Breadth-First Search (BFS)"
+      },
+      {
+        "id": "c",
+        "text": "Kruskal's algorithm"
+      },
+      {
+        "id": "d",
+        "text": "Topological Sort"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "BFS explores vertices layer by layer in increasing edge distance from the source.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "935326724dc9eedf63c6df3e508969f293d82cabb88485736de32de8ccebb3ce",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-dynamic-programming-hard-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Dynamic Programming",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which two properties must a problem satisfy for dynamic programming to apply effectively?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Optimal substructure and overlapping subproblems"
+      },
+      {
+        "id": "b",
+        "text": "Planar graph structure and acyclic weights"
+      },
+      {
+        "id": "c",
+        "text": "Constant memory and recursion depth 1"
+      },
+      {
+        "id": "d",
+        "text": "Greedy choice and sorting"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "DP caches solutions to overlapping subproblems and builds optimal global solutions from optimal subproblem solutions.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ace9dd2553e8b8c74ad3c4471a0a9b2a5104aaed63b1ced76550774d92e58742",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-graphs-hard-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Graphs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can Dijkstra's algorithm produce incorrect shortest paths when negative edge weights exist?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It only works on binary trees"
+      },
+      {
+        "id": "b",
+        "text": "Negative weights cause division by zero"
+      },
+      {
+        "id": "c",
+        "text": "It uses too much memory"
+      },
+      {
+        "id": "d",
+        "text": "Once a vertex is popped as finalized, a later path via a negative edge could still shorten its distance"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Dijkstra assumes edge weights are non-negative so settled vertices cannot be improved later; Bellman-Ford handles negative weights.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ecaea4f0a9dcedeb9c8ea3c23ff82ec5da3920cecd6ab777f9fcd2229bce2f56",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-heaps-medium-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Heaps",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the time complexity of building a binary heap from an unsorted array of n elements using bottom-up heapify?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "b",
+        "text": "O(n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "d",
+        "text": "O(log n)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Bottom-up Floyd heap construction runs in linear O(n) time because most nodes sit near the leaves.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "440889c51e435a6b0f41c817431a42abc9f6fb96ba97df4e3f755b18b46a0bcf",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-union-find-hard-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Union-Find",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which pair of optimizations brings Disjoint Set Union (Union-Find) operations close to O(1) amortized time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Binary search and bubble sort"
+      },
+      {
+        "id": "b",
+        "text": "Path compression and union by rank/size"
+      },
+      {
+        "id": "c",
+        "text": "Hashing and caching"
+      },
+      {
+        "id": "d",
+        "text": "Double buffering and paging"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Combining path compression with union by rank/size achieves O(alpha(n)) amortized time per operation.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "29b204ea27485898cf5534f4ee14136c669003bda951054d0e1615b36635b3f5",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-arrays-easy-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the time complexity of accessing an element by index in a contiguous array?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(1)"
+      },
+      {
+        "id": "b",
+        "text": "O(log n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n)"
+      },
+      {
+        "id": "d",
+        "text": "O(n log n)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Contiguous memory layout lets the address be computed directly as base + index * element_size.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0deb76fa68cf49a2dfb5f5074991dfa4834f5cc395587caa2bed52231f13730e",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-arrays-easy-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the worst-case time complexity of inserting an element at index 0 of a dynamic array of length n?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(log n)"
+      },
+      {
+        "id": "b",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "c",
+        "text": "O(n)"
+      },
+      {
+        "id": "d",
+        "text": "O(1)"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Inserting at the front requires shifting all n existing elements one position to the right.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "68c50752981579340a72a8017706904746cb695f0db16233a8c5e8a08946fb98",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-arrays-easy-003",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the amortized time complexity of appending to the end of a dynamic array that doubles capacity when full?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(1)"
+      },
+      {
+        "id": "b",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "c",
+        "text": "O(log n)"
+      },
+      {
+        "id": "d",
+        "text": "O(n)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Although resizing costs O(n), doubling ensures resizes happen exponentially rarely, yielding O(1) amortized append.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6fc351ff25a7465ff670ded176cbf3bcbf7ddde090654fc9aa304cf031a0266d",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-linked-lists-easy-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Linked Lists",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the time complexity of inserting a new node at the head of a singly linked list?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(1)"
+      },
+      {
+        "id": "b",
+        "text": "O(log n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n)"
+      },
+      {
+        "id": "d",
+        "text": "O(n^2)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Updating the new node's next pointer and the head reference takes constant time.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1b8dcf39114d7c415596e60162f5fa3a7cd0b0801a1a69acefe0782cca66009e",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-linked-lists-easy-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Linked Lists",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the worst-case time complexity to search for a value in an unsorted singly linked list of n nodes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(log n)"
+      },
+      {
+        "id": "b",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n)"
+      },
+      {
+        "id": "d",
+        "text": "O(1)"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Without random access or ordering, traversal may inspect all n nodes.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2abe7d93fbf2f084d6e5855f42e3b06025e680f5530635fa641cdea2848eb4de",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-linked-lists-easy-003",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Linked Lists",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which pointer advantage does a doubly linked list have over a singly linked list?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatic sorting on insertion"
+      },
+      {
+        "id": "b",
+        "text": "O(1) random index lookup"
+      },
+      {
+        "id": "c",
+        "text": "Smaller per-node memory footprint"
+      },
+      {
+        "id": "d",
+        "text": "O(1) deletion of a given node reference without traversing from the head"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Having both prev and next pointers lets a node unlink itself directly once its pointer is known.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cae73fd698d848bab08df161c68c4f75353b306fb3332ab16ce1f0ae6607c31e",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-queues-easy-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Queues",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which ordering principle does a standard queue data structure follow?",
+    "options": [
+      {
+        "id": "a",
+        "text": "LIFO (Last In, First Out)"
+      },
+      {
+        "id": "b",
+        "text": "Smallest-key-first ordering"
+      },
+      {
+        "id": "c",
+        "text": "FIFO (First In, First Out)"
+      },
+      {
+        "id": "d",
+        "text": "Last-modified ordering"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Items enqueued first are dequeued first, matching FIFO semantics.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bbddb1a8de5497378fd530105ff79c862f3daa0f179aab249d69e2e800935f41",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-queues-easy-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Queues",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which data structure is used to implement a level-order (BFS) traversal of a tree?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disjoint Set Union"
+      },
+      {
+        "id": "b",
+        "text": "Queue"
+      },
+      {
+        "id": "c",
+        "text": "Max-heap"
+      },
+      {
+        "id": "d",
+        "text": "Stack"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "A FIFO queue ensures nodes at depth d are processed before any node at depth d + 1.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0e477d93e1eb50dd6f61d07e4973efe22d2b25439b53a6d04b12cfaa61345e0b",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-stacks-easy-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Stacks",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which data structure is most commonly used to check for balanced parentheses in an expression?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stack"
+      },
+      {
+        "id": "b",
+        "text": "Trie"
+      },
+      {
+        "id": "c",
+        "text": "Queue"
+      },
+      {
+        "id": "d",
+        "text": "Binary Search Tree"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Opening brackets are pushed and popped in reverse order as matching closing brackets appear.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "68c40007be6e7015ae26185bb4348c86f47a244c2103b6aefe4b6a4a400eb645",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-stacks-easy-003",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Stacks",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which implicit structure does a program rely on to manage active function calls and local variables?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Circular queue"
+      },
+      {
+        "id": "b",
+        "text": "Hash table"
+      },
+      {
+        "id": "c",
+        "text": "Adjacency matrix"
+      },
+      {
+        "id": "d",
+        "text": "Call stack"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Each invocation pushes a stack frame and pops it upon return.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1faf22d09624909395acd34378690b9c0abc22c95a2916cdd04a3e93d0ef7b8e",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-recursion-easy-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Recursion",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens if a recursive function lacks a reachable base case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Returning null after 10 calls"
+      },
+      {
+        "id": "b",
+        "text": "O(1) tail-call memoization"
+      },
+      {
+        "id": "c",
+        "text": "Infinite recursion leading to a stack overflow error"
+      },
+      {
+        "id": "d",
+        "text": "Automatic conversion to a loop by the runtime"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Without a terminating base case, stack frames keep accumulating until stack memory is exhausted.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0c2e798c0211b9f6b6a0cdbaa5116c2fb1743d53fbbfc72aaf240b355cf26d37",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-complexity-easy-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Complexity",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Big-O notation characterizes an algorithm with nested loops each running n times independently?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(log n)"
+      },
+      {
+        "id": "b",
+        "text": "O(2n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "d",
+        "text": "O(n^2)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The inner loop executes n times for each of the n outer iterations, giving n * n steps.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ae049b40d2534cfc634702c60fdebc288c78225e2918e40db3d4a392b420fb1b",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-complexity-easy-003",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Complexity",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Big-O growth rate grows the slowest as input size n approaches infinity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(log n)"
+      },
+      {
+        "id": "b",
+        "text": "O(n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "d",
+        "text": "O(n^2)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Logarithmic growth increases by a constant whenever n doubles, far slower than linear or polynomial growth.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3195683743d3f0b791461a708655b3da148d6dd7841e5777d9853a34b708ca20",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-complexity-easy-004",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Complexity",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does space complexity measure for an algorithm?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The byte size of the compiled binary"
+      },
+      {
+        "id": "b",
+        "text": "The memory required as a function of the input size n"
+      },
+      {
+        "id": "c",
+        "text": "The number of lines of source code"
+      },
+      {
+        "id": "d",
+        "text": "The number of CPU cache misses during execution"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Space complexity quantifies how memory consumption (often auxiliary) scales with n.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "be89bfbcff210df076fcfff442083efa0cb7bd98a15835edde2f0dfc3800e1db",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-strings-easy-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Strings",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the time complexity of comparing two strings of length n for exact equality in the worst case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "b",
+        "text": "O(1)"
+      },
+      {
+        "id": "c",
+        "text": "O(n)"
+      },
+      {
+        "id": "d",
+        "text": "O(log n)"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "If all characters match or differ only at the last index, all n character pairs must be checked.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "39e4d1eefe3b992f3f0e6386bfc48ccddb51f84d36069cdd11a737bf871691f1",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-strings-easy-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Strings",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the key property of a palindrome string?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It reads the same forwards and backwards"
+      },
+      {
+        "id": "b",
+        "text": "All its characters are strictly unique"
+      },
+      {
+        "id": "c",
+        "text": "Its characters are sorted alphabetically"
+      },
+      {
+        "id": "d",
+        "text": "It contains an even number of vowels"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A palindrome satisfies s[i] == s[n - 1 - i] for every index i.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "967491eb0e9aa9e8a15355f42c2e88b42f13f984ccc905ad81448dc01b54c0da",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-sorting-easy-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Sorting",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the best-case time complexity of Insertion Sort on an already sorted array?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "b",
+        "text": "O(n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "d",
+        "text": "O(1)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Each element is already greater than or equal to its predecessor, so only one comparison is needed per element.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bd997b31976c9c80c409e2bcf1dcaa7092559167345d0da9f4f234486e070f32",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-sorting-easy-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Sorting",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What makes a sorting algorithm 'stable'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It works only on integer keys"
+      },
+      {
+        "id": "b",
+        "text": "It always uses O(1) auxiliary space"
+      },
+      {
+        "id": "c",
+        "text": "It never degrades below O(n log n)"
+      },
+      {
+        "id": "d",
+        "text": "Equal elements preserve their original relative order after sorting"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Stability guarantees that ties maintain their pre-sort ordering.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8eae01ffd88c2cc22628695efc3a113e7ed3c13a7898d757a962ed062bf9c84e",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-sorting-easy-003",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Sorting",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which sorting algorithm repeatedly finds the minimum element from the unsorted suffix and swaps it into place?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Merge Sort"
+      },
+      {
+        "id": "b",
+        "text": "Counting Sort"
+      },
+      {
+        "id": "c",
+        "text": "Selection Sort"
+      },
+      {
+        "id": "d",
+        "text": "Radix Sort"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Selection Sort performs one swap per pass by selecting the smallest remaining element.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "236e137e3d30a34cce7eb3b53a18223f806bcd7c647a0388750b2ef8b3a86896",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-searching-easy-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Searching",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What precondition must hold for binary search to return accurate results on an array?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All values must be distinct positive integers"
+      },
+      {
+        "id": "b",
+        "text": "The array must be sorted according to the search order"
+      },
+      {
+        "id": "c",
+        "text": "The array must be stored as a linked list"
+      },
+      {
+        "id": "d",
+        "text": "The array must have an even length"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Binary search discards half the search space based on ordering comparisons.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ff1270c34bc12bb8a0bfeddc3a557663aeb13c8f8e5c7d74b23bf8d7f7943e49",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-searching-easy-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Searching",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the worst-case time complexity of linear search on an array of n elements?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n)"
+      },
+      {
+        "id": "b",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "c",
+        "text": "O(1)"
+      },
+      {
+        "id": "d",
+        "text": "O(log n)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "In the worst case, the target is at the end or absent, requiring all n elements to be inspected.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d7507f9517b61951dbd713b722288ba15a1423408fd73864aa84f715afbc53e0",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-trees-easy-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Trees",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a tree with V vertices, how many edges are present?",
+    "options": [
+      {
+        "id": "a",
+        "text": "V"
+      },
+      {
+        "id": "b",
+        "text": "V + 1"
+      },
+      {
+        "id": "c",
+        "text": "2V"
+      },
+      {
+        "id": "d",
+        "text": "V - 1"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Every connected acyclic graph on V vertices has exactly V - 1 edges.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4fa2df6616017fd298cf1810dccdafd0a4aedb45ae2b0a0735eee4f479b3b108",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-trees-easy-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Trees",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a leaf node in a rooted tree?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A node with exactly one child"
+      },
+      {
+        "id": "b",
+        "text": "Any node at an even depth"
+      },
+      {
+        "id": "c",
+        "text": "A node with zero children"
+      },
+      {
+        "id": "d",
+        "text": "The root node with no parent"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Leaves are terminal nodes that have no outgoing child pointers.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ae2316a8769fa3f20bf039e5d5d4dd6ad794a44c19d1a70459c60b8a0aeb7c39",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-trees-easy-003",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Trees",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the maximum number of children any node can have in a binary tree?",
+    "options": [
+      {
+        "id": "a",
+        "text": "log n"
+      },
+      {
+        "id": "b",
+        "text": "1"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "2"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Each node in a binary tree has at most a left child and a right child.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "630a96217970c63fe6f7da193b8b7b5ab7e0f4adb68c2636c0866ec9567dda20",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-heaps-easy-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Heaps",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Where is the smallest element located in a min-heap?",
+    "options": [
+      {
+        "id": "a",
+        "text": "At the root"
+      },
+      {
+        "id": "b",
+        "text": "At the rightmost leaf"
+      },
+      {
+        "id": "c",
+        "text": "At the middle index"
+      },
+      {
+        "id": "d",
+        "text": "At any leaf node"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "The min-heap property ensures every parent is less than or equal to its children, placing the minimum at index 0.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e7c7706ad71b02b61beb817b9ed623e8df58476efc69f0979e78a41ec31b8a75",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-graphs-easy-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Graphs",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the space complexity of an adjacency matrix for a graph with V vertices?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(V)"
+      },
+      {
+        "id": "b",
+        "text": "O(V^2)"
+      },
+      {
+        "id": "c",
+        "text": "O(E log V)"
+      },
+      {
+        "id": "d",
+        "text": "O(V + E)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "An adjacency matrix stores a V-by-V grid of entries regardless of edge density.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "726d6c2f17cb4c61c4e96ce01f6f8fbfcdaeca7f914ff6e2069f8d56bbbb9869",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-bit-manipulation-easy-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Bit Manipulation",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which bitwise expression checks whether a positive integer n is a power of two?",
+    "options": [
+      {
+        "id": "a",
+        "text": "(n >> 1) == 0"
+      },
+      {
+        "id": "b",
+        "text": "n | (n - 1) == 0"
+      },
+      {
+        "id": "c",
+        "text": "n & (n - 1) == 0"
+      },
+      {
+        "id": "d",
+        "text": "n ^ (n - 1) == 0"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "A power of two has exactly one set bit; subtracting 1 flips that bit to 0 and lower bits to 1, making their AND zero.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dfe2a3d0cc21d0de46712c7da75bf39300bbc4c8d7dd6f126507574a1b496209",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-complexity-medium-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Complexity",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Using the Master Theorem, what is the time complexity of T(n) = 2T(n/2) + O(n)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "b",
+        "text": "O(n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "d",
+        "text": "O(log n)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Here a = 2, b = 2, so n^(log_b a) = n, which matches f(n) = O(n) (Case 2), yielding O(n log n).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8230b8f316bf99dad88eeb40c1a793bdbf1ad7179f4c3e8bc39b43b73081444b",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-complexity-medium-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Complexity",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the time complexity of T(n) = T(n/2) + O(1)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n)"
+      },
+      {
+        "id": "b",
+        "text": "O(log n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "d",
+        "text": "O(1)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Each step halves the problem size while doing constant work, giving log_2(n) total steps.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bd03a8dd97acfc27d4ac431ef34bc5661a54660e8153cc0a7374dcdfd95568a7",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-arrays-medium-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which technique reduces finding the maximum-sum subarray of fixed length k from O(n * k) to O(n)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Binary lifting"
+      },
+      {
+        "id": "b",
+        "text": "Divide and conquer"
+      },
+      {
+        "id": "c",
+        "text": "Topological sort"
+      },
+      {
+        "id": "d",
+        "text": "Sliding window"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Updating the window sum by subtracting the outgoing element and adding the incoming element takes O(1) per shift.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3e0831a3bcc5e1aba8dc3748c39fc98074792a08bc8f8cf7065398461262b0d6",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-arrays-medium-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does Kadane's algorithm compute in O(n) time and O(1) space?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Longest increasing subsequence"
+      },
+      {
+        "id": "b",
+        "text": "Number of inversions in an array"
+      },
+      {
+        "id": "c",
+        "text": "Maximum sum of a contiguous subarray"
+      },
+      {
+        "id": "d",
+        "text": "Median of two sorted arrays"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Kadane tracks the best subarray sum ending at each index and updates the global maximum.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d28f0f4b968cc433f00f47ce4c84689366a34f36b38f4b7d1a345ca5492cfc9e",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-arrays-medium-003",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Given a prefix sum array P where P[i] is the sum of nums[0..i-1], how is the sum of nums[l..r] computed in O(1)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "P[r] + P[l]"
+      },
+      {
+        "id": "b",
+        "text": "P[r + 1] - P[l]"
+      },
+      {
+        "id": "c",
+        "text": "P[r + 1] - P[l - 1]"
+      },
+      {
+        "id": "d",
+        "text": "P[r] - P[l - 1] with no boundary check"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Subtracting the prefix before index l from the prefix ending at r cancels elements 0..l-1.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1ec77417ed6bbc46a797f8d5111d37784cb6e21350048105b85ff59a039330f9",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-two-pointers-medium-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Two Pointers",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does the two-pointer approach find whether a sorted array contains a pair summing to target in O(n) time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Start pointers at both ends; move left right if sum < target, or right left if sum > target"
+      },
+      {
+        "id": "b",
+        "text": "Advance both pointers together from index 0"
+      },
+      {
+        "id": "c",
+        "text": "Binary search both halves separately for zero"
+      },
+      {
+        "id": "d",
+        "text": "Sort again in descending order and compare midpoints"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Monotonicity of the sorted array guarantees each move discards only impossible pairings.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a89a99c51a2a4e74df43cb0e2a09f16b5f2e24aa5a63da8a075690fd1c9582a3",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-linked-lists-medium-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Linked Lists",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Floyd's tortoise-and-hare algorithm detect a cycle in a linked list with O(1) extra space?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Store visited node addresses in a hash set"
+      },
+      {
+        "id": "b",
+        "text": "Reverse the list and compare with the head pointer"
+      },
+      {
+        "id": "c",
+        "text": "Compare adjacent node values for duplicates"
+      },
+      {
+        "id": "d",
+        "text": "Advance a slow pointer by 1 step and a fast pointer by 2 steps until they meet or fast reaches null"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "If a cycle exists, the fast pointer closes the gap by 1 node per step inside the loop and must meet the slow pointer.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e4b6260918c1c4aacdaa09759d84ca955546bd5103f842c95c329a592cea2bd6",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-stacks-medium-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Stacks",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary use of a monotonic decreasing stack when scanning an array?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Computing shortest paths in weighted graphs"
+      },
+      {
+        "id": "b",
+        "text": "Balancing an AVL tree after deletion"
+      },
+      {
+        "id": "c",
+        "text": "Finding the next greater element for each index in O(n) total time"
+      },
+      {
+        "id": "d",
+        "text": "Sorting the array stably in O(n)"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Elements are pushed and popped at most once, revealing the next greater element when a larger value pops smaller ones.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "769b34b2b2fa998d9edc51e3acc7c4b8dc505f9ae44bb050e4ec933dfa3554fe",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-queues-medium-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Queues",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How can a FIFO queue be simulated using two stacks with O(1) amortized enqueue and dequeue?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep both stacks sorted in ascending order"
+      },
+      {
+        "id": "b",
+        "text": "Transfer all elements between both stacks on every single enqueue and dequeue"
+      },
+      {
+        "id": "c",
+        "text": "Store even indices in stack 1 and odd indices in stack 2"
+      },
+      {
+        "id": "d",
+        "text": "Push onto an input stack; dequeue from an output stack, transferring all elements from input only when output is empty"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Each element is moved from input to output at most once, yielding O(1) amortized cost per operation.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a53cbdff948d6be5919fbfb8336a46a9b17239235f72bd84420fc75141496933",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-hash-maps-medium-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Hash Maps",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens to lookup time in a hash table using separate chaining if all n keys collide into the same bucket?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It degrades to O(n)"
+      },
+      {
+        "id": "b",
+        "text": "It stays O(1)"
+      },
+      {
+        "id": "c",
+        "text": "It degrades to O(log n)"
+      },
+      {
+        "id": "d",
+        "text": "It becomes O(n^2)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Searching a single linked-list chain of length n requires inspecting up to n entries.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "581dd876e8142cc6990fa1de84017c22f00c40347d37f2f241f7b59bffca8e50",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-hash-maps-medium-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Hash Maps",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of rehashing (resizing) a hash table when its load factor exceeds a threshold?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To convert the hash table into a sorted B-tree"
+      },
+      {
+        "id": "b",
+        "text": "To keep average bucket chain length or probe sequences bounded so operations remain O(1) expected time"
+      },
+      {
+        "id": "c",
+        "text": "To eliminate the need for a hash function"
+      },
+      {
+        "id": "d",
+        "text": "To compress keys using lossless Huffman coding"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Doubling bucket capacity lowers the load factor and redistributes keys across more slots.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "071fb06a36f9a100bd6ad4bdbfd4d3fdc491e3272959ba59fa18b177d6548559",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-trees-medium-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Trees",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which tree traversal visits the root before its left and right subtrees, making it suitable for cloning or serializing structure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reverse inorder"
+      },
+      {
+        "id": "b",
+        "text": "Inorder"
+      },
+      {
+        "id": "c",
+        "text": "Preorder"
+      },
+      {
+        "id": "d",
+        "text": "Postorder"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Preorder emits root-left-right, so reconstructing the tree inserts parents before children.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ffcedbdb58255b84b6bafbc9e9f4f105d57d9cd77987b358c7f84ae598ab0472",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-trees-medium-003",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Trees",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the height of a balanced binary tree containing n nodes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(log n)"
+      },
+      {
+        "id": "b",
+        "text": "O(1)"
+      },
+      {
+        "id": "c",
+        "text": "O(n)"
+      },
+      {
+        "id": "d",
+        "text": "O(sqrt(n))"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Keeping left and right subtree heights balanced ensures each level roughly doubles the node capacity.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "80488c10166e972f920e42a7c3aeb352e9383e4a48007a7e6824576b3a49d4b2",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-trees-medium-004",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Trees",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In an AVL tree, what is the maximum allowed balance factor magnitude |height(left) - height(right)| for any node?",
+    "options": [
+      {
+        "id": "a",
+        "text": "2"
+      },
+      {
+        "id": "b",
+        "text": "1"
+      },
+      {
+        "id": "c",
+        "text": "log n"
+      },
+      {
+        "id": "d",
+        "text": "0"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "AVL trees rebalance via single or double rotations whenever any node's balance factor reaches -2 or +2.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9b67cd3341c48626075ba8facf913e9aa6e5e4e958ba89afc4060be8b58a3936",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-trees-medium-005",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Trees",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the worst-case time complexity for search, insert, and delete in an unbalanced BST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(1)"
+      },
+      {
+        "id": "b",
+        "text": "O(log n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "d",
+        "text": "O(n)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Inserting keys in sorted order skews the BST into a degenerate linked list of height n - 1.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ce6c2d5ad06943995153c44171374fb7b1bd72f16f713b2c7b805eb2df26b07e",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-tries-medium-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Tries",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the time complexity of looking up a word of length L in a Trie (prefix tree)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(log N) where N is the number of words"
+      },
+      {
+        "id": "b",
+        "text": "O(N * L)"
+      },
+      {
+        "id": "c",
+        "text": "O(L)"
+      },
+      {
+        "id": "d",
+        "text": "O(L^2)"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Lookup follows one edge per character, independent of the total number of stored words.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a3cacdaa3bc778540b5b0b54b2d1ea1c5968840ab11ae787212434715d6ba3ac",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-heaps-medium-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Heaps",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the time complexity of finding the k largest elements in an unsorted array of n items using a min-heap of size k?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(k log n)"
+      },
+      {
+        "id": "b",
+        "text": "O(n log k)"
+      },
+      {
+        "id": "c",
+        "text": "O(n + k)"
+      },
+      {
+        "id": "d",
+        "text": "O(n^2)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Each of the n items triggers at most one push/pop on a heap bounded to size k.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "18988d1647ff28c17ed758fb666577090d71f60abaa589cee4f5879cd30f8eb1",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-sorting-medium-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Sorting",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the worst-case time complexity of Quick Sort when the pivot is always the smallest element?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "b",
+        "text": "O(log n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "d",
+        "text": "O(n)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Unbalanced partitions of sizes 0 and n - 1 yield the recurrence T(n) = T(n - 1) + O(n).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1099f63979cdd5c62f878da43f01092cf86a7f2df3ccde9f917e7f4fbf5edc57",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-sorting-medium-003",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Sorting",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which non-comparison sorting algorithm achieves O(n + k) time when sorting n integers within a small range of size k?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Heap Sort"
+      },
+      {
+        "id": "b",
+        "text": "Quick Sort"
+      },
+      {
+        "id": "c",
+        "text": "Shell Sort"
+      },
+      {
+        "id": "d",
+        "text": "Counting Sort"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Counting Sort tallies frequencies in an array of size k and reconstructs the output without pairwise comparisons.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a021c4ab5d4d9db8debaecaa1b12710d75e714aeab9e846e6fe9378ad86e8604",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-sorting-medium-004",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Sorting",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the auxiliary space complexity of standard array-based Merge Sort?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(log n)"
+      },
+      {
+        "id": "b",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "c",
+        "text": "O(n)"
+      },
+      {
+        "id": "d",
+        "text": "O(1)"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Merging two sorted subarrays requires temporary buffer space proportional to n.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "824b62d83e65b5d39ad5495fa271fd89877572979af6bce6d35606b52db6c616",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-graphs-medium-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Graphs",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the time complexity of BFS and DFS on a graph represented with adjacency lists?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(V * E)"
+      },
+      {
+        "id": "b",
+        "text": "O(V^2)"
+      },
+      {
+        "id": "c",
+        "text": "O(E log V)"
+      },
+      {
+        "id": "d",
+        "text": "O(V + E)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Each vertex is enqueued/visited once and each edge in adjacency lists is scanned at most twice (undirected) or once (directed).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bf18a29c6359f10cbff5b012d65aad7d03f0440f2549dc7e9963845e9cf9c501",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-graphs-medium-003",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Graphs",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which graph condition is required for a directed graph to admit a valid topological ordering?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It must be a Directed Acyclic Graph (DAG)"
+      },
+      {
+        "id": "b",
+        "text": "It must be strongly connected"
+      },
+      {
+        "id": "c",
+        "text": "All edge weights must be positive"
+      },
+      {
+        "id": "d",
+        "text": "Every vertex must have equal in-degree and out-degree"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A cycle creates a circular dependency making it impossible to place one vertex before another.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b1ccf7efd8303315d5000572aed53e7c5b58aaafa57a0e13ebe6c809d1612a54",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-graphs-medium-004",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Graphs",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Kahn's algorithm for topological sorting, what does it mean if the output contains fewer than V vertices when the queue empties?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The graph is bipartite"
+      },
+      {
+        "id": "b",
+        "text": "The directed graph contains at least one cycle"
+      },
+      {
+        "id": "c",
+        "text": "The graph has negative edge weights"
+      },
+      {
+        "id": "d",
+        "text": "The graph is disconnected"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Vertices belonging to or reachable only from a cycle never reach an in-degree of zero.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "aa7c7c6d7927ddc897d8d71f53818ea3da048a5def05ee39c9fc099cf92b1197",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-dynamic-programming-medium-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Dynamic Programming",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does memoization differ from tabulation in dynamic programming?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Memoization guarantees faster asymptotic complexity than tabulation"
+      },
+      {
+        "id": "b",
+        "text": "Memoization uses O(1) space while tabulation uses O(n) space"
+      },
+      {
+        "id": "c",
+        "text": "Memoization is top-down recursion with caching; tabulation is bottom-up iterative filling of a DP table"
+      },
+      {
+        "id": "d",
+        "text": "Tabulation cannot solve overlapping subproblems"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Both avoid recomputing subproblems; memoization computes on demand recursively, while tabulation iterates in dependency order.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9f4e8965355d802d09012de6eb94b64de9a58d459da4d95c1b21b5e6b7a85536",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-greedy-medium-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Greedy",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In the activity selection problem, which greedy criterion yields the maximum number of non-overlapping intervals?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pick the compatible activity with the earliest finish time"
+      },
+      {
+        "id": "b",
+        "text": "Pick the shortest duration activity"
+      },
+      {
+        "id": "c",
+        "text": "Pick the activity with the earliest start time"
+      },
+      {
+        "id": "d",
+        "text": "Pick the activity with the highest overlap count"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Finishing earliest leaves the maximum remaining time for subsequent compatible activities.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6c8164f097ba72e8f600a6b90065bc713141ebb5a2198b128d65d085edf65a71",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-backtracking-medium-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Backtracking",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary role of pruning in a backtracking search?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Converting recursive calls into hash lookups"
+      },
+      {
+        "id": "b",
+        "text": "Eliminating partial candidate branches that violate constraints before exploring their subtrees"
+      },
+      {
+        "id": "c",
+        "text": "Compressing the output into a binary file"
+      },
+      {
+        "id": "d",
+        "text": "Sorting the final results alphabetically"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Pruning cuts off invalid subtrees early, drastically reducing explored states in practice.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "11a53fa0a808e3ccb92e934a8acd371860873ea0a339923db680a25b0b51e513",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-graphs-hard-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Graphs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the time complexity of Bellman-Ford for single-source shortest paths on a graph with V vertices and E edges?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(V^3)"
+      },
+      {
+        "id": "b",
+        "text": "O((V + E) log V)"
+      },
+      {
+        "id": "c",
+        "text": "O(V^2)"
+      },
+      {
+        "id": "d",
+        "text": "O(V * E)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Bellman-Ford relaxes all E edges across V - 1 iterations, then checks once more for negative-weight cycles.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e6cdea127d9866e4cfb9640708716385790037befc1aac118a27f3808433d9e3",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-graphs-hard-003",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Graphs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Bellman-Ford detect the presence of a negative-weight cycle reachable from the source?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Check whether any vertex has an odd degree"
+      },
+      {
+        "id": "b",
+        "text": "Check whether the priority queue overflows"
+      },
+      {
+        "id": "c",
+        "text": "Perform one extra V-th relaxation pass; if any distance decreases, a negative cycle exists"
+      },
+      {
+        "id": "d",
+        "text": "Verify whether BFS visits all vertices"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Every simple shortest path has at most V - 1 edges; further improvement on pass V proves a negative cycle.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5c6c1a3f435cddcadc4467847e23d62b9fd113ae11951cde018feb9590021765",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-graphs-hard-004",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Graphs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the time complexity of Floyd-Warshall for all-pairs shortest paths?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O((V + E) log V)"
+      },
+      {
+        "id": "b",
+        "text": "O(V^3)"
+      },
+      {
+        "id": "c",
+        "text": "O(V^2 log V)"
+      },
+      {
+        "id": "d",
+        "text": "O(V * E)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Three nested loops consider each vertex k as an intermediate node between every pair (i, j).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "93f1ba84bf4c99e68df21de5e7597e02efd7a1bdcca48fe980f4e8b0f6ad9c93",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-graphs-hard-005",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Graphs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Minimum Spanning Tree algorithm sorts all edges by weight and adds each edge that does not form a cycle using Union-Find?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kruskal's algorithm"
+      },
+      {
+        "id": "b",
+        "text": "Tarjan's algorithm"
+      },
+      {
+        "id": "c",
+        "text": "Prim's algorithm"
+      },
+      {
+        "id": "d",
+        "text": "Dijkstra's algorithm"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Kruskal builds the MST edge-by-edge in ascending weight order while Disjoint Set Union detects cycles in near-constant time.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1d49bbc1125a22a03e04189b4feaa4de447cd0f5e9b2776f0ea48a013837eb52",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-graphs-hard-006",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Graphs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the time complexity of Dijkstra's algorithm with a binary min-heap on a graph with V vertices and E edges?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(V * E)"
+      },
+      {
+        "id": "b",
+        "text": "O(V^3)"
+      },
+      {
+        "id": "c",
+        "text": "O(E log E + V^2)"
+      },
+      {
+        "id": "d",
+        "text": "O((V + E) log V)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Each vertex is extracted once and each edge relaxation performs at most one heap decrease-key/push taking O(log V).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e08b408d968708f3605d5738ee3740281c9227e0756a386c51d00f165fe1750b",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-graphs-hard-007",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Graphs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Tarjan's algorithm for Strongly Connected Components (SCCs), what defines the root of an SCC during DFS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A vertex with the maximum in-degree"
+      },
+      {
+        "id": "b",
+        "text": "Any vertex visited on an even step"
+      },
+      {
+        "id": "c",
+        "text": "A vertex whose discovery time equals its low-link value (disc[u] == low[u])"
+      },
+      {
+        "id": "d",
+        "text": "A vertex with zero outgoing edges"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "When low[u] == disc[u], no node in u's subtree can reach an ancestor of u on the active stack, closing an SCC.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f47f0697db08c6d937fa20551a26ca0270b0a678be5deb58b5c03229a9489bd6",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-graphs-hard-008",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Graphs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How can you determine whether an undirected graph is bipartite in O(V + E) time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sort vertices by degree and check for duplicates"
+      },
+      {
+        "id": "b",
+        "text": "Run Kruskal's algorithm and check total weight"
+      },
+      {
+        "id": "c",
+        "text": "Count whether |E| is even"
+      },
+      {
+        "id": "d",
+        "text": "Attempt to 2-color the graph using BFS or DFS and verify no edge connects two vertices of the same color"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A graph is bipartite if and only if it contains no odd-length cycle, which 2-coloring detects cleanly.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cb85b90892868e16ec28952565db182ef1aa045cc5f39cc1d16e37fdea2bb819",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-graphs-hard-009",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Graphs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What condition characterizes an articulation point (cut vertex) u in a connected undirected graph during DFS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "u is the root with at least 2 DFS children, or a non-root with a child v having low[v] >= disc[u]"
+      },
+      {
+        "id": "b",
+        "text": "u has degree strictly equal to 2"
+      },
+      {
+        "id": "c",
+        "text": "u lies on the shortest path between two random nodes"
+      },
+      {
+        "id": "d",
+        "text": "u has the largest discovery timestamp"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "If v's subtree cannot reach strictly above u without passing through u, removing u disconnects v's subtree.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "04b016608714099c6db5c3f94b70abb5e6a6f40fa4f92610bab7caf693dfc360",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-graphs-hard-010",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Graphs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the worst-case time complexity of finding an Eulerian path in a connected graph with E edges using Hierholzer's algorithm?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(E^2)"
+      },
+      {
+        "id": "b",
+        "text": "O(E)"
+      },
+      {
+        "id": "c",
+        "text": "O(V! )"
+      },
+      {
+        "id": "d",
+        "text": "O(V^2)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Hierholzer's algorithm traverses each edge exactly once while splicing sub-cycles in linear time.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "716b2e55bb4814395874ceb779b935296903939a8577082c8cb3ecb74f1f950f",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-dynamic-programming-hard-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Dynamic Programming",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In the 0/1 Knapsack problem with n items and integer capacity W, what is the standard DP time complexity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(2^n / W)"
+      },
+      {
+        "id": "b",
+        "text": "O(n log W)"
+      },
+      {
+        "id": "c",
+        "text": "O(n * W)"
+      },
+      {
+        "id": "d",
+        "text": "O(n^2)"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Filling a table of n items by W capacities gives pseudo-polynomial O(n * W) time.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "594794b5b126cb4d6dbf4d79b7269c44d60b5c30d38c506944e87e384bc41817",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-dynamic-programming-hard-003",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Dynamic Programming",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When optimizing 0/1 Knapsack space from a 2D array to a 1D array dp[0..W], why must capacity w be iterated backwards?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To ensure each item is used at most once instead of reusing values already updated for the current item"
+      },
+      {
+        "id": "b",
+        "text": "To keep the cache line aligned with page boundaries"
+      },
+      {
+        "id": "c",
+        "text": "To turn the algorithm into unbounded knapsack"
+      },
+      {
+        "id": "d",
+        "text": "To prevent integer overflow on dp[0]"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Backward iteration reads dp[w - weight] from the previous item's row before it is overwritten.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a3af05fc6d02f6ce467bdadb7712503ae4ef6b231dd3d22590288f485fe86705",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-dynamic-programming-hard-004",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Dynamic Programming",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the optimal time complexity to compute the length of the Longest Increasing Subsequence (LIS) of an array of n elements?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "b",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n^2 log n)"
+      },
+      {
+        "id": "d",
+        "text": "O(n)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Maintaining minimal tail values per subsequence length and updating via binary search achieves O(n log n).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7a7f3463cffb5e680adea6f37a192d0b87e8079cc281d3ff76f71d27249e1c10",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-dynamic-programming-hard-005",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Dynamic Programming",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Levenshtein Edit Distance between strings of length m and n, what are the three allowed single-character operations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prefix, suffix, and concatenation"
+      },
+      {
+        "id": "b",
+        "text": "Swap, rotation, and reversal"
+      },
+      {
+        "id": "c",
+        "text": "Compression, hashing, and slicing"
+      },
+      {
+        "id": "d",
+        "text": "Insertion, deletion, and substitution"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The DP recurrence minimizes cost across insert, delete, and replace transitions.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ed6971fe028a993515e575e8d76176e6dc7411d248e5b8bdb4c55a8d251a60f1",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-dynamic-programming-hard-006",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Dynamic Programming",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the time complexity of the classic DP solution for Longest Common Subsequence (LCS) of strings of lengths m and n?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(m + n)"
+      },
+      {
+        "id": "b",
+        "text": "O(m log n)"
+      },
+      {
+        "id": "c",
+        "text": "O(m * n)"
+      },
+      {
+        "id": "d",
+        "text": "O(2^(m+n))"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Each state (i, j) compares prefixes of length i and j in O(1) time.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a79eaf91d3f97405017bc9b6e4acc42d91cbcbb02a4f5cae4d5f99328c87ac94",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-dynamic-programming-hard-007",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Dynamic Programming",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In the Coin Change problem (minimum coins to make amount A with C coin types), why does greedy fail for arbitrary coin systems?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DP requires coins to be prime numbers"
+      },
+      {
+        "id": "b",
+        "text": "Taking the largest coin can lead to a suboptimal count, such as using 4+1+1=3 coins instead of 3+3=2 coins for amount 6 with {1,3,4}"
+      },
+      {
+        "id": "c",
+        "text": "Greedy always takes exponential time"
+      },
+      {
+        "id": "d",
+        "text": "Greedy only works with negative coin values"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Canonical systems like US coins satisfy greedy choice, but arbitrary denominations require DP over all sub-amounts.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "97296c9b37b0e949e555300ecec13f38530d77b57a253d8affa49fd6da3fc5f5",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-dynamic-programming-hard-008",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Dynamic Programming",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What characterizes Bitmask DP when solving the Traveling Salesman Problem (TSP) on n cities?",
+    "options": [
+      {
+        "id": "a",
+        "text": "State dp[mask][i] stores the minimum cost to visit the subset of cities in mask ending at city i in O(n^2 * 2^n) time"
+      },
+      {
+        "id": "b",
+        "text": "It sorts cities by Euclidean angle only"
+      },
+      {
+        "id": "c",
+        "text": "It reduces TSP to polynomial O(n^3) time"
+      },
+      {
+        "id": "d",
+        "text": "It uses a greedy nearest-neighbor matrix"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Held-Karp Bitmask DP eliminates duplicate permutations of visited subsets, improving from O(n!) to O(n^2 * 2^n).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0956d38bbb41045474c39e044f5a3b3ace9fd29b6f67f09655ea0d63d8daf25e",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-trees-hard-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Trees",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the time complexity of a range sum query and a point update in a Segment Tree over n elements?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(1) query and O(n) update"
+      },
+      {
+        "id": "b",
+        "text": "O(n) query and O(1) update"
+      },
+      {
+        "id": "c",
+        "text": "O(log^2 n) query and O(n) update"
+      },
+      {
+        "id": "d",
+        "text": "O(log n) for both query and update"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A segment tree splits [0, n-1] recursively into balanced intervals, touching at most O(log n) nodes per operation.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "18e11805110e99b546614ba53b9ff8a2fb1f1bb7d4307b3f1f041b6c8b77c372",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-trees-hard-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Trees",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary advantage of a Fenwick Tree (Binary Indexed Tree) over a Segment Tree for prefix sums?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Guaranteed O(1) point updates"
+      },
+      {
+        "id": "b",
+        "text": "Built-in self-balancing rotations for strings"
+      },
+      {
+        "id": "c",
+        "text": "Lower memory usage and simpler iterative bit-manipulation implementation with smaller constant factors"
+      },
+      {
+        "id": "d",
+        "text": "Support for arbitrary non-invertible range minimum updates without extra arrays"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Fenwick trees store partial sums in a compact array indexed via lowbit (i & -i).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "54023e4e4d1aea1549b5a3eff3630214316faa6583189c527cb10f562558fd79",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-trees-hard-003",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Trees",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a Red-Black tree, what invariant guarantees the height stays O(log n)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All right children must be larger than twice the root"
+      },
+      {
+        "id": "b",
+        "text": "Every leaf must be red and every parent must be black"
+      },
+      {
+        "id": "c",
+        "text": "Balance factors at every node must equal 0"
+      },
+      {
+        "id": "d",
+        "text": "Every root-to-null path contains the same number of black nodes and no two consecutive nodes are red"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Together, the black-height and no-red-red invariants ensure the longest path is at most twice the shortest path.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "68e5b6248a26ffe121d130c82931403b8a9b5e11e253f2e0a682e240762334c4",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-trees-hard-004",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Trees",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the worst-case time complexity of answering Lowest Common Ancestor (LCA) queries on a rooted tree of n nodes after binary lifting preprocessing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(log n) per query after O(n log n) preprocessing"
+      },
+      {
+        "id": "b",
+        "text": "O(1) per query with O(n) preprocessing"
+      },
+      {
+        "id": "c",
+        "text": "O(n) per query with O(1) preprocessing"
+      },
+      {
+        "id": "d",
+        "text": "O(sqrt(n)) per query with O(n^2) preprocessing"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Binary lifting precomputes 2^k-th ancestors for each node so queries jump upwards in powers of two.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6e8683e86077cf84028dade63d98f5ddc2dfc493306f8f94a48409d773ca1f67",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-trees-hard-005",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Trees",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of lazy propagation in a Segment Tree?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Avoiding recursion by using a max-heap"
+      },
+      {
+        "id": "b",
+        "text": "Deferring range updates to child nodes until a subsequent query or update visits them, keeping range updates O(log n)"
+      },
+      {
+        "id": "c",
+        "text": "Allowing duplicate keys in a BST"
+      },
+      {
+        "id": "d",
+        "text": "Compressing unused leaves into a linked list"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Storing pending deltas at internal nodes avoids updating every individual leaf immediately.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "da1de3e2febf7ca48409bce3aa9160e6ea2b9787af84d0b8fd53c28d817fde55",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-strings-hard-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Strings",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the LPS (Longest Proper Prefix which is also a Suffix) array enable in the KMP string matching algorithm?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compressing the text by 50% before searching"
+      },
+      {
+        "id": "b",
+        "text": "Sorting pattern characters in O(m)"
+      },
+      {
+        "id": "c",
+        "text": "Skipping redundant character re-comparisons after a mismatch to achieve O(n + m) total matching time"
+      },
+      {
+        "id": "d",
+        "text": "Hashing substrings with zero collisions"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "LPS tells KMP how far to shift the pattern without moving the text pointer backward.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "076d7009e7c16cf5621261f09841aef1326d4d06a7bf6649beacf96f49504d90",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-strings-hard-002",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Strings",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the main risk of the Rabin-Karp rolling hash algorithm in the worst case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Repeated hash collisions force character-by-character verification, degrading time from O(n + m) to O(n * m)"
+      },
+      {
+        "id": "b",
+        "text": "It requires O(n^2) extra memory for suffix links"
+      },
+      {
+        "id": "c",
+        "text": "It cannot match patterns shorter than 8 characters"
+      },
+      {
+        "id": "d",
+        "text": "It modifies the input text in place"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Choosing a large prime modulus makes collisions rare, though adversarial inputs can still trigger worst-case checks.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f53b3d7f0ae7a54896c35b84a124f3a9bf470e91ad199725392d37bdb8cf21f7",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-sorting-hard-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Sorting",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the information-theoretic lower bound on the worst-case number of comparisons required by any comparison-based sorting algorithm?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Omega(n^2)"
+      },
+      {
+        "id": "b",
+        "text": "Omega(n log n)"
+      },
+      {
+        "id": "c",
+        "text": "Omega(log n)"
+      },
+      {
+        "id": "d",
+        "text": "Omega(n)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "A decision tree distinguishing n! permutations requires height at least log_2(n!) = Omega(n log n).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1c657d871b82d4cf81f7b0c6e6090fbfd10a357419f84f7c70b67b2dc1397079",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-complexity-hard-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Complexity",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does it mean for a problem to be NP-complete?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It requires exponential memory even to verify a solution"
+      },
+      {
+        "id": "b",
+        "text": "No algorithm of any complexity can solve it"
+      },
+      {
+        "id": "c",
+        "text": "It can be solved in O(n log n) only on parallel CPUs"
+      },
+      {
+        "id": "d",
+        "text": "It is in NP and every problem in NP can be reduced to it in polynomial time"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "An NP-complete problem is among the hardest in NP; finding a polynomial-time algorithm for one solves all of NP in P.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0dab3fcbde40e59b86b8590974aa8be5437f42ea9dbbbd5a036c0121f8f2c660",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-heaps-hard-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "Heaps",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How can you efficiently maintain the running median of an unbounded stream of numbers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sort the entire stream after every insertion"
+      },
+      {
+        "id": "b",
+        "text": "Maintain a single min-heap and scan to index n/2"
+      },
+      {
+        "id": "c",
+        "text": "Keep a max-heap for the lower half and a min-heap for the upper half, balanced within size 1 for O(log n) insert and O(1) median query"
+      },
+      {
+        "id": "d",
+        "text": "Store numbers in a FIFO queue of fixed size 10"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "The tops of the two heaps always expose the middle one or two elements.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "37799c6cc1bf3968b56d17980f4093ddc769ef517bc3d25fae457ccca535c4d9",
+    "is_active": true
+  },
+  {
+    "id": "data-structures-and-algorithms-lru-cache-hard-001",
+    "version": 1,
+    "skill": "Data Structures and Algorithms",
+    "skill_normalized": "data structures and algorithms",
+    "secondary_skills": [],
+    "topic": "LRU Cache",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which combination of data structures implements an LRU (Least Recently Used) cache with O(1) get and O(1) put?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Min-heap plus array"
+      },
+      {
+        "id": "b",
+        "text": "Hash map plus doubly linked list"
+      },
+      {
+        "id": "c",
+        "text": "Trie plus singly linked list"
+      },
+      {
+        "id": "d",
+        "text": "Binary search tree plus stack"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "The hash map provides O(1) node lookup while the doubly linked list supports O(1) move-to-front and tail eviction.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "da6df31aa790254098134cd1aaf2d2f0b5a0fc72c947f5bc1c0edff5f0cd43dd",
+    "is_active": true
+  }
+]

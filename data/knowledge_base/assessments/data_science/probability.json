@@ -1,0 +1,632 @@
+[
+  {
+    "id": "probability-basics-easy-001",
+    "version": 1,
+    "skill": "Probability",
+    "skill_normalized": "probability",
+    "secondary_skills": [],
+    "topic": "Basics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "If two events A and B are independent, what is P(A and B)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "P(A) + P(B)"
+      },
+      {
+        "id": "b",
+        "text": "P(A) × P(B)"
+      },
+      {
+        "id": "c",
+        "text": "P(A) / P(B)"
+      },
+      {
+        "id": "d",
+        "text": "1 - P(A)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Independence implies joint probability equals the product of marginals.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f48a15fdb98e2d1b5de5dfd28db68f0ef60d9757b9f8a2ebb60f777be07022d8",
+    "is_active": true
+  },
+  {
+    "id": "probability-bayes-medium-001",
+    "version": 1,
+    "skill": "Probability",
+    "skill_normalized": "probability",
+    "secondary_skills": [],
+    "topic": "Bayes",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does Bayes' theorem update when new evidence E is observed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Variance into mean"
+      },
+      {
+        "id": "b",
+        "text": "Median into mode"
+      },
+      {
+        "id": "c",
+        "text": "Correlation into causation"
+      },
+      {
+        "id": "d",
+        "text": "Prior probability P(H) into posterior probability P(H|E)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "P(H|E) = P(E|H) P(H) / P(E) combines prior belief with likelihood.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "bddc861b7a0fc6cd7d566dd5ffc4ac529aff17fb604e6e6f445e1d0849ee3d40",
+    "is_active": true
+  },
+  {
+    "id": "probability-distributions-hard-001",
+    "version": 1,
+    "skill": "Probability",
+    "skill_normalized": "probability",
+    "secondary_skills": [],
+    "topic": "Distributions",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What characterizes the memoryless property of the Exponential distribution?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It only takes negative values"
+      },
+      {
+        "id": "b",
+        "text": "Variance is always 1"
+      },
+      {
+        "id": "c",
+        "text": "Mean equals zero"
+      },
+      {
+        "id": "d",
+        "text": "Future waiting time until the next event does not depend on how long you have already waited"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "P(T > s + t | T > s) = P(T > t) holds uniquely among continuous distributions for Exponential.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "53020f08dda7a223539a80ba2079b850b676046fc8555e16bf346c72c004e1ed",
+    "is_active": true
+  },
+  {
+    "id": "probability-complement-easy-002",
+    "version": 1,
+    "skill": "Probability",
+    "skill_normalized": "probability",
+    "secondary_skills": [],
+    "topic": "Complement",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "If the probability of a server request succeeding is `0.92`, what is the probability it fails?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`0.08`"
+      },
+      {
+        "id": "b",
+        "text": "`0.92`"
+      },
+      {
+        "id": "c",
+        "text": "`1.92`"
+      },
+      {
+        "id": "d",
+        "text": "`0.46`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "By the complement rule, `P(Aᶜ) = 1 - P(A) = 1 - 0.92 = 0.08`.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "456514e37efde2ab5526f853f6066ebe09e3f1c1b75dc98b90a5cd6219f42ab8",
+    "is_active": true
+  },
+  {
+    "id": "probability-expected-value-easy-002",
+    "version": 1,
+    "skill": "Probability",
+    "skill_normalized": "probability",
+    "secondary_skills": [],
+    "topic": "Expected Value",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "A fair 6-sided die pays its face value in dollars. What is the expected payout per roll?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`3.0`"
+      },
+      {
+        "id": "b",
+        "text": "`3.5`"
+      },
+      {
+        "id": "c",
+        "text": "`4.0`"
+      },
+      {
+        "id": "d",
+        "text": "`6.0`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`(1+2+3+4+5+6) / 6 = 21 / 6 = 3.5`.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "657262dbd53de6c0092ef4259032c22281db0393d186eb03717266d76990eaf3",
+    "is_active": true
+  },
+  {
+    "id": "probability-mutually-exclusive-easy-002",
+    "version": 1,
+    "skill": "Probability",
+    "skill_normalized": "probability",
+    "secondary_skills": [],
+    "topic": "Mutually Exclusive",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "If two events A and B are mutually exclusive (disjoint), what is `P(A and B)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`P(A) * P(B)`"
+      },
+      {
+        "id": "b",
+        "text": "`1`"
+      },
+      {
+        "id": "c",
+        "text": "`0`"
+      },
+      {
+        "id": "d",
+        "text": "`P(A) + P(B)`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Mutually exclusive events cannot occur simultaneously, so their intersection has probability 0.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "544b96d56f4d5a4597a769755e5fc29a06d04ecaf8651b07002bd275c82740a3",
+    "is_active": true
+  },
+  {
+    "id": "probability-binomial-easy-002",
+    "version": 1,
+    "skill": "Probability",
+    "skill_normalized": "probability",
+    "secondary_skills": [],
+    "topic": "Binomial",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which distribution models the number of successes in `n` independent Bernoulli trials with fixed success probability `p`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normal"
+      },
+      {
+        "id": "b",
+        "text": "Exponential"
+      },
+      {
+        "id": "c",
+        "text": "Uniform"
+      },
+      {
+        "id": "d",
+        "text": "Binomial"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Examples include number of heads in 10 coin flips or clicks among 100 independent ad impressions.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e751d700e0db527fd836136279474674a70b5623c0ff2f3174b22f95cee60d23",
+    "is_active": true
+  },
+  {
+    "id": "probability-conditional-prob-medium-002",
+    "version": 1,
+    "skill": "Probability",
+    "skill_normalized": "probability",
+    "secondary_skills": [],
+    "topic": "Conditional Prob",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How is the conditional probability `P(A | B)` defined when `P(B) > 0`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`P(A and B) / P(B)`"
+      },
+      {
+        "id": "b",
+        "text": "`P(A) + P(B)`"
+      },
+      {
+        "id": "c",
+        "text": "`P(A) / P(B)`"
+      },
+      {
+        "id": "d",
+        "text": "`P(B) / P(A)`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Conditioning restricts the sample space to outcomes where event B has occurred.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ced4166bba28bf17d7dd0f0ff87c1f5e6c2efd79e31f8f785819e34273e21854",
+    "is_active": true
+  },
+  {
+    "id": "probability-base-rate-fallacy-medium-002",
+    "version": 1,
+    "skill": "Probability",
+    "skill_normalized": "probability",
+    "secondary_skills": [],
+    "topic": "Base Rate Fallacy",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "A disease affects 1 in 1,000 people. A test is 99% sensitive and 99% specific. If a random person tests positive, why is their true probability of having the disease still below 10%?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The test formula is broken"
+      },
+      {
+        "id": "b",
+        "text": "With 999 healthy people, the 1% false-positive rate produces ~10 false alarms for every 1 true positive"
+      },
+      {
+        "id": "c",
+        "text": "Sensitivity ignores healthy people"
+      },
+      {
+        "id": "d",
+        "text": "Bayes' theorem flips signs"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Ignoring low prior prevalence (base rate fallacy) leads to wildly overestimated posterior probabilities.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ad54e1162e0093bf183cff04b621337972b4ec05fb7f63e3e45110b9e0ab06f9",
+    "is_active": true
+  },
+  {
+    "id": "probability-poisson-medium-002",
+    "version": 1,
+    "skill": "Probability",
+    "skill_normalized": "probability",
+    "secondary_skills": [],
+    "topic": "Poisson",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which distribution is commonly used to model the count of independent random events (e.g., API errors or support tickets) occurring in a fixed time interval?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Beta"
+      },
+      {
+        "id": "b",
+        "text": "Bernoulli"
+      },
+      {
+        "id": "c",
+        "text": "Poisson"
+      },
+      {
+        "id": "d",
+        "text": "Student's t"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Poisson(λ) is parameterized by average arrival rate λ, and its mean equals its variance (`λ`).",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "96b01bcc6b0c7e5b5b12f1fc76393292acce9bacc739491815938648d75fa4a0",
+    "is_active": true
+  },
+  {
+    "id": "probability-linearity-of-expectation-medium-002",
+    "version": 1,
+    "skill": "Probability",
+    "skill_normalized": "probability",
+    "secondary_skills": [],
+    "topic": "Linearity of Expectation",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "For any two random variables X and Y (even if dependent), what equals `E[X + Y]`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only defined if independent"
+      },
+      {
+        "id": "b",
+        "text": "`E[X] * E[Y]`"
+      },
+      {
+        "id": "c",
+        "text": "`max(E[X], E[Y])`"
+      },
+      {
+        "id": "d",
+        "text": "`E[X] + E[Y]`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Linearity of expectation always holds without requiring independence (unlike variance of sums).",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7bb55c9dab995726dd926ec20a4c1d444bdd5f2357d9830947adb50058e15b34",
+    "is_active": true
+  },
+  {
+    "id": "probability-variance-of-sum-hard-002",
+    "version": 1,
+    "skill": "Probability",
+    "skill_normalized": "probability",
+    "secondary_skills": [],
+    "topic": "Variance of Sum",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "If X and Y are *dependent* random variables, what equals `Var(X + Y)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`Var(X) + Var(Y) + 2 Cov(X, Y)`"
+      },
+      {
+        "id": "b",
+        "text": "`Var(X) + Var(Y)` always"
+      },
+      {
+        "id": "c",
+        "text": "`Var(X) * Var(Y)`"
+      },
+      {
+        "id": "d",
+        "text": "`√(Var(X) + Var(Y))`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Positive correlation widens the variance of a sum, which is why portfolio diversification relies on low/negative covariance.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f0f6b4df84bdd6737b74bdad35d9fd122e3a5e1240be0f9b7a20134019631b64",
+    "is_active": true
+  },
+  {
+    "id": "probability-central-limit-theorem-hard-002",
+    "version": 1,
+    "skill": "Probability",
+    "skill_normalized": "probability",
+    "secondary_skills": [],
+    "topic": "Central Limit Theorem",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the Central Limit Theorem (CLT) state about the sample mean of `n` i.i.d. observations with finite variance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Every individual observation becomes Normal as `n` grows"
+      },
+      {
+        "id": "b",
+        "text": "The sampling distribution of the sample mean approaches a Normal distribution as `n` increases, regardless of the population's original shape"
+      },
+      {
+        "id": "c",
+        "text": "Variance grows linearly with `n`"
+      },
+      {
+        "id": "d",
+        "text": "Skewness disappears only for Uniform data"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "CLT underpins confidence intervals and z/t tests for large sample means even when raw data is skewed.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5cb0effad98768f1271287488dca54e5e98997af167dfdb1880bb574f936ebef",
+    "is_active": true
+  },
+  {
+    "id": "probability-independence-vs-uncorr-hard-002",
+    "version": 1,
+    "skill": "Probability",
+    "skill_normalized": "probability",
+    "secondary_skills": [],
+    "topic": "Independence vs Uncorr",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "If two random variables X and Y have covariance equal to 0, does that guarantee they are statistically independent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, always"
+      },
+      {
+        "id": "b",
+        "text": "Only if they are integers"
+      },
+      {
+        "id": "c",
+        "text": "No — zero covariance only rules out *linear* dependence; e.g., `Y = X²` for symmetric `X` has Cov(X,Y)=0 yet is strictly dependent"
+      },
+      {
+        "id": "d",
+        "text": "Yes, unless variance is negative"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Independence implies zero covariance, but the converse holds only in special cases such as jointly Gaussian variables.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a30f30511c1d005c4498808de1b8dce686b7f3acecaaebcaadb6f52a15cd1757",
+    "is_active": true
+  },
+  {
+    "id": "probability-law-of-total-prob-hard-002",
+    "version": 1,
+    "skill": "Probability",
+    "skill_normalized": "probability",
+    "secondary_skills": [],
+    "topic": "Law of Total Prob",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When computing overall system failure probability across three mutually exclusive traffic regions with different failure rates, which rule applies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Geometric mean"
+      },
+      {
+        "id": "b",
+        "text": "Variance inflation"
+      },
+      {
+        "id": "c",
+        "text": "Chebyshev inequality"
+      },
+      {
+        "id": "d",
+        "text": "Law of Total Probability: `Σ P(Failure | Region_i) · P(Region_i)`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Weighting conditional probabilities by each partition's share gives the exact marginal probability.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "078768765892deee617e649126525e9ea94bfb6ac20c731dabcea116c4f646ac",
+    "is_active": true
+  }
+]

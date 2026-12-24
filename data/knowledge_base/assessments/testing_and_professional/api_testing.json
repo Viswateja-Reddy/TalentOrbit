@@ -1,0 +1,632 @@
+[
+  {
+    "id": "api-testing-contract-easy-001",
+    "version": 1,
+    "skill": "API Testing",
+    "skill_normalized": "api testing",
+    "secondary_skills": [],
+    "topic": "Contract",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which aspects should an API integration test verify beyond HTTP status code 200?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only button color"
+      },
+      {
+        "id": "b",
+        "text": "Only console.log count"
+      },
+      {
+        "id": "c",
+        "text": "Nothing else"
+      },
+      {
+        "id": "d",
+        "text": "Response schema/fields, business-logic values, headers, error paths, and persisted side effects"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Checking only 200 OK misses malformed payloads and broken invariants.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ce8c8810f679907f94e2935f1e59ecd1ae14138d0260616631fb0250bcc20f20",
+    "is_active": true
+  },
+  {
+    "id": "api-testing-security-medium-001",
+    "version": 1,
+    "skill": "API Testing",
+    "skill_normalized": "api testing",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should API tests explicitly verify 401/403 authorization failures for cross-user IDs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To increase test time"
+      },
+      {
+        "id": "b",
+        "text": "To bypass DB"
+      },
+      {
+        "id": "c",
+        "text": "To prevent Broken Object Level Authorization (BOLA/IDOR) vulnerabilities"
+      },
+      {
+        "id": "d",
+        "text": "To speed up CSS"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Negative authorization tests prove tenant/user isolation.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "e78167b85c5b7f582ce4932fa7e38dbceecc2864bf6c47f13d81e1d80a554839",
+    "is_active": true
+  },
+  {
+    "id": "api-testing-idempotency-hard-001",
+    "version": 1,
+    "skill": "API Testing",
+    "skill_normalized": "api testing",
+    "secondary_skills": [],
+    "topic": "Idempotency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What should a duplicate submission test verify on a finalize/payment endpoint?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Auth token expires"
+      },
+      {
+        "id": "b",
+        "text": "Repeating the request returns the same deterministic outcome without duplicating records or side effects"
+      },
+      {
+        "id": "c",
+        "text": "Second call throws 500"
+      },
+      {
+        "id": "d",
+        "text": "Database resets"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Idempotency guarantees reliability under client retries.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "b4ca7a3ca1e0ef357e3012a4f1c1caecb0d8fd9bf16fea4d638d8477d725e37d",
+    "is_active": true
+  },
+  {
+    "id": "api-testing-status-codes-easy-002",
+    "version": 1,
+    "skill": "API Testing",
+    "skill_normalized": "api testing",
+    "secondary_skills": [],
+    "topic": "Status Codes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which HTTP status code is the most accurate response when an unauthenticated user (missing/invalid token) calls a protected endpoint?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`401 Unauthorized`"
+      },
+      {
+        "id": "b",
+        "text": "`200 OK`"
+      },
+      {
+        "id": "c",
+        "text": "`404 Not Found`"
+      },
+      {
+        "id": "d",
+        "text": "`500 Internal Server Error`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Use `401` when authentication is missing/invalid; use `403 Forbidden` when authenticated but lacking permission.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7565b3ceb9e1fc6e89d628490eb39b4c871c1e95350ce4cb19a135ea86d514e0",
+    "is_active": true
+  },
+  {
+    "id": "api-testing-validation-easy-002",
+    "version": 1,
+    "skill": "API Testing",
+    "skill_normalized": "api testing",
+    "secondary_skills": [],
+    "topic": "Validation",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When a client sends a malformed JSON payload missing a required field, what status should an API test generally expect?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`200 OK` with an empty object"
+      },
+      {
+        "id": "b",
+        "text": "`400 Bad Request` or `422 Unprocessable Entity` with a clear error message"
+      },
+      {
+        "id": "c",
+        "text": "`502 Bad Gateway`"
+      },
+      {
+        "id": "d",
+        "text": "`301 Moved Permanently`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Explicit 4xx responses help clients fix mistakes and prevent invalid state from reaching the database.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b80678b313da401b1b8a6a7afa626f0d47c85e94c03d2bfbf8e6cb8a0fa14df6",
+    "is_active": true
+  },
+  {
+    "id": "api-testing-crud-lifecycle-easy-002",
+    "version": 1,
+    "skill": "API Testing",
+    "skill_normalized": "api testing",
+    "secondary_skills": [],
+    "topic": "CRUD Lifecycle",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What sequence of HTTP checks thoroughly verifies basic resource creation and retrieval?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Send only `GET /items` without creating anything"
+      },
+      {
+        "id": "b",
+        "text": "Check only server startup logs"
+      },
+      {
+        "id": "c",
+        "text": "`POST` a resource -> verify `201` & ID -> `GET` by ID matches fields -> verify it appears in list -> `DELETE` cleans up"
+      },
+      {
+        "id": "d",
+        "text": "Run `DELETE` before `POST` only"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Round-trip verification confirms persistence, serialization, and cleanup end to end.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dfd9c62bd9e3472fd853e0df2019fdb57d626c95e0bdf65910f37e9bdbc6a899",
+    "is_active": true
+  },
+  {
+    "id": "api-testing-schema-check-easy-002",
+    "version": 1,
+    "skill": "API Testing",
+    "skill_normalized": "api testing",
+    "secondary_skills": [],
+    "topic": "Schema Check",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should API tests assert response field names and data types (e.g., `id` is string/UUID, `score` is number) instead of just `body is not None`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Types change automatically on every HTTP request"
+      },
+      {
+        "id": "b",
+        "text": "Status 200 forbids JSON arrays"
+      },
+      {
+        "id": "c",
+        "text": "Headers cannot be asserted in tests"
+      },
+      {
+        "id": "d",
+        "text": "Frontend and mobile clients break immediately on accidental field renames or string-vs-number regressions"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Contract checks catch breaking payload changes before deployment.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b0300effed0c1a03b036cae913e52b1918e0703a6b84b600cdeab5ef642ee2c5",
+    "is_active": true
+  },
+  {
+    "id": "api-testing-pagination-medium-002",
+    "version": 1,
+    "skill": "API Testing",
+    "skill_normalized": "api testing",
+    "secondary_skills": [],
+    "topic": "Pagination",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What edge cases should API tests verify on a paginated list endpoint (`?page=...&limit=...`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Empty page (zero items), page beyond end, oversized `limit` clamping, and stable deterministic sort ordering with no duplicates across pages"
+      },
+      {
+        "id": "b",
+        "text": "Only page 1 when 5 items exist"
+      },
+      {
+        "id": "c",
+        "text": "Only response latency under 1 second"
+      },
+      {
+        "id": "d",
+        "text": "Only that JSON uses double quotes"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Missing tie-breaker ordering (like `ORDER BY created_at, id`) silently duplicates or skips rows across pages.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "96e623eef2b3d90e0abab08c29d1d6170210743a90fe355f732b3f08669040e4",
+    "is_active": true
+  },
+  {
+    "id": "api-testing-mass-assignment-medium-002",
+    "version": 1,
+    "skill": "API Testing",
+    "skill_normalized": "api testing",
+    "secondary_skills": [],
+    "topic": "Mass Assignment",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What security bug does an API test catch when it sends `{\"role\": \"admin\", \"is_verified\": true}` inside a normal user profile `PATCH` request?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DNS misconfiguration"
+      },
+      {
+        "id": "b",
+        "text": "Mass assignment / over-posting — confirming clients cannot modify privileged server-managed fields"
+      },
+      {
+        "id": "c",
+        "text": "Missing gzip compression"
+      },
+      {
+        "id": "d",
+        "text": "Slow SQL joins"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Allow-listing writable fields in request DTOs blocks privilege escalation via extra JSON keys.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9c022d2d2b2266bc035eb0866647a0942ae094da8568f79c87f703a5940e0a0b",
+    "is_active": true
+  },
+  {
+    "id": "api-testing-cors-headers-medium-002",
+    "version": 1,
+    "skill": "API Testing",
+    "skill_normalized": "api testing",
+    "secondary_skills": [],
+    "topic": "CORS & Headers",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When testing a JSON REST API, which response header check prevents MIME-confusion and ensures strict JSON parsing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`X-Powered-By`"
+      },
+      {
+        "id": "b",
+        "text": "`Cache-Control: public` on private tokens"
+      },
+      {
+        "id": "c",
+        "text": "Verifying `Content-Type: application/json` (and appropriate `Cache-Control: no-store` on sensitive endpoints)"
+      },
+      {
+        "id": "d",
+        "text": "`Server: Apache`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Proper headers prevent accidental CDN caching of private responses and broken client parsing.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4250d69fdabfd827bf79e2dce5d687ff2e233c29782dbd6db8cd44bbcbc00efc",
+    "is_active": true
+  },
+  {
+    "id": "api-testing-rate-limiting-medium-002",
+    "version": 1,
+    "skill": "API Testing",
+    "skill_normalized": "api testing",
+    "secondary_skills": [],
+    "topic": "Rate Limiting",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What should an API test expect once a client exceeds the endpoint's configured rate limit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`500 Internal Server Error`"
+      },
+      {
+        "id": "b",
+        "text": "`200 OK` with truncated JSON"
+      },
+      {
+        "id": "c",
+        "text": "Connection hang forever"
+      },
+      {
+        "id": "d",
+        "text": "`429 Too Many Requests` (ideally with a `Retry-After` header)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Verifying 429 behavior protects APIs from abuse and runaway client loops.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ed9c6502757329379274123eaf96bcf96673a32bf8da0a6b0d0b0c43c9424ba3",
+    "is_active": true
+  },
+  {
+    "id": "api-testing-contract-testing-hard-002",
+    "version": 1,
+    "skill": "API Testing",
+    "skill_normalized": "api testing",
+    "secondary_skills": [],
+    "topic": "Contract Testing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does consumer-driven contract testing (e.g., Pact) reduce fragility compared to large shared end-to-end staging environments?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Each frontend/service consumer publishes exact expected request/response contracts that the provider verifies independently in CI before deploying breaking changes"
+      },
+      {
+        "id": "b",
+        "text": "It replaces all database migrations"
+      },
+      {
+        "id": "c",
+        "text": "It disables authentication during tests"
+      },
+      {
+        "id": "d",
+        "text": "It skips JSON serialization completely"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Contract testing catches API drift fast without needing every microservice running simultaneously.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b050545bdd3af77087359fa2fe5e4cb3ea0d5ff07eef4c8553dc0e55e983cb7c",
+    "is_active": true
+  },
+  {
+    "id": "api-testing-concurrency-race-hard-002",
+    "version": 1,
+    "skill": "API Testing",
+    "skill_normalized": "api testing",
+    "secondary_skills": [],
+    "topic": "Concurrency Race",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When testing a coupon-redemption or wallet-withdrawal endpoint that allows a single use, what high-value test catches TOCTOU race conditions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sending one request and asserting `200`"
+      },
+      {
+        "id": "b",
+        "text": "Firing multiple identical requests concurrently (in parallel) and verifying exactly one succeeds while others fail cleanly without double-spending"
+      },
+      {
+        "id": "c",
+        "text": "Sending invalid JSON once"
+      },
+      {
+        "id": "d",
+        "text": "Sleeping 10 seconds between sequential requests"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Sequential tests completely miss missing row locks, unique constraints, or atomic conditional updates.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6ad8bda2aca166887b982eeccd40b3e59db601f2ed29234e9d26b4a02a46b513",
+    "is_active": true
+  },
+  {
+    "id": "api-testing-error-leaks-hard-002",
+    "version": 1,
+    "skill": "API Testing",
+    "skill_normalized": "api testing",
+    "secondary_skills": [],
+    "topic": "Error Leaks",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should API tests assert that forced `500` or malformed-input errors never expose stack traces, raw SQL queries, or internal env values?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stack traces increase JSON size slightly"
+      },
+      {
+        "id": "b",
+        "text": "Clients prefer HTML pages"
+      },
+      {
+        "id": "c",
+        "text": "Internal details aid attackers in reconnaissance (schema, library versions, secret paths) and violate security hygiene"
+      },
+      {
+        "id": "d",
+        "text": "HTTP/2 forbids error messages"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Return structured error codes and correlation IDs to clients while logging full diagnostics strictly server-side.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6ce5e9a06672517b24ab98a7831f5a4a46d5b993f17d2c2562cc6022a26b23e2",
+    "is_active": true
+  },
+  {
+    "id": "api-testing-backward-compat-hard-002",
+    "version": 1,
+    "skill": "API Testing",
+    "skill_normalized": "api testing",
+    "secondary_skills": [],
+    "topic": "Backward Compat",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In versioned API testing, what typically qualifies as a *non-breaking* response change versus a *breaking* change?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Renaming `user_id` to `userId` is non-breaking"
+      },
+      {
+        "id": "b",
+        "text": "Removing an optional field is always safe"
+      },
+      {
+        "id": "c",
+        "text": "Changing a number field to a string is non-breaking"
+      },
+      {
+        "id": "d",
+        "text": "Adding a new optional field is generally non-breaking; removing/renaming fields, tightening input constraints, or changing field types breaks existing clients"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Automated schema-diff checks protect mobile apps and external partners that cannot upgrade simultaneously.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "068e4d144521286e99f45985ee9eddbe09e7675960fb67a461e45f9937751e3c",
+    "is_active": true
+  }
+]

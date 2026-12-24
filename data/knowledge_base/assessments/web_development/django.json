@@ -1,0 +1,632 @@
+[
+  {
+    "id": "django-mvt-easy-001",
+    "version": 1,
+    "skill": "Django",
+    "skill_normalized": "django",
+    "secondary_skills": [],
+    "topic": "MVT",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Django's architecture, which component maps URL patterns to view callables?",
+    "options": [
+      {
+        "id": "a",
+        "text": "settings.py"
+      },
+      {
+        "id": "b",
+        "text": "admin.py"
+      },
+      {
+        "id": "c",
+        "text": "models.py"
+      },
+      {
+        "id": "d",
+        "text": "urls.py"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "urls.py contains urlpatterns routing incoming paths to views.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "49ec0a4a04969d0363cad51255cf48206b0a177f39fb59c9c76925d272c9bb04",
+    "is_active": true
+  },
+  {
+    "id": "django-orm-medium-001",
+    "version": 1,
+    "skill": "Django",
+    "skill_normalized": "django",
+    "secondary_skills": [],
+    "topic": "ORM",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What causes the N+1 query problem in Django ORM loops, and how do you fix it for ForeignKey relations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using SQLite; fix by switching to JSON"
+      },
+      {
+        "id": "b",
+        "text": "Lazy loading related objects per row; fix using select_related()"
+      },
+      {
+        "id": "c",
+        "text": "Using migrations; fix by deleting indexes"
+      },
+      {
+        "id": "d",
+        "text": "Using templates; fix by disabling CSRF"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "select_related() fetches ForeignKey/OneToOne relations in a single SQL JOIN.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "2c3ab7833d0e50f4ff63bedcee08d4156ce80854e00d4103ff10c0e85fe613ce",
+    "is_active": true
+  },
+  {
+    "id": "django-transactions-hard-001",
+    "version": 1,
+    "skill": "Django",
+    "skill_normalized": "django",
+    "secondary_skills": [],
+    "topic": "Transactions",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens if an unhandled exception escapes a `with transaction.atomic():` block?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Partial changes before the error are committed"
+      },
+      {
+        "id": "b",
+        "text": "Django rolls back the transaction (or savepoint if nested)"
+      },
+      {
+        "id": "c",
+        "text": "Django retries the request infinitely"
+      },
+      {
+        "id": "d",
+        "text": "The database switches to read-only"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "atomic() wraps work in a DB transaction/savepoint and rolls back cleanly on exceptions.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "06a27f7dc693a578d870ec9a9fdf67cb138fd3d07c015cb2d6bf570304ab5b3a",
+    "is_active": true
+  },
+  {
+    "id": "django-orm-easy-001",
+    "version": 1,
+    "skill": "Django",
+    "skill_normalized": "django",
+    "secondary_skills": [],
+    "topic": "ORM",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Django management command generates migration files after you modify `models.py`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`python manage.py makemigrations`"
+      },
+      {
+        "id": "b",
+        "text": "`python manage.py runserver`"
+      },
+      {
+        "id": "c",
+        "text": "`python manage.py shell`"
+      },
+      {
+        "id": "d",
+        "text": "`python manage.py collectstatic`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`makemigrations` diffs model definitions and writes migration scripts; `migrate` applies them to the database.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "507183993a132f35cce71a78c62480038ade4a6f29f0c356083a801d44042e62",
+    "is_active": true
+  },
+  {
+    "id": "django-admin-easy-001",
+    "version": 1,
+    "skill": "Django",
+    "skill_normalized": "django",
+    "secondary_skills": [],
+    "topic": "Admin",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What file inside a Django app registers models so they appear in the built-in Django admin interface?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`routes.py`"
+      },
+      {
+        "id": "b",
+        "text": "`wsgi.py`"
+      },
+      {
+        "id": "c",
+        "text": "`settings.py`"
+      },
+      {
+        "id": "d",
+        "text": "`admin.py`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Calling `admin.site.register(MyModel)` (or using `@admin.register`) inside `admin.py` exposes the model in `/admin/`.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d82b53f5221c5102569db78c730e5a8c8bd7cb53ef754c0c21d996b68b29e5c8",
+    "is_active": true
+  },
+  {
+    "id": "django-security-easy-001",
+    "version": 1,
+    "skill": "Django",
+    "skill_normalized": "django",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "easy",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "Which Django template tag protects HTML `POST` forms against Cross-Site Request Forgery (CSRF) attacks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`{% auth_key %}`"
+      },
+      {
+        "id": "b",
+        "text": "`{% safe_post %}`"
+      },
+      {
+        "id": "c",
+        "text": "`{% csrf_token %}`"
+      },
+      {
+        "id": "d",
+        "text": "`{% xss_guard %}`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`{% csrf_token %}` inserts a hidden field validated by `CsrfViewMiddleware` on unsafe HTTP methods.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a4264955ea6abaeb58bd3c4fa682ff500f59aee74f86eeea51926367922c5e1f",
+    "is_active": true
+  },
+  {
+    "id": "django-orm-easy-002",
+    "version": 1,
+    "skill": "Django",
+    "skill_normalized": "django",
+    "secondary_skills": [],
+    "topic": "ORM",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `Model.objects.filter(is_active=True)` return in Django?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A raw JSON string"
+      },
+      {
+        "id": "b",
+        "text": "A lazy `QuerySet` that does not hit the database until evaluated"
+      },
+      {
+        "id": "c",
+        "text": "A single model instance (raising an error if multiple match)"
+      },
+      {
+        "id": "d",
+        "text": "A Python dictionary keyed by primary key"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Django QuerySets are lazy, allowing you to chain filters, annotations, and slicing before a single SQL query runs.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a83d760848930bf033feb4deb00e5b6e80588904b31be3b5f956b0a1cc30863e",
+    "is_active": true
+  },
+  {
+    "id": "django-orm-medium-002",
+    "version": 1,
+    "skill": "Django",
+    "skill_normalized": "django",
+    "secondary_skills": [],
+    "topic": "ORM",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "When eagerly loading *many-to-many* or reverse `ForeignKey` relations in Django ORM to prevent N+1 queries, which method is used?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`prefetch_related()`"
+      },
+      {
+        "id": "b",
+        "text": "`only()`"
+      },
+      {
+        "id": "c",
+        "text": "`select_for_update()`"
+      },
+      {
+        "id": "d",
+        "text": "`values_list()`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`select_related()` performs a SQL `JOIN` (single-valued relations); `prefetch_related()` runs a separate batched query and joins in Python for multi-valued relations.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "55a0352e266a0f6804a17ab4952e926bb6b9df74dce7ad840ede11fcaa56438a",
+    "is_active": true
+  },
+  {
+    "id": "django-orm-medium-003",
+    "version": 1,
+    "skill": "Django",
+    "skill_normalized": "django",
+    "secondary_skills": [],
+    "topic": "ORM",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "Why is `F('stock') - 1` inside `Product.objects.filter(id=pk).update(stock=F('stock') - 1)` safer than reading `product.stock`, subtracting 1 in Python, and calling `.save()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It skips all database indexes"
+      },
+      {
+        "id": "b",
+        "text": "It performs the decrement atomically inside the database SQL, avoiding lost-update race conditions under concurrent requests"
+      },
+      {
+        "id": "c",
+        "text": "It automatically sends an email alert when stock hits zero"
+      },
+      {
+        "id": "d",
+        "text": "It updates only the local Python cache"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`F()` expressions compile to `SET stock = stock - 1`, eliminating read-modify-write races.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "319876589aa03562087f1836c66913c8daf620247abe7b33a40d1ccbbbc15082",
+    "is_active": true
+  },
+  {
+    "id": "django-middleware-medium-001",
+    "version": 1,
+    "skill": "Django",
+    "skill_normalized": "django",
+    "secondary_skills": [],
+    "topic": "Middleware",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Django's request/response lifecycle, in what order does middleware execute?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Alphabetically by class name"
+      },
+      {
+        "id": "b",
+        "text": "Bottom-to-top on requests and top-to-bottom on responses"
+      },
+      {
+        "id": "c",
+        "text": "Top-to-bottom on incoming requests, and bottom-to-top on outgoing responses"
+      },
+      {
+        "id": "d",
+        "text": "In random parallel threads"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Django wraps the view in concentric middleware layers like an onion.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "48a2e93d20239b9aac12df269b4104ebab724a542e8731ad914d890d05b09616",
+    "is_active": true
+  },
+  {
+    "id": "django-orm-medium-004",
+    "version": 1,
+    "skill": "Django",
+    "skill_normalized": "django",
+    "secondary_skills": [],
+    "topic": "ORM",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "What is the difference between `Model.objects.get(...)` and `Model.objects.filter(...).first()` when zero rows match?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`get()` raises `DoesNotExist`, whereas `filter().first()` returns `None`"
+      },
+      {
+        "id": "b",
+        "text": "`get()` returns `None`, whereas `filter().first()` raises `MultipleObjectsReturned`"
+      },
+      {
+        "id": "c",
+        "text": "Both raise `Http404` automatically"
+      },
+      {
+        "id": "d",
+        "text": "Both return an empty list"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`get()` also raises `MultipleObjectsReturned` if more than one row matches, while `first()` returns the first row or `None`.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "67dbf9c76aee815002c193c096237aa0e354cb873cd76424283ca6034788b9e1",
+    "is_active": true
+  },
+  {
+    "id": "django-signals-hard-001",
+    "version": 1,
+    "skill": "Django",
+    "skill_normalized": "django",
+    "secondary_skills": [],
+    "topic": "Signals",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why do `pre_save` and `post_save` Django signals *not* fire when you execute `MyModel.objects.filter(...).update(status='done')`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Signals only fire on `DELETE` queries"
+      },
+      {
+        "id": "b",
+        "text": "`update()` automatically disconnects all signal receivers"
+      },
+      {
+        "id": "c",
+        "text": "Signals only run in development mode (`DEBUG=True`)"
+      },
+      {
+        "id": "d",
+        "text": "`.update()` runs a bulk SQL `UPDATE` directly in the database without instantiating models or calling `Model.save()`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Bulk operations (`update()`, `bulk_create()`, `bulk_update()`) bypass individual model `save()` hooks for performance.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "433c21e368c9bd9adef1aef78bc3321363074201760bce858614c6c479943999",
+    "is_active": true
+  },
+  {
+    "id": "django-transactions-hard-002",
+    "version": 1,
+    "skill": "Django",
+    "skill_normalized": "django",
+    "secondary_skills": [],
+    "topic": "Transactions",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Inside `with transaction.atomic():`, why is scheduling a Celery task with `send_email.delay(user.id)` right after `user.save()` risky, and what Django helper fixes it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`user.save()` deletes the task queue"
+      },
+      {
+        "id": "b",
+        "text": "`transaction.atomic()` blocks Python threads from importing Celery"
+      },
+      {
+        "id": "c",
+        "text": "The worker may run before the DB transaction commits and fail to find the row; use `transaction.on_commit(lambda: send_email.delay(user.id))`"
+      },
+      {
+        "id": "d",
+        "text": "Celery automatically rolls back PostgreSQL transactions"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`transaction.on_commit()` defers side effects (emails, webhooks, queued jobs) until the outer database transaction actually commits.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "09809c9253b5ec3f0eed87ff23770249af3fa79aafd175bcd737bfe7495e5f8b",
+    "is_active": true
+  },
+  {
+    "id": "django-migrations-hard-001",
+    "version": 1,
+    "skill": "Django",
+    "skill_normalized": "django",
+    "secondary_skills": [],
+    "topic": "Migrations",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "When running zero-downtime deployments on a large Django table, why is removing a field in a single release risky?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Old app containers still running during the rollout will execute `SELECT` queries referencing the dropped column and raise `ProgrammingError`"
+      },
+      {
+        "id": "b",
+        "text": "Django deletes the entire table whenever a field is removed"
+      },
+      {
+        "id": "c",
+        "text": "PostgreSQL forbids dropping columns on weekdays"
+      },
+      {
+        "id": "d",
+        "text": "Removed fields break Python's garbage collector"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Use expand-and-contract: stop referencing the field in code first (deploy), then drop the column in a subsequent migration/deploy.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ed699f44a9ced5c55a20925c68a7eb662d087adb189c5e1bb0585e7584a459a3",
+    "is_active": true
+  },
+  {
+    "id": "django-concurrency-hard-001",
+    "version": 1,
+    "skill": "Django",
+    "skill_normalized": "django",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "When using `QuerySet.select_for_update()` to lock rows during a balance transfer in Django, what requirement must be met?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It only works with SQLite in memory"
+      },
+      {
+        "id": "b",
+        "text": "It requires `ALLOWED_HOSTS = ['*']`"
+      },
+      {
+        "id": "c",
+        "text": "`DEBUG` must be set to `False`"
+      },
+      {
+        "id": "d",
+        "text": "It must be executed inside an active transaction (`transaction.atomic()`); otherwise Django raises `TransactionManagementError`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Row-level locks (`SELECT ... FOR UPDATE`) only live for the duration of a transaction, so autocommit cannot hold them.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fb6d90894cbf77a86e780d42c630362976eb9feb0d420dbb2e3be6ee7a084b22",
+    "is_active": true
+  }
+]

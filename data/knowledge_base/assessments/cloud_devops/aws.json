@@ -1,0 +1,632 @@
+[
+  {
+    "id": "aws-compute-easy-001",
+    "version": 1,
+    "skill": "AWS",
+    "skill_normalized": "aws",
+    "secondary_skills": [],
+    "topic": "Compute",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which AWS service provides serverless event-driven compute without provisioning EC2 servers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Amazon EBS"
+      },
+      {
+        "id": "b",
+        "text": "AWS Direct Connect"
+      },
+      {
+        "id": "c",
+        "text": "Amazon S3"
+      },
+      {
+        "id": "d",
+        "text": "AWS Lambda"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Lambda executes code on demand in response to events and bills per invocation duration.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ecc9fa09399a5bcd8147af86e9776288da0e81144d91522f35086a184942771f",
+    "is_active": true
+  },
+  {
+    "id": "aws-iam-medium-001",
+    "version": 1,
+    "skill": "AWS",
+    "skill_normalized": "aws",
+    "secondary_skills": [],
+    "topic": "IAM",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the Principle of Least Privilege mean for AWS IAM policies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disable MFA"
+      },
+      {
+        "id": "b",
+        "text": "Grant AdministratorAccess to all roles"
+      },
+      {
+        "id": "c",
+        "text": "Grant only the minimal actions and resources a role actually needs to perform its task"
+      },
+      {
+        "id": "d",
+        "text": "Share one root key across services"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Scoping policies tightly limits blast radius if credentials leak.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ed8fe5772b6dcaa3c586b62effc127e8f7ce637ff95c391f3bbd9cbe075c02f7",
+    "is_active": true
+  },
+  {
+    "id": "aws-networking-hard-001",
+    "version": 1,
+    "skill": "AWS",
+    "skill_normalized": "aws",
+    "secondary_skills": [],
+    "topic": "Networking",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a *VPC Endpoint* (Gateway/Interface) improve security when EC2 instances in private subnets access S3?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Traffic stays inside AWS's private network instead of traversing the public internet via NAT"
+      },
+      {
+        "id": "b",
+        "text": "It assigns public IPs automatically"
+      },
+      {
+        "id": "c",
+        "text": "It disables IAM checks"
+      },
+      {
+        "id": "d",
+        "text": "It replaces TLS"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Private connectivity removes public internet egress requirements and NAT bandwidth cost.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "268af5639e41c25fbcd54b3af9bbe408d130aed9bd9434abd70bd1211b4786ff",
+    "is_active": true
+  },
+  {
+    "id": "aws-storage-easy-002",
+    "version": 1,
+    "skill": "AWS",
+    "skill_normalized": "aws",
+    "secondary_skills": [],
+    "topic": "Storage",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Amazon S3 storage class is optimized for infrequently accessed archival data with retrieval times ranging from minutes to hours?",
+    "options": [
+      {
+        "id": "a",
+        "text": "S3 Standard-IA"
+      },
+      {
+        "id": "b",
+        "text": "S3 Glacier Flexible Retrieval"
+      },
+      {
+        "id": "c",
+        "text": "S3 Express One Zone"
+      },
+      {
+        "id": "d",
+        "text": "S3 Standard"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "S3 Glacier Flexible Retrieval lowers storage cost for archives where retrieval delays of minutes to hours are acceptable.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7e0879fc62d53a6f299b3bf5b81347f9cb3620be230b7b8aa40555dbf2450778",
+    "is_active": true
+  },
+  {
+    "id": "aws-database-easy-003",
+    "version": 1,
+    "skill": "AWS",
+    "skill_normalized": "aws",
+    "secondary_skills": [],
+    "topic": "Database",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which AWS service provides a fully managed relational database supporting engines such as PostgreSQL, MySQL, and MariaDB?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Amazon RDS"
+      },
+      {
+        "id": "b",
+        "text": "Amazon ElastiCache"
+      },
+      {
+        "id": "c",
+        "text": "Amazon Redshift"
+      },
+      {
+        "id": "d",
+        "text": "Amazon DynamoDB"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Amazon RDS automates provisioning, patching, backups, and failover for standard relational database engines.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "11613a91ecb385972b78346262d43922a750cd4aeacfcd523ba505fa9e407efd",
+    "is_active": true
+  },
+  {
+    "id": "aws-networking-easy-004",
+    "version": 1,
+    "skill": "AWS",
+    "skill_normalized": "aws",
+    "secondary_skills": [],
+    "topic": "Networking",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary function of Amazon Route 53?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Distributed block storage"
+      },
+      {
+        "id": "b",
+        "text": "DNS resolution, domain registration, and health-checked routing"
+      },
+      {
+        "id": "c",
+        "text": "Serverless SQL querying"
+      },
+      {
+        "id": "d",
+        "text": "Container image scanning"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Route 53 is AWS's scalable authoritative DNS service supporting routing policies and endpoint health checks.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7bf931de57cd4b6e5ea772a9ba65c272bc9d61c3545a09d08af6041f62b1ece3",
+    "is_active": true
+  },
+  {
+    "id": "aws-security-easy-005",
+    "version": 1,
+    "skill": "AWS",
+    "skill_normalized": "aws",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which AWS service is used to securely store, rotate, and retrieve database credentials and API keys?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS CloudTrail"
+      },
+      {
+        "id": "b",
+        "text": "Amazon Inspector"
+      },
+      {
+        "id": "c",
+        "text": "AWS Secrets Manager"
+      },
+      {
+        "id": "d",
+        "text": "Amazon CloudWatch"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Secrets Manager stores encrypted secrets and supports automatic scheduled rotation via Lambda integrations.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9086206d8b7af43777e775a0fba756d85a7265ca75693bed046263e47a0d3380",
+    "is_active": true
+  },
+  {
+    "id": "aws-scaling-medium-002",
+    "version": 1,
+    "skill": "AWS",
+    "skill_normalized": "aws",
+    "secondary_skills": [],
+    "topic": "Scaling",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is the difference between an EC2 Security Group and a VPC Network ACL (NACL)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both are stateless and only filter outbound traffic"
+      },
+      {
+        "id": "b",
+        "text": "NACLs support only ICMP while Security Groups support only TCP"
+      },
+      {
+        "id": "c",
+        "text": "Security Groups are stateless at the subnet level; NACLs are stateful at the instance level"
+      },
+      {
+        "id": "d",
+        "text": "Security Groups are stateful and attached to ENIs/instances; NACLs are stateless and attached to subnets"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Security Groups automatically allow return traffic (stateful) per instance interface, whereas NACLs require explicit inbound and outbound rules (stateless) at the subnet boundary.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a03fbf21d465806301513b96b26e3744a1c8dcc6b28f902152ee836b020eb5d8",
+    "is_active": true
+  },
+  {
+    "id": "aws-messaging-medium-003",
+    "version": 1,
+    "skill": "AWS",
+    "skill_normalized": "aws",
+    "secondary_skills": [],
+    "topic": "Messaging",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When decoupling microservices on AWS, how does Amazon SQS differ from Amazon SNS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SQS provides fan-out pub/sub push notifications; SNS provides pull-based queues"
+      },
+      {
+        "id": "b",
+        "text": "SQS is a pull-based message queue for point-to-point/competing consumers; SNS is a pub/sub service for fan-out delivery"
+      },
+      {
+        "id": "c",
+        "text": "SQS requires EC2 instances to run; SNS runs only on-premises"
+      },
+      {
+        "id": "d",
+        "text": "SQS preserves global ordering across regions without FIFO; SNS guarantees exactly-once SQL transactions"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Consumers poll SQS queues at their own pace, while SNS immediately pushes each published message to all subscribed endpoints such as SQS queues, Lambda, or email.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "042f8b5fc099069834e31e3ab4602eb604cbebbe1814f331c5288847095a3988",
+    "is_active": true
+  },
+  {
+    "id": "aws-monitoring-medium-004",
+    "version": 1,
+    "skill": "AWS",
+    "skill_normalized": "aws",
+    "secondary_skills": [],
+    "topic": "Monitoring",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which AWS service records IAM and API call history across your account for governance and security auditing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Systems Manager"
+      },
+      {
+        "id": "b",
+        "text": "Amazon GuardDuty"
+      },
+      {
+        "id": "c",
+        "text": "AWS Config"
+      },
+      {
+        "id": "d",
+        "text": "AWS CloudTrail"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "CloudTrail logs who made which AWS API call, from what source IP, and when, enabling audit trails and forensic investigation.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "aaca300ee0c6c7ee971a93ab52df3afd6ab903153274ea8a1561c556b3ef21ed",
+    "is_active": true
+  },
+  {
+    "id": "aws-storage-medium-005",
+    "version": 1,
+    "skill": "AWS",
+    "skill_normalized": "aws",
+    "secondary_skills": [],
+    "topic": "Storage",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why would an architect choose Amazon EFS over Amazon EBS for a fleet of EC2 web servers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "EFS provides a shared POSIX file system mountable concurrently across multiple instances and Availability Zones"
+      },
+      {
+        "id": "b",
+        "text": "EBS requires a VPC peering connection to mount"
+      },
+      {
+        "id": "c",
+        "text": "EBS cannot be encrypted at rest"
+      },
+      {
+        "id": "d",
+        "text": "EFS offers lower latency than local NVMe instance store"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "EBS volumes typically attach to a single instance in one AZ, whereas EFS is an elastic NFS-based file system shared across multiple AZs simultaneously.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a69afc578d84999e4de36af424eb0804c85e84d717fee0bd235340f2689f7bd9",
+    "is_active": true
+  },
+  {
+    "id": "aws-networking-hard-002",
+    "version": 1,
+    "skill": "AWS",
+    "skill_normalized": "aws",
+    "secondary_skills": [],
+    "topic": "Networking",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "In a multi-account AWS Organization with 50 VPCs that require transitive private routing between VPCs and an on-premises Direct Connect gateway, which service reduces full-mesh complexity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "VPC Peering"
+      },
+      {
+        "id": "b",
+        "text": "AWS Global Accelerator"
+      },
+      {
+        "id": "c",
+        "text": "AWS Transit Gateway"
+      },
+      {
+        "id": "d",
+        "text": "Amazon CloudFront"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "VPC Peering is non-transitive and scales quadratically, while Transit Gateway acts as a regional hub enabling transitive routing across VPCs and on-premises links.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "866ee5333d459e54ee37afab5efc6cba00e8ea58c4e52927f5ce29229e828cfa",
+    "is_active": true
+  },
+  {
+    "id": "aws-database-hard-003",
+    "version": 1,
+    "skill": "AWS",
+    "skill_normalized": "aws",
+    "secondary_skills": [],
+    "topic": "Database",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Amazon DynamoDB, what causes a 'hot partition' and how is it best mitigated at the schema level?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Concentrating heavy reads or writes on a single partition key value; mitigate with high-cardinality partition keys or write sharding"
+      },
+      {
+        "id": "b",
+        "text": "Using strongly consistent reads exclusively on a single Global Secondary Index"
+      },
+      {
+        "id": "c",
+        "text": "Enabling point-in-time recovery on tables larger than 10 GB"
+      },
+      {
+        "id": "d",
+        "text": "Setting TTL attributes on non-key string columns"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Skewed traffic hitting one partition key exhausts that partition's throughput slice; distributing keys via composite attributes or random suffixes spreads load evenly.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "158eeb33e4ba96069ad64edd5d09da634aa5eba434cb595d9eaad87f688c5700",
+    "is_active": true
+  },
+  {
+    "id": "aws-iam-hard-004",
+    "version": 1,
+    "skill": "AWS",
+    "skill_normalized": "aws",
+    "secondary_skills": [],
+    "topic": "IAM",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "When evaluating AWS IAM policies within a single account, what is the effect of an explicit `Deny` in a Service Control Policy (SCP) or permissions boundary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is overridden by an explicit `Allow` in an identity-based policy"
+      },
+      {
+        "id": "b",
+        "text": "It triggers a warning in CloudTrail while still permitting the API call"
+      },
+      {
+        "id": "c",
+        "text": "It applies only to root users and not IAM roles"
+      },
+      {
+        "id": "d",
+        "text": "It overrides all `Allow` statements and blocks the action unconditionally"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "AWS IAM evaluation always fails closed on any explicit Deny from identity, resource, SCP, or boundary policies.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c416de64f0b8a10ce0cee7920c29288be7b1dbd4c5c70befc27540b36d63054c",
+    "is_active": true
+  },
+  {
+    "id": "aws-serverless-hard-005",
+    "version": 1,
+    "skill": "AWS",
+    "skill_normalized": "aws",
+    "secondary_skills": [],
+    "topic": "Serverless",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What causes an AWS Lambda function inside a VPC to experience high cold-start latency or fail to reach public HTTPS endpoints?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lambda allocates 128 MB of RAM regardless of configured memory inside a VPC"
+      },
+      {
+        "id": "b",
+        "text": "Missing NAT Gateway/VPC endpoints for outbound egress, combined with Hyperplane ENI setup during cold starts"
+      },
+      {
+        "id": "c",
+        "text": "VPC subnets automatically block IPv4 DNS resolution for Lambda"
+      },
+      {
+        "id": "d",
+        "text": "Lambda functions in a VPC cannot use IAM execution roles"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Private VPC subnets lack direct internet egress unless routed through a NAT Gateway or VPC endpoints, and initial ENI attachment adds overhead to cold starts.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8b82f695cbb50071839fed0ffc93ef43b6edefb2629bbc18ffb96885bc81d634",
+    "is_active": true
+  }
+]

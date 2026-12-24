@@ -1,0 +1,602 @@
+[
+  {
+    "id": "c-types-easy-001",
+    "version": 1,
+    "skill": "C#",
+    "skill_normalized": "c#",
+    "secondary_skills": [],
+    "topic": "Types",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the key difference between a `struct` and a `class` in C#?",
+    "options": [
+      {
+        "id": "a",
+        "text": "struct is a value type; class is a reference type"
+      },
+      {
+        "id": "b",
+        "text": "struct supports multiple inheritance"
+      },
+      {
+        "id": "c",
+        "text": "class cannot have methods"
+      },
+      {
+        "id": "d",
+        "text": "struct is always stored in SQL"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Value types hold their data directly (copied on assignment), while reference types hold a reference to a heap object.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "9a5f004cd0d0aa7444c6e26f3fdf0f1fc77d78dee7efd1b4cbf3cacbd6f3c15c",
+    "is_active": true
+  },
+  {
+    "id": "c-linq-medium-001",
+    "version": 1,
+    "skill": "C#",
+    "skill_normalized": "c#",
+    "secondary_skills": [],
+    "topic": "LINQ",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When does a LINQ query such as `items.Where(x => x > 5)` actually execute?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When the sequence is enumerated (e.g., foreach or ToList())"
+      },
+      {
+        "id": "b",
+        "text": "At compile time"
+      },
+      {
+        "id": "c",
+        "text": "Only inside async methods"
+      },
+      {
+        "id": "d",
+        "text": "Immediately when Where() is called"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "LINQ operators like Where and Select use deferred execution.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "6e98087b78333da531520783155d2c5c5e3ef76f4e14454e779a85b66f88cce4",
+    "is_active": true
+  },
+  {
+    "id": "c-records-hard-001",
+    "version": 1,
+    "skill": "C#",
+    "skill_normalized": "c#",
+    "secondary_skills": [],
+    "topic": "Records",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What primary feature distinguishes a C# `record` from a standard `class`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Records run only in JavaScript"
+      },
+      {
+        "id": "b",
+        "text": "Records disable garbage collection"
+      },
+      {
+        "id": "c",
+        "text": "Records cannot have properties"
+      },
+      {
+        "id": "d",
+        "text": "Built-in value-based equality, concise positional syntax, and non-destructive mutation via `with`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Records model immutable data with synthesized value-based Equals/GetHashCode.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "bcf5599db4cb34d7dd328c04bd8b5a13b42c79557d434f6e1f172812d3c9f340",
+    "is_active": true
+  },
+  {
+    "id": "c-null-safety-easy-001",
+    "version": 1,
+    "skill": "C#",
+    "skill_normalized": "c#",
+    "secondary_skills": [],
+    "topic": "Null Safety",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the null-coalescing operator `??` do in C# (`string name = input ?? \"Anonymous\";`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assigns `\"Anonymous\"` only when `input` is an empty string"
+      },
+      {
+        "id": "b",
+        "text": "Returns `input` if it is non-null, otherwise returns `\"Anonymous\"`"
+      },
+      {
+        "id": "c",
+        "text": "Throws an `ArgumentNullException` if `input` is null"
+      },
+      {
+        "id": "d",
+        "text": "Converts `input` to a nullable reference type"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`??` evaluates to the left-hand operand if it is not null; otherwise it evaluates and returns the right-hand operand.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a4e44b9092f8f703368863e97c4a2c7651aec4ac702c43f0acd671d2b66ae036",
+    "is_active": true
+  },
+  {
+    "id": "c-properties-easy-001",
+    "version": 1,
+    "skill": "C#",
+    "skill_normalized": "c#",
+    "secondary_skills": [],
+    "topic": "Properties",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of an `init`-only setter in C# (`public string Email { get; init; }`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It runs automatically every time the garbage collector visits the object"
+      },
+      {
+        "id": "b",
+        "text": "It prevents the property from being read outside the class"
+      },
+      {
+        "id": "c",
+        "text": "It allows assignment only during object construction or object initialization, making the property immutable afterward"
+      },
+      {
+        "id": "d",
+        "text": "It forces the property to be stored on the stack"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`init` accessors let callers set properties in object initializers (`new User { Email = ... }`) while preventing mutation after initialization completes.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "914982af795bca75c69e45fd7056f8152f71c723296a53e8e48c2ed8fe7f6ed7",
+    "is_active": true
+  },
+  {
+    "id": "csharp-c-strings-easy-001",
+    "version": 1,
+    "skill": "C#",
+    "skill_normalized": "c#",
+    "secondary_skills": [],
+    "topic": "Strings",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does concatenating strings in a tight loop using `+=` allocate heavily in C#?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`+=` boxes each character into an `object` array"
+      },
+      {
+        "id": "b",
+        "text": "`string` is immutable, so each concatenation creates a new string object and copies the previous characters"
+      },
+      {
+        "id": "c",
+        "text": "The CLR disables garbage collection during string operations"
+      },
+      {
+        "id": "d",
+        "text": "C# strings are stored on disk and reloaded per concatenation"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Because `System.String` is immutable, repeated concatenation creates O(n^2) temporary copies; `StringBuilder` avoids this with a mutable buffer.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2be50e031c43ebcab4485b52c1ee9d1955298ff5b90cf1ffd6f26ee79ed09f6a",
+    "is_active": true
+  },
+  {
+    "id": "c-collections-easy-001",
+    "version": 1,
+    "skill": "C#",
+    "skill_normalized": "c#",
+    "secondary_skills": [],
+    "topic": "Collections",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which generic collection in `System.Collections.Generic` provides O(1) average-time lookup by unique key?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`List<T>`"
+      },
+      {
+        "id": "b",
+        "text": "`LinkedList<T>`"
+      },
+      {
+        "id": "c",
+        "text": "`Dictionary<TKey, TValue>`"
+      },
+      {
+        "id": "d",
+        "text": "`Queue<T>`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`Dictionary<TKey, TValue>` is hash-table backed, giving O(1) average-case lookup, insertion, and removal by key.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f942f6c574d6819b7e519a3eab5c8dc16f60ee4ec9e40285e33ab84df54d6031",
+    "is_active": true
+  },
+  {
+    "id": "c-async-medium-001",
+    "version": 1,
+    "skill": "C#",
+    "skill_normalized": "c#",
+    "secondary_skills": [],
+    "topic": "Async",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens to execution inside an `async Task<int>` method when it reaches `await httpClient.GetStringAsync(url)` and the task is not yet complete?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A new dedicated OS thread is spawned to wait on the socket"
+      },
+      {
+        "id": "b",
+        "text": "Control returns to the caller with an incomplete `Task`, and the remainder runs as a continuation when the operation finishes"
+      },
+      {
+        "id": "c",
+        "text": "The current thread blocks synchronously until the HTTP response arrives"
+      },
+      {
+        "id": "d",
+        "text": "The method retries the request in a busy loop"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`await` yields control back to the caller without blocking the thread; the compiler transforms the rest of the method into a state-machine continuation.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bf324b20465805e5af336cf8c73a945c784053731f568622d824f56b40d5a52e",
+    "is_active": true
+  },
+  {
+    "id": "c-pattern-matching-medium-001",
+    "version": 1,
+    "skill": "C#",
+    "skill_normalized": "c#",
+    "secondary_skills": [],
+    "topic": "Pattern Matching",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "Which C# switch expression feature lets you match an object's property values directly inside a `case`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Unsafe pointer pinning"
+      },
+      {
+        "id": "b",
+        "text": "Dynamic reflection attributes"
+      },
+      {
+        "id": "c",
+        "text": "Property pattern (e.g. `{ Status: 200, Body: not null }`)"
+      },
+      {
+        "id": "d",
+        "text": "Operator overloading"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Property patterns inspect nested properties concisely and can combine relational and null checks inside `switch` expressions or `is` checks.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "67e1e23301e1e40f74c5a0257112c834244bfd40991f506302008b379f2ada25",
+    "is_active": true
+  },
+  {
+    "id": "csharp-c-memory-medium-001",
+    "version": 1,
+    "skill": "C#",
+    "skill_normalized": "c#",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "What is boxing in C#?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wrapping a value type (such as `int`) inside a heap-allocated `object` or interface reference"
+      },
+      {
+        "id": "b",
+        "text": "Moving a reference type from the Large Object Heap to the stack"
+      },
+      {
+        "id": "c",
+        "text": "Encrypting a field with a CLR security attribute"
+      },
+      {
+        "id": "d",
+        "text": "Compressing a large array before serializing it to JSON"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Boxing copies a value type onto the managed heap inside an `object` wrapper, incurring allocation and GC overhead.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b4ddbc862c8fb8b0fd45502bf004ec3a9cfa56b7072094b7219c76157a87ee64",
+    "is_active": true
+  },
+  {
+    "id": "c-idisposable-medium-001",
+    "version": 1,
+    "skill": "C#",
+    "skill_normalized": "c#",
+    "secondary_skills": [],
+    "topic": "IDisposable",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "Why should you wrap types holding unmanaged resources (like `FileStream` or `SqlConnection`) in a `using` statement or declaration?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To automatically cache the connection across processes"
+      },
+      {
+        "id": "b",
+        "text": "To disable exceptions thrown during I/O"
+      },
+      {
+        "id": "c",
+        "text": "To make the object eligible for stack allocation"
+      },
+      {
+        "id": "d",
+        "text": "To guarantee deterministic calling of `Dispose()` when leaving scope, even if an exception is thrown"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`using` compiles to a `try/finally` block calling `Dispose()`, promptly releasing unmanaged handles and pooled connections instead of waiting for finalizers.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dace1e99959e972548cc98c3b6f7d3ce2d8f1ca7c1e3f153d5bd899eddb2d26e",
+    "is_active": true
+  },
+  {
+    "id": "c-span-hard-001",
+    "version": 1,
+    "skill": "C#",
+    "skill_normalized": "c#",
+    "secondary_skills": [],
+    "topic": "Span",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "What is a primary restriction of `Span<T>` in C# that stems from its being a `ref struct`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It cannot be boxed, stored as a field on a normal class, or kept across `await` boundaries"
+      },
+      {
+        "id": "b",
+        "text": "It cannot wrap arrays allocated on the managed heap"
+      },
+      {
+        "id": "c",
+        "text": "It can only be read, never mutated"
+      },
+      {
+        "id": "d",
+        "text": "It is restricted to `byte` elements only"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "As a `ref struct`, `Span<T>` must live on the stack to safely reference stack or heap memory without extending lifetimes, so it cannot be captured on the heap or across `await`.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "30a388a97f53e867fbe0f01e19e99fd3a5679e2b17d2d7d6e9df8bc987f1ebbf",
+    "is_active": true
+  },
+  {
+    "id": "c-generics-hard-001",
+    "version": 1,
+    "skill": "C#",
+    "skill_normalized": "c#",
+    "secondary_skills": [],
+    "topic": "Generics",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In C#, what does covariance (`out T`) on `IEnumerable<out T>` permit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assigning `IEnumerable<object>` to `IEnumerable<string>`"
+      },
+      {
+        "id": "b",
+        "text": "Assigning `IEnumerable<string>` to `IEnumerable<object>` because `T` is only returned in output positions"
+      },
+      {
+        "id": "c",
+        "text": "Instantiating `new T()` inside the interface"
+      },
+      {
+        "id": "d",
+        "text": "Adding `object` instances into an `IEnumerable<string>`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Covariance (`out T`) preserves subtype assignment direction for types where `T` only appears as outputs (return values), ensuring type safety.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "138417ea2239f3c5ad5634e78baa773f5da38b1c30d1d743b215049b742c2594",
+    "is_active": true
+  },
+  {
+    "id": "c-concurrency-hard-001",
+    "version": 1,
+    "skill": "C#",
+    "skill_normalized": "c#",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why is returning `async void` discouraged in C# for anything other than top-level event handlers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`async void` methods cannot use the `await` keyword"
+      },
+      {
+        "id": "b",
+        "text": "`async void` always runs synchronously on the UI thread"
+      },
+      {
+        "id": "c",
+        "text": "Callers cannot await completion and unhandled exceptions cannot be caught by the caller's `try/catch`, crashing the process/synchronization context"
+      },
+      {
+        "id": "d",
+        "text": "The C# compiler refuses to emit `async void` in release builds"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Without a returned `Task`, callers cannot observe completion or capture exceptions; unhandled exceptions propagate directly to the active SynchronizationContext or thread pool.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "081dd9d052ba8b9701f62a0ac03a08b2416aea3b6a48a550e1ad70511803ee48",
+    "is_active": true
+  },
+  {
+    "id": "c-linq-hard-001",
+    "version": 1,
+    "skill": "C#",
+    "skill_normalized": "c#",
+    "secondary_skills": [],
+    "topic": "LINQ",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Calling `query.Count()` followed by `query.ToList()` on an unmaterialized `IEnumerable<T>` backed by a generator or database query can cause what issue?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The CLR freezes the generator into a static singleton"
+      },
+      {
+        "id": "b",
+        "text": "`ToList()` silently drops elements already counted"
+      },
+      {
+        "id": "c",
+        "text": "A compile-time ambiguity error"
+      },
+      {
+        "id": "d",
+        "text": "The underlying query executes twice (multiple enumeration), potentially causing duplicate work or inconsistent snapshots"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Deferred `IEnumerable<T>` sequences re-execute on every enumeration; materialize once (e.g., `var list = query.ToList();`) before counting and iterating.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "31144206a663f505d327f1e85b187bc451779e7a5529fbec73e0490b1eed6a59",
+    "is_active": true
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "rtos-scheduling-easy-001",
+    "version": 1,
+    "skill": "RTOS",
+    "skill_normalized": "rtos",
+    "secondary_skills": [],
+    "topic": "Scheduling",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What defines a *hard* real-time system compared to a *soft* real-time system?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Soft RTOS has no clock"
+      },
+      {
+        "id": "b",
+        "text": "They are identical"
+      },
+      {
+        "id": "c",
+        "text": "Missing a deadline in a hard real-time system is a critical failure; soft real-time tolerates occasional degraded latency"
+      },
+      {
+        "id": "d",
+        "text": "Hard RTOS runs only Python"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Predictable worst-case bounds distinguish hard real-time control.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "579cd34470f430f62292b511ea8ce75c61caef1edc9fe189923e380849a234ce",
+    "is_active": true
+  },
+  {
+    "id": "rtos-sync-medium-001",
+    "version": 1,
+    "skill": "RTOS",
+    "skill_normalized": "rtos",
+    "secondary_skills": [],
+    "topic": "Sync",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *priority inversion* in an RTOS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When stacks shrink"
+      },
+      {
+        "id": "b",
+        "text": "When a low-priority task holds a mutex needed by a high-priority task while a medium-priority task preempts it"
+      },
+      {
+        "id": "c",
+        "text": "When RAM runs out"
+      },
+      {
+        "id": "d",
+        "text": "When timers drift"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Priority inheritance mitigates unbounded priority inversion.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "7d218a89dfb591d2fe5c4f798b01856a75312ff6db788d0b18822caf87d00239",
+    "is_active": true
+  },
+  {
+    "id": "rtos-determinism-hard-001",
+    "version": 1,
+    "skill": "RTOS",
+    "skill_normalized": "rtos",
+    "secondary_skills": [],
+    "topic": "Determinism",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why must every RTOS task allocate a properly sized dedicated stack?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stack overflow corrupts adjacent RAM/task control blocks silently without virtual memory guard pages on typical MCUs"
+      },
+      {
+        "id": "b",
+        "text": "Stacks store flash"
+      },
+      {
+        "id": "c",
+        "text": "Tasks share one variable"
+      },
+      {
+        "id": "d",
+        "text": "It doubles baud rate"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Monitor stack high-water marks to prevent subtle memory corruption.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f8a4d5933a82a026001b7851dab288db31e6e0d46c5368c2ac01544cbaa92486",
+    "is_active": true
+  },
+  {
+    "id": "rtos-scheduling-easy-002",
+    "version": 1,
+    "skill": "RTOS",
+    "skill_normalized": "rtos",
+    "secondary_skills": [],
+    "topic": "Scheduling",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a *preemptive* priority-based RTOS scheduler, when does a higher-priority task that becomes ready start running?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only after the lower-priority task voluntarily exits forever"
+      },
+      {
+        "id": "b",
+        "text": "Only after a full system reboot"
+      },
+      {
+        "id": "c",
+        "text": "At midnight via the RTC"
+      },
+      {
+        "id": "d",
+        "text": "Immediately on the next scheduling decision (preempting the lower-priority running task)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Preemptive scheduling guarantees urgent tasks do not wait behind lower-priority background loops.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9eed3a2a9644693e76e3ac2936a65ac24c8b15a5a9a10fcf953c57a801b08abf",
+    "is_active": true
+  },
+  {
+    "id": "rtos-ipc-easy-003",
+    "version": 1,
+    "skill": "RTOS",
+    "skill_normalized": "rtos",
+    "secondary_skills": [],
+    "topic": "IPC",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which RTOS primitive is best suited for passing typed sensor data items safely from a producer task or ISR to a consumer task?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Busy-wait `for` loop"
+      },
+      {
+        "id": "b",
+        "text": "Flash bootloader"
+      },
+      {
+        "id": "c",
+        "text": "Message Queue"
+      },
+      {
+        "id": "d",
+        "text": "Global unguarded array"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "RTOS queues provide thread-safe FIFO buffering and allow consumers to block with zero CPU burn until data arrives.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "093ff55226bd7b2c1d742a2f87195ba4dd14eb8566141529bf5870082a640a75",
+    "is_active": true
+  },
+  {
+    "id": "rtos-sync-easy-004",
+    "version": 1,
+    "skill": "RTOS",
+    "skill_normalized": "rtos",
+    "secondary_skills": [],
+    "topic": "Sync",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the key behavioral difference between a *mutex* and a *binary semaphore* in most RTOSes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They are completely identical with no ownership concept"
+      },
+      {
+        "id": "b",
+        "text": "A mutex represents resource ownership (locked and unlocked by the same task) and often supports priority inheritance; a binary semaphore is typically for signaling (e.g., ISR to task)"
+      },
+      {
+        "id": "c",
+        "text": "A binary semaphore holds up to 1000 integers"
+      },
+      {
+        "id": "d",
+        "text": "A mutex can only be unlocked inside an ISR"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Mutexes protect shared resources; semaphores/task notifications synchronize events.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0ddbc643fa0798bf6f64be74cac60ad8f2454adfc97033e72718ce99ef5b065f",
+    "is_active": true
+  },
+  {
+    "id": "rtos-states-easy-005",
+    "version": 1,
+    "skill": "RTOS",
+    "skill_normalized": "rtos",
+    "secondary_skills": [],
+    "topic": "States",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When an RTOS task calls `vTaskDelay()` (or equivalent sleep/wait API), what state does it enter?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Running at 100% CPU in a spin loop"
+      },
+      {
+        "id": "b",
+        "text": "Terminated forever"
+      },
+      {
+        "id": "c",
+        "text": "HardFault exception state"
+      },
+      {
+        "id": "d",
+        "text": "Blocked state — consuming no CPU cycles until the timeout expires, letting lower-priority or Idle tasks run"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Blocking yields the CPU cleanly rather than wasting cycles and battery in busy-wait delays.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9297ebdf41005f80ae752b6ddce2046980ff8e01a2bd45dd84aab263d0266024",
+    "is_active": true
+  },
+  {
+    "id": "rtos-sync-medium-002",
+    "version": 1,
+    "skill": "RTOS",
+    "skill_normalized": "rtos",
+    "secondary_skills": [],
+    "topic": "Sync",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What causes a *deadlock* between two RTOS tasks sharing Mutex A and Mutex B?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Task 1 holds A and waits for B while Task 2 holds B and waits for A (circular wait); prevent with consistent global lock acquisition ordering"
+      },
+      {
+        "id": "b",
+        "text": "Calling `vTaskDelay()` twice in a row"
+      },
+      {
+        "id": "c",
+        "text": "Using two queues with different sizes"
+      },
+      {
+        "id": "d",
+        "text": "Running the Idle task at priority 0"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Consistent lock ordering and bounded lock timeouts prevent circular waits.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d917adab93eb4966ca96873980949d400510355f62d573433710916d4f40aabf",
+    "is_active": true
+  },
+  {
+    "id": "rtos-interrupts-medium-003",
+    "version": 1,
+    "skill": "RTOS",
+    "skill_normalized": "rtos",
+    "secondary_skills": [],
+    "topic": "Interrupts",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why do RTOSes like FreeRTOS provide special `...FromISR()` API variants (e.g., `xQueueSendFromISR`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They disable the RTOS scheduler permanently"
+      },
+      {
+        "id": "b",
+        "text": "ISRs cannot block/sleep or wait on timeouts; `FromISR` variants run non-blocking and safely request a deferred context switch if a higher-priority task wakes"
+      },
+      {
+        "id": "c",
+        "text": "`FromISR` APIs allocate memory from Flash"
+      },
+      {
+        "id": "d",
+        "text": "Standard APIs cannot access RAM"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Calling blocking APIs from an interrupt handler deadlocks or corrupts scheduler state.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "681a70ac8234421488ad776576e789369fb57e799df55939e09c532c0cf95123",
+    "is_active": true
+  },
+  {
+    "id": "rtos-scheduling-medium-004",
+    "version": 1,
+    "skill": "RTOS",
+    "skill_normalized": "rtos",
+    "secondary_skills": [],
+    "topic": "Scheduling",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the role of the RTOS *tick* timer (e.g., SysTick at 1 kHz)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Boosting CPU voltage every millisecond"
+      },
+      {
+        "id": "b",
+        "text": "Replacing all external hardware interrupts"
+      },
+      {
+        "id": "c",
+        "text": "Encrypting task stacks in SRAM"
+      },
+      {
+        "id": "d",
+        "text": "Providing periodic timekeeping for delays, timeouts, and round-robin time-slicing among equal-priority tasks"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Lower tick rates reduce interrupt overhead; tickless idle modes skip ticks entirely during sleep to save battery.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f2f546f126e56a8f13ba9d31e3a9282019796b4c8cfa7530145755f0fe0f0f54",
+    "is_active": true
+  },
+  {
+    "id": "rtos-memory-medium-005",
+    "version": 1,
+    "skill": "RTOS",
+    "skill_normalized": "rtos",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "In FreeRTOS and similar RTOSes, why is *static allocation* often preferred over heap allocation for safety-critical systems?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Static tasks cannot block on queues"
+      },
+      {
+        "id": "b",
+        "text": "Heap allocation disables priority preemption"
+      },
+      {
+        "id": "c",
+        "text": "All task stacks, queues, and control blocks are reserved at compile time with zero runtime fragmentation or out-of-memory risk"
+      },
+      {
+        "id": "d",
+        "text": "Static allocation triples Flash size"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Deterministic compile-time memory budgeting eliminates runtime allocation failures.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "34c7a0fbef5bc81bd13307cdf06227c1565b9eddba6d8ab9d0fc58573cda12fc",
+    "is_active": true
+  },
+  {
+    "id": "rtos-theory-hard-002",
+    "version": 1,
+    "skill": "RTOS",
+    "skill_normalized": "rtos",
+    "secondary_skills": [],
+    "topic": "Theory",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Under Rate Monotonic Scheduling (RMS), how are fixed task priorities assigned to maximize schedulability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tasks with *shorter periods* (higher invocation rates) receive *higher* priorities"
+      },
+      {
+        "id": "b",
+        "text": "All tasks share identical priority forever"
+      },
+      {
+        "id": "c",
+        "text": "Priorities rotate randomly every tick"
+      },
+      {
+        "id": "d",
+        "text": "Tasks with the longest execution time get highest priority"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Liu & Layland proved RMS is optimal among fixed-priority policies for independent periodic tasks.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b710c4571dea85d040424bc2f8e6d9b48a1cb53831728e1b19981ac1d54f5ff6",
+    "is_active": true
+  },
+  {
+    "id": "rtos-power-hard-003",
+    "version": 1,
+    "skill": "RTOS",
+    "skill_normalized": "rtos",
+    "secondary_skills": [],
+    "topic": "Power",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does *tickless idle* mode reduce power consumption in battery-powered RTOS devices?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It turns off SRAM while tasks are actively running"
+      },
+      {
+        "id": "b",
+        "text": "It disables all external GPIO interrupts"
+      },
+      {
+        "id": "c",
+        "text": "When all tasks are blocked, the scheduler stops periodic tick interrupts and programs a single low-power wakeup timer for the exact time the next task is due"
+      },
+      {
+        "id": "d",
+        "text": "It slows the main CPU clock to 1 Hz forever"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Skipping unnecessary millisecond wakeups keeps the MCU deeply asleep for seconds or minutes.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1de16e7070e01d1f4ac194b3dfd6a1385a30a54ab688056ae15fcdc0df3dca10",
+    "is_active": true
+  },
+  {
+    "id": "rtos-debugging-hard-004",
+    "version": 1,
+    "skill": "RTOS",
+    "skill_normalized": "rtos",
+    "secondary_skills": [],
+    "topic": "Debugging",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is *priority ceiling protocol* compared to *priority inheritance*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It lowers the high-priority task to priority 0"
+      },
+      {
+        "id": "b",
+        "text": "It allows ISRs to hold mutexes indefinitely"
+      },
+      {
+        "id": "c",
+        "text": "It disables mutexes entirely"
+      },
+      {
+        "id": "d",
+        "text": "Priority ceiling immediately elevates a task locking a mutex to the highest priority of any task that could ever lock that mutex, preventing chained blocking and deadlocks"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Ceiling protocols offer stricter worst-case blocking bounds than reactive inheritance in hard real-time systems.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "63adf4bb5e6050fe29035e376d9d600e4d04c418d61c8cb6261372247904534e",
+    "is_active": true
+  },
+  {
+    "id": "rtos-determinism-hard-005",
+    "version": 1,
+    "skill": "RTOS",
+    "skill_normalized": "rtos",
+    "secondary_skills": [],
+    "topic": "Determinism",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What causes *starvation* of a low-priority task in a preemptive RTOS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Setting the tick rate too fast"
+      },
+      {
+        "id": "b",
+        "text": "Higher-priority tasks remain continuously runnable without blocking, leaving zero CPU slices for the low-priority task"
+      },
+      {
+        "id": "c",
+        "text": "Using too many `const` strings"
+      },
+      {
+        "id": "d",
+        "text": "Declaring a queue larger than 4 elements"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "High-priority tasks must be event-driven and block promptly; watchdogs tied to low-priority health tasks can expose starvation.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a91dae4088ca3cbed8802eae3af4c120933e00eba4394d91aca5874735d2f6e7",
+    "is_active": true
+  }
+]

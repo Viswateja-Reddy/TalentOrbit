@@ -1,0 +1,632 @@
+[
+  {
+    "id": "siem-purpose-easy-001",
+    "version": 1,
+    "skill": "SIEM",
+    "skill_normalized": "siem",
+    "secondary_skills": [],
+    "topic": "Purpose",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary role of a SIEM (Security Information and Event Management) platform?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Writing frontend CSS"
+      },
+      {
+        "id": "b",
+        "text": "Aggregating, correlating, and alerting on security logs across systems in real time"
+      },
+      {
+        "id": "c",
+        "text": "Replacing unit tests"
+      },
+      {
+        "id": "d",
+        "text": "Hosting Git repos"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "SIEM centralizes visibility for threat detection and compliance auditing.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "9d704897472c0a66fab89db0fbe1d5306ff6a2d570c4c446956f5bb0a8c324c2",
+    "is_active": true
+  },
+  {
+    "id": "siem-correlation-medium-001",
+    "version": 1,
+    "skill": "SIEM",
+    "skill_normalized": "siem",
+    "secondary_skills": [],
+    "topic": "Correlation",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is log correlation valuable in detecting multi-step attacks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It deletes old logs"
+      },
+      {
+        "id": "b",
+        "text": "It encrypts passwords"
+      },
+      {
+        "id": "c",
+        "text": "It disables firewalls"
+      },
+      {
+        "id": "d",
+        "text": "Individual low-severity events (e.g., failed logins + privilege change + large egress) reveal attack patterns when linked"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Correlation connects signals across hosts and timelines to surface intrusions.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "90bce90a7697b65346666b680ea70ddeab3130bdf06ae4079bab5e914974e0f9",
+    "is_active": true
+  },
+  {
+    "id": "siem-operations-hard-001",
+    "version": 1,
+    "skill": "SIEM",
+    "skill_normalized": "siem",
+    "secondary_skills": [],
+    "topic": "Operations",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do SOC teams reduce *alert fatigue* in a SIEM?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blocking all logins"
+      },
+      {
+        "id": "b",
+        "text": "Deleting audit trails"
+      },
+      {
+        "id": "c",
+        "text": "Turning off all alerts"
+      },
+      {
+        "id": "d",
+        "text": "Tuning detection rules, prioritizing risk/context, deduplicating noisy signals, and automating enrichment"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "High signal-to-noise alerts keep analysts responsive to real threats.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "4f4999aaf95c3d996565e9b9c512a89faf3fe687ef2804b5c6b135cdb9587f6f",
+    "is_active": true
+  },
+  {
+    "id": "siem-data-sources-easy-002",
+    "version": 1,
+    "skill": "SIEM",
+    "skill_normalized": "siem",
+    "secondary_skills": [],
+    "topic": "Data Sources",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which of the following is a high-value log source commonly ingested into a SIEM?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Authentication logs, firewall logs, DNS query logs, and EDR telemetry"
+      },
+      {
+        "id": "b",
+        "text": "Developer IDE color theme files"
+      },
+      {
+        "id": "c",
+        "text": "Static marketing images"
+      },
+      {
+        "id": "d",
+        "text": "Compiled binary object caches"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Security-relevant logs from identity, network, endpoint, and cloud control planes provide visibility into threats.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9ca48212ed56e0a69bedeebfff9b316fad312d7e0820b25435f472f26b92b942",
+    "is_active": true
+  },
+  {
+    "id": "siem-normalization-easy-003",
+    "version": 1,
+    "skill": "SIEM",
+    "skill_normalized": "siem",
+    "secondary_skills": [],
+    "topic": "Normalization",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does a SIEM *normalize* (parse) logs from diverse vendors into a common schema (such as ECS or OCSF)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To disable alerting during business hours"
+      },
+      {
+        "id": "b",
+        "text": "To permanently delete timestamps"
+      },
+      {
+        "id": "c",
+        "text": "So detection rules and queries can consistently match fields like `src_ip`, `user`, or `action` across heterogeneous sources"
+      },
+      {
+        "id": "d",
+        "text": "To compress plaintext passwords for sharing"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Schema normalization lets a single correlation rule analyze events from firewalls, cloud APIs, and OS logs together.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0f811fd63e6ceb2e105fb870eba1d2b4a17b36ae442923729e30016d779b38ae",
+    "is_active": true
+  },
+  {
+    "id": "siem-retention-easy-004",
+    "version": 1,
+    "skill": "SIEM",
+    "skill_normalized": "siem",
+    "secondary_skills": [],
+    "topic": "Retention",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do organizations retain historical SIEM logs in tiered storage (hot vs. cold/archive)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To slow down search performance intentionally"
+      },
+      {
+        "id": "b",
+        "text": "To balance fast real-time investigation queries with affordable long-term compliance and retrospective threat hunting"
+      },
+      {
+        "id": "c",
+        "text": "Because logs expire legally after 15 minutes"
+      },
+      {
+        "id": "d",
+        "text": "Because cold storage automatically blocks malware"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Hot tiers serve active alerting and triage; cheaper archive tiers support audits and long-horizon investigations.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9c5a2194777bf427a29d6b0d2b76337d5839181b90dc6b2c8983de39d6bf05a9",
+    "is_active": true
+  },
+  {
+    "id": "siem-operations-easy-005",
+    "version": 1,
+    "skill": "SIEM",
+    "skill_normalized": "siem",
+    "secondary_skills": [],
+    "topic": "Operations",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a *false positive* alert in a SIEM?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An unencrypted TLS certificate"
+      },
+      {
+        "id": "b",
+        "text": "A log collector losing network connectivity"
+      },
+      {
+        "id": "c",
+        "text": "An alert triggered by benign, legitimate activity that is mistakenly flagged as suspicious"
+      },
+      {
+        "id": "d",
+        "text": "A confirmed active ransomware outbreak"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Excessive false positives erode analyst trust and bury genuine alerts.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3cda33d1608642ceeb6e7013d95b9c93fd2248d09e794a4b66f4d47de6d2de45",
+    "is_active": true
+  },
+  {
+    "id": "siem-detection-medium-002",
+    "version": 1,
+    "skill": "SIEM",
+    "skill_normalized": "siem",
+    "secondary_skills": [],
+    "topic": "Detection",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary purpose of enriching SIEM events with *threat intelligence* feeds (IOCs)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatically flagging known malicious IPs, domains, or file hashes appearing in environment logs"
+      },
+      {
+        "id": "b",
+        "text": "Disabling outbound HTTPS inspection"
+      },
+      {
+        "id": "c",
+        "text": "Patching Linux kernel vulnerabilities automatically"
+      },
+      {
+        "id": "d",
+        "text": "Generating synthetic passwords for users"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "IOC enrichment accelerates triage by adding external context about known threat actor infrastructure.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "43ec9ee55662a9f47543c21a1d60cd657431cfd0a464f4baf22e2742df639d9e",
+    "is_active": true
+  },
+  {
+    "id": "siem-response-medium-003",
+    "version": 1,
+    "skill": "SIEM",
+    "skill_normalized": "siem",
+    "secondary_skills": [],
+    "topic": "Response",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a *SOAR* (Security Orchestration, Automation, and Response) platform complement a SIEM?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SIEM cannot collect firewall logs without SOAR"
+      },
+      {
+        "id": "b",
+        "text": "SOAR replaces endpoint disk encryption"
+      },
+      {
+        "id": "c",
+        "text": "SOAR eliminates the need for human analysts permanently"
+      },
+      {
+        "id": "d",
+        "text": "SIEM detects and aggregates alerts; SOAR executes repeatable automated playbooks (enrichment, ticketing, approved containment)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Pairing SIEM with SOAR streamlines repetitive triage steps and shortens response times.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fbeb424eb382ee5df439ce4c5af36dba35f87d0ef4bb08f72b9fd7dc148fe194",
+    "is_active": true
+  },
+  {
+    "id": "siem-detection-medium-004",
+    "version": 1,
+    "skill": "SIEM",
+    "skill_normalized": "siem",
+    "secondary_skills": [],
+    "topic": "Detection",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is *time synchronization* (NTP) across all log-producing systems critical for SIEM correlation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SIEM platforms reject logs written in UTC"
+      },
+      {
+        "id": "b",
+        "text": "NTP increases disk write speed"
+      },
+      {
+        "id": "c",
+        "text": "Clock skew scrambles chronological event ordering, breaking sequence-based detections and forensic timelines"
+      },
+      {
+        "id": "d",
+        "text": "NTP encrypts syslog payloads automatically"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Standardizing clocks on UTC via NTP ensures accurate cross-system reconstruction during incidents.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2f193b8f271b1e3273148845d007114881c217f3fbc872421f86a2c26502c2cd",
+    "is_active": true
+  },
+  {
+    "id": "siem-access-medium-005",
+    "version": 1,
+    "skill": "SIEM",
+    "skill_normalized": "siem",
+    "secondary_skills": [],
+    "topic": "Access",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why should SIEM log storage be configured as append-only / tamper-evident with strict RBAC?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To allow developers to edit failed login events manually"
+      },
+      {
+        "id": "b",
+        "text": "To prevent attackers or unauthorized insiders from altering or erasing forensic evidence after a compromise"
+      },
+      {
+        "id": "c",
+        "text": "To disable log indexing completely"
+      },
+      {
+        "id": "d",
+        "text": "To avoid paying for cloud backup storage"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Log integrity guarantees trustworthy audit trails for incident response and regulatory compliance.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "db4394d445fdac988e3d8da091dd0a56e704502c276a3afa9f21bb7aa049e7fc",
+    "is_active": true
+  },
+  {
+    "id": "siem-analytics-hard-002",
+    "version": 1,
+    "skill": "SIEM",
+    "skill_normalized": "siem",
+    "secondary_skills": [],
+    "topic": "Analytics",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does *UEBA* (User and Entity Behavior Analytics) complement static signature-based SIEM rules?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It baselines normal behavior over time to detect subtle anomalies such as compromised credentials or unusual insider data access"
+      },
+      {
+        "id": "b",
+        "text": "It replaces all firewall ACLs"
+      },
+      {
+        "id": "c",
+        "text": "It ignores authentication events"
+      },
+      {
+        "id": "d",
+        "text": "It detects only known MD5 file hashes"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Behavioral baselining catches novel or living-off-the-land activity that does not match rigid static thresholds.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "70a7d96fcaa0563ebef5162af6a053d6d5dc14c7d3ff09a1907a4c7c7db7ae9b",
+    "is_active": true
+  },
+  {
+    "id": "siem-detection-eng-hard-003",
+    "version": 1,
+    "skill": "SIEM",
+    "skill_normalized": "siem",
+    "secondary_skills": [],
+    "topic": "Detection Eng",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why do mature detection engineering teams adopt vendor-agnostic rule formats like *Sigma* managed in Git with CI testing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sigma encrypts network packets on the wire"
+      },
+      {
+        "id": "b",
+        "text": "Git automatically blocks zero-day exploits at runtime"
+      },
+      {
+        "id": "c",
+        "text": "Rules are version-controlled, peer-reviewed, mapped to MITRE ATT&CK, and translatable across multiple SIEM backends"
+      },
+      {
+        "id": "d",
+        "text": "Sigma removes the need to collect endpoint logs"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Detection-as-Code brings engineering rigor, regression testing, and portability to SIEM content.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fa065ceae9e82f64c9c0df80b92dcb84398393e52d3701716238b9fb1537ec73",
+    "is_active": true
+  },
+  {
+    "id": "siem-reliability-hard-004",
+    "version": 1,
+    "skill": "SIEM",
+    "skill_normalized": "siem",
+    "secondary_skills": [],
+    "topic": "Reliability",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What silent failure mode occurs when a SIEM loses a critical log source (e.g., broken forwarder agent) without health monitoring?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Existing alerts become permanently unencrypted"
+      },
+      {
+        "id": "b",
+        "text": "The SIEM automatically shuts down domain controllers"
+      },
+      {
+        "id": "c",
+        "text": "False positives instantly double across all rules"
+      },
+      {
+        "id": "d",
+        "text": "Blind spots where attacks proceed completely undetected while dashboards appear misleadingly quiet"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Monitoring ingestion heartbeat and EPS volume per source alerts teams immediately when telemetry drops.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1f0c8ffa457a9836e13acf47a63c4229514018f3c01ee6334dc2fc143da25dee",
+    "is_active": true
+  },
+  {
+    "id": "siem-threat-hunting-hard-005",
+    "version": 1,
+    "skill": "SIEM",
+    "skill_normalized": "siem",
+    "secondary_skills": [],
+    "topic": "Threat Hunting",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is a *false negative* in SIEM detection, and why is proactive threat hunting needed to address it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A duplicate log line indexed twice"
+      },
+      {
+        "id": "b",
+        "text": "A real malicious event that fails to trigger any alert; threat hunting actively searches raw telemetry for subtle TTPs missed by automated rules"
+      },
+      {
+        "id": "c",
+        "text": "A dashboard chart missing a legend"
+      },
+      {
+        "id": "d",
+        "text": "An alert generated by a routine backup job"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "No rule set catches 100% of attacks; hypothesis-driven hunting uncovers gaps and feeds new detections back into the SIEM.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6de446a8b05d3223e4e90e850743ef11296f0fc1199044fc4b913447889f9538",
+    "is_active": true
+  }
+]

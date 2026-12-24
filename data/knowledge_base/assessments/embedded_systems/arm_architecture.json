@@ -1,0 +1,632 @@
+[
+  {
+    "id": "arm-architecture-cores-easy-001",
+    "version": 1,
+    "skill": "ARM Architecture",
+    "skill_normalized": "arm architecture",
+    "secondary_skills": [],
+    "topic": "Cores",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which ARM processor family is specifically designed for low-power real-time microcontrollers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cortex-X"
+      },
+      {
+        "id": "b",
+        "text": "Xeon"
+      },
+      {
+        "id": "c",
+        "text": "Cortex-A"
+      },
+      {
+        "id": "d",
+        "text": "Cortex-M"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Cortex-M focuses on deterministic embedded control with NVIC interrupts.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f620e89eb685320ffe5d9a09b6aee4ca1073d21352037656b66c4f1b81b0a4f1",
+    "is_active": true
+  },
+  {
+    "id": "arm-architecture-risc-medium-001",
+    "version": 1,
+    "skill": "ARM Architecture",
+    "skill_normalized": "arm architecture",
+    "secondary_skills": [],
+    "topic": "RISC",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What characterizes a RISC load/store architecture like ARM?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Instructions have infinite length"
+      },
+      {
+        "id": "b",
+        "text": "Arithmetic instructions operate directly on RAM"
+      },
+      {
+        "id": "c",
+        "text": "Data must be loaded into registers before ALU operations and stored back explicitly"
+      },
+      {
+        "id": "d",
+        "text": "Only one register exists"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Fixed-width load/store instructions simplify pipelining and power efficiency.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "75b54d85c7a20920a964be1e4e1f4899a586962941bf3a9083769c7338acc6ab",
+    "is_active": true
+  },
+  {
+    "id": "arm-architecture-interrupts-hard-001",
+    "version": 1,
+    "skill": "ARM Architecture",
+    "skill_normalized": "arm architecture",
+    "secondary_skills": [],
+    "topic": "Interrupts",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What makes ARM Cortex-M tail-chaining valuable during back-to-back interrupts?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It avoids full unstacking/restacking of CPU registers between consecutive pending interrupts, reducing latency"
+      },
+      {
+        "id": "b",
+        "text": "It disables interrupts forever"
+      },
+      {
+        "id": "c",
+        "text": "It doubles clock speed"
+      },
+      {
+        "id": "d",
+        "text": "It writes flash"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Hardware state preservation keeps interrupt response fast and deterministic.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "0844e49953261830cd312199a1885051f8398faf339499bb9f24d728d10c73d1",
+    "is_active": true
+  },
+  {
+    "id": "arm-architecture-cores-easy-002",
+    "version": 1,
+    "skill": "ARM Architecture",
+    "skill_normalized": "arm architecture",
+    "secondary_skills": [],
+    "topic": "Cores",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which ARM Cortex family is designed for high-performance application processors running rich operating systems like Linux or Android?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ARM7TDMI"
+      },
+      {
+        "id": "b",
+        "text": "Cortex-A"
+      },
+      {
+        "id": "c",
+        "text": "Cortex-M"
+      },
+      {
+        "id": "d",
+        "text": "Cortex-R"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Cortex-A includes MMUs and caches for OSes; Cortex-M targets low-power MCUs; Cortex-R targets deterministic real-time systems.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "de94e38bd391eecc5195645521604b1c3bac22d56e75e232d387bd7fce5f59f1",
+    "is_active": true
+  },
+  {
+    "id": "arm-architecture-instruction-set-easy-003",
+    "version": 1,
+    "skill": "ARM Architecture",
+    "skill_normalized": "arm architecture",
+    "secondary_skills": [],
+    "topic": "Instruction Set",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary benefit of the ARM *Thumb / Thumb-2* instruction set?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Running x86 binaries natively without emulation"
+      },
+      {
+        "id": "b",
+        "text": "Higher code density (mixing 16-bit and 32-bit instructions) to reduce Flash/memory footprint"
+      },
+      {
+        "id": "c",
+        "text": "Disabling hardware interrupts permanently"
+      },
+      {
+        "id": "d",
+        "text": "Eliminating CPU registers completely"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Compact 16-bit/32-bit instructions save valuable Flash and improve instruction-cache hit rates.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a6584a6cde676af8ee82ac4f6d8bab2459349d9cb0aff0bb9c065beb089dc3be",
+    "is_active": true
+  },
+  {
+    "id": "arm-architecture-registers-easy-004",
+    "version": 1,
+    "skill": "ARM Architecture",
+    "skill_normalized": "arm architecture",
+    "secondary_skills": [],
+    "topic": "Registers",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In ARM architecture, what is the role of the Link Register (`LR`, `R14`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Holding the current clock frequency"
+      },
+      {
+        "id": "b",
+        "text": "Enabling the DMA controller"
+      },
+      {
+        "id": "c",
+        "text": "Storing the return address when a subroutine (`BL`) is called"
+      },
+      {
+        "id": "d",
+        "text": "Counting cache misses"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Branch-with-link saves the return PC in `LR`; nested calls push `LR` onto the stack.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "edfd582a01bfa20bd7523dc29508a5ac7fc42cb7d8f37e5503a60a8c843eb378",
+    "is_active": true
+  },
+  {
+    "id": "arm-architecture-debugging-easy-005",
+    "version": 1,
+    "skill": "ARM Architecture",
+    "skill_normalized": "arm architecture",
+    "secondary_skills": [],
+    "topic": "Debugging",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which 2-pin debug interface is commonly used on ARM Cortex-M microcontrollers for flashing firmware and live stepping?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CAN"
+      },
+      {
+        "id": "b",
+        "text": "SPI"
+      },
+      {
+        "id": "c",
+        "text": "RS-485"
+      },
+      {
+        "id": "d",
+        "text": "SWD (Serial Wire Debug)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "SWD (SWDIO + SWCLK) provides JTAG-equivalent debugging using fewer pins on compact MCUs.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bef42e508a36be68f1450e44c3a3fe6050cb5893d774b81c666bf57747bf69ec",
+    "is_active": true
+  },
+  {
+    "id": "arm-architecture-interrupts-medium-002",
+    "version": 1,
+    "skill": "ARM Architecture",
+    "skill_normalized": "arm architecture",
+    "secondary_skills": [],
+    "topic": "Interrupts",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the role of the *NVIC* (Nested Vectored Interrupt Controller) in ARM Cortex-M processors?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Managing hardware interrupt priorities, nesting/preemption, and low-latency vectored ISR dispatch"
+      },
+      {
+        "id": "b",
+        "text": "Generating PWM signals on GPIO ports"
+      },
+      {
+        "id": "c",
+        "text": "Compressing firmware binaries in Flash"
+      },
+      {
+        "id": "d",
+        "text": "Translating virtual addresses to physical RAM"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "NVIC supports deterministic priority-based preemption and direct vector table jumps without slow software polling.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "23998c8a17999bf165602547a7e12988bd84b3fcda4ca590886ff908becb8eef",
+    "is_active": true
+  },
+  {
+    "id": "arm-architecture-exceptions-medium-003",
+    "version": 1,
+    "skill": "ARM Architecture",
+    "skill_normalized": "arm architecture",
+    "secondary_skills": [],
+    "topic": "Exceptions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In ARM Cortex-M, why are the Main Stack Pointer (`MSP`) and Process Stack Pointer (`PSP`) separated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To support floating-point division"
+      },
+      {
+        "id": "b",
+        "text": "So the kernel/OS and ISRs use `MSP` while user/application RTOS tasks use isolated `PSP` stacks"
+      },
+      {
+        "id": "c",
+        "text": "Because 32-bit integers require two stacks"
+      },
+      {
+        "id": "d",
+        "text": "To double the physical SRAM size"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Dual stack pointers simplify RTOS context switching and help isolate privileged handler execution.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "99f13efbbf78b259ba07872781a963c1ea6c6b62263319d585961fdc892967cc",
+    "is_active": true
+  },
+  {
+    "id": "arm-architecture-memory-medium-004",
+    "version": 1,
+    "skill": "ARM Architecture",
+    "skill_normalized": "arm architecture",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What protection does the optional *MPU* (Memory Protection Unit) on Cortex-M devices provide?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Providing full virtual-memory paging to disk swap"
+      },
+      {
+        "id": "b",
+        "text": "Accelerating trigonometric math functions"
+      },
+      {
+        "id": "c",
+        "text": "Encrypting external SPI flash automatically"
+      },
+      {
+        "id": "d",
+        "text": "Enforcing read/write/execute permissions on memory regions to trap illegal accesses and isolate tasks"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Unlike an MMU, an MPU does not translate virtual addresses, but it enforces region access control and detects stack overflows or rogue pointers.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "16236e980c265831fccdbd25e39712bc0ceba366b82ce65c028ce1022d10776a",
+    "is_active": true
+  },
+  {
+    "id": "arm-architecture-endianness-medium-005",
+    "version": 1,
+    "skill": "ARM Architecture",
+    "skill_normalized": "arm architecture",
+    "secondary_skills": [],
+    "topic": "Endianness",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How are multi-byte integers ordered in memory on standard little-endian ARM Cortex-M systems?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The least significant byte is stored at the lowest memory address"
+      },
+      {
+        "id": "b",
+        "text": "Integers are stored as ASCII strings"
+      },
+      {
+        "id": "c",
+        "text": "Bits are reversed inside every byte"
+      },
+      {
+        "id": "d",
+        "text": "The most significant byte is stored at the lowest memory address"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Little-endian ordering places the LSB at the lowest byte address; network protocols (big-endian) require byte swapping.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4896bc76be4fe03729ed319c184408338406de1970ca1bedbb697ad73c2673ec",
+    "is_active": true
+  },
+  {
+    "id": "arm-architecture-consistency-hard-002",
+    "version": 1,
+    "skill": "ARM Architecture",
+    "skill_normalized": "arm architecture",
+    "secondary_skills": [],
+    "topic": "Consistency",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "On ARM Cortex-M/A processors, why are memory barrier instructions (`DMB`, `DSB`, `ISB`) needed after certain register writes or DMA buffer updates?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To clear the UART FIFO automatically"
+      },
+      {
+        "id": "b",
+        "text": "To disable compiler warnings"
+      },
+      {
+        "id": "c",
+        "text": "To prevent out-of-order execution, write buffering, or pipelining from causing stale reads or premature instruction fetches"
+      },
+      {
+        "id": "d",
+        "text": "To double the SRAM clock rate"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Barriers enforce strict ordering/completion of memory transactions and pipeline flushes (e.g., after updating VTOR or cache maintenance).",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8db6d9de6ae3d671ffb56149a6545ad989a7e444e5b4212b36dc6f9ff560208f",
+    "is_active": true
+  },
+  {
+    "id": "arm-architecture-security-hard-003",
+    "version": 1,
+    "skill": "ARM Architecture",
+    "skill_normalized": "arm architecture",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What architectural isolation does ARM *TrustZone* provide on modern Cortex-A and Cortex-M (ARMv8-M) processors?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatic antivirus scanning over Ethernet"
+      },
+      {
+        "id": "b",
+        "text": "Physical tamper-proof epoxy encapsulation"
+      },
+      {
+        "id": "c",
+        "text": "Hardware-enforced separation between a Secure world (keys, crypto, secure boot) and a Non-Secure world (OS/application code)"
+      },
+      {
+        "id": "d",
+        "text": "Free TLS certificate provisioning"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "TrustZone partitions memory, peripherals, and interrupts so compromised Non-Secure firmware cannot read Secure secrets.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6a44b1fc9252a69fba4d2d4c8fef582c12d9a09f945ac318c410cb0570b59c81",
+    "is_active": true
+  },
+  {
+    "id": "arm-architecture-interrupts-hard-004",
+    "version": 1,
+    "skill": "ARM Architecture",
+    "skill_normalized": "arm architecture",
+    "secondary_skills": [],
+    "topic": "Interrupts",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens in ARM Cortex-M *late-arriving* interrupt handling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "If a higher-priority interrupt arrives while stacking context for a lower-priority one, the CPU switches directly to serve the higher-priority ISR first without repeating the stack push"
+      },
+      {
+        "id": "b",
+        "text": "Both ISRs execute simultaneously on a single core"
+      },
+      {
+        "id": "c",
+        "text": "The higher-priority interrupt is dropped permanently"
+      },
+      {
+        "id": "d",
+        "text": "The processor triggers a HardFault"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Late-arriving optimization reduces interrupt latency by reusing already-stacked context for urgent preemption.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3327eb4b132eb247b1855a73f20360839be16b9267c645e1a46df74976e98381",
+    "is_active": true
+  },
+  {
+    "id": "arm-architecture-debugging-hard-005",
+    "version": 1,
+    "skill": "ARM Architecture",
+    "skill_normalized": "arm architecture",
+    "secondary_skills": [],
+    "topic": "Debugging",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "When a Cortex-M encounters a `HardFault` (often caused by unaligned access, invalid pointer dereference, or bus error), which register pair helps locate the offending instruction?",
+    "options": [
+      {
+        "id": "a",
+        "text": "RTC prescaler register"
+      },
+      {
+        "id": "b",
+        "text": "GPIO output data register (`ODR`)"
+      },
+      {
+        "id": "c",
+        "text": "SysTick reload register (`LOAD`)"
+      },
+      {
+        "id": "d",
+        "text": "The stacked `PC` / `LR` frame combined with Configurable Fault Status Register (`CFSR`) and `BFAR`/`MMFAR`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Inspecting `CFSR` flags and the exception stack frame pinpoints the exact fault type and instruction address.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0e2bc15bf5b4306484c2b6bdbdbdced40f6d227b5db0ae7a41c688d40220e351",
+    "is_active": true
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "bash-shell-easy-001",
+    "version": 1,
+    "skill": "Bash",
+    "skill_normalized": "bash",
+    "secondary_skills": [],
+    "topic": "Shell",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Bash, what does the pipe operator `|` do between two commands?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Backgrounds the job"
+      },
+      {
+        "id": "b",
+        "text": "Runs them conditionally on error"
+      },
+      {
+        "id": "c",
+        "text": "Redirects stdout of the left command into stdin of the right command"
+      },
+      {
+        "id": "d",
+        "text": "Appends to a file"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Pipelines compose small Unix utilities together.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "0a61b5056730299582c47aedb406fda2abd6c26fc9a8a85a92ec1cde83159111",
+    "is_active": true
+  },
+  {
+    "id": "bash-scripting-medium-001",
+    "version": 1,
+    "skill": "Bash",
+    "skill_normalized": "bash",
+    "secondary_skills": [],
+    "topic": "Scripting",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `set -euo pipefail` enforce in defensive Bash scripts?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ignores all errors"
+      },
+      {
+        "id": "b",
+        "text": "Exits on command failure, treats unset variables as errors, and fails a pipeline if any stage fails"
+      },
+      {
+        "id": "c",
+        "text": "Enables root mode"
+      },
+      {
+        "id": "d",
+        "text": "Compresses logs"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Strict mode catches silent failures early in automation scripts.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "56c7b1fc1ca50e2fb944412ab8cf356554e725c153eddc042b8ecdb6fb06aa40",
+    "is_active": true
+  },
+  {
+    "id": "bash-quoting-hard-001",
+    "version": 1,
+    "skill": "Bash",
+    "skill_normalized": "bash",
+    "secondary_skills": [],
+    "topic": "Quoting",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why should variable expansions like `\"$file\"` almost always be double-quoted in Bash?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quotes enable integer math"
+      },
+      {
+        "id": "b",
+        "text": "Bash rejects unquoted variables"
+      },
+      {
+        "id": "c",
+        "text": "Quotes disable stderr"
+      },
+      {
+        "id": "d",
+        "text": "Unquoted variables undergo word splitting and pathname globbing, breaking filenames containing spaces or wildcards"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Proper quoting prevents subtle bugs and injection on unexpected whitespace.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "66558bb4cba267e74b62ec2e2128ca0c19488ec3ce9b7f13b8167b51f9da8c66",
+    "is_active": true
+  },
+  {
+    "id": "bash-redirection-easy-001",
+    "version": 1,
+    "skill": "Bash",
+    "skill_normalized": "bash",
+    "secondary_skills": [],
+    "topic": "Redirection",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `2>&1` do when appended to a Bash command such as `cmd > out.log 2>&1`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Redirects stdin (fd 0) from `out.log` into stderr"
+      },
+      {
+        "id": "b",
+        "text": "Duplicates `out.log` into two separate log files"
+      },
+      {
+        "id": "c",
+        "text": "Suppresses all error messages without writing them anywhere"
+      },
+      {
+        "id": "d",
+        "text": "Redirects stderr (fd 2) to wherever stdout (fd 1) currently points"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "In Bash redirections are evaluated left to right, so `> out.log` points fd 1 to `out.log` and `2>&1` then points fd 2 to the same destination.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fbcc99fbfc5baf9e05a456878fa8ded3fc26281160d0e3da989a2dd6d972215c",
+    "is_active": true
+  },
+  {
+    "id": "bash-exit-status-easy-001",
+    "version": 1,
+    "skill": "Bash",
+    "skill_normalized": "bash",
+    "secondary_skills": [],
+    "topic": "Exit Status",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which special Bash parameter holds the exit status of the most recently executed foreground command?",
+    "options": [
+      {
+        "id": "a",
+        "text": "$@"
+      },
+      {
+        "id": "b",
+        "text": "$?"
+      },
+      {
+        "id": "c",
+        "text": "$$"
+      },
+      {
+        "id": "d",
+        "text": "$#"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`$?` contains the numeric exit status of the last foreground pipeline (0 typically indicates success, non-zero indicates an error).",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dfed7778d10de37676f05b8f2e50627390de27a5f162da4ea68bf59518a7527b",
+    "is_active": true
+  },
+  {
+    "id": "bash-variables-easy-001",
+    "version": 1,
+    "skill": "Bash",
+    "skill_normalized": "bash",
+    "secondary_skills": [],
+    "topic": "Variables",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the effect of `export API_KEY=\"abc\"` compared to `API_KEY=\"abc\"` in Bash?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It encrypts the value inside the current shell memory"
+      },
+      {
+        "id": "b",
+        "text": "It makes `API_KEY` read-only for the rest of the session"
+      },
+      {
+        "id": "c",
+        "text": "It passes `API_KEY` into the environment of child processes spawned by the shell"
+      },
+      {
+        "id": "d",
+        "text": "It persists `API_KEY` permanently in `/etc/environment`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Without `export`, a variable is local to the current shell process; `export` marks it to be inherited by child processes.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7cca62b6328f12278c8460b6be54417d0f7e8be4a2ba58f260280b50806faa9e",
+    "is_active": true
+  },
+  {
+    "id": "bash-globbing-easy-001",
+    "version": 1,
+    "skill": "Bash",
+    "skill_normalized": "bash",
+    "secondary_skills": [],
+    "topic": "Globbing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which redirection operator appends stdout to a file instead of overwriting it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`>`"
+      },
+      {
+        "id": "b",
+        "text": "`2>`"
+      },
+      {
+        "id": "c",
+        "text": "`<`"
+      },
+      {
+        "id": "d",
+        "text": "`>>`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`>>` opens the target file in append mode, preserving existing contents rather than truncating them like `>`.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a487e9b96b00f945c050c51358274c0fc5ad6f8fb711a375ce8bf5e85d8a43ef",
+    "is_active": true
+  },
+  {
+    "id": "bash-parameter-expansion-medium-001",
+    "version": 1,
+    "skill": "Bash",
+    "skill_normalized": "bash",
+    "secondary_skills": [],
+    "topic": "Parameter Expansion",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "What does `${NAME:-guest}` evaluate to if `NAME` is unset or empty in Bash?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It expands to `guest` without modifying `NAME`"
+      },
+      {
+        "id": "b",
+        "text": "It exits the shell with an unbound variable error"
+      },
+      {
+        "id": "c",
+        "text": "It assigns `guest` to `NAME` permanently"
+      },
+      {
+        "id": "d",
+        "text": "An empty string"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`${var:-default}` substitutes `default` when `var` is unset or null, leaving `var` unchanged. Use `:=` to also assign the value.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5702f082e2aac515f1580ff22b0161ca5172cce83514ed372cb70126c0a6110c",
+    "is_active": true
+  },
+  {
+    "id": "bash-arrays-medium-001",
+    "version": 1,
+    "skill": "Bash",
+    "skill_normalized": "bash",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "How do you safely iterate over every element of a Bash array `files` when some elements contain spaces?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`for f in ${files[*]}; do ...`"
+      },
+      {
+        "id": "b",
+        "text": "`for f in \"${files[@]}\"; do ...`"
+      },
+      {
+        "id": "c",
+        "text": "`for f in ${files[@]}; do ...`"
+      },
+      {
+        "id": "d",
+        "text": "`for f in \"$files\"; do ...`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`\"${files[@]}\"` preserves each array element as a distinct word even when elements contain spaces or glob characters.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2b78a471ae9cd0d67a9773918efff9657b561cacd3bda200cfbf0a033e912ae6",
+    "is_active": true
+  },
+  {
+    "id": "bash-process-substitution-medium-001",
+    "version": 1,
+    "skill": "Bash",
+    "skill_normalized": "bash",
+    "secondary_skills": [],
+    "topic": "Process Substitution",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "What does `<(cmd)` provide in Bash when used as `diff <(sort a.txt) <(sort b.txt)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A heredoc literal containing the text `sort a.txt`"
+      },
+      {
+        "id": "b",
+        "text": "A temporary file path or `/dev/fd/N` descriptor from which the command's stdout can be read"
+      },
+      {
+        "id": "c",
+        "text": "A background subshell whose exit code replaces `diff`'s exit code"
+      },
+      {
+        "id": "d",
+        "text": "Inline command substitution returning the entire stdout as a single string"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Process substitution connects a command's output to a FIFO or `/dev/fd/N` entry so programs expecting filename arguments can stream from it.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8dc2ca87e144847dd206e85a084ab56935ea4b667a982697691d1fc0e73f248c",
+    "is_active": true
+  },
+  {
+    "id": "bash-conditionals-medium-001",
+    "version": 1,
+    "skill": "Bash",
+    "skill_normalized": "bash",
+    "secondary_skills": [],
+    "topic": "Conditionals",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why is `[[ $str == foo* ]]` generally preferred over `[ $str = foo* ]` in Bash scripts?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`[[ ... ]]` avoids word splitting and pathname expansion on unquoted variables and supports pattern matching"
+      },
+      {
+        "id": "b",
+        "text": "`[[ ... ]]` automatically converts strings to floating-point numbers"
+      },
+      {
+        "id": "c",
+        "text": "`[[ ... ]]` is POSIX-standard across `/bin/sh` implementations"
+      },
+      {
+        "id": "d",
+        "text": "`[[ ... ]]` spawns an external `/usr/bin/test` process that runs faster"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`[[ ... ]]` is a Bash keyword parsed specially, preventing word splitting/globbing bugs and enabling `==` glob matching and `=~` regex matching.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "401aeede62a4400bd8f8e2f9a21a5a1a6837c92de1016fead12dcf9a13ab4861",
+    "is_active": true
+  },
+  {
+    "id": "bash-traps-hard-001",
+    "version": 1,
+    "skill": "Bash",
+    "skill_normalized": "bash",
+    "secondary_skills": [],
+    "topic": "Traps",
+    "difficulty": "hard",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "In a Bash script that creates a temporary directory `tmp`, why is `trap 'rm -rf \"$tmp\"' EXIT` used instead of cleaning up only at the last line?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`EXIT` traps run in a separate privileged daemon after the script terminates"
+      },
+      {
+        "id": "b",
+        "text": "It automatically cleans up child processes on remote SSH hosts"
+      },
+      {
+        "id": "c",
+        "text": "`EXIT` traps prevent `SIGKILL` from terminating the script before cleanup finishes"
+      },
+      {
+        "id": "d",
+        "text": "The `EXIT` trap executes whether the script finishes normally, returns early, or fails under `set -e`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "An `EXIT` trap runs whenever the shell exits for normal completion, `exit`, or errors under `set -e`, preventing leaked temp files (though `SIGKILL` cannot be trapped).",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3ca28cb9715dc549ad3f7fc8294ab2410995c7d5895d384d5649f123f0a69731",
+    "is_active": true
+  },
+  {
+    "id": "bash-subshells-hard-001",
+    "version": 1,
+    "skill": "Bash",
+    "skill_normalized": "bash",
+    "secondary_skills": [],
+    "topic": "Subshells",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why does `count=0; printf 'a\\nb\\n' | while read -r line; do ((count++)); done; echo \"$count\"` print `0` in default Bash?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Each stage of a pipeline runs in a subshell, so increments inside the `while` loop do not modify the parent shell's `count`"
+      },
+      {
+        "id": "b",
+        "text": "`printf` closes stdout before the loop executes"
+      },
+      {
+        "id": "c",
+        "text": "Arithmetic `((count++))` only works on exported variables"
+      },
+      {
+        "id": "d",
+        "text": "`read -r` resets integer variables in the enclosing scope"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "In Bash, commands in a pipeline execute in subshells by default, so variable mutations inside the loop are lost once the subshell exits.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4098c275b15c26416fcd349f3daf06cec75e33159ab856f87cdaddc7db80a2dd",
+    "is_active": true
+  },
+  {
+    "id": "bash-ifs-hard-001",
+    "version": 1,
+    "skill": "Bash",
+    "skill_normalized": "bash",
+    "secondary_skills": [],
+    "topic": "IFS",
+    "difficulty": "hard",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "What is the safest idiomatic way to read a file line-by-line in Bash without stripping leading/trailing whitespace or interpreting backslashes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`for line in $(cat file); do ...; done`"
+      },
+      {
+        "id": "b",
+        "text": "`while read line; do ...; done < file`"
+      },
+      {
+        "id": "c",
+        "text": "`while IFS= read -r line; do ...; done < file`"
+      },
+      {
+        "id": "d",
+        "text": "`cat file | xargs -n1 echo`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Setting `IFS=` disables trimming of leading/trailing whitespace for that `read`, and `-r` prevents backslash escape interpretation.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "028c4faf0fe72213801ec15792d3881784643eb8a8366af14ffffebc20077b33",
+    "is_active": true
+  },
+  {
+    "id": "bash-exit-codes-hard-001",
+    "version": 1,
+    "skill": "Bash",
+    "skill_normalized": "bash",
+    "secondary_skills": [],
+    "topic": "Exit Codes",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Under `set -e`, why might `result=$(failing_cmd)` still not abort when placed inside `if local result=$(failing_cmd); then`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`local` is a builtin that returns 0, masking the exit status of the command substitution"
+      },
+      {
+        "id": "b",
+        "text": "`if` statements automatically enable `set +e` for the rest of the script"
+      },
+      {
+        "id": "c",
+        "text": "`set -e` is completely disabled inside all command substitutions"
+      },
+      {
+        "id": "d",
+        "text": "Bash ignores exit statuses whenever stdout is captured"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`local var=$(cmd)` returns the exit status of `local` (0) instead of `cmd`. Declaring `local var` and assigning on a separate line preserves the exit status.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "37232b2ca8c89b98763dbbbd80735451f75026fbd123442ab73108f9f821695c",
+    "is_active": true
+  }
+]

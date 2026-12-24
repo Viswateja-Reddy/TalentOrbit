@@ -202,7 +202,11 @@ async def update_self_rated_skill_proficiency(
             detail="Skill record not found.",
         )
 
-    if row.source not in {"manual", "resume"} or row.evidence_records:
+    has_protected_evidence = any(
+        getattr(ev, "evidence_type", None) not in {"assessment", "practice_test"}
+        for ev in (row.evidence_records or [])
+    )
+    if row.source not in {"manual", "resume"} or has_protected_evidence:
         raise HTTPException(
             status_code=status.HTTP_403_FORBIDDEN,
             detail="Evidence-backed or assessed skill proficiency cannot be edited manually.",

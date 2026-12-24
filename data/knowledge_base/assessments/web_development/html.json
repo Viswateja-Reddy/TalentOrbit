@@ -1,0 +1,1292 @@
+[
+  {
+    "id": "html-semantics-easy-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Semantics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which HTML5 element semantically represents the main navigation links of a page?",
+    "options": [
+      {
+        "id": "a",
+        "text": "<div>"
+      },
+      {
+        "id": "b",
+        "text": "<section>"
+      },
+      {
+        "id": "c",
+        "text": "<nav>"
+      },
+      {
+        "id": "d",
+        "text": "<aside>"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "<nav> explicitly communicates major navigation blocks to assistive technologies and browsers.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "8185d4c449d359e902b9ca2572751e93d36a33f53490e2447397829b0460a1d1",
+    "is_active": true
+  },
+  {
+    "id": "html-accessibility-easy-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Accessibility",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What attribute provides a text alternative for an `<img>` element when it cannot be seen or loaded?",
+    "options": [
+      {
+        "id": "a",
+        "text": "title"
+      },
+      {
+        "id": "b",
+        "text": "alt"
+      },
+      {
+        "id": "c",
+        "text": "label"
+      },
+      {
+        "id": "d",
+        "text": "caption"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "The alt attribute is read by screen readers and displayed if the image fails to load.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a9042e19d4514fda1b5faedc1d06baff263ffafe49928775a724d2f2e13ef36e",
+    "is_active": true
+  },
+  {
+    "id": "html-forms-easy-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Forms",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do you explicitly associate a `<label>` with an `<input>` element?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Match the label's `name` to the input's `class`"
+      },
+      {
+        "id": "b",
+        "text": "Place both inside a `<span>`"
+      },
+      {
+        "id": "c",
+        "text": "Use identical placeholder text"
+      },
+      {
+        "id": "d",
+        "text": "Match the label's `for` attribute to the input's `id`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Matching for/id links the label programmatically, improving screen-reader support and click target area.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "461dcbe80e155184cb344bdca38e7b40a7a3f031831c285e5c7b3094e0947547",
+    "is_active": true
+  },
+  {
+    "id": "html-scripts-medium-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Scripts",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `<script defer>` behave compared to `<script async>`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "async always waits for DOMContentLoaded"
+      },
+      {
+        "id": "b",
+        "text": "They are identical"
+      },
+      {
+        "id": "c",
+        "text": "defer executes immediately blocking HTML parsing"
+      },
+      {
+        "id": "d",
+        "text": "defer preserves document order and executes after HTML parsing completes, while async executes as soon as downloaded"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "defer downloads in parallel and executes in order after parsing; async executes immediately once fetched.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "b590cc4ff38b3224ce9b152caf6501a6a1d83c9a9845bb30112c9a974715aa60",
+    "is_active": true
+  },
+  {
+    "id": "html-security-medium-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When using `target='_blank'` on an external link, why are `rel='noopener noreferrer'` important?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To cache the target page locally"
+      },
+      {
+        "id": "b",
+        "text": "To speed up DNS resolution"
+      },
+      {
+        "id": "c",
+        "text": "To prevent the opened tab from accessing window.opener and reduce referrer leakage"
+      },
+      {
+        "id": "d",
+        "text": "To force HTTPS upgrades"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "noopener blocks reverse-tabnabbing via window.opener, and noreferrer omits the Referer header.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "01c9f51214223a37521db14993e3e8f8b58ac455e99166c6a553f1178f0a1bfa",
+    "is_active": true
+  },
+  {
+    "id": "html-aria-hard-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "ARIA",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the first rule of using ARIA attributes in HTML?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add role='button' to every element"
+      },
+      {
+        "id": "b",
+        "text": "Use a native semantic HTML element with built-in behavior whenever one exists instead of recreating it with ARIA"
+      },
+      {
+        "id": "c",
+        "text": "Always set aria-hidden='true' on headings"
+      },
+      {
+        "id": "d",
+        "text": "Avoid labels when aria-describedby is present"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Native HTML elements provide keyboard handling, focus management, and accessibility semantics automatically.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "42b4fbbfb634a0e6e0da53d3386c4654510148fcae7f30ac52f71af8e5dc149b",
+    "is_active": true
+  },
+  {
+    "id": "html-semantics-easy-002",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Semantics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which HTML5 element represents the dominant, unique content of the document `<body>`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`<main>`"
+      },
+      {
+        "id": "b",
+        "text": "`<header>`"
+      },
+      {
+        "id": "c",
+        "text": "`<footer>`"
+      },
+      {
+        "id": "d",
+        "text": "`<article>`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A page should contain one visible `<main>` landmark wrapping its primary content so screen-reader users can jump directly to it.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2633f6f1efb5f51f9c235065bf346b9c618efd69ef3125f5f786b20a19d133c4",
+    "is_active": true
+  },
+  {
+    "id": "html-semantics-easy-003",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Semantics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which HTML5 element is most appropriate for a self-contained blog post or news story that makes sense syndicated on its own?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`<article>`"
+      },
+      {
+        "id": "b",
+        "text": "`<aside>`"
+      },
+      {
+        "id": "c",
+        "text": "`<hr>`"
+      },
+      {
+        "id": "d",
+        "text": "`<span>`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`<article>` denotes independent, distributable content, whereas `<section>` groups thematic content within a document.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "36e03040924fe18899d288b193a61673ad646a67e33d5b810c32801929b1bc4d",
+    "is_active": true
+  },
+  {
+    "id": "html-doctype-easy-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Document Structure",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of placing `<!DOCTYPE html>` at the very top of an HTML document?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It declares the document's character encoding as UTF-8"
+      },
+      {
+        "id": "b",
+        "text": "It instructs the browser to render the page in modern standards mode rather than quirks mode"
+      },
+      {
+        "id": "c",
+        "text": "It imports the default browser CSS framework"
+      },
+      {
+        "id": "d",
+        "text": "It enables ES Module JavaScript execution automatically"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Omitting the HTML5 doctype triggers legacy quirks mode, causing inconsistent box-model and layout rendering.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b481946951b00162f23bbad52c2b40e59739a669663803f932b6d89dfc87d6df",
+    "is_active": true
+  },
+  {
+    "id": "html-meta-easy-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Metadata",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">` essential for responsive web pages?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It tells mobile browsers to match the layout viewport width to the device screen width instead of zooming out a desktop layout"
+      },
+      {
+        "id": "b",
+        "text": "It automatically compresses images for mobile networks"
+      },
+      {
+        "id": "c",
+        "text": "It prevents users from scrolling horizontally on any page"
+      },
+      {
+        "id": "d",
+        "text": "It converts pixel units into `rem` units globally"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Without the viewport meta tag, mobile browsers simulate a wide desktop viewport and shrink the page.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "11148224c7c46caefbfbbfbaf80575cdb4f076b89f527b6cce8c12ec363ef886",
+    "is_active": true
+  },
+  {
+    "id": "html-forms-easy-002",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Forms",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the default `type` of a `<button>` placed inside a `<form>` when the `type` attribute is omitted?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`click`"
+      },
+      {
+        "id": "b",
+        "text": "`reset`"
+      },
+      {
+        "id": "c",
+        "text": "`button`"
+      },
+      {
+        "id": "d",
+        "text": "`submit`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Always specify `type=\"button\"` on non-submitting buttons inside forms to avoid accidentally triggering form submission.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f1574d77a13ebb0b823aa872d1cd575bf57da6e31d9ea6c7078db69a120a320b",
+    "is_active": true
+  },
+  {
+    "id": "html-tables-easy-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Tables",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which HTML element defines a header cell inside a data `<table>`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`<dt>`"
+      },
+      {
+        "id": "b",
+        "text": "`<head>`"
+      },
+      {
+        "id": "c",
+        "text": "`<th>`"
+      },
+      {
+        "id": "d",
+        "text": "`<td>`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`<th>` identifies header cells semantically and can pair with the `scope` attribute (`col` or `row`) for screen readers.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7c91afb95b39454957b93cd4e0f88959d624763a64635778ea3aa585f177ad9b",
+    "is_active": true
+  },
+  {
+    "id": "html-accessibility-easy-002",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Accessibility",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What `alt` attribute value should a purely decorative `<img>` have in HTML?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An empty string (`alt=\"\"`)"
+      },
+      {
+        "id": "b",
+        "text": "The image filename (e.g., `alt=\"banner-bg.png\"`)"
+      },
+      {
+        "id": "c",
+        "text": "Omit the `alt` attribute completely"
+      },
+      {
+        "id": "d",
+        "text": "`alt=\"decorative image\"`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "An empty `alt=\"\"` signals screen readers to skip the decorative image; omitting `alt` causes them to announce the filename.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cbeeaff3c6d4f71474fd98e83cb5966970f255787f5e624521a5b064929133d9",
+    "is_active": true
+  },
+  {
+    "id": "html-accessibility-medium-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Accessibility",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should heading elements (`<h1>`–`<h6>`) follow a logical hierarchy rather than being chosen for font size?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Skipping heading levels disables search engine crawling entirely"
+      },
+      {
+        "id": "b",
+        "text": "Assistive technologies build a navigable document outline from heading levels; CSS should control visual size"
+      },
+      {
+        "id": "c",
+        "text": "CSS font-size rules cannot override default heading sizes"
+      },
+      {
+        "id": "d",
+        "text": "Browsers refuse to render `<h3>` if no `<h2>` precedes it"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Screen-reader users routinely jump between headings to skim pages, so logical nesting improves navigation.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6842794bd8054debc2539415e23a31171e7ac77fb7b7cbedf261d29dabd5fa19",
+    "is_active": true
+  },
+  {
+    "id": "html-images-medium-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of setting explicit `width` and `height` attributes on `<img>` elements even when CSS scales them with `max-width: 100%`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It converts JPEG images to WebP automatically"
+      },
+      {
+        "id": "b",
+        "text": "It prevents the browser from downloading images larger than those dimensions"
+      },
+      {
+        "id": "c",
+        "text": "It disables lazy loading on above-the-fold images"
+      },
+      {
+        "id": "d",
+        "text": "It lets the browser compute the intrinsic aspect ratio early and reserve layout space, reducing Cumulative Layout Shift (CLS)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Modern browsers derive `aspect-ratio` from HTML `width`/`height` before the image finishes downloading.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f1c2e639b46a3ff275e7d8f5053def2dddf656bcf516eb45e0790621ac135c16",
+    "is_active": true
+  },
+  {
+    "id": "html-images-medium-002",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Responsive Media",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does the `<picture>` element differ from using `srcset` alone on an `<img>`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`<picture>` automatically generates thumbnails on the server"
+      },
+      {
+        "id": "b",
+        "text": "`<picture>` only renders SVG vector graphics"
+      },
+      {
+        "id": "c",
+        "text": "`<picture>` supports art direction and format switching (e.g., AVIF/WebP fallbacks or different crops per media query)"
+      },
+      {
+        "id": "d",
+        "text": "`srcset` cannot support high-DPI Retina displays"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Use `<picture>` with `<source>` tags when you need distinct image crops or next-gen MIME format selection.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cc2990b795fc63f700402e84c3ad5eed3b99af1224a233e779a8d7336d0ac529",
+    "is_active": true
+  },
+  {
+    "id": "html-forms-medium-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Forms",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which HTML element groups related form controls (such as radio buttons) together with an accessible caption?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`<details>` paired with `<summary>`"
+      },
+      {
+        "id": "b",
+        "text": "`<section>` paired with `<title>`"
+      },
+      {
+        "id": "c",
+        "text": "`<fieldset>` paired with `<legend>`"
+      },
+      {
+        "id": "d",
+        "text": "`<div>` paired with `<label>`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Screen readers announce the `<legend>` alongside the focused control inside the `<fieldset>`, giving essential group context.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "754c73c3b3d00fd5e696f88b6a6cf23649567a0d9c4e7f270873b72ec0bd90dc",
+    "is_active": true
+  },
+  {
+    "id": "html-dialog-medium-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Interactive Elements",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What built-in behavior does opening a native `<dialog>` element via `.showModal()` provide?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It automatically submits an AJAX POST request on close"
+      },
+      {
+        "id": "b",
+        "text": "It renders in the top layer with a `::backdrop`, traps focus inside the dialog, and closes on the Escape key"
+      },
+      {
+        "id": "c",
+        "text": "It converts the dialog into a separate browser popup window"
+      },
+      {
+        "id": "d",
+        "text": "It bypasses all CSS styling applied to the dialog"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Using `<dialog>.showModal()` avoids fragile custom z-index, backdrop, and keyboard-escape modal implementations.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9c5db43260db99177e5311115c747b50899637ff7a583a2aff1c577e79b1c4a3",
+    "is_active": true
+  },
+  {
+    "id": "html-scripts-medium-002",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Scripts",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do `<script type=\"module\">` tags behave by default regarding parser blocking and execution timing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They execute only when the user clicks anywhere on the page"
+      },
+      {
+        "id": "b",
+        "text": "They always block HTML parsing immediately until downloaded and run"
+      },
+      {
+        "id": "c",
+        "text": "They run inside a separate Web Worker thread automatically"
+      },
+      {
+        "id": "d",
+        "text": "They behave like `defer`: fetched without blocking parsing and executed in order after the document is parsed"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Module scripts are deferred by default and execute in strict mode with their own module scope.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "40d3daa8be0ac498da10fa1114e2e3e674d733e373022992e76042594403c6d3",
+    "is_active": true
+  },
+  {
+    "id": "html-loading-medium-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When should you avoid setting `loading=\"lazy\"` on an `<img>` element?",
+    "options": [
+      {
+        "id": "a",
+        "text": "On above-the-fold hero or Largest Contentful Paint (LCP) images needed immediately on initial render"
+      },
+      {
+        "id": "b",
+        "text": "On images below the fold inside long blog posts"
+      },
+      {
+        "id": "c",
+        "text": "On images that use `alt` text"
+      },
+      {
+        "id": "d",
+        "text": "On thumbnail images inside a footer gallery"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Lazy-loading the LCP image delays its fetch until layout completes, hurting initial perceived load speed.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "aa6fe72ee5f654d6fe879e89dca121442763959253935bf52025c05e6d7d6586",
+    "is_active": true
+  },
+  {
+    "id": "html-aria-medium-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "ARIA",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the key difference between `aria-label` and `aria-labelledby`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`aria-label` overrides native `<button>` click events"
+      },
+      {
+        "id": "b",
+        "text": "`aria-labelledby` hides the element from screen readers"
+      },
+      {
+        "id": "c",
+        "text": "`aria-label` provides an inline string directly, while `aria-labelledby` references the `id` of visible DOM element(s) for the accessible name"
+      },
+      {
+        "id": "d",
+        "text": "`aria-labelledby` only works on `<input>` elements"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`aria-labelledby` is preferred when a visible text label already exists so translations and labels stay in sync.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cbddd9030919e7febd0ab1560acf8c63c5c732c263763f1609eca7bd37c3e1fc",
+    "is_active": true
+  },
+  {
+    "id": "html-aria-hard-002",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "ARIA",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does setting `aria-live=\"polite\"` vs. `aria-live=\"assertive\"` control on a status container?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`polite` requires the element to have `tabindex=\"0\"`"
+      },
+      {
+        "id": "b",
+        "text": "`polite` announces updates when the user is idle; `assertive` interrupts current speech immediately"
+      },
+      {
+        "id": "c",
+        "text": "`polite` only announces errors while `assertive` only announces images"
+      },
+      {
+        "id": "d",
+        "text": "`assertive` disables keyboard focus inside the container"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Use `polite` for routine updates (toast notifications, search counts) and reserve `assertive` for urgent alerts.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7d292b17c422069a741e61bf18ae175da7c8fba4fff82231d3aff2b320926e96",
+    "is_active": true
+  },
+  {
+    "id": "html-aria-hard-003",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "ARIA",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why is applying `aria-hidden=\"true\"` to a container that still holds focusable elements (like a `<button>` or `<a>`) a serious accessibility bug?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keyboard users can still tab into invisible-to-screen-reader controls, creating confusing silent focus stops"
+      },
+      {
+        "id": "b",
+        "text": "Browsers throw a DOM exception and refuse to render the container"
+      },
+      {
+        "id": "c",
+        "text": "It removes the elements from the browser's CSS cascade"
+      },
+      {
+        "id": "d",
+        "text": "It permanently disables mouse clicks on the entire page"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Use the HTML `inert` attribute (or `hidden`) when hiding a subtree from both assistive technologies and keyboard interaction.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e234a7e89412b374495b6e1356badd73394561d1beea5c8311e8ca3459b7605d",
+    "is_active": true
+  },
+  {
+    "id": "html-tabindex-hard-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Accessibility",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do `tabindex=\"0\"`, `tabindex=\"-1\"`, and positive values like `tabindex=\"5\"` behave?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Positive values only affect mobile touch navigation"
+      },
+      {
+        "id": "b",
+        "text": "`0` removes an element from the accessibility tree"
+      },
+      {
+        "id": "c",
+        "text": "`-1` puts an element first in tab order; `0` disables all focus"
+      },
+      {
+        "id": "d",
+        "text": "`0` puts an element in natural DOM tab order; `-1` allows programmatic `.focus()` only; positive values disrupt natural focus order"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Avoid positive `tabindex` values because they create unpredictable keyboard navigation that diverges from visual/DOM order.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4a04d300326b1a84945548f31cc3246854dba5d3ccda57267760660cde71dd9a",
+    "is_active": true
+  },
+  {
+    "id": "html-security-hard-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does Subresource Integrity (`integrity=\"sha384-...\"`) verify on a third-party `<script>` or `<link>` tag?",
+    "options": [
+      {
+        "id": "a",
+        "text": "That the CDN supports HTTP/3 compression"
+      },
+      {
+        "id": "b",
+        "text": "That cookies are attached to cross-origin requests"
+      },
+      {
+        "id": "c",
+        "text": "That the fetched resource's cryptographic hash matches the expected value before the browser executes or applies it"
+      },
+      {
+        "id": "d",
+        "text": "That the script contains zero TypeScript type errors"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "SRI protects sites from compromised CDNs serving tampered scripts or stylesheets; pair it with `crossorigin=\"anonymous\"`.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "083e3d61d9d31f132a8e413bcccb01255a1575844c3bf16dfe1bc68b7677e019",
+    "is_active": true
+  },
+  {
+    "id": "html-security-hard-002",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When embedding untrusted user-generated HTML inside an `<iframe>`, what does the `sandbox` attribute (with no tokens) do by default?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It applies maximum restrictions: blocks scripts, form submission, top-level navigation, and assigns a unique opaque origin"
+      },
+      {
+        "id": "b",
+        "text": "It disables all CSS rules inside the iframe"
+      },
+      {
+        "id": "c",
+        "text": "It forces the iframe to load over HTTP instead of HTTPS"
+      },
+      {
+        "id": "d",
+        "text": "It grants full read/write access to the parent page's `localStorage`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Avoid combining `allow-scripts` with `allow-same-origin` on untrusted frames, as the frame could then remove its own `sandbox` attribute.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "474398ac35c0b94b8473fb6392d64ce9ac3d5b02ba205327cde43802353e0554",
+    "is_active": true
+  },
+  {
+    "id": "html-preload-hard-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `<link rel=\"preload\" as=\"font\">` differ from `<link rel=\"prefetch\">`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`preload` only works for external domains while `prefetch` is same-origin only"
+      },
+      {
+        "id": "b",
+        "text": "`preload` fetches a high-priority resource needed for the *current* navigation immediately; `prefetch` hints at resources for *future* navigations at low priority"
+      },
+      {
+        "id": "c",
+        "text": "They are identical aliases supported for older browsers"
+      },
+      {
+        "id": "d",
+        "text": "`prefetch` executes JavaScript before HTML parsing starts"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Overusing `preload` can starve critical CSS/JS; `as=\"font\"` also requires `crossorigin` so the font fetch isn't duplicated.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "45cf35fb86149ae8793b4e674f8c6edf48eadf668e877bceb672c2301176bef8",
+    "is_active": true
+  },
+  {
+    "id": "html-forms-hard-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Forms",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why does using the `placeholder` attribute alone instead of a `<label>` fail accessibility requirements?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Browsers strip `placeholder` attributes on mobile devices"
+      },
+      {
+        "id": "b",
+        "text": "Form inputs with `placeholder` cannot be submitted via POST"
+      },
+      {
+        "id": "c",
+        "text": "CSS `font-family` rules ignore placeholder text"
+      },
+      {
+        "id": "d",
+        "text": "Placeholders disappear as soon as the user types, often have low contrast, and are inconsistently exposed as accessible names"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Every input needs a persistent programmatic label via `<label for>`, wrapping `<label>`, or `aria-label`/`aria-labelledby`.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7491759ae23b4e29ab847b15addef7b8fa15650f54a8e05f0da1660e8b2a5820",
+    "is_active": true
+  },
+  {
+    "id": "html-dom-hard-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "DOM Lifecycle",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does the `DOMContentLoaded` event differ from the `window` `load` event?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`load` fires on every CSS animation frame"
+      },
+      {
+        "id": "b",
+        "text": "`DOMContentLoaded` waits for every `<img>` and `<iframe>` to finish downloading"
+      },
+      {
+        "id": "c",
+        "text": "`load` always fires before `DOMContentLoaded`"
+      },
+      {
+        "id": "d",
+        "text": "`DOMContentLoaded` fires when HTML parsing and deferred scripts complete without waiting for images/stylesheets; `load` waits for all subresources"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Attach UI initialization to `DOMContentLoaded` (or deferred module scripts) so interactivity isn't blocked by heavy media.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6918b63ae3acacaac56ba18e514f2f5d61260df41f1dccfdbb41d8610e8cab35",
+    "is_active": true
+  },
+  {
+    "id": "html-template-hard-001",
+    "version": 1,
+    "skill": "HTML",
+    "skill_normalized": "html",
+    "secondary_skills": [],
+    "topic": "Web Components",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What makes the contents inside an HTML `<template>` element unique until cloned with JavaScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Its DOM fragment is parsed but remains inert: scripts don't run, images aren't fetched, and it doesn't render"
+      },
+      {
+        "id": "b",
+        "text": "It is rendered visibly with `display: inline` by default"
+      },
+      {
+        "id": "c",
+        "text": "It is stripped out completely by the HTML parser during load"
+      },
+      {
+        "id": "d",
+        "text": "It automatically attaches a Shadow DOM to its parent element"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`<template>` lets you declare reusable markup that stays inactive until cloned via `template.content.cloneNode(true)`.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0dbe94c2d5ae5c9a516057cc96abcb13ca25829975b3bb180027aa2a58aa4f1e",
+    "is_active": true
+  }
+]

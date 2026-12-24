@@ -1,0 +1,692 @@
+[
+  {
+    "id": "docker-concepts-easy-001",
+    "version": 1,
+    "skill": "Docker",
+    "skill_normalized": "docker",
+    "secondary_skills": [],
+    "topic": "Concepts",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a Docker *image* differ from a Docker *container*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A container is stored in Git"
+      },
+      {
+        "id": "b",
+        "text": "Images cannot have layers"
+      },
+      {
+        "id": "c",
+        "text": "They are identical"
+      },
+      {
+        "id": "d",
+        "text": "An image is an immutable read-only template; a container is a running isolated instance created from that image"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Multiple containers can run simultaneously from a single image.",
+    "career_roles": [
+      "Backend Developer",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "2edbfd411321d50ec4797f280f6b0d296864aa6a9b8bcfbbc59cc927349b5e3e",
+    "is_active": true
+  },
+  {
+    "id": "docker-optimization-medium-001",
+    "version": 1,
+    "skill": "Docker",
+    "skill_normalized": "docker",
+    "secondary_skills": [],
+    "topic": "Optimization",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do Dockerfiles commonly copy `requirements.txt` and run `pip install` *before* copying application source code?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To shrink Python syntax"
+      },
+      {
+        "id": "b",
+        "text": "To disable .dockerignore"
+      },
+      {
+        "id": "c",
+        "text": "To maximize layer caching so code edits do not trigger full dependency reinstalls"
+      },
+      {
+        "id": "d",
+        "text": "Docker forbids copying code first"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Ordering stable layers before frequently changing layers speeds up builds dramatically.",
+    "career_roles": [
+      "Backend Developer",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "316ce7663c129cf3be66f7d4efd584eaa952a0688bb3d3f0ba62ff69228396f9",
+    "is_active": true
+  },
+  {
+    "id": "docker-security-hard-001",
+    "version": 1,
+    "skill": "Docker",
+    "skill_normalized": "docker",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What advantage do multi-stage Docker builds provide for production containers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They bypass registries"
+      },
+      {
+        "id": "b",
+        "text": "Build tools, compilers, and dev dependencies stay in builder stages, leaving a smaller, lower-attack-surface final image"
+      },
+      {
+        "id": "c",
+        "text": "They disable networking"
+      },
+      {
+        "id": "d",
+        "text": "They enable root SSH"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Minimal runtime images shrink download times and CVE surface.",
+    "career_roles": [
+      "Backend Developer",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "6bc7988817d0c585a2283274c9d6c7d507acf643ae6f0475bfbd31b27f12e081",
+    "is_active": true
+  },
+  {
+    "id": "docker-cli-easy-002",
+    "version": 1,
+    "skill": "Docker",
+    "skill_normalized": "docker",
+    "secondary_skills": [],
+    "topic": "CLI",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which Dockerfile instruction specifies the default command executed when a container starts (which can be overridden at `docker run`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CMD"
+      },
+      {
+        "id": "b",
+        "text": "COPY"
+      },
+      {
+        "id": "c",
+        "text": "ENV"
+      },
+      {
+        "id": "d",
+        "text": "RUN"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`RUN` executes at image build time, whereas `CMD` defines the default runtime command of the container.",
+    "career_roles": [
+      "Backend Developer",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "be627efee7003cbea882e13e04edc61ad67cf39006608949085afda452e549c2",
+    "is_active": true
+  },
+  {
+    "id": "docker-networking-easy-003",
+    "version": 1,
+    "skill": "Docker",
+    "skill_normalized": "docker",
+    "secondary_skills": [],
+    "topic": "Networking",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "In `docker run -p 8080:80 nginx`, what does `8080:80` map?",
+    "options": [
+      {
+        "id": "a",
+        "text": "8080 MB of RAM and 80% CPU quota"
+      },
+      {
+        "id": "b",
+        "text": "Two containers both listening on port 8080"
+      },
+      {
+        "id": "c",
+        "text": "Container port 8080 to host port 80"
+      },
+      {
+        "id": "d",
+        "text": "Host port 8080 to container port 80"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The `-p` flag syntax is `HOST_PORT:CONTAINER_PORT`, forwarding traffic arriving on host port 8080 into port 80 inside the container.",
+    "career_roles": [
+      "Backend Developer",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0b1beda3a40aafa55f3f68da82d2252ac3431fa2a59813d9551d89e27c71ae7f",
+    "is_active": true
+  },
+  {
+    "id": "docker-storage-easy-004",
+    "version": 1,
+    "skill": "Docker",
+    "skill_normalized": "docker",
+    "secondary_skills": [],
+    "topic": "Storage",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is a Docker volume typically used for database containers instead of writing inside the container's writable layer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Volumes allow containers to bypass Linux file permissions"
+      },
+      {
+        "id": "b",
+        "text": "Volumes persist data independently of container lifecycle so deleting or recreating the container does not lose data"
+      },
+      {
+        "id": "c",
+        "text": "Container writable layers are read-only by default"
+      },
+      {
+        "id": "d",
+        "text": "Volumes automatically convert SQL queries into NoSQL"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "The writable container layer is ephemeral and removed with the container; volumes decouple persistent state from container replacement.",
+    "career_roles": [
+      "Backend Developer",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8497513d3c2904da1f2a6c06ce846752b24e1dd48880575b85c46b15db5b1730",
+    "is_active": true
+  },
+  {
+    "id": "docker-cli-easy-005",
+    "version": 1,
+    "skill": "Docker",
+    "skill_normalized": "docker",
+    "secondary_skills": [],
+    "topic": "CLI",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is the purpose of a `.dockerignore` file?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To list vulnerable packages to skip during `docker scan`"
+      },
+      {
+        "id": "b",
+        "text": "To prevent containers from accessing external DNS"
+      },
+      {
+        "id": "c",
+        "text": "To exclude specified files and directories (e.g., `.git`, `node_modules`) from the build context sent to the Docker daemon"
+      },
+      {
+        "id": "d",
+        "text": "To encrypt environment variables inside `docker-compose.yml`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Excluding unnecessary or sensitive files speeds up builds, shrinks context transfers, and prevents accidentally baking secrets into images.",
+    "career_roles": [
+      "Backend Developer",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2fda7bb196603fee1805edecf034bf328fb96c7ca1fb47cb0c9c91a07cbe7669",
+    "is_active": true
+  },
+  {
+    "id": "docker-dockerfile-medium-002",
+    "version": 1,
+    "skill": "Docker",
+    "skill_normalized": "docker",
+    "secondary_skills": [],
+    "topic": "Dockerfile",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `ENTRYPOINT` interact with `CMD` when both are specified in exec form in a Dockerfile?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`CMD` provides default arguments appended to the executable defined in `ENTRYPOINT`"
+      },
+      {
+        "id": "b",
+        "text": "Both execute in parallel as separate background daemons"
+      },
+      {
+        "id": "c",
+        "text": "`ENTRYPOINT` runs during build time while `CMD` runs at container startup"
+      },
+      {
+        "id": "d",
+        "text": "`CMD` completely ignores `ENTRYPOINT`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "In exec form, `ENTRYPOINT` sets the main binary and `CMD` supplies default flags/arguments that users can override on `docker run`.",
+    "career_roles": [
+      "Backend Developer",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "75f4421dec4b7ef0e865efe7476de01bd0c69a79af8208b7227189d987853dee",
+    "is_active": true
+  },
+  {
+    "id": "docker-networking-medium-003",
+    "version": 1,
+    "skill": "Docker",
+    "skill_normalized": "docker",
+    "secondary_skills": [],
+    "topic": "Networking",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is a user-defined Docker bridge network preferred over the default `bridge` network for multi-container apps?",
+    "options": [
+      {
+        "id": "a",
+        "text": "User-defined bridges disable TCP ports completely"
+      },
+      {
+        "id": "b",
+        "text": "The default bridge cannot reach the host filesystem"
+      },
+      {
+        "id": "c",
+        "text": "User-defined bridges bypass kernel routing entirely"
+      },
+      {
+        "id": "d",
+        "text": "User-defined bridges provide automatic embedded DNS service discovery by container name and better isolation"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Containers on the same user-defined bridge resolve each other by name via Docker's embedded DNS server.",
+    "career_roles": [
+      "Backend Developer",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e90dd0fc1f7f4ad685b17590697b12aa6e7e9f7cac88cd172aa5977d610b4177",
+    "is_active": true
+  },
+  {
+    "id": "docker-signals-medium-004",
+    "version": 1,
+    "skill": "Docker",
+    "skill_normalized": "docker",
+    "secondary_skills": [],
+    "topic": "Signals",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why is exec form `CMD [\"python\", \"app.py\"]` preferred over shell form `CMD python app.py` for graceful shutdown?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shell form uses twice as many CPU cores"
+      },
+      {
+        "id": "b",
+        "text": "Exec form runs the app directly as PID 1 so it receives `SIGTERM` instead of a wrapping `/bin/sh -c` process swallowing signals"
+      },
+      {
+        "id": "c",
+        "text": "Shell form cannot read environment variables"
+      },
+      {
+        "id": "d",
+        "text": "Exec form automatically installs missing Python dependencies"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "With shell form, `/bin/sh` becomes PID 1 and often does not forward `SIGTERM` to child processes, causing slow forced `SIGKILL` stops.",
+    "career_roles": [
+      "Backend Developer",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "24c8f03b3d7204a61bed94befb5ed0b2298ec2093c8bd44dfa364d48b8b1ff18",
+    "is_active": true
+  },
+  {
+    "id": "docker-compose-medium-005",
+    "version": 1,
+    "skill": "Docker",
+    "skill_normalized": "docker",
+    "secondary_skills": [],
+    "topic": "Compose",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "In Docker Compose, what does `depends_on` with a `condition: service_healthy` check ensure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The dependency container is rebuilt on every HTTP request"
+      },
+      {
+        "id": "b",
+        "text": "Both services share the same PID namespace"
+      },
+      {
+        "id": "c",
+        "text": "The dependent service waits until the dependency's healthcheck passes before starting"
+      },
+      {
+        "id": "d",
+        "text": "Network traffic bypasses TLS validation"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Plain `depends_on` only waits for container start, whereas `service_healthy` waits until the readiness probe succeeds.",
+    "career_roles": [
+      "Backend Developer",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fc7504ad79b644dcae6c851bf1d66adb5a925621516a4ffd701fb961b5f4b0ad",
+    "is_active": true
+  },
+  {
+    "id": "docker-internals-hard-002",
+    "version": 1,
+    "skill": "Docker",
+    "skill_normalized": "docker",
+    "secondary_skills": [],
+    "topic": "Internals",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which two core Linux kernel features provide Docker's process isolation and resource enforcement respectively?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Namespaces (isolation of PID, net, mount, IPC, UTS, user) and cgroups (CPU, memory, I/O limits)"
+      },
+      {
+        "id": "b",
+        "text": "iptables and SSH tunnels"
+      },
+      {
+        "id": "c",
+        "text": "SELinux booleans and ext4 journaling"
+      },
+      {
+        "id": "d",
+        "text": "cron and systemd"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Namespaces restrict what a container can see, while cgroups restrict how much hardware resource it can consume.",
+    "career_roles": [
+      "Backend Developer",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "42f4c4660f428d350636749f55a8fd43320d5e9d9398491f6fce2897e2a02eb5",
+    "is_active": true
+  },
+  {
+    "id": "docker-security-hard-003",
+    "version": 1,
+    "skill": "Docker",
+    "skill_normalized": "docker",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why is running containers as a non-root user and dropping unneeded Linux capabilities (`--cap-drop=ALL`) a key hardening practice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables overlayfs copy-on-write behavior"
+      },
+      {
+        "id": "b",
+        "text": "It reduces the impact of a container escape or application compromise by limiting kernel privileges inside the container"
+      },
+      {
+        "id": "c",
+        "text": "It improves image pull compression ratios"
+      },
+      {
+        "id": "d",
+        "text": "It allows the container to bind to host network devices directly"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Containers share the host kernel, so minimizing UID 0 usage and Linux capabilities sharply shrinks the privilege escalation surface.",
+    "career_roles": [
+      "Backend Developer",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6afe6cfdc76502fbc729eaf4c9b6d05123d6e32ab9cdc73e13b7c5bceb828a8b",
+    "is_active": true
+  },
+  {
+    "id": "docker-storage-hard-004",
+    "version": 1,
+    "skill": "Docker",
+    "skill_normalized": "docker",
+    "secondary_skills": [],
+    "topic": "Storage",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Docker's copy-on-write (CoW) mechanism in OverlayFS handle modifying a file that resides in a read-only image layer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It creates a new full clone of the entire image on disk"
+      },
+      {
+        "id": "b",
+        "text": "It refuses the write and terminates the container with OOMKilled"
+      },
+      {
+        "id": "c",
+        "text": "It copies the file up into the container's thin writable upper layer and applies changes there, leaving the lower image layer unchanged"
+      },
+      {
+        "id": "d",
+        "text": "It mutates the shared base image layer for all running containers"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "OverlayFS keeps lower image layers immutable and shared across containers, copying modified files up to the per-container upper layer.",
+    "career_roles": [
+      "Backend Developer",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ce96870598e4aa9385cacbbe372314cfc6b4203ea7b72a2a21fd03b7af678f97",
+    "is_active": true
+  },
+  {
+    "id": "docker-optimization-hard-005",
+    "version": 1,
+    "skill": "Docker",
+    "skill_normalized": "docker",
+    "secondary_skills": [],
+    "topic": "Optimization",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why does deleting a large temporary file in a subsequent `RUN rm ...` instruction fail to shrink the final Docker image size?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`rm` is ignored inside Linux containers"
+      },
+      {
+        "id": "b",
+        "text": "Docker caches deleted files inside `/etc/hosts`"
+      },
+      {
+        "id": "c",
+        "text": "Image registries re-insert deleted files during push"
+      },
+      {
+        "id": "d",
+        "text": "Previous image layers remain immutable and still contain the file; it is only masked by a whiteout entry in the later layer"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Because each `RUN` commits a layer, cleanup must happen in the same `RUN` instruction (or via a multi-stage build) so the file is never persisted in a layer.",
+    "career_roles": [
+      "Backend Developer",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7210d68f8e2851931ea25884480ec456a039fb797b721a792dc72c29d469c91a",
+    "is_active": true
+  }
+]

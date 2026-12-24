@@ -1,0 +1,647 @@
+[
+  {
+    "id": "network-security-tls-easy-001",
+    "version": 1,
+    "skill": "Network Security",
+    "skill_normalized": "network security",
+    "secondary_skills": [],
+    "topic": "TLS",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What primary protection does HTTPS (TLS) provide between browser and server?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Encrypts traffic in transit and authenticates the server's identity via certificate verification"
+      },
+      {
+        "id": "b",
+        "text": "Replaces user login"
+      },
+      {
+        "id": "c",
+        "text": "Blocks phishing emails"
+      },
+      {
+        "id": "d",
+        "text": "Prevents server-side SQL bugs"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "TLS defends against eavesdropping and man-in-the-middle tampering.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a61bb39d6020169be71d9e6772a8be24d2fc58986904b174faaa7c1a0a6c894c",
+    "is_active": true
+  },
+  {
+    "id": "network-security-firewalls-medium-001",
+    "version": 1,
+    "skill": "Network Security",
+    "skill_normalized": "network security",
+    "secondary_skills": [],
+    "topic": "Firewalls",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What distinguishes a *stateful* firewall from a simple *stateless* packet filter?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stateful firewalls block all TCP"
+      },
+      {
+        "id": "b",
+        "text": "They are identical"
+      },
+      {
+        "id": "c",
+        "text": "Stateful firewalls track active connection state so return traffic is allowed only for established sessions"
+      },
+      {
+        "id": "d",
+        "text": "Stateless firewalls encrypt HTTP"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Connection tracking enables tighter rules with fewer accidental openings.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "c4272c0f541a517c40f84727be25d48da198374534e2c828b33b70c3bbeae8c4",
+    "is_active": true
+  },
+  {
+    "id": "network-security-zero-trust-hard-001",
+    "version": 1,
+    "skill": "Network Security",
+    "skill_normalized": "network security",
+    "secondary_skills": [],
+    "topic": "Zero Trust",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What core assumption defines a Zero Trust network architecture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Block all DNS"
+      },
+      {
+        "id": "b",
+        "text": "Trust everything inside the corporate LAN"
+      },
+      {
+        "id": "c",
+        "text": "Never trust implicitly based on network location; continuously authenticate, authorize, and encrypt every request"
+      },
+      {
+        "id": "d",
+        "text": "Disable VPNs and authentication"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Zero Trust assumes breach and enforces explicit identity-aware checks everywhere.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f8320087afcc0eb7bd1dbcad37c3b77c9fc82755eea2f4ca95f35330d3e7371c",
+    "is_active": true
+  },
+  {
+    "id": "network-security-segmentation-easy-002",
+    "version": 1,
+    "skill": "Network Security",
+    "skill_normalized": "network security",
+    "secondary_skills": [],
+    "topic": "Segmentation",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary security benefit of *network segmentation* (e.g., VLANs, subnets, VPC tiers)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increasing raw Ethernet cable length"
+      },
+      {
+        "id": "b",
+        "text": "Containing breaches and limiting lateral movement by restricting which zones can communicate"
+      },
+      {
+        "id": "c",
+        "text": "Replacing HTTPS certificates"
+      },
+      {
+        "id": "d",
+        "text": "Eliminating DNS lookups"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Separating web, application, database, and management tiers reduces blast radius if one tier is compromised.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1762280efd1e5097c7ed72b78f30ef85b5b6943523c26f6601c297d4fbaf7380",
+    "is_active": true
+  },
+  {
+    "id": "network-security-access-easy-003",
+    "version": 1,
+    "skill": "Network Security",
+    "skill_normalized": "network security",
+    "secondary_skills": [],
+    "topic": "Access",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does a *VPN* (Virtual Private Network) provide when connecting remote workers to corporate resources?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Permanent physical air-gapping"
+      },
+      {
+        "id": "b",
+        "text": "Automatic antivirus scanning of USB drives"
+      },
+      {
+        "id": "c",
+        "text": "Free public Wi-Fi bandwidth"
+      },
+      {
+        "id": "d",
+        "text": "An encrypted tunnel over untrusted networks that authenticates endpoints and protects traffic in transit"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "VPNs encapsulate and encrypt network traffic between client and gateway across public infrastructure.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ad192e5a75235cbe79b028af2ae804eb7831e037ea78437a1894bcd697e47f98",
+    "is_active": true
+  },
+  {
+    "id": "network-security-detection-easy-004",
+    "version": 1,
+    "skill": "Network Security",
+    "skill_normalized": "network security",
+    "secondary_skills": [],
+    "topic": "Detection",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does an *IDS* (Intrusion Detection System) differ from an *IPS* (Intrusion Prevention System)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An IDS blocks all outbound HTTPS traffic automatically"
+      },
+      {
+        "id": "b",
+        "text": "An IDS passively monitors and alerts on suspicious traffic; an IPS sits inline and can actively drop or block malicious packets"
+      },
+      {
+        "id": "c",
+        "text": "They are identical terms"
+      },
+      {
+        "id": "d",
+        "text": "An IPS only encrypts email attachments"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "IDS favors low-risk passive visibility; IPS enforces inline blocking based on signatures or anomalies.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c27537b4339a0b8659aac8fb252ddc54f0ca7546016c6eee00690f3ae6bb9e21",
+    "is_active": true
+  },
+  {
+    "id": "network-security-protocols-easy-005",
+    "version": 1,
+    "skill": "Network Security",
+    "skill_normalized": "network security",
+    "secondary_skills": [],
+    "topic": "Protocols",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which secure protocol is the standard encrypted replacement for Telnet and rsh for remote server administration?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SSH (port 22)"
+      },
+      {
+        "id": "b",
+        "text": "HTTP (port 80)"
+      },
+      {
+        "id": "c",
+        "text": "SNMPv1 (port 161)"
+      },
+      {
+        "id": "d",
+        "text": "FTP (port 21)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "SSH encrypts remote sessions and supports strong public-key authentication instead of plaintext credentials.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "934323cbc8130ab523a249a6bc6f85c9418d2a540475fd464cf4e8be9d850150",
+    "is_active": true
+  },
+  {
+    "id": "network-security-email-dns-medium-002",
+    "version": 1,
+    "skill": "Network Security",
+    "skill_normalized": "network security",
+    "secondary_skills": [],
+    "topic": "Email/DNS",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What role does *DNSSEC* play in securing the Domain Name System?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blocking spam email attachments"
+      },
+      {
+        "id": "b",
+        "text": "Replacing TLS certificates on web servers"
+      },
+      {
+        "id": "c",
+        "text": "Encrypting DNS queries for privacy (that is DoH/DoT)"
+      },
+      {
+        "id": "d",
+        "text": "Cryptographically signing DNS records so resolvers can verify authenticity and detect spoofing or cache poisoning"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "DNSSEC guarantees record integrity and origin authenticity, complementing transport encryption protocols like DoH/DoT.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "42826b3c8a2d81ff1afae6cb4c8a81f915f93393c790cfae199f5dfec1051fc6",
+    "is_active": true
+  },
+  {
+    "id": "network-security-ddos-medium-003",
+    "version": 1,
+    "skill": "Network Security",
+    "skill_normalized": "network security",
+    "secondary_skills": [],
+    "topic": "DDoS",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which defensive architecture absorbs high-volume distributed denial-of-service (DDoS) traffic before it exhausts origin server capacity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anycast CDN/DDoS scrubbing edge with rate limiting and SYN cookies"
+      },
+      {
+        "id": "b",
+        "text": "Disabling server firewall logging"
+      },
+      {
+        "id": "c",
+        "text": "Increasing SSH idle timeout"
+      },
+      {
+        "id": "d",
+        "text": "Running the app on a single larger hard drive"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Anycast edge networks disperse and filter volumetric floods closer to traffic sources while protecting origin servers.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "eeeb31b6a63cc840e27f77ce49bbfa5276e8f0288c1163a633b1e9c85fe0381d",
+    "is_active": true
+  },
+  {
+    "id": "network-security-tls-medium-004",
+    "version": 1,
+    "skill": "Network Security",
+    "skill_normalized": "network security",
+    "secondary_skills": [],
+    "topic": "TLS",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does *mutual TLS (mTLS)* add beyond standard one-way server TLS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disables certificate expiration checks"
+      },
+      {
+        "id": "b",
+        "text": "Both client and server present and validate X.509 certificates, authenticating each workload bidirectionally"
+      },
+      {
+        "id": "c",
+        "text": "Replaces asymmetric encryption with Base64"
+      },
+      {
+        "id": "d",
+        "text": "Allows plaintext HTTP fallback automatically"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "mTLS is widely used in service meshes and zero-trust microservice architectures for strong workload identity.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "91283e5c783f0b2147f98dcf54fe0da1a9483f0b1eba5fa780f78c397ce01e5f",
+    "is_active": true
+  },
+  {
+    "id": "network-security-monitoring-medium-005",
+    "version": 1,
+    "skill": "Network Security",
+    "skill_normalized": "network security",
+    "secondary_skills": [],
+    "topic": "Monitoring",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is inspecting *egress* (outbound) firewall traffic just as important as filtering *ingress* (inbound) traffic?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Outbound packets never carry malicious payloads"
+      },
+      {
+        "id": "b",
+        "text": "Egress filtering doubles ISP throughput"
+      },
+      {
+        "id": "c",
+        "text": "Restricting egress helps prevent unauthorized data exfiltration, command-and-control callbacks, and rogue downloads"
+      },
+      {
+        "id": "d",
+        "text": "Ingress firewalls cannot inspect TCP ports"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Allowlisting expected outbound destinations limits what a compromised host can reach externally.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7b5bc739d48c746af6599eb0688efd03f35bf6a67025e8a2dd7711b698d1e414",
+    "is_active": true
+  },
+  {
+    "id": "network-security-tls-hard-002",
+    "version": 1,
+    "skill": "Network Security",
+    "skill_normalized": "network security",
+    "secondary_skills": [],
+    "topic": "TLS",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why did TLS 1.3 remove support for legacy static RSA key exchange and obsolete ciphers like RC4 and 3DES?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To allow unencrypted fallback when browsers request HTTP/1.0"
+      },
+      {
+        "id": "b",
+        "text": "To increase handshake round trips from 1-RTT to 4-RTT"
+      },
+      {
+        "id": "c",
+        "text": "To remove certificate validation requirements"
+      },
+      {
+        "id": "d",
+        "text": "To mandate forward secrecy via ephemeral key exchange, eliminate known cryptographic weaknesses, and reduce handshake latency"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "TLS 1.3 streamlined the protocol around modern AEAD ciphers and mandatory ephemeral key exchange (PFS).",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8ebd54f000cd9cfb55b036dd06215ef69d755209083e3f3d67a2ec6e069989e4",
+    "is_active": true
+  },
+  {
+    "id": "network-security-layer-2-hard-003",
+    "version": 1,
+    "skill": "Network Security",
+    "skill_normalized": "network security",
+    "secondary_skills": [],
+    "topic": "Layer 2",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which switch-level defense protects an enterprise LAN against rogue DHCP servers and ARP spoofing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Enabling Telnet management on switches"
+      },
+      {
+        "id": "b",
+        "text": "Using static WEP encryption on Ethernet"
+      },
+      {
+        "id": "c",
+        "text": "Disabling STP across all uplinks"
+      },
+      {
+        "id": "d",
+        "text": "DHCP Snooping paired with Dynamic ARP Inspection (DAI)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "DHCP Snooping builds a trusted IP-to-MAC binding table that DAI uses to drop forged ARP responses.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a43591ac06bfc005623ddfafa04474879356f13fd9b52d7c6a205b62c7cbcd90",
+    "is_active": true
+  },
+  {
+    "id": "network-security-architecture-hard-004",
+    "version": 1,
+    "skill": "Network Security",
+    "skill_normalized": "network security",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a Zero Trust setup using microsegmentation, how should identity-aware proxies authorize east-west service traffic?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Per request using verified workload identity, device posture, and least-privilege policy rather than trusting source subnet IP alone"
+      },
+      {
+        "id": "b",
+        "text": "By disabling TLS between services inside the same VPC"
+      },
+      {
+        "id": "c",
+        "text": "By relying solely on perimeter VPN login once per month"
+      },
+      {
+        "id": "d",
+        "text": "By allowing all traffic within `10.0.0.0/8` implicitly"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Zero Trust removes implicit network-location trust, verifying identity and policy continuously at every hop.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5063f3e2c9fb13ac5afecd8ee02ab8a35f19cbf6c80b32850dfa8c0d056c022f",
+    "is_active": true
+  },
+  {
+    "id": "network-security-routing-hard-005",
+    "version": 1,
+    "skill": "Network Security",
+    "skill_normalized": "network security",
+    "secondary_skills": [],
+    "topic": "Routing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What security mechanism helps prevent BGP route hijacking on the global internet by validating whether an autonomous system is authorized to announce a prefix?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HTTP Strict Transport Security (HSTS)"
+      },
+      {
+        "id": "b",
+        "text": "RPKI (Resource Public Key Infrastructure) with Route Origin Validation (ROV)"
+      },
+      {
+        "id": "c",
+        "text": "Port knocking on port 443"
+      },
+      {
+        "id": "d",
+        "text": "ICMP echo blocking"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "RPKI cryptographically binds IP prefixes to origin ASNs via Route Origin Authorizations (ROAs).",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "930c829afb122c055f892d2a77b7c7b85d104ceb3a059e579b5b2797da349382",
+    "is_active": true
+  }
+]

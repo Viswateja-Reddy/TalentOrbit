@@ -1,0 +1,632 @@
+[
+  {
+    "id": "generative-ai-workflow-easy-001",
+    "version": 1,
+    "skill": "Generative AI",
+    "skill_normalized": "generative ai",
+    "secondary_skills": [],
+    "topic": "Workflow",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are structured outputs (e.g., JSON Schema) critical when integrating generative AI into full-stack apps?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They remove timeouts"
+      },
+      {
+        "id": "b",
+        "text": "They make text poetic"
+      },
+      {
+        "id": "c",
+        "text": "They enforce predictable machine-parseable contracts validated by schemas like Pydantic"
+      },
+      {
+        "id": "d",
+        "text": "They eliminate API costs"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Strict schemas prevent fragile regex parsing and reject malformed model responses.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "9d3a1e836297e8c060f33862f36b018d4d97c48ee02f867d4061e0f034b804cc",
+    "is_active": true
+  },
+  {
+    "id": "generative-ai-evaluation-medium-001",
+    "version": 1,
+    "skill": "Generative AI",
+    "skill_normalized": "generative ai",
+    "secondary_skills": [],
+    "topic": "Evaluation",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is deterministic code still preferred over an LLM for arithmetic scoring or database constraint enforcement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "LLMs are too fast"
+      },
+      {
+        "id": "b",
+        "text": "LLMs are probabilistic and cannot guarantee exact repeatable calculations or invariants"
+      },
+      {
+        "id": "c",
+        "text": "Python cannot add numbers"
+      },
+      {
+        "id": "d",
+        "text": "SQL blocks JSON"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Keep scoring, authorization, and state transitions deterministic.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "8077c80b7e2c276f320acf01370d4f6524505762e3839e749720011e492bc110",
+    "is_active": true
+  },
+  {
+    "id": "generative-ai-privacy-hard-001",
+    "version": 1,
+    "skill": "Generative AI",
+    "skill_normalized": "generative ai",
+    "secondary_skills": [],
+    "topic": "Privacy",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is data minimization when sending user context to an external LLM API?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transmitting only the minimum required task fields while redacting PII, secrets, and unrelated history"
+      },
+      {
+        "id": "b",
+        "text": "Disabling HTTPS"
+      },
+      {
+        "id": "c",
+        "text": "Hardcoding API keys"
+      },
+      {
+        "id": "d",
+        "text": "Sending the entire SQL dump"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Data minimization lowers privacy and breach exposure while keeping prompts focused.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "b11c53135d5399bfc2dd64dbd873c2a1c4532753af2d5e15f33e2e6bdc505d77",
+    "is_active": true
+  },
+  {
+    "id": "generative-ai-tokens-easy-002",
+    "version": 1,
+    "skill": "Generative AI",
+    "skill_normalized": "generative ai",
+    "secondary_skills": [],
+    "topic": "Tokens",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In generative AI APIs, what is a token typically equal to for English text?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Roughly 4 characters or about 3/4 of a word on average"
+      },
+      {
+        "id": "b",
+        "text": "Always exactly one full sentence"
+      },
+      {
+        "id": "c",
+        "text": "One entire paragraph"
+      },
+      {
+        "id": "d",
+        "text": "One Unicode byte"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Subword tokenizers split text into common words and word pieces; English averages roughly 0.75 words per token.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "43639d789e75416997ef2cdeac7131efe26dfc8f9e64a8e3af1208e8d727e54d",
+    "is_active": true
+  },
+  {
+    "id": "generative-ai-system-prompt-easy-002",
+    "version": 1,
+    "skill": "Generative AI",
+    "skill_normalized": "generative ai",
+    "secondary_skills": [],
+    "topic": "System Prompt",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary purpose of a system message in a chat-completion API?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To store database credentials permanently"
+      },
+      {
+        "id": "b",
+        "text": "To establish persistent role, tone, constraints, and behavior instructions for the model"
+      },
+      {
+        "id": "c",
+        "text": "To bill the user for extra tokens"
+      },
+      {
+        "id": "d",
+        "text": "To compress the JSON response"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "System prompts frame the assistant's boundaries and task instructions across the conversation.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9751a2fa79af9e5d1fb2884ce359dc0a5b5c5147fdf14e0d6227846619eea35e",
+    "is_active": true
+  },
+  {
+    "id": "generative-ai-streaming-easy-002",
+    "version": 1,
+    "skill": "Generative AI",
+    "skill_normalized": "generative ai",
+    "secondary_skills": [],
+    "topic": "Streaming",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do user-facing generative AI apps commonly stream model responses via SSE or WebSockets?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Streaming reduces total output token cost by 50%"
+      },
+      {
+        "id": "b",
+        "text": "Streaming guarantees factual accuracy"
+      },
+      {
+        "id": "c",
+        "text": "Streaming lowers perceived time-to-first-token (TTFT) so users see output immediately"
+      },
+      {
+        "id": "d",
+        "text": "Streaming disables safety filters"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Displaying tokens incrementally improves UX dramatically even when total generation time is unchanged.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c14670cf64753b84a56b13eb1df86eccfcfce06a155f5aa62bae059ca6ab5fbf",
+    "is_active": true
+  },
+  {
+    "id": "generative-ai-context-window-easy-002",
+    "version": 1,
+    "skill": "Generative AI",
+    "skill_normalized": "generative ai",
+    "secondary_skills": [],
+    "topic": "Context Window",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens when the combined prompt and generated output exceed an LLM's context window?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The model automatically searches the live web"
+      },
+      {
+        "id": "b",
+        "text": "The GPU doubles VRAM automatically"
+      },
+      {
+        "id": "c",
+        "text": "The output switches to binary encoding"
+      },
+      {
+        "id": "d",
+        "text": "Earlier tokens are truncated or the API returns a context-length error"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Models have a fixed maximum token capacity covering input messages, retrieved context, tool definitions, and generated tokens.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "211f7eac99c38012853b4369e9ddf008c5cf37651a467d4a9cec6b124deb8133",
+    "is_active": true
+  },
+  {
+    "id": "generative-ai-tool-calling-medium-002",
+    "version": 1,
+    "skill": "Generative AI",
+    "skill_normalized": "generative ai",
+    "secondary_skills": [],
+    "topic": "Tool Calling",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does function/tool calling work with modern LLM APIs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The model emits a structured tool name and JSON arguments; the host application executes the tool and returns the result in the next turn"
+      },
+      {
+        "id": "b",
+        "text": "The LLM opens a raw TCP socket directly to your database"
+      },
+      {
+        "id": "c",
+        "text": "The model executes arbitrary Python inside its neural weights"
+      },
+      {
+        "id": "d",
+        "text": "Tool calling disables JSON schema checks"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "The LLM never directly executes external side effects; the application validates, authorizes, and runs the tool safely.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f6b4beaa285b5c39bfd6ded3d1ab27de9559efef322901df121351d00f54fdcc",
+    "is_active": true
+  },
+  {
+    "id": "generative-ai-evaluation-medium-002",
+    "version": 1,
+    "skill": "Generative AI",
+    "skill_normalized": "generative ai",
+    "secondary_skills": [],
+    "topic": "Evaluation",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should teams combine automated deterministic assertions with LLM-as-a-judge or human review when evaluating generative features?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deterministic checks are impossible on JSON"
+      },
+      {
+        "id": "b",
+        "text": "Format/schema/policy rules are exact and cheap to test deterministically, while open-ended quality and helpfulness need semantic evaluation"
+      },
+      {
+        "id": "c",
+        "text": "LLM judges never have position bias"
+      },
+      {
+        "id": "d",
+        "text": "Human review eliminates latency in production"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "A layered eval suite balances fast reliable regression gates with nuanced quality grading.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c7125249d7d28f05b5f51b88947f19e9bbc2aa8171e1f5323314f80603efb133",
+    "is_active": true
+  },
+  {
+    "id": "generative-ai-cost-optimization-medium-002",
+    "version": 1,
+    "skill": "Generative AI",
+    "skill_normalized": "generative ai",
+    "secondary_skills": [],
+    "topic": "Cost Optimization",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which strategy reduces LLM API latency and spend for repetitive, well-defined classification tasks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sending the entire historical database in every prompt"
+      },
+      {
+        "id": "b",
+        "text": "Setting temperature to 1.8 for speed"
+      },
+      {
+        "id": "c",
+        "text": "Routing simple tasks to a smaller/faster model and caching identical or prefix-shared prompts"
+      },
+      {
+        "id": "d",
+        "text": "Disabling max_tokens limits"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Model tiering and prompt/response caching slash cost and latency without sacrificing quality on straightforward tasks.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c3dbcd65dbbf61845571e675cee08a7f05cab5736b79dc79c729b63a4852a7ee",
+    "is_active": true
+  },
+  {
+    "id": "generative-ai-fallback-design-medium-002",
+    "version": 1,
+    "skill": "Generative AI",
+    "skill_normalized": "generative ai",
+    "secondary_skills": [],
+    "topic": "Fallback Design",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How should a production app handle transient LLM API timeouts or rate limits (HTTP 429)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Crash the entire web server immediately"
+      },
+      {
+        "id": "b",
+        "text": "Retry synchronously in an infinite loop with no delay"
+      },
+      {
+        "id": "c",
+        "text": "Return fabricated AI output silently"
+      },
+      {
+        "id": "d",
+        "text": "Use bounded exponential backoff with jitter, circuit breaking, and a graceful fallback response or queued retry"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Resilient retry policies and clear fallbacks protect uptime and prevent retry storms against upstream providers.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6f40c0502cb27d796d66f7cd7ab4c5a1382028b825a8aafef07189217d3ed892",
+    "is_active": true
+  },
+  {
+    "id": "generative-ai-prompt-caching-hard-002",
+    "version": 1,
+    "skill": "Generative AI",
+    "skill_normalized": "generative ai",
+    "secondary_skills": [],
+    "topic": "Prompt Caching",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does placing static instructions and large reference blocks *before* dynamic user input matter for KV/prompt caching?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Provider prefix caching only hits when the leading token sequence matches identically across requests"
+      },
+      {
+        "id": "b",
+        "text": "Models ignore instructions placed after user text"
+      },
+      {
+        "id": "c",
+        "text": "Static text compresses JSON schemas only at index 0"
+      },
+      {
+        "id": "d",
+        "text": "Dynamic text cannot be tokenized first"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Reordering volatile timestamps or user IDs to the top invalidates the shared prefix and forfeits latency and token discounts.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "23fb4beb6fab445b60d45a54072d48e5a59f65fc98b4b66cdbfd0f99a2fc7e8a",
+    "is_active": true
+  },
+  {
+    "id": "generative-ai-agent-guardrails-hard-002",
+    "version": 1,
+    "skill": "Generative AI",
+    "skill_normalized": "generative ai",
+    "secondary_skills": [],
+    "topic": "Agent Guardrails",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the key security principle when an AI agent can invoke state-changing tools (like sending emails or issuing refunds)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Grant the agent superuser credentials so it never fails"
+      },
+      {
+        "id": "b",
+        "text": "Enforce least privilege, strict server-side argument validation, and human-in-the-loop confirmation for high-impact actions"
+      },
+      {
+        "id": "c",
+        "text": "Rely solely on telling the model 'do not misuse tools' in the prompt"
+      },
+      {
+        "id": "d",
+        "text": "Disable audit logging to reduce latency"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Prompt instructions are soft guidance; real safety requires deterministic authorization and approval gates in application code.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bf07bdd43cac9acb5aaaa9de86de9416f4b00f8fb083f87dc08f8ce433128462",
+    "is_active": true
+  },
+  {
+    "id": "generative-ai-non-determinism-hard-002",
+    "version": 1,
+    "skill": "Generative AI",
+    "skill_normalized": "generative ai",
+    "secondary_skills": [],
+    "topic": "Non-Determinism",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can two identical API calls with `temperature=0` still occasionally yield slightly different outputs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "JSON parsers shuffle output words randomly"
+      },
+      {
+        "id": "b",
+        "text": "Rate limits flip random bits in HTTP headers"
+      },
+      {
+        "id": "c",
+        "text": "Floating-point non-associativity across batched GPU kernels and Mixture-of-Experts routing can break exact ties"
+      },
+      {
+        "id": "d",
+        "text": "Temperature 0 means maximum randomness"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Parallel GPU execution order and tie-breaking across near-equal logits prevent guaranteed bitwise determinism across runs.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dcda2fd9613bf951e6a26866cec7e58be217e62033f625757702e6ba2d5535ab",
+    "is_active": true
+  },
+  {
+    "id": "generative-ai-shadow-evaluation-hard-002",
+    "version": 1,
+    "skill": "Generative AI",
+    "skill_normalized": "generative ai",
+    "secondary_skills": [],
+    "topic": "Shadow Evaluation",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When upgrading an underlying LLM version in production, what is a shadow (dark-launch) evaluation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replacing 100% of users immediately without monitoring"
+      },
+      {
+        "id": "b",
+        "text": "Running unit tests only on mocked strings"
+      },
+      {
+        "id": "c",
+        "text": "Fine-tuning the old model on new logs automatically"
+      },
+      {
+        "id": "d",
+        "text": "Mirroring real production inputs to the candidate model off the critical path to compare latency, cost, and quality before cutover"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Shadow traffic exposes real-world distribution shifts, refusal regressions, and formatting breakage with zero user impact.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2077c6e1c8bf1dfb8dc030d29cca8ac77d2524c2c027938f4a3082dc7db29216",
+    "is_active": true
+  }
+]

@@ -1,0 +1,647 @@
+[
+  {
+    "id": "embedded-c-qualifiers-easy-001",
+    "version": 1,
+    "skill": "Embedded C",
+    "skill_normalized": "embedded c",
+    "secondary_skills": [],
+    "topic": "Qualifiers",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is the `volatile` keyword used for hardware register pointers and ISR-shared flags in Embedded C?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It makes variables atomic"
+      },
+      {
+        "id": "b",
+        "text": "It allocates on heap"
+      },
+      {
+        "id": "c",
+        "text": "It compresses code"
+      },
+      {
+        "id": "d",
+        "text": "It tells the compiler not to optimize away reads/writes because values can change outside normal program flow"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "volatile prevents caching stale register values in CPU registers.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ab618817cffd50a1edeb213a02d7ffd1a377d57fe97a0ae761d2f68cc5df99cf",
+    "is_active": true
+  },
+  {
+    "id": "embedded-c-bitwise-medium-001",
+    "version": 1,
+    "skill": "Embedded C",
+    "skill_normalized": "embedded c",
+    "secondary_skills": [],
+    "topic": "Bitwise",
+    "difficulty": "medium",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "Which expression sets bit 3 (0-indexed) of an integer `reg` without altering other bits?",
+    "options": [
+      {
+        "id": "a",
+        "text": "reg ^= (1U << 3)"
+      },
+      {
+        "id": "b",
+        "text": "reg = (1U << 3)"
+      },
+      {
+        "id": "c",
+        "text": "reg &= (1U << 3)"
+      },
+      {
+        "id": "d",
+        "text": "reg |= (1U << 3)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Bitwise OR with mask (1U << 3) sets bit 3 while leaving all other bits unchanged.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f7a6619bbeaf483847692e4bf9cb4cb923fdc32f90de0c933d1b0ba96f76032e",
+    "is_active": true
+  },
+  {
+    "id": "embedded-c-safety-hard-001",
+    "version": 1,
+    "skill": "Embedded C",
+    "skill_normalized": "embedded c",
+    "secondary_skills": [],
+    "topic": "Safety",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is dynamic heap allocation (`malloc`/`free`) often avoided in safety-critical firmware?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Flash cannot store arrays"
+      },
+      {
+        "id": "b",
+        "text": "Heap fragmentation and non-deterministic allocation latency risk runtime exhaustion in long-running devices"
+      },
+      {
+        "id": "c",
+        "text": "C forbids pointers"
+      },
+      {
+        "id": "d",
+        "text": "Static RAM is slower"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Static/pool allocation ensures predictable memory bounds.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "5519867b8c935240f886fe0f71e58b057c9a539b192b6b021900009c8cd8ea39",
+    "is_active": true
+  },
+  {
+    "id": "embedded-c-bitwise-easy-002",
+    "version": 1,
+    "skill": "Embedded C",
+    "skill_normalized": "embedded c",
+    "secondary_skills": [],
+    "topic": "Bitwise",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which C expression clears bit 2 (0-indexed) of an unsigned integer `reg` while leaving all other bits unchanged?",
+    "options": [
+      {
+        "id": "a",
+        "text": "reg |= (1U << 2);"
+      },
+      {
+        "id": "b",
+        "text": "reg ^= (1U << 2);"
+      },
+      {
+        "id": "c",
+        "text": "reg &= ~(1U << 2);"
+      },
+      {
+        "id": "d",
+        "text": "reg &= (1U << 2);"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`~(1U << 2)` builds a mask with 0 at bit 2 and 1 elsewhere; AND-ing clears only bit 2.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e8a09161ea37f656a287a76f33c3dd48e29dddb1e33f3df98a3808136edc523e",
+    "is_active": true
+  },
+  {
+    "id": "embedded-c-types-easy-003",
+    "version": 1,
+    "skill": "Embedded C",
+    "skill_normalized": "embedded c",
+    "secondary_skills": [],
+    "topic": "Types",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are fixed-width integer types from `<stdint.h>` (such as `uint8_t`, `uint16_t`, `int32_t`) preferred over `int` or `long` in Embedded C?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Their exact bit width and signedness remain portable across 8-bit, 16-bit, 32-bit, and 64-bit targets"
+      },
+      {
+        "id": "b",
+        "text": "They automatically encrypt values in RAM"
+      },
+      {
+        "id": "c",
+        "text": "They execute twice as fast as `int` on all CPUs"
+      },
+      {
+        "id": "d",
+        "text": "They prevent pointer dereferences"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`int` may be 16 bits on AVR and 32 bits on ARM; `<stdint.h>` guarantees exact protocol and register widths.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5d3b43a2407905fd40a020cc69967001bce7e98b306299ea65de607d151f5cdb",
+    "is_active": true
+  },
+  {
+    "id": "embedded-c-qualifiers-easy-004",
+    "version": 1,
+    "skill": "Embedded C",
+    "skill_normalized": "embedded c",
+    "secondary_skills": [],
+    "topic": "Qualifiers",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the benefit of declaring read-only lookup tables `const` in microcontroller firmware?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The compiler can place them in Flash/ROM instead of consuming scarce SRAM, and catches accidental writes at compile time"
+      },
+      {
+        "id": "b",
+        "text": "It disables compiler optimization"
+      },
+      {
+        "id": "c",
+        "text": "It allows modifying the table inside ISRs"
+      },
+      {
+        "id": "d",
+        "text": "It speeds up UART interrupts"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Placing constant tables in Flash preserves RAM for runtime stacks and buffers.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "411345bab07cebeda7bede2d7c94bbf91c4e23dca8290b3d4796ed7ca69a71f1",
+    "is_active": true
+  },
+  {
+    "id": "embedded-c-storage-easy-005",
+    "version": 1,
+    "skill": "Embedded C",
+    "skill_normalized": "embedded c",
+    "secondary_skills": [],
+    "topic": "Storage",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the `static` keyword do when applied to a *local* variable inside a C function?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It prevents the variable from ever being modified"
+      },
+      {
+        "id": "b",
+        "text": "It preserves the variable's value across function calls by storing it in static RAM rather than the stack"
+      },
+      {
+        "id": "c",
+        "text": "It makes the variable visible to all other `.c` files"
+      },
+      {
+        "id": "d",
+        "text": "It allocates the variable on the heap via `malloc`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Local `static` variables have block scope but static storage duration for the lifetime of the program.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7f7a63ee4a9f81c41104c532b3de84e6471db07602f0c9c52ff58c73cfd5b0a0",
+    "is_active": true
+  },
+  {
+    "id": "embedded-c-bitwise-medium-002",
+    "version": 1,
+    "skill": "Embedded C",
+    "skill_normalized": "embedded c",
+    "secondary_skills": [],
+    "topic": "Bitwise",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why is `1U << 31` preferred over `1 << 31` in C when manipulating bit 31 of a 32-bit register?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`1U` automatically allocates 64 bits"
+      },
+      {
+        "id": "b",
+        "text": "Signed literals cannot be used with `|=`"
+      },
+      {
+        "id": "c",
+        "text": "Left-shifting a signed `1` into the sign bit is undefined behavior in C; using unsigned `1U` is well-defined"
+      },
+      {
+        "id": "d",
+        "text": "`1 << 31` shifts right instead of left"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Unsigned literals avoid subtle signed-overflow undefined behavior in bitwise masks.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5a3a71139bc8a798d963d8fb67462367ee2a0dafb353ea999ead26e95102ad9e",
+    "is_active": true
+  },
+  {
+    "id": "embedded-c-memory-medium-003",
+    "version": 1,
+    "skill": "Embedded C",
+    "skill_normalized": "embedded c",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can casting a raw byte buffer directly to a `struct` pointer cause bugs or crashes on ARM/embedded targets?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compilers forbid pointers to byte arrays"
+      },
+      {
+        "id": "b",
+        "text": "Struct padding and unaligned memory access can mismatch wire layout or trigger alignment faults; explicit serialization/deserialization or `memcpy` is safer"
+      },
+      {
+        "id": "c",
+        "text": "Structs cannot hold `uint8_t` fields"
+      },
+      {
+        "id": "d",
+        "text": "RAM bytes are stored in ASCII"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Explicit byte packing handles both alignment and endianness portably without relying on compiler-specific packing.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6b1d443f297a543fc9f447196a491c361b5ec08809d2f61f35c668e1a69a0b4e",
+    "is_active": true
+  },
+  {
+    "id": "embedded-c-preprocessor-medium-004",
+    "version": 1,
+    "skill": "Embedded C",
+    "skill_normalized": "embedded c",
+    "secondary_skills": [],
+    "topic": "Preprocessor",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why should function-like macros such as `#define SQUARE(x) ((x) * (x))` parenthesize both arguments and the whole expression — and still watch for side effects?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Parentheses disable Flash caching"
+      },
+      {
+        "id": "b",
+        "text": "Macros are strictly type-checked by the compiler"
+      },
+      {
+        "id": "c",
+        "text": "Missing parentheses break operator precedence, and passing `SQUARE(i++)` evaluates `i++` twice; `static inline` functions are safer"
+      },
+      {
+        "id": "d",
+        "text": "Macros always allocate heap memory"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`static inline` functions offer type safety, single argument evaluation, and zero call overhead when optimized.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8f368d775e4fe00dd277b1f6392011958a397a34577700271ed07af303e6620f",
+    "is_active": true
+  },
+  {
+    "id": "embedded-c-startup-medium-005",
+    "version": 1,
+    "skill": "Embedded C",
+    "skill_normalized": "embedded c",
+    "secondary_skills": [],
+    "topic": "Startup",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a bare-metal Embedded C memory map, what is stored in the `.bss` section compared to `.data`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`.bss` holds zero-initialized globals/statics (not taking Flash space for zeroes); `.data` holds non-zero initialized globals copied from Flash to RAM at startup"
+      },
+      {
+        "id": "b",
+        "text": "Both sections store local stack frames"
+      },
+      {
+        "id": "c",
+        "text": "`.data` is read-only inside Flash"
+      },
+      {
+        "id": "d",
+        "text": "`.bss` stores executable machine code"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Startup code zeroes `.bss` and copies initial values of `.data` from Flash into SRAM before calling `main()`.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "39b3f99d795dc216a660f3f417e1247bb30eb3b80e08e5c184bd4c954f9c01aa",
+    "is_active": true
+  },
+  {
+    "id": "embedded-c-optimization-hard-002",
+    "version": 1,
+    "skill": "Embedded C",
+    "skill_normalized": "embedded c",
+    "secondary_skills": [],
+    "topic": "Optimization",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Can combining `const volatile uint32_t *status_reg` make sense in Embedded C?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No — `const` and `volatile` are always a syntax error together"
+      },
+      {
+        "id": "b",
+        "text": "It moves the hardware register into Flash"
+      },
+      {
+        "id": "c",
+        "text": "Yes — it freezes the hardware peripheral permanently"
+      },
+      {
+        "id": "d",
+        "text": "Yes — it tells the compiler firmware must not write through this pointer (`const`), yet hardware can change the value behind the scenes (`volatile`)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Read-only hardware status registers are classic `const volatile` pointers.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f404bf8aeb524d638d18976e7a3ebc63b34858fbfb7ec1af760ec3c454f1147a",
+    "is_active": true
+  },
+  {
+    "id": "embedded-c-linkage-hard-003",
+    "version": 1,
+    "skill": "Embedded C",
+    "skill_normalized": "embedded c",
+    "secondary_skills": [],
+    "topic": "Linkage",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does marking internal helper functions and module state variables `static` at file scope improve firmware quality?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It puts the functions into EEPROM"
+      },
+      {
+        "id": "b",
+        "text": "It forces dynamic runtime linking"
+      },
+      {
+        "id": "c",
+        "text": "It disables interrupts during function entry"
+      },
+      {
+        "id": "d",
+        "text": "It restricts linkage to that translation unit, prevents global symbol collisions, and helps the compiler inline or remove dead code"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "File-scope `static` enforces clean module encapsulation in C.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e764fbaf78e31e0cb11f1a4ee135aca27ca257cd530adc7b4bc1299fd4005531",
+    "is_active": true
+  },
+  {
+    "id": "embedded-c-debugging-hard-004",
+    "version": 1,
+    "skill": "Embedded C",
+    "skill_normalized": "embedded c",
+    "secondary_skills": [],
+    "topic": "Debugging",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What subtle bug occurs when a `volatile` multi-step expression like `a = reg; b = reg;` assumes atomic consistency across a changing peripheral register?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`volatile` prevents compiler caching/reordering of volatile accesses, but does NOT make multiple reads or read-modify-write operations atomic against ISRs or hardware updates"
+      },
+      {
+        "id": "b",
+        "text": "The compiler replaces both reads with zero"
+      },
+      {
+        "id": "c",
+        "text": "`volatile` automatically acquires a mutex"
+      },
+      {
+        "id": "d",
+        "text": "`volatile` forces hardware peripherals to pause clocks"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "True atomicity requires critical sections, atomic instructions, or hardware snapshot registers.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1daddeaa396938213b2673842734bcfc83aec586abbfa505ed5526715550bc69",
+    "is_active": true
+  },
+  {
+    "id": "embedded-c-safety-hard-005",
+    "version": 1,
+    "skill": "Embedded C",
+    "skill_normalized": "embedded c",
+    "secondary_skills": [],
+    "topic": "Safety",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do safety-critical embedded teams (automotive, medical, aerospace) follow coding standards such as MISRA C?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To replace hardware watchdogs"
+      },
+      {
+        "id": "b",
+        "text": "To force all firmware to run inside a JVM"
+      },
+      {
+        "id": "c",
+        "text": "To eliminate undefined/implementation-defined behaviors, dangerous constructs, and ambiguity that cause subtle runtime defects"
+      },
+      {
+        "id": "d",
+        "text": "To increase binary size intentionally"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "MISRA C plus static analyzers systematically catch risky C patterns before deployment.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7259096ff9b2bfb3d6766ab781a1beef435f7745ddd539b0c7a3a25bae51a264",
+    "is_active": true
+  }
+]

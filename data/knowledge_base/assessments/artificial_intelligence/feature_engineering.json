@@ -1,0 +1,632 @@
+[
+  {
+    "id": "feature-engineering-encoding-easy-001",
+    "version": 1,
+    "skill": "Feature Engineering",
+    "skill_normalized": "feature engineering",
+    "secondary_skills": [],
+    "topic": "Encoding",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is one-hot encoding often preferred over arbitrary integer label encoding for unordered categories like color?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Label encoding fails on trees"
+      },
+      {
+        "id": "b",
+        "text": "One-hot removes missing values"
+      },
+      {
+        "id": "c",
+        "text": "Integer labels imply false ordinal ranking (e.g., red < green < blue)"
+      },
+      {
+        "id": "d",
+        "text": "One-hot encoding always uses 1 column"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Linear and distance-based models misinterpret integer IDs as numeric magnitudes.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "11b41aed575df835cd9f981cb5c71d1cb0ff9616291b30f760b6da46a156e2e7",
+    "is_active": true
+  },
+  {
+    "id": "feature-engineering-scaling-medium-001",
+    "version": 1,
+    "skill": "Feature Engineering",
+    "skill_normalized": "feature engineering",
+    "secondary_skills": [],
+    "topic": "Scaling",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When dealing with numeric features containing extreme outliers, which scaler is more robust than `MinMaxScaler`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Constant shifting"
+      },
+      {
+        "id": "b",
+        "text": "RobustScaler (median & IQR)"
+      },
+      {
+        "id": "c",
+        "text": "No scaling with k-NN"
+      },
+      {
+        "id": "d",
+        "text": "Multiply by 100"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Median and interquartile range resist distortion from extreme outliers.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "998f331fadff06e0af6c56438ceac20f5e7c79b8d30d15c3b49738135b552dc3",
+    "is_active": true
+  },
+  {
+    "id": "feature-engineering-selection-hard-001",
+    "version": 1,
+    "skill": "Feature Engineering",
+    "skill_normalized": "feature engineering",
+    "secondary_skills": [],
+    "topic": "Selection",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can target encoding cause severe overfitting if computed naively on the training set?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It drops numeric columns"
+      },
+      {
+        "id": "b",
+        "text": "Using a row's own target value directly inside its feature leaks label noise unless computed out-of-fold with smoothing"
+      },
+      {
+        "id": "c",
+        "text": "It only works on text"
+      },
+      {
+        "id": "d",
+        "text": "It disables cross-validation"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Out-of-fold regularized target encoding prevents rows from seeing their own labels.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "076d9e67b68f9f6a8a762b3a253e61a3ff630818dc8bdecaf1cf56e47575d7d9",
+    "is_active": true
+  },
+  {
+    "id": "feature-engineering-scaling-easy-002",
+    "version": 1,
+    "skill": "Feature Engineering",
+    "skill_normalized": "feature engineering",
+    "secondary_skills": [],
+    "topic": "Scaling",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do distance-based algorithms like k-NN and SVM benefit from feature scaling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Without scaling, features with larger numeric ranges dominate Euclidean distance calculations"
+      },
+      {
+        "id": "b",
+        "text": "Scaled features always become linearly separable"
+      },
+      {
+        "id": "c",
+        "text": "Scaling automatically imputes missing text values"
+      },
+      {
+        "id": "d",
+        "text": "k-NN cannot accept negative numbers"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "If income is in dollars (0–200k) and age is in years (18–80), income overwhelms distance unless standardized or normalized.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cf2988d29200b07738879cd53c8bd854da1b2dc9dca15843206ec6349caf87bd",
+    "is_active": true
+  },
+  {
+    "id": "feature-engineering-missing-indicators-easy-002",
+    "version": 1,
+    "skill": "Feature Engineering",
+    "skill_normalized": "feature engineering",
+    "secondary_skills": [],
+    "topic": "Missing Indicators",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When can adding a binary `is_missing` indicator column help a predictive model?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only when the dataset has zero missing values"
+      },
+      {
+        "id": "b",
+        "text": "When missingness itself carries signal (e.g., users who skip an optional field behave differently)"
+      },
+      {
+        "id": "c",
+        "text": "To convert categorical strings into dates"
+      },
+      {
+        "id": "d",
+        "text": "To remove multicollinearity in linear regression"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Informative missingness (MNAR/MAR) can be captured explicitly alongside imputed numeric values.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7630ab546cf1e105d9e06e3194b3131c812d395d2d45648095b6996a4ddab594",
+    "is_active": true
+  },
+  {
+    "id": "feature-engineering-date-features-easy-002",
+    "version": 1,
+    "skill": "Feature Engineering",
+    "skill_normalized": "feature engineering",
+    "secondary_skills": [],
+    "topic": "Date Features",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is extracting cyclical or calendar features (like day of week or month) from a raw timestamp useful?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Raw Unix timestamps cannot be stored in NumPy arrays"
+      },
+      {
+        "id": "b",
+        "text": "Calendar features remove all seasonality automatically"
+      },
+      {
+        "id": "c",
+        "text": "Models can easily learn recurring behavioral patterns rather than treating timestamps as a single monotonic integer"
+      },
+      {
+        "id": "d",
+        "text": "Day of week eliminates the need for a validation split"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Decomposing timestamps exposes periodic effects (weekend spikes, monthly billing cycles) directly to tabular models.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cbfb48e97b7f21965a163cf802a03537f0db448d3a22550b8ca4b31f3a557877",
+    "is_active": true
+  },
+  {
+    "id": "feature-engineering-log-transform-easy-002",
+    "version": 1,
+    "skill": "Feature Engineering",
+    "skill_normalized": "feature engineering",
+    "secondary_skills": [],
+    "topic": "Log Transform",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is a `log1p` transformation often applied to heavily right-skewed positive features like transaction amount?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It converts negative numbers into NaN"
+      },
+      {
+        "id": "b",
+        "text": "It drops outliers silently"
+      },
+      {
+        "id": "c",
+        "text": "It increases variance of extreme values"
+      },
+      {
+        "id": "d",
+        "text": "It compresses long right tails and stabilizes variance while safely handling zero values"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "log(1 + x) reduces skew and makes multiplicative differences behave more additively for linear and neural models.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "aaa7f81590d85822d7489b0a87da338de23270cb0e96a71b9c1ea69093d3dae4",
+    "is_active": true
+  },
+  {
+    "id": "feature-engineering-cyclical-encoding-medium-002",
+    "version": 1,
+    "skill": "Feature Engineering",
+    "skill_normalized": "feature engineering",
+    "secondary_skills": [],
+    "topic": "Cyclical Encoding",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are sine and cosine transforms preferred over plain integers (0–23) for hour-of-day features in linear or neural models?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Plain integers make hour 23 appear maximally distant from hour 0, whereas sin/cos preserves circular continuity"
+      },
+      {
+        "id": "b",
+        "text": "sin/cos reduces feature count from 2 to 1"
+      },
+      {
+        "id": "c",
+        "text": "Plain integers cause division by zero in trees"
+      },
+      {
+        "id": "d",
+        "text": "sin/cos automatically computes target correlation"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Mapping periodic angles onto the unit circle keeps midnight neighbors (23:00 and 00:00) close in feature space.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c404f50584ae2d82299ccb1dd51ca509bee8b13a67b4949b71691c859551a188",
+    "is_active": true
+  },
+  {
+    "id": "feature-engineering-one-hot-trap-medium-002",
+    "version": 1,
+    "skill": "Feature Engineering",
+    "skill_normalized": "feature engineering",
+    "secondary_skills": [],
+    "topic": "One-Hot Trap",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the 'dummy variable trap' when using one-hot encoding inside unregularized linear regression?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One-hot columns double the number of rows"
+      },
+      {
+        "id": "b",
+        "text": "Including all k indicator columns plus an intercept creates exact multicollinearity because the columns sum to 1"
+      },
+      {
+        "id": "c",
+        "text": "One-hot encoding leaks validation labels"
+      },
+      {
+        "id": "d",
+        "text": "Categorical columns cannot be cast to float"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Dropping one reference category (or applying regularization) eliminates linear dependence with the intercept term.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "789850b0a26dc44b5d1de66e637faeb1d0a97f2dc5b206bd9a64a2dc431e40cb",
+    "is_active": true
+  },
+  {
+    "id": "feature-engineering-leakage-medium-002",
+    "version": 1,
+    "skill": "Feature Engineering",
+    "skill_normalized": "feature engineering",
+    "secondary_skills": [],
+    "topic": "Leakage",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which feature is a classic example of target leakage in a churn prediction model?",
+    "options": [
+      {
+        "id": "a",
+        "text": "User signup month"
+      },
+      {
+        "id": "b",
+        "text": "Number of logins during the prior 30 days"
+      },
+      {
+        "id": "c",
+        "text": "Whether the user clicked the 'Cancel Subscription' confirmation page during the prediction window"
+      },
+      {
+        "id": "d",
+        "text": "Account subscription tier"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Using post-outcome or future-window information produces unrealistically high offline metrics that fail at inference time.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "59a417f2cd237f85acc57e8239e4eea58759a4b7d99ecf801f7442ccc658b0fd",
+    "is_active": true
+  },
+  {
+    "id": "feature-engineering-interactions-medium-002",
+    "version": 1,
+    "skill": "Feature Engineering",
+    "skill_normalized": "feature engineering",
+    "secondary_skills": [],
+    "topic": "Interactions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do linear models often benefit from explicit polynomial or interaction features that tree ensembles can approximate automatically?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trees cannot handle numeric inputs"
+      },
+      {
+        "id": "b",
+        "text": "Interactions eliminate regularization hyperparameters"
+      },
+      {
+        "id": "c",
+        "text": "Linear models cannot fit positive slopes"
+      },
+      {
+        "id": "d",
+        "text": "Linear models are strictly additive in raw inputs, while trees capture conditional splits across multiple features"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Adding x1 * x2 lets a linear model express joint effects without needing deep decision boundaries.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "817ae28f2f6feb50d4fdbffde5cafb945d1111c88e7d3fa5690dd847c58ac4d8",
+    "is_active": true
+  },
+  {
+    "id": "feature-engineering-out-of-fold-target-encoding-hard-002",
+    "version": 1,
+    "skill": "Feature Engineering",
+    "skill_normalized": "feature engineering",
+    "secondary_skills": [],
+    "topic": "Out-of-Fold Target Encoding",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does out-of-fold (cross-validated) target encoding with smoothing mitigate overfitting on high-cardinality categories?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Each training row is encoded using target statistics computed only from other folds, blended with the global prior for rare categories"
+      },
+      {
+        "id": "b",
+        "text": "It replaces all categories with random Gaussian noise"
+      },
+      {
+        "id": "c",
+        "text": "It removes categories appearing fewer than 1000 times"
+      },
+      {
+        "id": "d",
+        "text": "It computes the target mean on the test set instead"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Out-of-fold computation prevents a row from encoding its own label, and empirical-Bayes smoothing shrinks noisy low-count estimates toward the prior.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4ae07c7f193d8a25db3b91fa35b179968f7fbcc1913143b9f5bbdde7105f9d5b",
+    "is_active": true
+  },
+  {
+    "id": "feature-engineering-group-aggregations-hard-002",
+    "version": 1,
+    "skill": "Feature Engineering",
+    "skill_normalized": "feature engineering",
+    "secondary_skills": [],
+    "topic": "Group Aggregations",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When engineering rolling 7-day average features on time-series user data, what must be done to avoid temporal leakage?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sort randomly before computing rolling means"
+      },
+      {
+        "id": "b",
+        "text": "Strictly compute windows using only historical observations up to t-1 (e.g., shift before rolling) within each entity group"
+      },
+      {
+        "id": "c",
+        "text": "Use centered rolling windows across past and future"
+      },
+      {
+        "id": "d",
+        "text": "Fit the rolling window on the full test set first"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Using current or future rows inside a rolling window leaks information unavailable at prediction time.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a66817c0b3955a023b149ce63817f1f9c9696254c279a673b324c9212074f2fe",
+    "is_active": true
+  },
+  {
+    "id": "feature-engineering-drift-sensitive-features-hard-002",
+    "version": 1,
+    "skill": "Feature Engineering",
+    "skill_normalized": "feature engineering",
+    "secondary_skills": [],
+    "topic": "Drift-Sensitive Features",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can raw auto-incrementing IDs or unnormalized cumulative counters degrade production tabular models over time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They increase JSON serialization overhead"
+      },
+      {
+        "id": "b",
+        "text": "Tree models cannot split on integers larger than 100"
+      },
+      {
+        "id": "c",
+        "text": "Their distributions shift monotonically outside the training range, causing poor extrapolation and spurious splits"
+      },
+      {
+        "id": "d",
+        "text": "They force one-hot encoders to crash"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Monotonic counters drift endlessly; relative rates, deltas, or bounded ratios generalize better across time.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e267c9643d7ba6d79bada96673e1ac4b2a021d30c3e110c18c09588607a94f84",
+    "is_active": true
+  },
+  {
+    "id": "feature-engineering-mutual-information-vs-corr-hard-002",
+    "version": 1,
+    "skill": "Feature Engineering",
+    "skill_normalized": "feature engineering",
+    "secondary_skills": [],
+    "topic": "Mutual Information vs Corr",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When is mutual information preferred over Pearson correlation for exploratory feature selection?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only when all features are strictly Gaussian"
+      },
+      {
+        "id": "b",
+        "text": "When you want signed directionality (+ vs -)"
+      },
+      {
+        "id": "c",
+        "text": "Only when target values are missing"
+      },
+      {
+        "id": "d",
+        "text": "When capturing arbitrary non-linear dependencies between features and the target"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Pearson correlation detects only linear relationships, whereas mutual information measures general statistical dependence including non-linear curves.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9b8804827541e78eedee8e19610d13f77fb94419d6e0b99c904be4c686165549",
+    "is_active": true
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "database-design-normalization-easy-001",
+    "version": 1,
+    "skill": "Database Design",
+    "skill_normalized": "database design",
+    "secondary_skills": [],
+    "topic": "Normalization",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the main goal of database normalization (1NF–3NF)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increase duplicate columns for faster writes"
+      },
+      {
+        "id": "b",
+        "text": "Reduce data redundancy and prevent insertion, update, and deletion anomalies"
+      },
+      {
+        "id": "c",
+        "text": "Eliminate primary keys"
+      },
+      {
+        "id": "d",
+        "text": "Convert SQL to JSON"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Normalized schemas store each fact once, preventing inconsistent copies.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "4a24d46f5f644f5161480e7c7965c4f3ec1526d92fcf7ccd0102b79c751a6ba9",
+    "is_active": true
+  },
+  {
+    "id": "database-design-keys-medium-001",
+    "version": 1,
+    "skill": "Database Design",
+    "skill_normalized": "database design",
+    "secondary_skills": [],
+    "topic": "Keys",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In 2NF, what type of dependency must be eliminated for tables with composite primary keys?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All foreign keys"
+      },
+      {
+        "id": "b",
+        "text": "Unique indexes"
+      },
+      {
+        "id": "c",
+        "text": "Check constraints"
+      },
+      {
+        "id": "d",
+        "text": "Partial dependency on part of a composite key"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "2NF requires non-key attributes to depend on the entire composite primary key, not just a subset.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "d1af04c20026e35322c131f09631e512dc78d7b31a356acf1969b64593ee132b",
+    "is_active": true
+  },
+  {
+    "id": "database-design-denormalization-hard-001",
+    "version": 1,
+    "skill": "Database Design",
+    "skill_normalized": "database design",
+    "secondary_skills": [],
+    "topic": "Denormalization",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When is controlled denormalization justified in a relational database?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When password hashing is enabled"
+      },
+      {
+        "id": "b",
+        "text": "To avoid creating tables"
+      },
+      {
+        "id": "c",
+        "text": "Always, instead of designing keys"
+      },
+      {
+        "id": "d",
+        "text": "For read-heavy analytics or high-throughput views where join cost is measured as a bottleneck"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Controlled denormalization trades extra storage/write complexity for faster read paths when profiled.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "d1e1e4f704729867b451150234e92c723b6cc57a822f2e4a1ce010a4285086fc",
+    "is_active": true
+  },
+  {
+    "id": "database-design-constraints-easy-001",
+    "version": 1,
+    "skill": "Database Design",
+    "skill_normalized": "database design",
+    "secondary_skills": [],
+    "topic": "Constraints",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does a `FOREIGN KEY` constraint enforce between two relational tables?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatic encryption of both tables on disk"
+      },
+      {
+        "id": "b",
+        "text": "That both tables must contain the exact same number of rows"
+      },
+      {
+        "id": "c",
+        "text": "Referential integrity, ensuring values in the child column match an existing key in the parent table (or are NULL if allowed)"
+      },
+      {
+        "id": "d",
+        "text": "That the child column is automatically converted into a JSON array"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Foreign keys prevent orphaned references by requiring referenced parent keys to exist.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1914c077f8bf62c6a77b86f45a2963aa72c77bf999848f73db06e6b6addb1f8f",
+    "is_active": true
+  },
+  {
+    "id": "database-design-relationships-easy-001",
+    "version": 1,
+    "skill": "Database Design",
+    "skill_normalized": "database design",
+    "secondary_skills": [],
+    "topic": "Relationships",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How is a many-to-many (M:N) relationship between `students` and `courses` properly modeled in a relational schema?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By creating a junction/associative table (e.g., `enrollments`) containing foreign keys to both `students` and `courses`"
+      },
+      {
+        "id": "b",
+        "text": "By adding 20 nullable `course_id_1`..`course_id_20` columns to `students`"
+      },
+      {
+        "id": "c",
+        "text": "By storing comma-separated course IDs in a single `students.courses` text column"
+      },
+      {
+        "id": "d",
+        "text": "By duplicating the entire `courses` row for every student"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A junction table normalizes M:N relationships cleanly, supports indexing, and allows storing relationship attributes like `enrolled_at` or `grade`.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1fec28c2518c1b6a0f6dcb86a553be009f976c3a46d45671669e97a8c8400bf2",
+    "is_active": true
+  },
+  {
+    "id": "database-design-primary-keys-easy-001",
+    "version": 1,
+    "skill": "Database Design",
+    "skill_normalized": "database design",
+    "secondary_skills": [],
+    "topic": "Primary Keys",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What two properties must every relational primary key satisfy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Encrypted and indexed as full-text"
+      },
+      {
+        "id": "b",
+        "text": "Foreign and nullable"
+      },
+      {
+        "id": "c",
+        "text": "Unique and NOT NULL"
+      },
+      {
+        "id": "d",
+        "text": "Auto-incrementing and alphabetical"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "A primary key uniquely identifies each row in a table and cannot contain NULL values.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8eaa4cad0ed8c7a2686dda59ad7dd912d315b046ad42216aa311dd853bdb1399",
+    "is_active": true
+  },
+  {
+    "id": "database-design-normalization-easy-002",
+    "version": 1,
+    "skill": "Database Design",
+    "skill_normalized": "database design",
+    "secondary_skills": [],
+    "topic": "Normalization",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does First Normal Form (1NF) require for table columns?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All numeric columns must be rounded to integers"
+      },
+      {
+        "id": "b",
+        "text": "Every column must hold atomic (indivisible) values with no repeating groups or arrays in a single cell"
+      },
+      {
+        "id": "c",
+        "text": "Every table must have at least three foreign keys"
+      },
+      {
+        "id": "d",
+        "text": "Every table must be partitioned by year"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "1NF eliminates repeating groups and multi-valued cells so relational operators can query values cleanly.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cfb2d8363de77dc29b2ebd571674f2c4445500ad6becbe52490482f35c01cd4b",
+    "is_active": true
+  },
+  {
+    "id": "database-design-normalization-medium-001",
+    "version": 1,
+    "skill": "Database Design",
+    "skill_normalized": "database design",
+    "secondary_skills": [],
+    "topic": "Normalization",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What type of dependency does Third Normal Form (3NF) eliminate beyond 2NF?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All composite primary keys"
+      },
+      {
+        "id": "b",
+        "text": "Transitive dependencies where a non-key attribute depends on another non-key attribute"
+      },
+      {
+        "id": "c",
+        "text": "All foreign key relationships"
+      },
+      {
+        "id": "d",
+        "text": "Unique constraints on email columns"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "In 3NF, every non-key attribute must depend directly on the whole primary key and nothing else (no `PK -> A -> B`).",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7dd0c59e288b97ff3d25da3ba09bbd90dabf9a126c3750da0b17937e7273004f",
+    "is_active": true
+  },
+  {
+    "id": "database-design-keys-medium-002",
+    "version": 1,
+    "skill": "Database Design",
+    "skill_normalized": "database design",
+    "secondary_skills": [],
+    "topic": "Keys",
+    "difficulty": "medium",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "What is a key trade-off when choosing random UUIDv4 primary keys instead of sequential integer IDs in a clustered B-tree table?",
+    "options": [
+      {
+        "id": "a",
+        "text": "UUIDv4 columns cannot participate in foreign keys"
+      },
+      {
+        "id": "b",
+        "text": "UUIDv4 prevents distributed generation across services"
+      },
+      {
+        "id": "c",
+        "text": "Random UUIDv4 inserts scatter across B-tree pages, increasing page splits, fragmentation, and index size"
+      },
+      {
+        "id": "d",
+        "text": "Integer IDs cannot be used in `WHERE` clauses"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Random keys harm B-tree locality and cache efficiency; time-ordered UUIDv7 or ULIDs retain global uniqueness with better insert locality.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e3700957ba4144b8ed8d0ccb7108bbb491c10ec2aecdc7eaacae087ba9efb774",
+    "is_active": true
+  },
+  {
+    "id": "database-design-anomalies-medium-001",
+    "version": 1,
+    "skill": "Database Design",
+    "skill_normalized": "database design",
+    "secondary_skills": [],
+    "topic": "Anomalies",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In an unnormalized `orders` table that repeats full customer name and address on every order line, what is an *update anomaly*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SQL refuses to execute `SELECT` queries"
+      },
+      {
+        "id": "b",
+        "text": "A customer's address is updated on some rows but left stale on older rows, creating inconsistent data"
+      },
+      {
+        "id": "c",
+        "text": "The table automatically drops its primary key"
+      },
+      {
+        "id": "d",
+        "text": "Reads become faster than index lookups"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Redundant copies force multi-row updates for a single fact, risking contradictory values if any row is missed.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "68d3478dd43d0180699c9e0dcb42b39b922b3bf7bbda4f3804a2519041ae6cab",
+    "is_active": true
+  },
+  {
+    "id": "database-design-data-modeling-medium-001",
+    "version": 1,
+    "skill": "Database Design",
+    "skill_normalized": "database design",
+    "secondary_skills": [],
+    "topic": "Data Modeling",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "Why should monetary amounts in relational databases typically use `DECIMAL`/`NUMERIC` (or integer minor units like cents) instead of `FLOAT`/`DOUBLE`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Binary floating-point types cannot represent many decimal fractions (like `0.10`) exactly, causing rounding errors"
+      },
+      {
+        "id": "b",
+        "text": "`DOUBLE` does not support negative numbers"
+      },
+      {
+        "id": "c",
+        "text": "`DECIMAL` uses half the bits of `FLOAT` in all databases"
+      },
+      {
+        "id": "d",
+        "text": "`FLOAT` values cannot be summed with `SUM()`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Exact base-10 arithmetic via `NUMERIC(p, s)` or integer cents prevents cumulative rounding drift in financial ledgers.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2112ad594f646db98841889c4ec9fce28603be739e1f46a2fd8e3c8fff720a30",
+    "is_active": true
+  },
+  {
+    "id": "database-design-bcnf-hard-001",
+    "version": 1,
+    "skill": "Database Design",
+    "skill_normalized": "database design",
+    "secondary_skills": [],
+    "topic": "BCNF",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How is Boyce–Codd Normal Form (BCNF) stricter than 3NF?",
+    "options": [
+      {
+        "id": "a",
+        "text": "BCNF requires that for every non-trivial functional dependency `X -> Y`, `X` must be a superkey (eliminating dependencies on non-superkey determinants even if `Y` is a prime attribute)"
+      },
+      {
+        "id": "b",
+        "text": "BCNF applies only to NoSQL document stores"
+      },
+      {
+        "id": "c",
+        "text": "BCNF forbids tables from having more than three columns"
+      },
+      {
+        "id": "d",
+        "text": "BCNF requires every column to be indexed individually"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "3NF allows `X -> Y` when `Y` is part of a candidate key; BCNF disallows even that unless `X` itself is a superkey.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f01c209557666e8c9b516a0083a7a3019d3de29877400e6a87308015d53873c4",
+    "is_active": true
+  },
+  {
+    "id": "database-design-soft-deletes-hard-001",
+    "version": 1,
+    "skill": "Database Design",
+    "skill_normalized": "database design",
+    "secondary_skills": [],
+    "topic": "Soft Deletes",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "A `users` table uses soft deletes (`deleted_at TIMESTAMP NULL`) and has a `UNIQUE(email)` constraint. What practical bug occurs when a deleted user signs up again with the same email?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both rows merge into a single UUID"
+      },
+      {
+        "id": "b",
+        "text": "SQL automatically deletes the old row silently"
+      },
+      {
+        "id": "c",
+        "text": "The `INSERT` fails with a unique violation unless handled with a partial unique index (`WHERE deleted_at IS NULL`) or archived/tombstoned email"
+      },
+      {
+        "id": "d",
+        "text": "The database grants admin rights to the new user"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Standard unique constraints apply to soft-deleted rows too; partial unique indexes or separate archival tables preserve historical uniqueness cleanly.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1ed4a7962062ceb41d8e0eb618d275245c81441f3d81de8a2a89039e57a7e5a6",
+    "is_active": true
+  },
+  {
+    "id": "database-design-schema-patterns-hard-001",
+    "version": 1,
+    "skill": "Database Design",
+    "skill_normalized": "database design",
+    "secondary_skills": [],
+    "topic": "Schema Patterns",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "Why is the Entity–Attribute–Value (EAV) anti-pattern often risky for core relational entities?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It enforces overly strict column-level check constraints"
+      },
+      {
+        "id": "b",
+        "text": "It cannot store string values"
+      },
+      {
+        "id": "c",
+        "text": "It works only with single-row tables"
+      },
+      {
+        "id": "d",
+        "text": "It sacrifices strong typing, foreign keys, and simple constraints, and requires expensive self-joins/pivoting for queries"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "For flexible attributes, structured JSONB columns with validation or class-table inheritance usually outperform pure EAV.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "745b9383c817e25f64d516c7040f7058d6b9088ab89b26d61f75b7a34fe23d14",
+    "is_active": true
+  },
+  {
+    "id": "database-design-integrity-hard-001",
+    "version": 1,
+    "skill": "Database Design",
+    "skill_normalized": "database design",
+    "secondary_skills": [],
+    "topic": "Integrity",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "When modeling an append-only financial ledger, why is deriving balances from immutable debit/credit entries preferred over only storing a mutable `balance` column?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immutable journal entries provide a full auditable trail, easier reconciliation, and protection against silent overwrite bugs (optionally paired with periodic snapshots)"
+      },
+      {
+        "id": "b",
+        "text": "Append-only tables require zero disk space"
+      },
+      {
+        "id": "c",
+        "text": "Mutable columns cannot be updated inside transactions"
+      },
+      {
+        "id": "d",
+        "text": "Balances cannot be indexed as numeric types"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Double-entry ledgers record every state transition explicitly so discrepancies can be audited and reconstructed mathematically.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5323b05a0eab7236aa8fe04d8c6a1423fd0d46d2c91e4b982fbc6c052a9cb063",
+    "is_active": true
+  }
+]

@@ -1,0 +1,662 @@
+[
+  {
+    "id": "postgresql-types-easy-001",
+    "version": 1,
+    "skill": "PostgreSQL",
+    "skill_normalized": "postgresql",
+    "secondary_skills": [],
+    "topic": "Types",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which PostgreSQL JSON type stores data in a decomposed binary form that supports indexing and faster querying?",
+    "options": [
+      {
+        "id": "a",
+        "text": "jsonb"
+      },
+      {
+        "id": "b",
+        "text": "varchar"
+      },
+      {
+        "id": "c",
+        "text": "blob"
+      },
+      {
+        "id": "d",
+        "text": "json"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "jsonb parses and stores binary JSON, enabling GIN indexes and fast containment queries.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "cdae9bdeadedd6d355a0bcee2a39dd49f56913e5c5ecfcb6d519b9701d360b71",
+    "is_active": true
+  },
+  {
+    "id": "postgresql-indexes-medium-001",
+    "version": 1,
+    "skill": "PostgreSQL",
+    "skill_normalized": "postgresql",
+    "secondary_skills": [],
+    "topic": "Indexes",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which index type is typically best suited for `jsonb` containment queries (`@>`) or array membership in PostgreSQL?",
+    "options": [
+      {
+        "id": "a",
+        "text": "BRIN index"
+      },
+      {
+        "id": "b",
+        "text": "Unique B-tree only"
+      },
+      {
+        "id": "c",
+        "text": "GIN (Generalized Inverted Index)"
+      },
+      {
+        "id": "d",
+        "text": "Hash index"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "GIN indexes efficiently map composite keys/elements inside jsonb documents and arrays.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "764177c46a17ce82d228fb408c7f6082388d7b61657e9cd656d7f5238a408bed",
+    "is_active": true
+  },
+  {
+    "id": "postgresql-operations-hard-001",
+    "version": 1,
+    "skill": "PostgreSQL",
+    "skill_normalized": "postgresql",
+    "secondary_skills": [],
+    "topic": "Operations",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does PostgreSQL require periodic `VACUUM` (autovacuum) operations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To encrypt backups"
+      },
+      {
+        "id": "b",
+        "text": "To rebuild client SDKs"
+      },
+      {
+        "id": "c",
+        "text": "To reclaim dead tuple space created by MVCC updates/deletes and prevent transaction ID wraparound"
+      },
+      {
+        "id": "d",
+        "text": "To rename tables"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "MVCC leaves obsolete row versions behind that VACUUM cleans up and marks reusable.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f8222ef8c17996c824dd62742f6e60bd92d68286106666a5a75f45d0513646d5",
+    "is_active": true
+  },
+  {
+    "id": "postgresql-sql-features-easy-001",
+    "version": 1,
+    "skill": "PostgreSQL",
+    "skill_normalized": "postgresql",
+    "secondary_skills": [],
+    "topic": "SQL Features",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does appending `RETURNING id` to an `INSERT` statement in PostgreSQL do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Resets the sequence back to 1"
+      },
+      {
+        "id": "b",
+        "text": "Exports the row to a CSV file"
+      },
+      {
+        "id": "c",
+        "text": "Rolls back the insert after printing the ID"
+      },
+      {
+        "id": "d",
+        "text": "Returns the generated `id` (or other columns) of the inserted row(s) directly in the same round trip"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`RETURNING` works on `INSERT`, `UPDATE`, and `DELETE`, saving an extra `SELECT` round trip to fetch generated keys or defaults.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "25d1bec8d59c28b90e3629ad5dd6fa88a0cbe709c1888fe48a7e62bdce0ddb62",
+    "is_active": true
+  },
+  {
+    "id": "postgresql-types-easy-002",
+    "version": 1,
+    "skill": "PostgreSQL",
+    "skill_normalized": "postgresql",
+    "secondary_skills": [],
+    "topic": "Types",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which PostgreSQL column type is best for storing exact timestamps normalized in UTC regardless of client session time zone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`INTEGER`"
+      },
+      {
+        "id": "b",
+        "text": "`TEXT`"
+      },
+      {
+        "id": "c",
+        "text": "`TIMESTAMP WITHOUT TIME ZONE`"
+      },
+      {
+        "id": "d",
+        "text": "`TIMESTAMPTZ` (`TIMESTAMP WITH TIME ZONE`)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`TIMESTAMPTZ` stores instants internally as UTC and converts them accurately to/from the client's session time zone on display/input.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "804f5cf39d8f2f2732e86b5696af207f618f7da9a9767790fbee2a1782945fcc",
+    "is_active": true
+  },
+  {
+    "id": "postgresql-indexes-easy-001",
+    "version": 1,
+    "skill": "PostgreSQL",
+    "skill_normalized": "postgresql",
+    "secondary_skills": [],
+    "topic": "Indexes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which default index type does PostgreSQL create when you run `CREATE INDEX idx ON users (email);`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "GiST"
+      },
+      {
+        "id": "b",
+        "text": "B-tree"
+      },
+      {
+        "id": "c",
+        "text": "GIN"
+      },
+      {
+        "id": "d",
+        "text": "BRIN"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "B-tree is PostgreSQL's default index type, well suited for equality and range comparisons on sortable data types.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e29b17ac21a5331036cb6431f091509e56b03823c343d3165e610e2ec169de25",
+    "is_active": true
+  },
+  {
+    "id": "postgresql-queries-easy-001",
+    "version": 1,
+    "skill": "PostgreSQL",
+    "skill_normalized": "postgresql",
+    "secondary_skills": [],
+    "topic": "Queries",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What PostgreSQL clause performs an upsert when a unique or primary key conflict occurs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`IF DUPLICATE REPLACE`"
+      },
+      {
+        "id": "b",
+        "text": "`MERGE IGNORE`"
+      },
+      {
+        "id": "c",
+        "text": "`ON CONFLICT (...) DO UPDATE`"
+      },
+      {
+        "id": "d",
+        "text": "`UPSERT INTO`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`INSERT ... ON CONFLICT (...) DO UPDATE` (or `DO NOTHING`) handles concurrent insert races atomically.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ed046902488a007430e3002b9417ce51d08491959a2b565c2ae95920f5737a34",
+    "is_active": true
+  },
+  {
+    "id": "postgresql-indexes-medium-002",
+    "version": 1,
+    "skill": "PostgreSQL",
+    "skill_normalized": "postgresql",
+    "secondary_skills": [],
+    "topic": "Indexes",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "What is a *partial index* in PostgreSQL (e.g., `CREATE INDEX ... ON jobs (created_at) WHERE status = 'pending'`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An index that only indexes a subset of rows matching the `WHERE` predicate, making it smaller, faster, and cheaper to maintain"
+      },
+      {
+        "id": "b",
+        "text": "An index that is only updated during midnight vacuum jobs"
+      },
+      {
+        "id": "c",
+        "text": "An index that only stores the first character of every string"
+      },
+      {
+        "id": "d",
+        "text": "An index shared across two separate databases"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Partial indexes shine when queries routinely target a small active subset of a huge table (e.g., unprocessed queue rows).",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1f16e0b7aa2323ae66d692585b2c498146ced2aef3f99d5edcf624568440e6a2",
+    "is_active": true
+  },
+  {
+    "id": "postgresql-cte-medium-001",
+    "version": 1,
+    "skill": "PostgreSQL",
+    "skill_normalized": "postgresql",
+    "secondary_skills": [],
+    "topic": "CTE",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In PostgreSQL 12+, how does the planner treat a non-recursive CTE (`WITH cte AS (...)`) by default?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It can inline the CTE into the main query for better optimization unless `MATERIALIZED` is specified"
+      },
+      {
+        "id": "b",
+        "text": "It always writes the CTE to a physical temp table on disk"
+      },
+      {
+        "id": "c",
+        "text": "It forbids referencing a CTE more than once"
+      },
+      {
+        "id": "d",
+        "text": "It executes CTEs inside a separate replica node"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Starting in PG 12, non-recursive CTEs referenced once without side effects are eligible for inlining, letting predicates push down.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fa193c832a6db181a8009bc90d230d7965f2124e3c179dd12566d4829d462623",
+    "is_active": true
+  },
+  {
+    "id": "postgresql-indexes-medium-003",
+    "version": 1,
+    "skill": "PostgreSQL",
+    "skill_normalized": "postgresql",
+    "secondary_skills": [],
+    "topic": "Indexes",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "For a massive append-only log table physically ordered by `created_at`, which very compact PostgreSQL index type stores min/max summaries per block range?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hash"
+      },
+      {
+        "id": "b",
+        "text": "SP-GiST"
+      },
+      {
+        "id": "c",
+        "text": "GIN"
+      },
+      {
+        "id": "d",
+        "text": "BRIN (Block Range Index)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "BRIN indexes are orders of magnitude smaller than B-trees on huge naturally correlated columns such as timestamps.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "58fce31e0da449ed71ef9dcf87c2f80fc3cd38b9a1b87916dce4ce02c6f3b283",
+    "is_active": true
+  },
+  {
+    "id": "postgresql-constraints-medium-001",
+    "version": 1,
+    "skill": "PostgreSQL",
+    "skill_normalized": "postgresql",
+    "secondary_skills": [],
+    "topic": "Constraints",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "Why is `CREATE INDEX CONCURRENTLY` used on busy production PostgreSQL tables?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It skips checking uniqueness on existing rows"
+      },
+      {
+        "id": "b",
+        "text": "It runs only inside an explicit `BEGIN ... COMMIT` block"
+      },
+      {
+        "id": "c",
+        "text": "It uses twice as many locks to finish in half the time"
+      },
+      {
+        "id": "d",
+        "text": "It builds the index without blocking concurrent `INSERT`, `UPDATE`, and `DELETE` statements on the table"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Standard `CREATE INDEX` holds a `SHARE` lock blocking writes; `CONCURRENTLY` avoids write blocking (at the cost of extra table scans and not running inside a transaction block).",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7d53b766ed9b89f7acd52e764d96f3cb2937ff6344b568342f10b56549ee67cd",
+    "is_active": true
+  },
+  {
+    "id": "postgresql-mvcc-hard-001",
+    "version": 1,
+    "skill": "PostgreSQL",
+    "skill_normalized": "postgresql",
+    "secondary_skills": [],
+    "topic": "MVCC",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What is *transaction ID wraparound* in PostgreSQL, and how does `VACUUM` prevent it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Because transaction IDs (XIDs) are 32-bit integers, old tuples must be *frozen* by `VACUUM` before wraparound makes visible rows appear to be in the future"
+      },
+      {
+        "id": "b",
+        "text": "It resets all `SERIAL` sequences to negative numbers"
+      },
+      {
+        "id": "c",
+        "text": "It occurs when a single query exceeds 100 joins"
+      },
+      {
+        "id": "d",
+        "text": "It happens when `max_connections` is exceeded"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Autovacuum runs anti-wraparound vacuums aggressively to freeze old tuple XIDs and prevent database shutdown for data protection.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9b91858e8a3b8554afd8219d00982092ac8f7358927158e62d1e7fbf6758f396",
+    "is_active": true
+  },
+  {
+    "id": "postgresql-locking-hard-001",
+    "version": 1,
+    "skill": "PostgreSQL",
+    "skill_normalized": "postgresql",
+    "secondary_skills": [],
+    "topic": "Locking",
+    "difficulty": "hard",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "What does `FOR UPDATE SKIP LOCKED` enable when implementing a PostgreSQL-backed job queue with multiple workers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It guarantees FIFO ordering across separate servers with zero contention"
+      },
+      {
+        "id": "b",
+        "text": "Each worker claims unlocked pending rows without blocking on rows currently locked by other workers"
+      },
+      {
+        "id": "c",
+        "text": "PostgreSQL automatically deletes failed jobs"
+      },
+      {
+        "id": "d",
+        "text": "Workers ignore transactions and read uncommitted rows"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`SKIP LOCKED` lets concurrent workers poll the same table safely with minimal lock contention.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b1fa153aea9900d8d3ea148a170f8b1c9f97f8fa7cf4ec5ea54bcc1fcd03cff2",
+    "is_active": true
+  },
+  {
+    "id": "postgresql-security-hard-001",
+    "version": 1,
+    "skill": "PostgreSQL",
+    "skill_normalized": "postgresql",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "What does PostgreSQL Row-Level Security (RLS) enforce?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Column-level password hashing"
+      },
+      {
+        "id": "b",
+        "text": "Per-row visibility and modification policies automatically applied to queries based on the active role or session variables (ideal for multi-tenant isolation)"
+      },
+      {
+        "id": "c",
+        "text": "Firewall rules on port 5432"
+      },
+      {
+        "id": "d",
+        "text": "TLS encryption between client and server"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "RLS policies act as implicit `WHERE` filters for `SELECT`/`UPDATE`/`DELETE` and checks for `INSERT`/`UPDATE`.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dca5eda14604b0f31ef0269940330d70728f974f08519166b4666c017a40fd98",
+    "is_active": true
+  },
+  {
+    "id": "postgresql-pooling-hard-001",
+    "version": 1,
+    "skill": "PostgreSQL",
+    "skill_normalized": "postgresql",
+    "secondary_skills": [],
+    "topic": "Pooling",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "Why is a connection pooler like PgBouncer commonly placed in front of PostgreSQL for high-concurrency web apps?",
+    "options": [
+      {
+        "id": "a",
+        "text": "PostgreSQL cannot accept TCP connections directly"
+      },
+      {
+        "id": "b",
+        "text": "PgBouncer automatically converts SQL queries into MongoDB pipelines"
+      },
+      {
+        "id": "c",
+        "text": "PostgreSQL spawns a separate OS backend process per connection, so thousands of idle connections consume excessive RAM and context-switching overhead"
+      },
+      {
+        "id": "d",
+        "text": "PostgreSQL only allows 4 concurrent transactions without PgBouncer"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Transaction pooling in PgBouncer multiplexes thousands of application connections over a small pool of active PostgreSQL backends.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "67f144db590fc78617796bb303adc8f9949f3c9ad99a2bfdbaf309521bd0dfc2",
+    "is_active": true
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "github-collaboration-easy-001",
+    "version": 1,
+    "skill": "GitHub",
+    "skill_normalized": "github",
+    "secondary_skills": [],
+    "topic": "Collaboration",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What feature lets teammates review, comment on, and approve code changes before merging?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wiki"
+      },
+      {
+        "id": "b",
+        "text": "GitHub Releases"
+      },
+      {
+        "id": "c",
+        "text": "Pull Request (PR)"
+      },
+      {
+        "id": "d",
+        "text": "GitHub Sponsors"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Pull requests centralize diffs, CI checks, and code review before merging.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "92f964b08ea9cda9fcec1d071afef94c831cc998b514ffae98f85de137a712de",
+    "is_active": true
+  },
+  {
+    "id": "github-actions-medium-001",
+    "version": 1,
+    "skill": "GitHub",
+    "skill_normalized": "github",
+    "secondary_skills": [],
+    "topic": "Actions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Where are GitHub Actions workflow YAML files stored inside a repository?",
+    "options": [
+      {
+        "id": "a",
+        "text": ".github/workflows/"
+      },
+      {
+        "id": "b",
+        "text": "src/actions/"
+      },
+      {
+        "id": "c",
+        "text": "config/ci/"
+      },
+      {
+        "id": "d",
+        "text": ".git/hooks/"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "GitHub automatically discovers workflow definitions under .github/workflows/.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "0274a5bfe01e7b7e18f6deaabafa15c10798da5b4d496e5040eb90ad1a5e5831",
+    "is_active": true
+  },
+  {
+    "id": "github-security-hard-001",
+    "version": 1,
+    "skill": "GitHub",
+    "skill_normalized": "github",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which repository setting prevents direct unreviewed pushes to `main` and requires passing CI checks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Forking"
+      },
+      {
+        "id": "b",
+        "text": "Draft releases"
+      },
+      {
+        "id": "c",
+        "text": "Repository topics"
+      },
+      {
+        "id": "d",
+        "text": "Branch protection rules / Rulesets"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Branch protection rulesets enforce PR reviews, required status checks, and push restrictions.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "893dd5f3b88b6f7e196e5bc31f498594471f9740f670516348eb8c7c829e0d42",
+    "is_active": true
+  },
+  {
+    "id": "github-security-easy-002",
+    "version": 1,
+    "skill": "GitHub",
+    "skill_normalized": "github",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does GitHub's `CODEOWNERS` file automate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Encrypting commit messages with GPG"
+      },
+      {
+        "id": "b",
+        "text": "Automatically requesting pull request reviews from designated individuals or teams when matching paths are modified"
+      },
+      {
+        "id": "c",
+        "text": "Automatic deletion of inactive repositories"
+      },
+      {
+        "id": "d",
+        "text": "Converting Markdown files to PDFs"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Placed in `.github/CODEOWNERS`, it maps file path patterns to owners who must review changes when required by branch protection rules.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c91c7e843c7fc268be9386f7a3d931ee8f133ef541fa8ebc17a09d06526ff3bc",
+    "is_active": true
+  },
+  {
+    "id": "github-collaboration-easy-003",
+    "version": 1,
+    "skill": "GitHub",
+    "skill_normalized": "github",
+    "secondary_skills": [],
+    "topic": "Collaboration",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In GitHub, what is a *fork*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A private encrypted secret inside GitHub Actions"
+      },
+      {
+        "id": "b",
+        "text": "A server-side copy of another repository under your own account or organization where you can push changes and open PRs upstream"
+      },
+      {
+        "id": "c",
+        "text": "A Git command that deletes remote tags"
+      },
+      {
+        "id": "d",
+        "text": "A local ZIP download without Git metadata"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Forking lets external contributors propose changes via pull requests without needing write access to the upstream repository.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6a170793ff2cd6e6b1227bcb3841e9fd28fd94ee27a7b3182c5dac25e607e2fb",
+    "is_active": true
+  },
+  {
+    "id": "github-actions-easy-004",
+    "version": 1,
+    "skill": "GitHub",
+    "skill_normalized": "github",
+    "secondary_skills": [],
+    "topic": "Actions",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What defines a *trigger* (`on:`) in a GitHub Actions workflow YAML file?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The maximum number of collaborators on the repo"
+      },
+      {
+        "id": "b",
+        "text": "The Docker base image used by the runner"
+      },
+      {
+        "id": "c",
+        "text": "The billing tier of the organization"
+      },
+      {
+        "id": "d",
+        "text": "The repository events (such as `push`, `pull_request`, or `schedule`) that start the workflow"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The `on:` block tells GitHub which events or cron schedules should launch the workflow.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2698b78ccb405e57ef7f92e8c41838565a2d7d47d760280514c3a7369feb6166",
+    "is_active": true
+  },
+  {
+    "id": "github-security-easy-005",
+    "version": 1,
+    "skill": "GitHub",
+    "skill_normalized": "github",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which GitHub feature alerts maintainers when dependencies listed in lockfiles have known CVEs and can open automated update PRs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dependabot"
+      },
+      {
+        "id": "b",
+        "text": "GitHub Gist"
+      },
+      {
+        "id": "c",
+        "text": "GitHub Pages"
+      },
+      {
+        "id": "d",
+        "text": "GitHub Discussions"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Dependabot monitors manifest/lockfile dependencies for known vulnerabilities and opens version-bump pull requests.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c6dbe64fda67b57b1821735cad4e7e4811dbb624aafef9ddb6016ffcf6bd7760",
+    "is_active": true
+  },
+  {
+    "id": "github-actions-medium-002",
+    "version": 1,
+    "skill": "GitHub",
+    "skill_normalized": "github",
+    "secondary_skills": [],
+    "topic": "Actions",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "How should sensitive API tokens used inside a GitHub Actions workflow be stored and referenced?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Committed directly into `.github/workflows/ci.yml`"
+      },
+      {
+        "id": "b",
+        "text": "Passed as URL query parameters in commit messages"
+      },
+      {
+        "id": "c",
+        "text": "Stored as encrypted Repository/Environment Secrets and referenced via `${{ secrets.NAME }}`"
+      },
+      {
+        "id": "d",
+        "text": "Placed in `README.md` under a private heading"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "GitHub Secrets are encrypted at rest, injected at runtime, and automatically masked in workflow logs.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "527e5a19c1cc20edb6e4305f30b2ed845d87fa39c8c42feb24af47d658cb6992",
+    "is_active": true
+  },
+  {
+    "id": "github-collaboration-medium-003",
+    "version": 1,
+    "skill": "GitHub",
+    "skill_normalized": "github",
+    "secondary_skills": [],
+    "topic": "Collaboration",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between a *Squash and merge* and a *Create a merge commit* PR merge strategy on GitHub?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Squash collapses all PR commits into a single commit on the base branch; a merge commit preserves the individual branch commits and links them with a two-parent commit"
+      },
+      {
+        "id": "b",
+        "text": "They produce identical commit graphs"
+      },
+      {
+        "id": "c",
+        "text": "Squash deletes the base branch; merge commit deletes the repository"
+      },
+      {
+        "id": "d",
+        "text": "Squash only works for forks; merge commit only works for private repos"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Squashing keeps the main branch history concise (one commit per PR), whereas merge commits preserve full branch commit granularity.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ee73917f0775c1e4946de9bc9be2f3bec19df93d9d0568de5fadb4a442f6c916",
+    "is_active": true
+  },
+  {
+    "id": "github-actions-medium-004",
+    "version": 1,
+    "skill": "GitHub",
+    "skill_normalized": "github",
+    "secondary_skills": [],
+    "topic": "Actions",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What does a `strategy.matrix` configuration enable in GitHub Actions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Restricting pushes to a single IP address"
+      },
+      {
+        "id": "b",
+        "text": "Mirroring issues to Jira automatically"
+      },
+      {
+        "id": "c",
+        "text": "Generating UML diagrams from source code"
+      },
+      {
+        "id": "d",
+        "text": "Running jobs across multiple combinations of OS, language version, or runtime parameters in parallel"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Build matrices test compatibility across versions (e.g., Python 3.11/3.12 on Ubuntu/macOS) without duplicating workflow definitions.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "18efadf76451e1ba32d8200fb2a22e26b6ed0b9693510f8b646d43e9b63fd0d9",
+    "is_active": true
+  },
+  {
+    "id": "github-security-medium-005",
+    "version": 1,
+    "skill": "GitHub",
+    "skill_normalized": "github",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of GitHub Secret Scanning with push protection?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Requiring GPG keys for reading public repositories"
+      },
+      {
+        "id": "b",
+        "text": "Compressing binary blobs inside Git LFS"
+      },
+      {
+        "id": "c",
+        "text": "Blocking commits that contain detected high-confidence credentials (such as cloud keys or tokens) before they reach the remote repository"
+      },
+      {
+        "id": "d",
+        "text": "Enforcing code formatting rules on pull requests"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Push protection stops secrets from ever entering remote history, avoiding costly retroactive rotation and history scrubbing.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "78dea781f7ea126de828ba2eb3eca7f5f256e44b53284b7a9fc5e8d493b8e8a3",
+    "is_active": true
+  },
+  {
+    "id": "github-actions-hard-002",
+    "version": 1,
+    "skill": "GitHub",
+    "skill_normalized": "github",
+    "secondary_skills": [],
+    "topic": "Actions",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why is using `pull_request_target` with an explicit checkout of the PR head commit (`ref: ${{ github.event.pull_request.head.sha }}`) dangerous?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It doubles runner minute billing rates"
+      },
+      {
+        "id": "b",
+        "text": "It runs untrusted fork code in the context of the base repository with access to write tokens and secrets"
+      },
+      {
+        "id": "c",
+        "text": "It prevents artifacts from being uploaded"
+      },
+      {
+        "id": "d",
+        "text": "It disables matrix jobs"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`pull_request_target` executes with base repo privileges; checking out and executing untrusted PR code exposes secrets and repository write permissions.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3063d655ee2f5dd6b8f1e4219f0bc49313cc97941c84a720b7a59a341eea3c1b",
+    "is_active": true
+  },
+  {
+    "id": "github-actions-hard-003",
+    "version": 1,
+    "skill": "GitHub",
+    "skill_normalized": "github",
+    "secondary_skills": [],
+    "topic": "Actions",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why should security-conscious teams pin third-party GitHub Actions to a full 40-character commit SHA instead of a mutable tag like `@v4`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mutable tags cause YAML syntax errors"
+      },
+      {
+        "id": "b",
+        "text": "Tags can be moved or hijacked to point to malicious commits, whereas a commit SHA references an immutable snapshot"
+      },
+      {
+        "id": "c",
+        "text": "Commit SHAs enable automatic self-hosting on AWS"
+      },
+      {
+        "id": "d",
+        "text": "Tags are not supported by GitHub-hosted runners"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Pinning to a commit SHA protects CI/CD pipelines from supply-chain compromise if an upstream action tag is overwritten.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ec2cbd4f40abec1d10db4ca8548e743b2cec3fda2a4189477297759681559fb6",
+    "is_active": true
+  },
+  {
+    "id": "github-actions-hard-004",
+    "version": 1,
+    "skill": "GitHub",
+    "skill_normalized": "github",
+    "secondary_skills": [],
+    "topic": "Actions",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "How does applying the `permissions:` block in a GitHub Actions workflow harden `GITHUB_TOKEN`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It gives the runner root access to the host hypervisor"
+      },
+      {
+        "id": "b",
+        "text": "It shares the token with forked repositories"
+      },
+      {
+        "id": "c",
+        "text": "It disables branch protection rules temporarily"
+      },
+      {
+        "id": "d",
+        "text": "It enforces least privilege by restricting the automatic `GITHUB_TOKEN` to only the scopes needed (e.g., `contents: read`)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Explicitly declaring minimal `permissions` prevents a compromised step or action from pushing code, altering releases, or modifying settings.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0fd0df8de90095209996e5bd4a4776b323547ad2362899b0233959f720ab57ec",
+    "is_active": true
+  },
+  {
+    "id": "github-environments-hard-005",
+    "version": 1,
+    "skill": "GitHub",
+    "skill_normalized": "github",
+    "secondary_skills": [],
+    "topic": "Environments",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In GitHub Actions, what do *Environments* (e.g., `staging`, `production`) provide beyond repository-level secrets?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scoped secrets/variables, required reviewer approval gates, wait timers, and deployment branch restrictions"
+      },
+      {
+        "id": "b",
+        "text": "Automatic DNS registration for custom domains"
+      },
+      {
+        "id": "c",
+        "text": "Built-in relational database hosting"
+      },
+      {
+        "id": "d",
+        "text": "Unlimited free GPU runners"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "GitHub Environments isolate production credentials behind approval workflows and branch rules so only authorized releases can read them.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ff4410ad59bfd88fe5ac8671d93ab4834ebf29ade2fb96b296b11aea179dcd2c",
+    "is_active": true
+  }
+]

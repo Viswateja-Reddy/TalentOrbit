@@ -1,0 +1,632 @@
+[
+  {
+    "id": "problem-solving-strategy-easy-001",
+    "version": 1,
+    "skill": "Problem Solving",
+    "skill_normalized": "problem solving",
+    "secondary_skills": [],
+    "topic": "Strategy",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Before coding an algorithm solution, what is the highest-leverage step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Copy blindly"
+      },
+      {
+        "id": "b",
+        "text": "Clarify input constraints, edge cases (empty/null/duplicates), and expected output format"
+      },
+      {
+        "id": "c",
+        "text": "Optimize assembly immediately"
+      },
+      {
+        "id": "d",
+        "text": "Skip examples"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Checking constraints early prevents wrong complexity choices and edge-case bugs.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "96aac8b1fe468dfbe908cf63fceb17a4b53f36de73745d05d681e7400e1a3c6a",
+    "is_active": true
+  },
+  {
+    "id": "problem-solving-iteration-medium-001",
+    "version": 1,
+    "skill": "Problem Solving",
+    "skill_normalized": "problem solving",
+    "secondary_skills": [],
+    "topic": "Iteration",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is starting with a simple working solution and then profiling/optimizing often effective?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It verifies correctness early and directs optimization effort to real measured bottlenecks"
+      },
+      {
+        "id": "b",
+        "text": "Optimization is impossible later"
+      },
+      {
+        "id": "c",
+        "text": "Simple code is always slow"
+      },
+      {
+        "id": "d",
+        "text": "Tests stop working"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Measure before optimizing to avoid premature complexity.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "87915e862bc8b92f064bdeeb32b1139198466e5f37f40e5fb279c27a3a05ad9b",
+    "is_active": true
+  },
+  {
+    "id": "problem-solving-verification-hard-001",
+    "version": 1,
+    "skill": "Problem Solving",
+    "skill_normalized": "problem solving",
+    "secondary_skills": [],
+    "topic": "Verification",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do you validate a solution's edge-case correctness when no debugger is attached?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assume it works if it compiles"
+      },
+      {
+        "id": "b",
+        "text": "Check only the happy path"
+      },
+      {
+        "id": "c",
+        "text": "Change variable names"
+      },
+      {
+        "id": "d",
+        "text": "Dry-run manually on boundary inputs (0, 1, duplicates, max/min, skewed structures) and trace invariants step by step"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Invariant tracing catches off-by-one and termination defects.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "dda9e0bfec2e53a7f8b3f8213d63535186d92ccbe10594175cf7a8201dfe5491",
+    "is_active": true
+  },
+  {
+    "id": "problem-solving-constraints-easy-002",
+    "version": 1,
+    "skill": "Problem Solving",
+    "skill_normalized": "problem solving",
+    "secondary_skills": [],
+    "topic": "Constraints",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When solving a coding problem with `n <= 10^5` elements, why is checking input constraints immediately critical?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It tells you whether an `O(n²)` solution will time out and whether `O(n log n)` or `O(n)` is required"
+      },
+      {
+        "id": "b",
+        "text": "Constraints tell you which variable names to use"
+      },
+      {
+        "id": "c",
+        "text": "They determine the IDE color theme"
+      },
+      {
+        "id": "d",
+        "text": "They remove edge cases automatically"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "At `n = 10^5`, `n² = 10^{10}` ops usually times out, steering you toward hash maps, sorting, or two pointers.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a1507273c22442105a668c09d95d63243a4b965d1c6470fd2efc73a6b9ba0a1d",
+    "is_active": true
+  },
+  {
+    "id": "problem-solving-edge-cases-easy-002",
+    "version": 1,
+    "skill": "Problem Solving",
+    "skill_normalized": "problem solving",
+    "secondary_skills": [],
+    "topic": "Edge Cases",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which set of boundary inputs should you check on almost every array or string algorithm?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only a sorted array of length 5"
+      },
+      {
+        "id": "b",
+        "text": "Empty input, single element, duplicates, negative values/zeros, and maximum size"
+      },
+      {
+        "id": "c",
+        "text": "Only even-length arrays"
+      },
+      {
+        "id": "d",
+        "text": "Only lowercase ASCII vowels"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Most off-by-one and null-handling bugs happen right at the boundaries.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4ad5e4335fcdba77c56f709a1f0703c71790a25671f5099f2a9d582f892ddd5b",
+    "is_active": true
+  },
+  {
+    "id": "problem-solving-data-structures-easy-002",
+    "version": 1,
+    "skill": "Problem Solving",
+    "skill_normalized": "problem solving",
+    "secondary_skills": [],
+    "topic": "Data Structures",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "You need frequent `O(1)` average-time membership checks (`x in seen`) across 100,000 items. Which data structure fits best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Unsorted list/array"
+      },
+      {
+        "id": "b",
+        "text": "Linked list"
+      },
+      {
+        "id": "c",
+        "text": "Hash set / dictionary"
+      },
+      {
+        "id": "d",
+        "text": "Stack"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Trading `O(n)` memory for `O(1)` lookups eliminates repeated linear scans.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "17433fbc94eb8c8a5449fa7b0144b7208547ac6b75c984f5a293bec56be8ae79",
+    "is_active": true
+  },
+  {
+    "id": "problem-solving-decomposition-easy-002",
+    "version": 1,
+    "skill": "Problem Solving",
+    "skill_normalized": "problem solving",
+    "secondary_skills": [],
+    "topic": "Decomposition",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When a problem has three distinct stages (parse input, compute core result, format output), what improves clarity and reduces bugs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Writing all 200 lines inside one nested loop"
+      },
+      {
+        "id": "b",
+        "text": "Optimizing micro-syntax before solving the problem"
+      },
+      {
+        "id": "c",
+        "text": "Skipping helper functions"
+      },
+      {
+        "id": "d",
+        "text": "Breaking it into small cohesive functions with clear inputs/outputs that can be reasoned about and tested independently"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Modular code limits cognitive load and makes defects trivial to locate.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "47439fcd267c04447c3d2409f35cba8638540569a4fd38baeb9e3c36fa17fef8",
+    "is_active": true
+  },
+  {
+    "id": "problem-solving-time-vs-space-medium-002",
+    "version": 1,
+    "skill": "Problem Solving",
+    "skill_normalized": "problem solving",
+    "secondary_skills": [],
+    "topic": "Time vs Space",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Memoization (top-down dynamic programming) typically improves naive exponential recursion by making what trade-off?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trading extra memory to cache subproblem results in exchange for dramatically lower runtime"
+      },
+      {
+        "id": "b",
+        "text": "Trading accuracy for speed"
+      },
+      {
+        "id": "c",
+        "text": "Trading readability for shorter variable names"
+      },
+      {
+        "id": "d",
+        "text": "Trading disk space for GPU cores"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Overlapping subproblems are computed once instead of exponentially many times.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "44e1856923093ae030bfbffc0913392752427025eef417d7897a588a8b81f564",
+    "is_active": true
+  },
+  {
+    "id": "problem-solving-two-pointers-medium-002",
+    "version": 1,
+    "skill": "Problem Solving",
+    "skill_normalized": "problem solving",
+    "secondary_skills": [],
+    "topic": "Two Pointers",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "On a *sorted* array, why can a two-pointer scan find a pair summing to `target` in `O(n)` time and `O(1)` extra space?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It hashes every pair beforehand"
+      },
+      {
+        "id": "b",
+        "text": "Moving the left pointer increases the sum and moving the right pointer decreases it monotonically, eliminating impossible pairs cleanly"
+      },
+      {
+        "id": "c",
+        "text": "Sorted arrays never contain duplicates"
+      },
+      {
+        "id": "d",
+        "text": "It uses binary search on every element"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Monotonicity lets two pointers converge in a single linear pass.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5405703d3acc0d94cb931b862f20253d9f5dde617346fdb46de3c8ead36d6fec",
+    "is_active": true
+  },
+  {
+    "id": "problem-solving-invariant-medium-002",
+    "version": 1,
+    "skill": "Problem Solving",
+    "skill_normalized": "problem solving",
+    "secondary_skills": [],
+    "topic": "Invariant",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a *loop invariant*, and why does thinking about it help solve tricky binary-search or sliding-window problems?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A global constant that never changes in the OS"
+      },
+      {
+        "id": "b",
+        "text": "A compiler optimization flag"
+      },
+      {
+        "id": "c",
+        "text": "A condition that remains true before and after every loop iteration, guaranteeing correctness and preventing off-by-one errors"
+      },
+      {
+        "id": "d",
+        "text": "A way to suppress type warnings"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "For example, keeping `target` strictly within `[lo, hi]` makes binary search boundary updates unambiguous.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1cefdb32e98278014b1ff81b6494e0925a85a38877ef647f2e0d9734a6100cc6",
+    "is_active": true
+  },
+  {
+    "id": "problem-solving-greedy-check-medium-002",
+    "version": 1,
+    "skill": "Problem Solving",
+    "skill_normalized": "problem solving",
+    "secondary_skills": [],
+    "topic": "Greedy Check",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Before trusting a greedy algorithm (making the locally best choice at each step), what must you verify?",
+    "options": [
+      {
+        "id": "a",
+        "text": "That it runs in `O(n²)` time"
+      },
+      {
+        "id": "b",
+        "text": "That the code is under 10 lines"
+      },
+      {
+        "id": "c",
+        "text": "That inputs are always strings"
+      },
+      {
+        "id": "d",
+        "text": "That local optimality leads to a global optimum (counterexample check, e.g., coin change `{1, 3, 4}` for target `6`)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Greedy solutions are fast and elegant when valid, yet fail silently on problems requiring DP.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c7db5a79201c7a33af9995076ffc1f4390a7cddc6a365c53f87e7b2f02086c10",
+    "is_active": true
+  },
+  {
+    "id": "problem-solving-graph-modeling-hard-002",
+    "version": 1,
+    "skill": "Problem Solving",
+    "skill_normalized": "problem solving",
+    "secondary_skills": [],
+    "topic": "Graph Modeling",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Many non-obvious problems (shortest word-ladder transform, task dependency ordering, currency arbitrage) become straightforward once recognized as what?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Graph problems (BFS for unweighted shortest path, topological sort for DAG dependencies, cycle detection for arbitrage)"
+      },
+      {
+        "id": "b",
+        "text": "Regular expression matching"
+      },
+      {
+        "id": "c",
+        "text": "Linear regression"
+      },
+      {
+        "id": "d",
+        "text": "CSV pivoting"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Reframing domain rules as nodes, edges, and weights unlocks battle-tested graph algorithms.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7b11216ef553443c6558f1835980ba3402526568a8eb14ead66f9e5c382bfc54",
+    "is_active": true
+  },
+  {
+    "id": "problem-solving-amortized-cost-hard-002",
+    "version": 1,
+    "skill": "Problem Solving",
+    "skill_normalized": "problem solving",
+    "secondary_skills": [],
+    "topic": "Amortized Cost",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is appending to a dynamic array (e.g., Python `list` or C++ `vector` with doubling capacity) considered `O(1)` *amortized* even though resizing occasionally takes `O(n)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Resizing happens on every single append"
+      },
+      {
+        "id": "b",
+        "text": "Doubling capacity ensures expensive `O(n)` copies occur exponentially rarely, averaging constant work per insertion across `n` appends"
+      },
+      {
+        "id": "c",
+        "text": "OS virtual memory skips copying"
+      },
+      {
+        "id": "d",
+        "text": "Lists only store pointers to integers"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Amortized analysis captures true aggregate performance over sequences of operations.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2dc82bd5a806512edae41c34e41cea26df6170ffc54a9bb7f68ffe963378638e",
+    "is_active": true
+  },
+  {
+    "id": "problem-solving-state-compression-hard-002",
+    "version": 1,
+    "skill": "Problem Solving",
+    "skill_normalized": "problem solving",
+    "secondary_skills": [],
+    "topic": "State Compression",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In dynamic programming where `dp[i]` depends only on `dp[i-1]` and `dp[i-2]`, what optimization preserves exact output and runtime while shrinking space complexity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deleting half the input"
+      },
+      {
+        "id": "b",
+        "text": "Switching from iteration to deep recursion"
+      },
+      {
+        "id": "c",
+        "text": "Rolling variables keeping only the last two states reduces space from `O(n)` to `O(1)`"
+      },
+      {
+        "id": "d",
+        "text": "Sorting the DP table"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Notice when you still need to reconstruct the full path, keeping parent pointers or the table is required.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "559c1c545a2190d292e577d3fec0835ddfbe91272d55055d063b5dd6506951eb",
+    "is_active": true
+  },
+  {
+    "id": "problem-solving-binary-search-answer-hard-002",
+    "version": 1,
+    "skill": "Problem Solving",
+    "skill_normalized": "problem solving",
+    "secondary_skills": [],
+    "topic": "Binary Search Answer",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When can you apply 'binary search on the answer' (e.g., minimum ship capacity to deliver packages in `D` days)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only when the input array is unsorted"
+      },
+      {
+        "id": "b",
+        "text": "Only for finding exact string matches"
+      },
+      {
+        "id": "c",
+        "text": "Whenever the output is a floating-point matrix"
+      },
+      {
+        "id": "d",
+        "text": "Whenever feasibility is *monotonic* — if capacity `X` works, every larger capacity `> X` also works"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Searching the monotonic answer space reduces hard optimization problems to simple yes/no feasibility checks.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3942bcccdc8b1a416a33c30954747c30b25231bc4c709a0883435adb36cb1474",
+    "is_active": true
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "http-methods-easy-001",
+    "version": 1,
+    "skill": "HTTP",
+    "skill_normalized": "http",
+    "secondary_skills": [],
+    "topic": "Methods",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which HTTP status code indicates a resource was successfully created?",
+    "options": [
+      {
+        "id": "a",
+        "text": "201 Created"
+      },
+      {
+        "id": "b",
+        "text": "204 No Content"
+      },
+      {
+        "id": "c",
+        "text": "302 Found"
+      },
+      {
+        "id": "d",
+        "text": "200 OK"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "201 Created confirms creation of one or more new resources.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "763a354c086a4ea5e72ebf8edfb1f8553debe26070d2d2a6115055f565bca62c",
+    "is_active": true
+  },
+  {
+    "id": "http-semantics-medium-001",
+    "version": 1,
+    "skill": "HTTP",
+    "skill_normalized": "http",
+    "secondary_skills": [],
+    "topic": "Semantics",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which pair of HTTP methods are defined as *idempotent*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "POST and CONNECT"
+      },
+      {
+        "id": "b",
+        "text": "GET and POST"
+      },
+      {
+        "id": "c",
+        "text": "POST and PATCH"
+      },
+      {
+        "id": "d",
+        "text": "PUT and DELETE"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Repeating identical PUT or DELETE requests leaves server state the same as executing once.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "5389e6e8df92ea315cee330de84b982d0db3013b437608bf3656cf2945f78917",
+    "is_active": true
+  },
+  {
+    "id": "http-caching-hard-001",
+    "version": 1,
+    "skill": "HTTP",
+    "skill_normalized": "http",
+    "secondary_skills": [],
+    "topic": "Caching",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does the `ETag` / `If-None-Match` mechanism save bandwidth?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables TLS"
+      },
+      {
+        "id": "b",
+        "text": "It encrypts cookies"
+      },
+      {
+        "id": "c",
+        "text": "Server returns 304 Not Modified without a body when the client's cached ETag still matches"
+      },
+      {
+        "id": "d",
+        "text": "It merges CSS files"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Conditional requests validate cache freshness without retransmitting unchanged payloads.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "06ad35c641a93167223cb796842484afcbffe9accb1c6ea0e6630f2d84f15861",
+    "is_active": true
+  },
+  {
+    "id": "http-status-codes-easy-001",
+    "version": 1,
+    "skill": "HTTP",
+    "skill_normalized": "http",
+    "secondary_skills": [],
+    "topic": "Status Codes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which HTTP status code indicates a resource was *permanently* moved to a new URL?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`404 Not Found`"
+      },
+      {
+        "id": "b",
+        "text": "`302 Found`"
+      },
+      {
+        "id": "c",
+        "text": "`301 Moved Permanently`"
+      },
+      {
+        "id": "d",
+        "text": "`304 Not Modified`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`301` signals permanent relocation (clients/search engines update links); `302`/`307` are temporary redirects.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5ee74bb6438ed20fb4dc09dbd19273c78c3723b174037d0dbb2ecc20d3a35df8",
+    "is_active": true
+  },
+  {
+    "id": "http-headers-easy-001",
+    "version": 1,
+    "skill": "HTTP",
+    "skill_normalized": "http",
+    "secondary_skills": [],
+    "topic": "Headers",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which HTTP request header tells the server which media types (e.g., `application/json`) the client prefers to receive?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`Content-Type`"
+      },
+      {
+        "id": "b",
+        "text": "`Origin`"
+      },
+      {
+        "id": "c",
+        "text": "`Accept`"
+      },
+      {
+        "id": "d",
+        "text": "`Host`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`Accept` expresses content negotiation preferences for the response; `Content-Type` describes the body actually sent.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fb7fb6abadd3bd60365f7053eb698309ad6ce2acf2828012c7269a80a809136b",
+    "is_active": true
+  },
+  {
+    "id": "http-status-codes-easy-002",
+    "version": 1,
+    "skill": "HTTP",
+    "skill_normalized": "http",
+    "secondary_skills": [],
+    "topic": "Status Codes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the key semantic difference between HTTP `401 Unauthorized` and `403 Forbidden`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`401` means authentication is missing/invalid; `403` means the client is authenticated but lacks permission"
+      },
+      {
+        "id": "b",
+        "text": "`403` asks the browser to retry immediately"
+      },
+      {
+        "id": "c",
+        "text": "`401` is for server crashes; `403` is for missing URLs"
+      },
+      {
+        "id": "d",
+        "text": "They are completely interchangeable in RFC 9110"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Think of `401` as 'Who are you?' (unauthenticated) and `403` as 'I know who you are, but you can't access this.'",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c6c94c2ddce2fe7f85ed0f94b5f59626754d9a4c16e0a1ee86691dfd1b673fbf",
+    "is_active": true
+  },
+  {
+    "id": "http-methods-easy-002",
+    "version": 1,
+    "skill": "HTTP",
+    "skill_normalized": "http",
+    "secondary_skills": [],
+    "topic": "Methods",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which HTTP method retrieves *only* the response headers of a resource without transferring its body?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`TRACE`"
+      },
+      {
+        "id": "b",
+        "text": "`OPTIONS`"
+      },
+      {
+        "id": "c",
+        "text": "`GET`"
+      },
+      {
+        "id": "d",
+        "text": "`HEAD`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`HEAD` is identical to `GET` except the server omits the message body—handy for checking `Content-Length` or `ETag`.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bf59916ba95ac1c55513ea1fa184eb4fdae877425ee6498c71f16e02a8311e30",
+    "is_active": true
+  },
+  {
+    "id": "http-caching-medium-001",
+    "version": 1,
+    "skill": "HTTP",
+    "skill_normalized": "http",
+    "secondary_skills": [],
+    "topic": "Caching",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the HTTP response header `Cache-Control: public, max-age=31536000, immutable` tell browsers and CDNs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Never store the response on disk"
+      },
+      {
+        "id": "b",
+        "text": "Revalidate with the origin on every page load"
+      },
+      {
+        "id": "c",
+        "text": "The response can be cached by shared caches and browsers for 1 year and will not change, so skip revalidation while fresh"
+      },
+      {
+        "id": "d",
+        "text": "Cache the response for 1 second only"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "This is ideal for fingerprinted static assets (e.g., `app.8f3a1c.js`).",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "91633e49f2eb2a1a9246df4c1b38374bb5f06f25d557269cdf620706345944f9",
+    "is_active": true
+  },
+  {
+    "id": "http-protocols-medium-001",
+    "version": 1,
+    "skill": "HTTP",
+    "skill_normalized": "http",
+    "secondary_skills": [],
+    "topic": "Protocols",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "What key transport improvement did HTTP/2 introduce to solve HTTP/1.1 application-layer head-of-line blocking?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multiplexing multiple independent request/response streams concurrently over a single TCP connection"
+      },
+      {
+        "id": "b",
+        "text": "Opening a new TCP connection for every single image"
+      },
+      {
+        "id": "c",
+        "text": "Removing TLS encryption"
+      },
+      {
+        "id": "d",
+        "text": "Disabling header compression"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "HTTP/2 also introduced binary framing and HPACK header compression.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "726e88fbc547963853f80cfa47802f3026a2a0da753a123f13028bcded8d170f",
+    "is_active": true
+  },
+  {
+    "id": "http-cors-medium-001",
+    "version": 1,
+    "skill": "HTTP",
+    "skill_normalized": "http",
+    "secondary_skills": [],
+    "topic": "CORS",
+    "difficulty": "medium",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "When does a browser send an HTTP `OPTIONS` *CORS preflight* request before executing a cross-origin `fetch()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only when the server returns HTTP 500"
+      },
+      {
+        "id": "b",
+        "text": "Never for `POST` requests"
+      },
+      {
+        "id": "c",
+        "text": "Only for same-origin `GET` requests"
+      },
+      {
+        "id": "d",
+        "text": "When the request is not a 'simple' request—for example, using `PUT`/`DELETE`, custom headers like `Authorization`, or `Content-Type: application/json`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Preflights verify the server explicitly permits the method and headers before sending the actual request.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ed27aa565314ee8c34034c5097285e25069bb920618667b85ee7de9fb48543b6",
+    "is_active": true
+  },
+  {
+    "id": "http-cookies-medium-001",
+    "version": 1,
+    "skill": "HTTP",
+    "skill_normalized": "http",
+    "secondary_skills": [],
+    "topic": "Cookies",
+    "difficulty": "medium",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "Which `Set-Cookie` attribute prevents client-side JavaScript (`document.cookie`) from reading a session cookie, mitigating XSS token theft?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`Max-Age`"
+      },
+      {
+        "id": "b",
+        "text": "`HttpOnly`"
+      },
+      {
+        "id": "c",
+        "text": "`Secure`"
+      },
+      {
+        "id": "d",
+        "text": "`SameSite=None`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`Secure` restricts sending over HTTPS only; `HttpOnly` hides the cookie from JavaScript; `SameSite` helps defend against CSRF.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b592f01582e654caf9976fe123018435a393eb2d0a4126dca1b823c87f12794c",
+    "is_active": true
+  },
+  {
+    "id": "http-protocols-hard-001",
+    "version": 1,
+    "skill": "HTTP",
+    "skill_normalized": "http",
+    "secondary_skills": [],
+    "topic": "Protocols",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "Why does HTTP/3 run over QUIC (UDP) instead of TCP?",
+    "options": [
+      {
+        "id": "a",
+        "text": "UDP guarantees zero packet loss without retransmission"
+      },
+      {
+        "id": "b",
+        "text": "HTTP/3 removes all status codes"
+      },
+      {
+        "id": "c",
+        "text": "TCP cannot carry TLS 1.3"
+      },
+      {
+        "id": "d",
+        "text": "TCP still suffers from *transport-layer* head-of-line blocking when a single packet drops, delaying all multiplexed HTTP/2 streams; QUIC isolates packet loss per stream and enables faster handshakes (0-RTT/1-RTT)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "QUIC builds encryption (TLS 1.3), congestion control, and independent streams directly over UDP, plus connection migration across Wi-Fi/cellular.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2c3108101449e4bae2188ab49353277cf8334f67af8ddeda3ad4f4a57c539d3e",
+    "is_active": true
+  },
+  {
+    "id": "http-security-hard-001",
+    "version": 1,
+    "skill": "HTTP",
+    "skill_normalized": "http",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "What does the `Strict-Transport-Security` (HSTS) response header protect users against?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SQL injection inside URL query parameters"
+      },
+      {
+        "id": "b",
+        "text": "Protocol downgrade and SSL-stripping attacks by instructing browsers to interact with the domain exclusively over HTTPS for the specified `max-age`"
+      },
+      {
+        "id": "c",
+        "text": "Weak bcrypt hashing on the server"
+      },
+      {
+        "id": "d",
+        "text": "DDoS traffic exceeding 100 Gbps"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "With HSTS cached, browsers automatically rewrite `http://` navigations to `https://` before packets leave the device.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "98639313842d5c247709b74e9127cd7d154a673cfefbc53f5c146bc795ea35cf",
+    "is_active": true
+  },
+  {
+    "id": "http-caching-hard-002",
+    "version": 1,
+    "skill": "HTTP",
+    "skill_normalized": "http",
+    "secondary_skills": [],
+    "topic": "Caching",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "If a server returns `Vary: Accept-Encoding, Origin`, what must a shared CDN cache do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strip `Accept-Encoding` and `Origin` from all responses"
+      },
+      {
+        "id": "b",
+        "text": "Key cached responses separately by the request's `Accept-Encoding` and `Origin` header values so a gzip or cross-origin response isn't served to an incompatible client"
+      },
+      {
+        "id": "c",
+        "text": "Forward every request to a WebSocket"
+      },
+      {
+        "id": "d",
+        "text": "Refuse to cache any response with status 200"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Overly broad `Vary` headers (like `Vary: User-Agent`) fragment caches and tank cache-hit ratios.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "00c18116622d769ddaa4adff530ad97a89d8adcc538558521eb61dac9c6810df",
+    "is_active": true
+  },
+  {
+    "id": "http-streaming-hard-001",
+    "version": 1,
+    "skill": "HTTP",
+    "skill_normalized": "http",
+    "secondary_skills": [],
+    "topic": "Streaming",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of HTTP `Transfer-Encoding: chunked` in HTTP/1.1?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It limits responses to 1 KB per request"
+      },
+      {
+        "id": "b",
+        "text": "It allows a server to stream a response body whose total byte length (`Content-Length`) is not known upfront"
+      },
+      {
+        "id": "c",
+        "text": "It splits JSON responses into encrypted UDP packets"
+      },
+      {
+        "id": "d",
+        "text": "It compresses binary images into Base64"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Each chunk carries its hex length prefix, terminated by a zero-length chunk.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f022f6c2d17a2345e8989ec9ea534d43e0f64b146ff23a5c4df49b75c7acb0c2",
+    "is_active": true
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "id": "react-native-core-easy-001",
+    "version": 1,
+    "skill": "React Native",
+    "skill_normalized": "react native",
+    "secondary_skills": [],
+    "topic": "Core",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which React Native component displays scrollable text content?",
+    "options": [
+      {
+        "id": "a",
+        "text": "<p>"
+      },
+      {
+        "id": "b",
+        "text": "<label>"
+      },
+      {
+        "id": "c",
+        "text": "<div>"
+      },
+      {
+        "id": "d",
+        "text": "<Text>"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "React Native requires text strings to be wrapped inside <Text> rather than HTML tags.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "6676c720bf562db09e2ae474c880028dd167f53105e477796d1b669a1403c8c2",
+    "is_active": true
+  },
+  {
+    "id": "react-native-lists-medium-001",
+    "version": 1,
+    "skill": "React Native",
+    "skill_normalized": "react native",
+    "secondary_skills": [],
+    "topic": "Lists",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `FlatList` preferred over mapping a huge array inside `ScrollView`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ScrollView disables touch events"
+      },
+      {
+        "id": "b",
+        "text": "FlatList renders and recycles only items near the viewport (virtualization)"
+      },
+      {
+        "id": "c",
+        "text": "ScrollView cannot scroll vertically"
+      },
+      {
+        "id": "d",
+        "text": "FlatList compiles to SQL"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Virtualization keeps memory and frame times low for long mobile lists.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "346818b8b29f70151ec61bb3e220af3442cc5986398098c662390f7d53ab7819",
+    "is_active": true
+  },
+  {
+    "id": "react-native-architecture-hard-001",
+    "version": 1,
+    "skill": "React Native",
+    "skill_normalized": "react native",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What key bottleneck of the legacy React Native Bridge does JSI (JavaScript Interface) address?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CSS syntax"
+      },
+      {
+        "id": "b",
+        "text": "Eliminating asynchronous JSON serialization by allowing direct C++ host-object calls"
+      },
+      {
+        "id": "c",
+        "text": "Removing React hooks"
+      },
+      {
+        "id": "d",
+        "text": "Disabling Android builds"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "JSI enables synchronous and lower-overhead communication between JS and native modules.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "45824d41ec1b7b7cccff164d9f8cc94fc5eed7f27ab0a0eefee34e8763911b06",
+    "is_active": true
+  },
+  {
+    "id": "react-native-components-easy-001",
+    "version": 1,
+    "skill": "React Native",
+    "skill_normalized": "react native",
+    "secondary_skills": [],
+    "topic": "Components",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which core React Native component serves as the fundamental container equivalent to a web `<div>` for layout using Flexbox?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`<Box>`"
+      },
+      {
+        "id": "b",
+        "text": "`<Div>`"
+      },
+      {
+        "id": "c",
+        "text": "`<View>`"
+      },
+      {
+        "id": "d",
+        "text": "`<Panel>`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`<View>` maps to native platform container views (`UIView` on iOS, `android.view.ViewGroup` on Android).",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1ffa1ed26eb4ffd1851abbcc850825eca5410f9adf085560f3db1905508edf3c",
+    "is_active": true
+  },
+  {
+    "id": "react-native-styling-easy-001",
+    "version": 1,
+    "skill": "React Native",
+    "skill_normalized": "react native",
+    "secondary_skills": [],
+    "topic": "Styling",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the default `flexDirection` of a `<View>` in React Native (unlike web CSS)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`row-reverse`"
+      },
+      {
+        "id": "b",
+        "text": "`inline`"
+      },
+      {
+        "id": "c",
+        "text": "`row`"
+      },
+      {
+        "id": "d",
+        "text": "`column`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "React Native defaults to vertical stacking (`column`) to suit mobile portrait screens.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0ed47935d593fa203b28afe6d605c63d0d6dab48f2b657edbc123852d16deb78",
+    "is_active": true
+  },
+  {
+    "id": "react-native-input-easy-001",
+    "version": 1,
+    "skill": "React Native",
+    "skill_normalized": "react native",
+    "secondary_skills": [],
+    "topic": "Input",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which core React Native component handles user touch feedback such as taps with customizable pressed styling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`<Pressable>`"
+      },
+      {
+        "id": "b",
+        "text": "`<ButtonDiv>`"
+      },
+      {
+        "id": "c",
+        "text": "`<Anchor>`"
+      },
+      {
+        "id": "d",
+        "text": "`<ClickArea>`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`<Pressable>` is the modern flexible touch component replacing legacy `TouchableOpacity`/`TouchableHighlight` in many cases.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "138610e49c463a405c7ce5f402b8ab079d1708ca0be7824cd1d5b3626b29c565",
+    "is_active": true
+  },
+  {
+    "id": "react-native-platform-api-easy-001",
+    "version": 1,
+    "skill": "React Native",
+    "skill_normalized": "react native",
+    "secondary_skills": [],
+    "topic": "Platform API",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do you conditionally run iOS-specific or Android-specific logic in React Native JavaScript code?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`Platform.OS` or `Platform.select({ ios: ..., android: ... })`"
+      },
+      {
+        "id": "b",
+        "text": "`process.platform === 'iphone'`"
+      },
+      {
+        "id": "c",
+        "text": "`window.navigator.os`"
+      },
+      {
+        "id": "d",
+        "text": "`device.kernel()`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "You can also use platform-specific file extensions like `Component.ios.tsx` and `Component.android.tsx`.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "93d7d0c8f0175995099d37428ba7f9d4ccd3394be15d95dbb024f743c36072e4",
+    "is_active": true
+  },
+  {
+    "id": "react-native-layout-medium-001",
+    "version": 1,
+    "skill": "React Native",
+    "skill_normalized": "react native",
+    "secondary_skills": [],
+    "topic": "Layout",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "Why should screens wrap top-level UI inside a safe-area container (e.g., `react-native-safe-area-context`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To double the frame rate of animations"
+      },
+      {
+        "id": "b",
+        "text": "To encrypt network requests on Wi-Fi"
+      },
+      {
+        "id": "c",
+        "text": "To prevent content from overlapping device notches, Dynamic Islands, rounded corners, and home indicator bars"
+      },
+      {
+        "id": "d",
+        "text": "To disable scrolling on Android"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Safe-area insets adapt dynamically across device models and orientations.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "43df065d7c67ff19fbe195b341a6890347d9580bef0c219d91ee627afc1cb1f4",
+    "is_active": true
+  },
+  {
+    "id": "react-native-performance-medium-001",
+    "version": 1,
+    "skill": "React Native",
+    "skill_normalized": "react native",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "In `FlatList`, what does the `keyExtractor` prop provide?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The font family for list text"
+      },
+      {
+        "id": "b",
+        "text": "A stable unique string key per item so React can recycle and reconcile list rows accurately without reordering bugs"
+      },
+      {
+        "id": "c",
+        "text": "An AES encryption key for local storage"
+      },
+      {
+        "id": "d",
+        "text": "A SQL primary key generator"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Avoid using array indexes as keys for dynamic lists that insert, reorder, or filter items.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cae304d87788617bc2cf59db6f8f1db3ba9fd7afed7b05965f945b8f92c7c20b",
+    "is_active": true
+  },
+  {
+    "id": "react-native-animations-medium-001",
+    "version": 1,
+    "skill": "React Native",
+    "skill_normalized": "react native",
+    "secondary_skills": [],
+    "topic": "Animations",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "Why does `react-native-reanimated` (or `useNativeDriver: true` with `Animated`) produce smoother 60/120 fps animations than updating React state on every frame?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It skips rendering pixels to the screen"
+      },
+      {
+        "id": "b",
+        "text": "It pauses garbage collection permanently"
+      },
+      {
+        "id": "c",
+        "text": "Animation updates execute directly on the UI/native thread without stalling behind heavy JavaScript thread work"
+      },
+      {
+        "id": "d",
+        "text": "It replaces CSS with WebAssembly"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Keeping frame-by-frame transforms on the UI thread prevents jank even if the JS thread is busy.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9b2d13735bcef220bace701bc037b69c211d0970a9b9aeb9347667e6e2dfd21d",
+    "is_active": true
+  },
+  {
+    "id": "react-native-js-engine-medium-001",
+    "version": 1,
+    "skill": "React Native",
+    "skill_normalized": "react native",
+    "secondary_skills": [],
+    "topic": "JS Engine",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *Hermes* in the React Native ecosystem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An iOS simulator replacement"
+      },
+      {
+        "id": "b",
+        "text": "A visual drag-and-drop UI designer"
+      },
+      {
+        "id": "c",
+        "text": "A cloud push notification service"
+      },
+      {
+        "id": "d",
+        "text": "A lightweight JavaScript engine optimized for React Native that precompiles JS to bytecode to reduce app startup time, memory usage, and bundle size"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Hermes is enabled by default in modern React Native releases.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4dbeacd7a6e135f5d930069fe96899bee01c835840a6cedafe555c4aa63ebe93",
+    "is_active": true
+  },
+  {
+    "id": "react-native-new-architecture-hard-001",
+    "version": 1,
+    "skill": "React Native",
+    "skill_normalized": "react native",
+    "secondary_skills": [],
+    "topic": "New Architecture",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "In React Native's New Architecture, what is *Fabric*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The modern native rendering system that enables synchronous layout communication, concurrent React features, and reduced serialization overhead via JSI"
+      },
+      {
+        "id": "b",
+        "text": "An App Store deployment CLI"
+      },
+      {
+        "id": "c",
+        "text": "A CSS-in-JS preprocessor"
+      },
+      {
+        "id": "d",
+        "text": "A crash reporting SDK"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Fabric (renderer) + TurboModules (lazy native modules) + JSI replace the asynchronous JSON-serialized legacy bridge.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a7fe74df460e3b0deb45b5fed3557e9f72938432c08b84b7597392db99768343",
+    "is_active": true
+  },
+  {
+    "id": "react-native-new-architecture-hard-002",
+    "version": 1,
+    "skill": "React Native",
+    "skill_normalized": "react native",
+    "secondary_skills": [],
+    "topic": "New Architecture",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "How do *TurboModules* improve startup performance over legacy React Native NativeModules?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They cache API responses in the OS kernel"
+      },
+      {
+        "id": "b",
+        "text": "They remove the JS engine completely"
+      },
+      {
+        "id": "c",
+        "text": "They load native modules lazily on demand (instead of initializing all of them at app launch) and expose strongly typed synchronous/async calls via JSI"
+      },
+      {
+        "id": "d",
+        "text": "They compile native Kotlin/Swift into HTML5"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Lazy initialization cuts time-to-interactive significantly in large apps with many native SDKs.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "68a574eb0829010dd352dc43e6617240ee3b81854f8c7810c5805ad4cd0d60d6",
+    "is_active": true
+  },
+  {
+    "id": "react-native-memory-hard-001",
+    "version": 1,
+    "skill": "React Native",
+    "skill_normalized": "react native",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What common mistake causes flickering or poor scroll performance when rendering hundreds of heavy images inside a React Native `FlatList`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using `keyExtractor` with unique IDs"
+      },
+      {
+        "id": "b",
+        "text": "Enabling Hermes"
+      },
+      {
+        "id": "c",
+        "text": "Setting `removeClippedSubviews` on Android"
+      },
+      {
+        "id": "d",
+        "text": "Passing unstable inline objects/callbacks without memoization, omitting proper image caching/sizing, or rendering overly deep unvirtualized subtrees"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Memoize row components (`React.memo`), provide `getItemLayout` for fixed-height rows, and use optimized image components (`expo-image` / FastImage).",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b6958e18338fe976c6d7048666fa2fada717cf3f3b53b752f5b65ab6adac5801",
+    "is_active": true
+  },
+  {
+    "id": "react-native-security-hard-001",
+    "version": 1,
+    "skill": "React Native",
+    "skill_normalized": "react native",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "Why should sensitive credentials (like refresh tokens) be stored using Keychain (iOS) / Keystore (Android) via libraries like `react-native-keychain` or `expo-secure-store` instead of `AsyncStorage`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keychain stores secrets in public cloud buckets"
+      },
+      {
+        "id": "b",
+        "text": "`AsyncStorage` is unencrypted plaintext storage on disk, whereas Keychain/Keystore provide hardware-backed encrypted storage"
+      },
+      {
+        "id": "c",
+        "text": "`AsyncStorage` cannot store strings longer than 10 characters"
+      },
+      {
+        "id": "d",
+        "text": "`AsyncStorage` deletes data whenever the screen locks"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Never store auth tokens, PINs, or API secrets in unencrypted `AsyncStorage`.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5f6abad4b22fb6e63321a3b5e55acd1388dec2558015f8cae7e08be2b4ffb638",
+    "is_active": true
+  }
+]

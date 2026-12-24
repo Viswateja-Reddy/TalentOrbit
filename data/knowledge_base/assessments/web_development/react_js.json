@@ -1,0 +1,1937 @@
+[
+  {
+    "id": "react-js-jsx-easy-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "JSX",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why must every sibling element rendered via `Array.map()` in React include a stable `key` prop?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To help React's reconciliation identify which items changed, were added, or were removed"
+      },
+      {
+        "id": "b",
+        "text": "To encrypt component props"
+      },
+      {
+        "id": "c",
+        "text": "To enable TypeScript compilation"
+      },
+      {
+        "id": "d",
+        "text": "To apply CSS flexbox automatically"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Stable keys allow React to match virtual DOM elements accurately across renders instead of re-creating DOM nodes unnecessarily.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "85470b7a864adace9887f5b928afcf31cb6d22f12102dc0e1746f7ed8b141532",
+    "is_active": true
+  },
+  {
+    "id": "react-js-state-easy-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "State",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should React state objects and arrays be updated immutably rather than mutated in place?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immutable updates disable CSS transitions"
+      },
+      {
+        "id": "b",
+        "text": "useState only stores strings"
+      },
+      {
+        "id": "c",
+        "text": "JavaScript forbids mutating arrays"
+      },
+      {
+        "id": "d",
+        "text": "React checks reference identity (Object.is) to detect state changes and trigger re-renders"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Mutating an existing object keeps the same reference, so React may skip re-rendering.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f9a768949f7fc84a3487c50d179c2343353698151ffb96036093106121e27aa7",
+    "is_active": true
+  },
+  {
+    "id": "react-js-props-easy-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Props",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the direction of data flow between React components via props?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bidirectional like two-way binding by default"
+      },
+      {
+        "id": "b",
+        "text": "Bottom-up from child to parent"
+      },
+      {
+        "id": "c",
+        "text": "Unidirectional top-down from parent to child"
+      },
+      {
+        "id": "d",
+        "text": "Random peer-to-peer"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Props flow downward from parent to child; children notify parents by invoking callback props.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "14688a7195f03186c7521c2686b75aec03ea235d07faae3c131ac530fe5d386f",
+    "is_active": true
+  },
+  {
+    "id": "react-js-hooks-medium-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Hooks",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of returning a cleanup function from `useEffect`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To return JSX to the DOM"
+      },
+      {
+        "id": "b",
+        "text": "To cancel subscriptions, timers, or event listeners before re-running the effect or unmounting"
+      },
+      {
+        "id": "c",
+        "text": "To pause state updates permanently"
+      },
+      {
+        "id": "d",
+        "text": "To convert the effect to a synchronous constructor"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "React invokes the cleanup function prior to the next effect run and when the component unmounts to prevent leaks.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "661c0e8bb28d157787c91ad79ea68150c0b32ead08d41cfe2adb45f80ead07bf",
+    "is_active": true
+  },
+  {
+    "id": "react-js-hooks-medium-002",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Hooks",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "When updating state based on the previous state inside a loop or async callback, which form is safest?",
+    "options": [
+      {
+        "id": "a",
+        "text": "setCount(prev => prev + 1)"
+      },
+      {
+        "id": "b",
+        "text": "count = count + 1"
+      },
+      {
+        "id": "c",
+        "text": "useEffect(() => setCount(count))"
+      },
+      {
+        "id": "d",
+        "text": "setCount(count + 1)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "The functional updater receives the latest queued state value, avoiding stale closure bugs.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ef6a11d188508f456a1738f52d71d13ea4be031387e0532739555e1acac61251",
+    "is_active": true
+  },
+  {
+    "id": "react-js-refs-medium-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Refs",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `useRef` differ from `useState` when `.current` is updated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "useRef resets to null on every render"
+      },
+      {
+        "id": "b",
+        "text": "useRef can only store DOM nodes"
+      },
+      {
+        "id": "c",
+        "text": "Updating ref.current triggers an immediate re-render"
+      },
+      {
+        "id": "d",
+        "text": "Updating ref.current persists across renders without triggering a re-render"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Mutable refs hold values across renders without scheduling component re-renders.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "8d8e7aa5c51c6b0daf1fa084d45d50ab5c93da1a8bbf79dbd46776f30e73e0ef",
+    "is_active": true
+  },
+  {
+    "id": "react-js-performance-hard-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When is `useMemo` most likely to provide a real benefit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Making API calls inside render"
+      },
+      {
+        "id": "b",
+        "text": "Wrapping every string concatenation"
+      },
+      {
+        "id": "c",
+        "text": "Memoizing an expensive pure computation whose inputs rarely change across re-renders"
+      },
+      {
+        "id": "d",
+        "text": "Replacing all useState hooks"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "useMemo adds comparison overhead, so it pays off mainly for costly computations or preserving referential equality for memoized children.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "9077b9b5f3be368a51ffb8bf966168e0f0daaffaed3a430d1c9deebbde4aa0c2",
+    "is_active": true
+  },
+  {
+    "id": "react-js-context-hard-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Context",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a common performance pitfall of placing frequently changing values into a single top-level React Context?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Context values cannot hold numbers"
+      },
+      {
+        "id": "b",
+        "text": "Every consumer subscribed to that context re-renders whenever the provider value reference changes"
+      },
+      {
+        "id": "c",
+        "text": "Context disables StrictMode"
+      },
+      {
+        "id": "d",
+        "text": "Context only works in class components"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Splitting contexts by update frequency or memoizing value objects reduces unnecessary consumer re-renders.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f72e0b39258708ffb2bff3ee4ca09d81e465cb1164e9f4341fba5a63fabc9700",
+    "is_active": true
+  },
+  {
+    "id": "react-js-forms-medium-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Forms",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In React, what defines a controlled input component?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An input wrapped inside a CSS card"
+      },
+      {
+        "id": "b",
+        "text": "An input managed exclusively via document.getElementById"
+      },
+      {
+        "id": "c",
+        "text": "An input with the disabled attribute set"
+      },
+      {
+        "id": "d",
+        "text": "An input whose value is driven by React state and updated via onChange"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Controlled components keep the form value synchronized with React state as the single source of truth.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f51d2c59f1f3000f1deaa3089ca16dc7bd24ccbe90f4b6fe70785f0046e6b18e",
+    "is_active": true
+  },
+  {
+    "id": "react-js-error-boundaries-hard-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Error Boundaries",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which types of errors are NOT caught by a React Error Boundary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Errors thrown inside event handlers or asynchronous callbacks"
+      },
+      {
+        "id": "b",
+        "text": "Errors thrown inside componentDidMount"
+      },
+      {
+        "id": "c",
+        "text": "Errors thrown during rendering of child components"
+      },
+      {
+        "id": "d",
+        "text": "Errors thrown inside child constructors"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Error boundaries catch render/lifecycle errors in their subtree, not errors inside event handlers or async callbacks.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ef257f80a3c6a911a9a6d4b134e803fd41ad91ff2112d7ad364289aaef6ea05d",
+    "is_active": true
+  },
+  {
+    "id": "react-js-jsx-easy-002",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "JSX",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why must a React component return a single root JSX element (or Fragment) rather than multiple adjacent sibling elements?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CSS selectors cannot target sibling elements created by React"
+      },
+      {
+        "id": "b",
+        "text": "JSX compiles to a single function call that must evaluate to one React element tree"
+      },
+      {
+        "id": "c",
+        "text": "React can only render one DOM node per browser tab"
+      },
+      {
+        "id": "d",
+        "text": "HTML forbids sibling elements inside <body>"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Each JSX tag compiles to a createElement/jsx call, so returning multiple siblings without a wrapper or Fragment is invalid JavaScript syntax.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ce5ba875e24dae9089bb498e0d8fc14876aa745a418f0235a4a2df691f5ec93e",
+    "is_active": true
+  },
+  {
+    "id": "react-js-components-easy-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Components",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why must custom React component names start with an uppercase letter?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Browser DOM APIs reject lowercase tag names in strict mode"
+      },
+      {
+        "id": "b",
+        "text": "Webpack automatically deletes lowercase functions during bundling"
+      },
+      {
+        "id": "c",
+        "text": "JSX treats lowercase tags as built-in HTML elements and uppercase tags as component references"
+      },
+      {
+        "id": "d",
+        "text": "JavaScript forbids lowercase function names inside modules"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "When compiling JSX, `<div />` becomes the string `'div'`, while `<Card />` becomes a reference to the `Card` identifier.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cea580a3130ea6ea888bc98f43fd3b3c3d0d197abbf7f503b243e04fd6d0b4ab",
+    "is_active": true
+  },
+  {
+    "id": "react-js-jsx-easy-003",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "JSX",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which JSX attribute is used instead of the HTML `class` attribute to apply CSS classes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "styleClass"
+      },
+      {
+        "id": "b",
+        "text": "classes"
+      },
+      {
+        "id": "c",
+        "text": "className"
+      },
+      {
+        "id": "d",
+        "text": "cssClass"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Because `class` is a reserved keyword in JavaScript, React uses the DOM property name `className`.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8f5816b9f12ce6031c3240b303765a2c1043e01c5758d36df8ad7765df27dbbf",
+    "is_active": true
+  },
+  {
+    "id": "react-js-fragments-easy-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Fragments",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the main advantage of wrapping sibling elements in `<>...</>` (`React.Fragment`) instead of a `<div>`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It isolates child CSS rules inside a Shadow DOM"
+      },
+      {
+        "id": "b",
+        "text": "It prevents all child components from re-rendering"
+      },
+      {
+        "id": "c",
+        "text": "It automatically applies flexbox spacing to its children"
+      },
+      {
+        "id": "d",
+        "text": "It groups children without adding an extra node to the real DOM"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Fragments satisfy JSX's single-root requirement while avoiding unnecessary wrapper elements that can break layouts or semantics.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9917b01565d63149b577aeb32e9fdc9ef2aff49e61cfd031e1773ff5d59a0790",
+    "is_active": true
+  },
+  {
+    "id": "react-js-events-easy-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Events",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How are event handler names written in React JSX compared to plain HTML attributes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In camelCase (e.g., `onClick`) passing a function reference"
+      },
+      {
+        "id": "b",
+        "text": "In lowercase (e.g., `onclick`) passing a quoted JavaScript string"
+      },
+      {
+        "id": "c",
+        "text": "In kebab-case (e.g., `on-click`) passing a CSS selector"
+      },
+      {
+        "id": "d",
+        "text": "In PascalCase (e.g., `OnClick`) passing a boolean flag"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "React wraps browser events in SyntheticEvent handlers named in camelCase and expects a callable function rather than a code string.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e2d917103a3c5db57d1e42f0ed89447d29a6dfb7bd5b6b1521926579a6925012",
+    "is_active": true
+  },
+  {
+    "id": "react-js-conditional-easy-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Conditional Rendering",
+    "difficulty": "easy",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What gets rendered in the DOM if you write `{count && <Badge />}` when `count` is `0`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing is rendered because `0` is falsy"
+      },
+      {
+        "id": "b",
+        "text": "The literal character `0` is rendered"
+      },
+      {
+        "id": "c",
+        "text": "React throws a syntax error at runtime"
+      },
+      {
+        "id": "d",
+        "text": "The `<Badge />` component renders with `0` as a prop"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "In JavaScript, `0 && expr` evaluates to `0`, and React renders the number `0` as text; use `count > 0 && <Badge />` or a ternary instead.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b1e755eb496af69091169d1f6ca85f8c89f4648b0b920f5a9e7de869bf987e8d",
+    "is_active": true
+  },
+  {
+    "id": "react-js-hooks-easy-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Hooks",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Where are React Hooks like `useState` and `useEffect` allowed to be called?",
+    "options": [
+      {
+        "id": "a",
+        "text": "At the top level of React function components or custom Hooks"
+      },
+      {
+        "id": "b",
+        "text": "Inside standalone async utility functions outside React"
+      },
+      {
+        "id": "c",
+        "text": "Inside class component lifecycle methods such as `render()`"
+      },
+      {
+        "id": "d",
+        "text": "Inside `if` statements and `for` loops to optimize performance"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "React relies on Hook call order remaining identical on every render, so Hooks must not be called conditionally or inside loops.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "35c7752db13d14b0e7afe781eae401fd139923766b8b104bc1836b3b5c7e561a",
+    "is_active": true
+  },
+  {
+    "id": "react-js-state-easy-002",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "State",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When calling `useState(initialValue)`, what does the Hook return?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A mutable proxy that triggers re-renders on assignment"
+      },
+      {
+        "id": "b",
+        "text": "An object with `.value` and `.subscribe()` methods"
+      },
+      {
+        "id": "c",
+        "text": "A Promise that resolves to the next state value"
+      },
+      {
+        "id": "d",
+        "text": "A two-element array containing the current state value and a setter function"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`useState` returns `[state, setState]`, allowing array destructuring with any descriptive variable names.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e9c4857437df9d0e0d9451eaecf28547db6b8dfb71021b9cbd2f65e8c3a2430e",
+    "is_active": true
+  },
+  {
+    "id": "react-js-props-easy-002",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Props",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the special `children` prop represent in a React component?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A list of all DOM nodes currently mounted in the document"
+      },
+      {
+        "id": "b",
+        "text": "The nested JSX content placed between the component's opening and closing tags"
+      },
+      {
+        "id": "c",
+        "text": "The parent component's CSS style sheet"
+      },
+      {
+        "id": "d",
+        "text": "The component's local `useState` variables"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`props.children` enables composition by allowing wrapper components to render arbitrary nested elements passed by callers.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "aa9201955585e51fc8a652d5d9ae93fe783bf7305e0e21492ade0c6f62f51ee4",
+    "is_active": true
+  },
+  {
+    "id": "react-js-keys-easy-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Keys",
+    "difficulty": "easy",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why is using the array index as a `key` problematic for a list where items can be reordered or inserted at the start?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keys must always be random numbers generated on every render"
+      },
+      {
+        "id": "b",
+        "text": "React refuses to compile `map()` calls that use an index"
+      },
+      {
+        "id": "c",
+        "text": "Indices shift when items move, causing React to mismatch component state and DOM elements"
+      },
+      {
+        "id": "d",
+        "text": "Array indices are coerced to objects during reconciliation"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Using unstable index keys pairs existing component instances and uncontrolled input values with the wrong data items after reordering.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e6f3917a886aa6a609bf89354a13668be6b6208652f4ee4b92fd6c8785c3093d",
+    "is_active": true
+  },
+  {
+    "id": "react-js-effects-easy-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Hooks",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When does a `useEffect(callback, [])` with an empty dependency array run in production?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Once after the component's initial mount"
+      },
+      {
+        "id": "b",
+        "text": "Only when the component is unmounted"
+      },
+      {
+        "id": "c",
+        "text": "Before every render, synchronously"
+      },
+      {
+        "id": "d",
+        "text": "On every state change anywhere in the application"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "An empty dependency array tells React the effect depends on no reactive values, so it executes once after initial mount (and runs cleanup on unmount).",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7e2823b4d000e8e5ad3dd50e75f60f8014f5ea480c478fa2209be0acc5b5a5de",
+    "is_active": true
+  },
+  {
+    "id": "react-js-devtools-easy-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "StrictMode",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of `<React.StrictMode>` in a React application?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It enforces TypeScript type checking in the browser"
+      },
+      {
+        "id": "b",
+        "text": "It minifies and tree-shakes the production bundle"
+      },
+      {
+        "id": "c",
+        "text": "It enables extra development-only checks to surface unsafe patterns and impure renders"
+      },
+      {
+        "id": "d",
+        "text": "It blocks all third-party network requests"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "StrictMode has no runtime effect in production; in development it double-invokes renders and effects to help detect bugs like missing cleanups.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8fe7269c475eb96498ce6ec17f06f07390c1159dbce56bd515d64fc1ea7673c2",
+    "is_active": true
+  },
+  {
+    "id": "react-js-state-medium-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "State",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do you avoid running an expensive initializer function on every render when setting initial state with `useState`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wrap `useState` inside a `useEffect` callback"
+      },
+      {
+        "id": "b",
+        "text": "Pass the function reference itself (`useState(computeInitial)`) for lazy initialization"
+      },
+      {
+        "id": "c",
+        "text": "Call the function immediately inside `useState(computeInitial())`"
+      },
+      {
+        "id": "d",
+        "text": "Store the initial value in a CSS custom property"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "When given a function reference, React invokes it only during the initial render and ignores it on subsequent re-renders.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "83544c6e0fba5f6fe7d754e5652fcb9e29b95d5f139084fa18ae83e37c5c99e9",
+    "is_active": true
+  },
+  {
+    "id": "react-js-hooks-medium-003",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Hooks",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why does omitting a reactive variable read inside `useEffect` from its dependency array commonly cause bugs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "React throws a fatal `ReferenceError` on the second render"
+      },
+      {
+        "id": "b",
+        "text": "The variable is garbage-collected while the component is mounted"
+      },
+      {
+        "id": "c",
+        "text": "Omitting dependencies converts `useEffect` into `useLayoutEffect`"
+      },
+      {
+        "id": "d",
+        "text": "The effect closure captures a stale value from an earlier render and never re-runs when it changes"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Every render creates a fresh closure; missing dependencies prevent the effect from synchronizing with updated state or props.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a4941e44faa52031e2b5256bee94846081332067ef9eb73285ad6617162f2ec0",
+    "is_active": true
+  },
+  {
+    "id": "react-js-hooks-medium-004",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Hooks",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When should you prefer `useLayoutEffect` over `useEffect`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "For all API fetch requests to make them execute faster"
+      },
+      {
+        "id": "b",
+        "text": "Whenever a component has more than three `useState` calls"
+      },
+      {
+        "id": "c",
+        "text": "When you need to measure DOM layout and synchronously adjust styles before the browser paints"
+      },
+      {
+        "id": "d",
+        "text": "When updating state inside an event handler like `onClick`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`useLayoutEffect` fires synchronously after DOM mutations but before paint, preventing visual flicker for layout measurements.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1cda7ebaca53560f675d8019a330ac112735feb0218af412094428e97375341b",
+    "is_active": true
+  },
+  {
+    "id": "react-js-reducer-medium-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "State",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When is `useReducer` generally a better fit than multiple `useState` calls?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When state transitions are complex, involve multiple related sub-values, or depend on the previous state"
+      },
+      {
+        "id": "b",
+        "text": "When you want to avoid triggering re-renders on state updates"
+      },
+      {
+        "id": "c",
+        "text": "When you need global persistence in `localStorage` automatically"
+      },
+      {
+        "id": "d",
+        "text": "When storing a single independent boolean toggle"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`useReducer` centralizes update logic in a pure reducer function `(state, action) => nextState`, making complex transitions predictable and testable.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "57d4d902de14f70d9e78d778506da09743d6d1fb7b12b7bd7bcfdb65292bc316",
+    "is_active": true
+  },
+  {
+    "id": "react-js-context-medium-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Context",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What problem does React Context primarily solve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replacing HTTP caching between client and server"
+      },
+      {
+        "id": "b",
+        "text": "Passing shared data through deeply nested component trees without prop drilling"
+      },
+      {
+        "id": "c",
+        "text": "Compiling JSX into WebAssembly for faster rendering"
+      },
+      {
+        "id": "d",
+        "text": "Ensuring every sibling component shares identical local state"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Context lets an ancestor Provider expose values directly to any descendant calling `useContext`, avoiding repetitive intermediate prop forwarding.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "00b601d289c3fc73e5feb96517c2418ee873910447bd03c8cb695eafda67069c",
+    "is_active": true
+  },
+  {
+    "id": "react-js-memo-medium-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Memoization",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does wrapping a child component in `React.memo` accomplish?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It prevents the child from re-rendering even when its own state changes"
+      },
+      {
+        "id": "b",
+        "text": "It caches the component's API responses in memory indefinitely"
+      },
+      {
+        "id": "c",
+        "text": "It deep-clones all props passed into the component"
+      },
+      {
+        "id": "d",
+        "text": "It skips re-rendering the child when its parent re-renders if its props are shallowly equal"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`React.memo` memoizes the rendered output using shallow prop comparison, though internal state or context changes still trigger re-renders.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "21b31f3b2dd11c1b4c33403282fdb6dbdb41a91649c1277af6e45970985fedb6",
+    "is_active": true
+  },
+  {
+    "id": "react-js-callback-medium-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Memoization",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `useCallback` commonly paired with a child wrapped in `React.memo`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To execute the callback asynchronously inside a Web Worker"
+      },
+      {
+        "id": "b",
+        "text": "Because `React.memo` throws an error if it receives a regular function"
+      },
+      {
+        "id": "c",
+        "text": "To bind `this` automatically in class components"
+      },
+      {
+        "id": "d",
+        "text": "To keep a callback prop's function reference stable across parent re-renders so shallow comparison succeeds"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A freshly created inline arrow function fails shallow equality on every render; `useCallback` preserves the same reference until its dependencies change.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cc9f7dada4f1b4a48e2eebabaf4907c41d9b2aa72023cae12fa4692e24f2dcf2",
+    "is_active": true
+  },
+  {
+    "id": "react-js-custom-hooks-medium-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Custom Hooks",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "If two different components both call the same custom Hook `useCounter()`, how is state shared between them?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The second component overwrites the first component's state"
+      },
+      {
+        "id": "b",
+        "text": "Both components share a single global counter instance"
+      },
+      {
+        "id": "c",
+        "text": "State is not shared; each component call receives its own isolated state"
+      },
+      {
+        "id": "d",
+        "text": "State is shared only when both components have the same parent"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Custom Hooks reuse stateful logic, not state itself. Each call site gets independent Hook slots attached to its own component fiber.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ff9e3390fd3f8ca4e4b9dca8b90a2e76a88f62d5c35bcd6cb7b74910d3ef18e9",
+    "is_active": true
+  },
+  {
+    "id": "react-js-forms-medium-002",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Forms",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In React, how does an uncontrolled input differ from a controlled input?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The DOM itself holds the current input value, typically accessed via a `ref` on submit"
+      },
+      {
+        "id": "b",
+        "text": "Uncontrolled inputs ignore user keyboard input"
+      },
+      {
+        "id": "c",
+        "text": "Uncontrolled inputs cannot be submitted inside a `<form>`"
+      },
+      {
+        "id": "d",
+        "text": "Uncontrolled inputs automatically validate against JSON Schema"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Uncontrolled inputs use `defaultValue` instead of `value` and let the browser manage edits, which can be read via a ref or `FormData`.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a71a4a5c8ac0e951702fab8383231775ae9e67120803d64a9aea8c2151921b41",
+    "is_active": true
+  },
+  {
+    "id": "react-js-portals-medium-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Portals",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When rendering a modal via `ReactDOM.createPortal(child, container)`, how do React synthetic events propagate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Events are delivered twice to the document body"
+      },
+      {
+        "id": "b",
+        "text": "They bubble through the React component tree rather than only the DOM hierarchy"
+      },
+      {
+        "id": "c",
+        "text": "Events are completely blocked from bubbling past the portal container"
+      },
+      {
+        "id": "d",
+        "text": "Events only fire on `window` and skip all React handlers"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Even though a portal mounts its DOM nodes elsewhere (like `document.body`), it stays in the same React tree for event bubbling and Context.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7a158ae747d6006d6a73171c1e0123bc5ece33e35b9dd2bc269df676697201dc",
+    "is_active": true
+  },
+  {
+    "id": "react-js-lifting-state-medium-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "State",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When two sibling components need to stay synchronized around the same piece of state, what is the standard React pattern?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Duplicate the state in both siblings and poll via `setInterval`"
+      },
+      {
+        "id": "b",
+        "text": "Mutate `window.globalState` inside each sibling's `useEffect`"
+      },
+      {
+        "id": "c",
+        "text": "Lift the state up to their closest common ancestor and pass value and updater down as props"
+      },
+      {
+        "id": "d",
+        "text": "Store the state in a hidden `<input>` element inside the DOM"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Lifting state up maintains a single source of truth so both siblings re-render consistently whenever the ancestor's state updates.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "79b901227d9a902c6d03f67e931d67352282a5a0c650dddbd604734b7991431e",
+    "is_active": true
+  },
+  {
+    "id": "react-js-reconciliation-hard-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Reconciliation",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "During React reconciliation, what happens when a component at the same position in the tree changes its element type (e.g., `<div>` to `<section>`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "React skips updating that branch until the next full page reload"
+      },
+      {
+        "id": "b",
+        "text": "React preserves all child state and only renames the DOM tag in place"
+      },
+      {
+        "id": "c",
+        "text": "React merges the attributes of both elements without touching children"
+      },
+      {
+        "id": "d",
+        "text": "React unmounts the old subtree, destroys its state, and mounts a fresh new subtree"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Different element types are assumed to produce different trees, so React tears down the previous instance and rebuilds from scratch.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b25f57f2d3c9e1983e23796e2c8df4a231654a0c7a87f82cfd37326b081b7559",
+    "is_active": true
+  },
+  {
+    "id": "react-js-reconciliation-hard-002",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Reconciliation",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why does defining a child component function *inside* a parent component function cause severe bugs and poor performance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "React's compiler drops nested component definitions during build"
+      },
+      {
+        "id": "b",
+        "text": "A new component type reference is created on every render, forcing React to unmount and remount the child subtree each time"
+      },
+      {
+        "id": "c",
+        "text": "JavaScript closures prevent inner components from calling `useState`"
+      },
+      {
+        "id": "d",
+        "text": "Nested functions cannot accept props in JSX"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Because `Inner !== previousInner` by reference identity, React treats it as a brand-new component type on every parent render, losing state and DOM focus.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3847bd239d29802b4dd30b1f0547578d9209ff8d866a6fd946fa7bc664b3bec2",
+    "is_active": true
+  },
+  {
+    "id": "react-js-batching-hard-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Rendering",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How did automatic batching change in React 18 compared to React 17?",
+    "options": [
+      {
+        "id": "a",
+        "text": "React 18 batches multiple state updates inside Promises, `setTimeout`, and native event handlers as well as React events"
+      },
+      {
+        "id": "b",
+        "text": "React 18 batches updates across different browser tabs via BroadcastChannel"
+      },
+      {
+        "id": "c",
+        "text": "React 18 only batches updates triggered by `useReducer`, not `useState`"
+      },
+      {
+        "id": "d",
+        "text": "React 18 disabled batching completely so every `setState` flushes synchronously"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "With `createRoot`, React 18 groups state updates triggered in the same tick even outside React event handlers, reducing unnecessary intermediate renders.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3ce37b17b36a8ee6eea0e446da09889ec53c0121ef5944cfc3a2d7ca3523939d",
+    "is_active": true
+  },
+  {
+    "id": "react-js-concurrency-hard-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Concurrent Rendering",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What problem does `useTransition` solve in React 18+?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It guarantees all network requests resolve in FIFO order"
+      },
+      {
+        "id": "b",
+        "text": "It marks non-urgent state updates as interruptible so urgent interactions like typing stay responsive"
+      },
+      {
+        "id": "c",
+        "text": "It generates CSS keyframe animations automatically on route changes"
+      },
+      {
+        "id": "d",
+        "text": "It moves the entire component tree into a Web Worker thread"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "By wrapping slow UI updates (like filtering a large list) in `startTransition`, React can pause or discard that render if a higher-priority update arrives.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f7607776632df68c4d06ecb933c9bddbf0bfabd1aa9fd4c4907638488d8ffb19",
+    "is_active": true
+  },
+  {
+    "id": "react-js-deferred-hard-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Concurrent Rendering",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `useDeferredValue(value)` differ from traditional input debouncing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It only works with string primitives and fails on objects"
+      },
+      {
+        "id": "b",
+        "text": "It cancels in-flight `fetch` requests automatically"
+      },
+      {
+        "id": "c",
+        "text": "It integrates with React's scheduler to defer re-rendering without a hardcoded timer delay"
+      },
+      {
+        "id": "d",
+        "text": "It delays updating the controlled `<input>` value itself for 500ms"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "On fast devices the deferred value updates almost immediately; on slower devices React keeps urgent input snappy without guessing a fixed millisecond timeout.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a1363caffd6bf7c9b0ef388e7d3a124804ba273f4ea6069275014f3a42335238",
+    "is_active": true
+  },
+  {
+    "id": "react-js-suspense-hard-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Suspense",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When using `React.lazy()` to code-split a component, why must it be rendered inside a `<Suspense>` boundary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To display fallback UI while the lazy component's JavaScript chunk is still loading"
+      },
+      {
+        "id": "b",
+        "text": "To prevent CSS styles inside the chunk from applying globally"
+      },
+      {
+        "id": "c",
+        "text": "To catch synchronous runtime exceptions thrown by the lazy component"
+      },
+      {
+        "id": "d",
+        "text": "To enable server-side SQL queries inside the component"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A suspended component pauses rendering until its chunk promise resolves; `<Suspense fallback={...}>` defines what React shows in the meantime.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8e9d07e8e1698c973043635c88e61686468ca1937bbf0c7fba0484b743ed7a34",
+    "is_active": true
+  },
+  {
+    "id": "react-js-keys-hard-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Keys",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How can you cleanly reset all internal state of a child component `<Editor />` when the selected `documentId` prop changes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Call `setState` inside the component's render body unconditionally"
+      },
+      {
+        "id": "b",
+        "text": "Force a full browser refresh using `window.location.reload()`"
+      },
+      {
+        "id": "c",
+        "text": "Wrap `<Editor />` in `React.memo` with no comparator"
+      },
+      {
+        "id": "d",
+        "text": "Pass `key={documentId}` to `<Editor />` so React unmounts the old instance and mounts a fresh one"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Changing a component's `key` instructs React that it represents a distinct instance, resetting state cleanly without fragile `useEffect` synchronization.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "43d7c363ff8756efd10de7e3c3fbbf4af099f3257d8df7848bc051c92b00b16f",
+    "is_active": true
+  },
+  {
+    "id": "react-js-external-store-hard-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Hooks",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does React 18 provide `useSyncExternalStore` for libraries subscribing to mutable external stores?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To bypass React's reconciliation and mutate DOM nodes directly"
+      },
+      {
+        "id": "b",
+        "text": "To serialize Redux state into IndexedDB automatically"
+      },
+      {
+        "id": "c",
+        "text": "To replace `useEffect` for all HTTP polling"
+      },
+      {
+        "id": "d",
+        "text": "To prevent tearing by ensuring all components read a consistent snapshot during concurrent rendering"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "In concurrent rendering, yielding mid-render could let two components read different versions of an external store; `useSyncExternalStore` enforces snapshot consistency.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7faa1062eec17d412841e379f7e3cd4bac0de62a0d1154aded787fdcecdf0e24",
+    "is_active": true
+  },
+  {
+    "id": "react-js-effects-hard-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Hooks",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "When fetching data inside `useEffect` based on a `query` prop, what causes a race condition if responses arrive out of order?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`useState` automatically merges older and newer objects together"
+      },
+      {
+        "id": "b",
+        "text": "React refuses to run two `fetch` calls from the same domain"
+      },
+      {
+        "id": "c",
+        "text": "An earlier slow request resolving after a newer request can overwrite fresh state with stale data"
+      },
+      {
+        "id": "d",
+        "text": "Browser caches always return responses in reverse order"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Use an `AbortController` or a boolean `ignore` flag in the `useEffect` cleanup function so stale responses are discarded before calling `setState`.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b4a6df41269a13143de6bf32a50f0ebe4e96d944b83aca276d3e3ca000c03a20",
+    "is_active": true
+  },
+  {
+    "id": "react-js-context-hard-002",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Context",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "Why does passing `value={{ user, theme }}` inline to a Context Provider cause unnecessary consumer re-renders?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A new object literal is allocated on every parent render, changing the context value by `Object.is` reference"
+      },
+      {
+        "id": "b",
+        "text": "Context providers ignore primitive values when objects are present"
+      },
+      {
+        "id": "c",
+        "text": "React deep-compares context values and fails on nested objects"
+      },
+      {
+        "id": "d",
+        "text": "Inline objects disable browser GPU acceleration"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Memoizing the provider value object with `useMemo` ensures consumers only re-render when `user` or `theme` actually changes.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "45833496974c5d0633a815ec7366c3c06d0d1816ae5a4a5fc3c3757e5bf8eabd",
+    "is_active": true
+  },
+  {
+    "id": "react-js-refs-hard-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Refs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When using `useImperativeHandle` together with a forwarded ref, what problem does it address?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It converts an uncontrolled component into a server component"
+      },
+      {
+        "id": "b",
+        "text": "It lets a child expose a restricted custom handle (like `.focus()`) instead of leaking the entire raw DOM node"
+      },
+      {
+        "id": "c",
+        "text": "It makes `ref.current` trigger re-renders when mutated"
+      },
+      {
+        "id": "d",
+        "text": "It allows passing props directly from child to parent without callbacks"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`useImperativeHandle` encapsulates DOM internals by customizing the instance value exposed to parent refs.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cf89462778363c0cad496ba26319693fe4e1ebc2f7602587fef4bcd8d0192436",
+    "is_active": true
+  },
+  {
+    "id": "react-js-fiber-hard-001",
+    "version": 1,
+    "skill": "React.js",
+    "skill_normalized": "react.js",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why did React replace its older recursive stack reconciler with the Fiber architecture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To remove the need for JavaScript closures in components"
+      },
+      {
+        "id": "b",
+        "text": "To replace JSX syntax with HTML templates at runtime"
+      },
+      {
+        "id": "c",
+        "text": "Fiber represents work as a linked tree of units so rendering can be paused, prioritized, resumed, or aborted"
+      },
+      {
+        "id": "d",
+        "text": "To allow React to run directly inside browser CSS stylesheets"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Because the old stack reconciler could not yield once started, long renders blocked the main thread; Fiber splits work across frames.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "748cff7dafbc4e915d05443a6b958124fd4137a01e2fe04c062379aeceea5278",
+    "is_active": true
+  }
+]

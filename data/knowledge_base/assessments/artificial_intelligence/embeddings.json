@@ -1,0 +1,632 @@
+[
+  {
+    "id": "embeddings-similarity-easy-001",
+    "version": 1,
+    "skill": "Embeddings",
+    "skill_normalized": "embeddings",
+    "secondary_skills": [],
+    "topic": "Similarity",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which similarity metric is most commonly used on L2-normalized text embeddings?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cosine similarity (equivalent to dot product when normalized)"
+      },
+      {
+        "id": "b",
+        "text": "Modulo difference"
+      },
+      {
+        "id": "c",
+        "text": "Hamming weight only"
+      },
+      {
+        "id": "d",
+        "text": "Edit distance"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "For unit-norm vectors, cosine similarity equals the dot product.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "729b532e0cded858745aa5e0088abadb7a30df7fd6238e704b726ad6ba27ac76",
+    "is_active": true
+  },
+  {
+    "id": "embeddings-consistency-medium-001",
+    "version": 1,
+    "skill": "Embeddings",
+    "skill_normalized": "embeddings",
+    "secondary_skills": [],
+    "topic": "Consistency",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens if you index documents with embedding model A and query Qdrant using embedding model B?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cosine similarity fixes the mismatch"
+      },
+      {
+        "id": "b",
+        "text": "SQL auto-migrates vectors"
+      },
+      {
+        "id": "c",
+        "text": "Results improve automatically"
+      },
+      {
+        "id": "d",
+        "text": "Vector spaces are misaligned, causing meaningless similarity rankings (even if dimensions match)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Both documents and queries must come from the same compatible embedding model and space.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ab7babb108ff6c7ca2a1dd90770c6a9f9cf52a3de523819ddf8fe96ba33b22df",
+    "is_active": true
+  },
+  {
+    "id": "embeddings-chunking-hard-001",
+    "version": 1,
+    "skill": "Embeddings",
+    "skill_normalized": "embeddings",
+    "secondary_skills": [],
+    "topic": "Chunking",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does chunking long documents with small overlap help semantic retrieval?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It replaces metadata filtering"
+      },
+      {
+        "id": "b",
+        "text": "It reduces total token count"
+      },
+      {
+        "id": "c",
+        "text": "Overlap preserves context across chunk boundaries so facts split between paragraphs remain retrievable"
+      },
+      {
+        "id": "d",
+        "text": "It removes all duplicates"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Boundary overlap prevents cutting a key sentence or concept in half across adjacent chunks.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "6b9318ce46e410e7af075c9d12d66f73236b614c3a1c557b77129c8e87a56d7c",
+    "is_active": true
+  },
+  {
+    "id": "embeddings-representation-easy-002",
+    "version": 1,
+    "skill": "Embeddings",
+    "skill_normalized": "embeddings",
+    "secondary_skills": [],
+    "topic": "Representation",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a dense vector embedding of text?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A fixed-length array of real numbers capturing semantic meaning"
+      },
+      {
+        "id": "b",
+        "text": "A compressed ZIP archive of raw characters"
+      },
+      {
+        "id": "c",
+        "text": "A sparse one-hot dictionary of exact word counts"
+      },
+      {
+        "id": "d",
+        "text": "A sorted list of stop words removed from a document"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Dense embeddings map text into continuous vector space where semantically similar passages lie closer together.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "36e72032bfe44e7c2370db1fd3e82390c173174ff7e17d08c08e644f965d2fc4",
+    "is_active": true
+  },
+  {
+    "id": "embeddings-dot-product-easy-002",
+    "version": 1,
+    "skill": "Embeddings",
+    "skill_normalized": "embeddings",
+    "secondary_skills": [],
+    "topic": "Dot Product",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When two vectors are already L2-normalized to unit length, what equals their cosine similarity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Their Euclidean sum"
+      },
+      {
+        "id": "b",
+        "text": "Their dot product"
+      },
+      {
+        "id": "c",
+        "text": "Their Manhattan difference"
+      },
+      {
+        "id": "d",
+        "text": "Their cross product"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Cosine similarity divides dot product by the product of norms; when both norms equal 1, it simplifies directly to the dot product.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "58a9b3fd24748ed8b2f3b0a23da370b96dad205210d4f49e597bb76f880c917c",
+    "is_active": true
+  },
+  {
+    "id": "embeddings-dimensionality-easy-002",
+    "version": 1,
+    "skill": "Embeddings",
+    "skill_normalized": "embeddings",
+    "secondary_skills": [],
+    "topic": "Dimensionality",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the dimension count (e.g., 768 or 1536) of an embedding model represent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The maximum number of documents you can store"
+      },
+      {
+        "id": "b",
+        "text": "The number of attention heads in the decoder"
+      },
+      {
+        "id": "c",
+        "text": "The length of each floating-point vector produced per input"
+      },
+      {
+        "id": "d",
+        "text": "The total vocabulary size of the tokenizer"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Every encoded text chunk is represented as a vector with that fixed number of floating-point coordinates.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e447cd43b4c083b92de867d196441fe31291259bfaec5ae28a77659033d77795",
+    "is_active": true
+  },
+  {
+    "id": "embeddings-use-cases-easy-002",
+    "version": 1,
+    "skill": "Embeddings",
+    "skill_normalized": "embeddings",
+    "secondary_skills": [],
+    "topic": "Use Cases",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which task benefits directly from semantic text embeddings?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Enforcing strict SQL foreign-key constraints"
+      },
+      {
+        "id": "b",
+        "text": "Sorting integers in ascending order"
+      },
+      {
+        "id": "c",
+        "text": "Hashing user passwords with Argon2"
+      },
+      {
+        "id": "d",
+        "text": "Finding customer support tickets with similar meaning despite different wording"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Semantic similarity matches paraphrases and synonyms even when exact keywords differ.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "aa55128fbda9db9c936718a6674d0cb69c5a871fdf171ef04199828d31dd2c4e",
+    "is_active": true
+  },
+  {
+    "id": "embeddings-pooling-strategies-medium-002",
+    "version": 1,
+    "skill": "Embeddings",
+    "skill_normalized": "embeddings",
+    "secondary_skills": [],
+    "topic": "Pooling Strategies",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do many sentence-embedding models use mean pooling over token outputs instead of taking only the raw [CLS] token?",
+    "options": [
+      {
+        "id": "a",
+        "text": "[CLS] tokens cannot be stored in vector databases"
+      },
+      {
+        "id": "b",
+        "text": "Mean pooling aggregates semantic signals across all non-padding tokens, often producing stronger general-purpose similarity representations"
+      },
+      {
+        "id": "c",
+        "text": "Mean pooling reduces embedding dimension to 1"
+      },
+      {
+        "id": "d",
+        "text": "Mean pooling eliminates the need for attention masks"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Averaging masked token embeddings ensures every content token contributes evenly unless the model was explicitly trained to concentrate semantics in [CLS].",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "558dffdb5dbded2e09f91b5064aad9dea60fc1eef0ee15d4488ab2d30dd0219b",
+    "is_active": true
+  },
+  {
+    "id": "embeddings-contrastive-training-medium-002",
+    "version": 1,
+    "skill": "Embeddings",
+    "skill_normalized": "embeddings",
+    "secondary_skills": [],
+    "topic": "Contrastive Training",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the goal of contrastive loss (e.g., InfoNCE) when training bi-encoder embedding models?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pull positive query-document pairs closer while pushing unrelated in-batch negatives apart"
+      },
+      {
+        "id": "b",
+        "text": "Predict the next character in raw source code"
+      },
+      {
+        "id": "c",
+        "text": "Force all embeddings in the corpus to collapse to the same point"
+      },
+      {
+        "id": "d",
+        "text": "Maximize the L1 norm of stop-word tokens"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Contrastive objectives directly shape the embedding geometry for retrieval by separating relevant pairs from negatives.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "947af8fe158e69b84e318791a8d6334db06fa4dd98abffa5611a0f008b4720d2",
+    "is_active": true
+  },
+  {
+    "id": "embeddings-bi-encoder-vs-cross-encoder-medium-002",
+    "version": 1,
+    "skill": "Embeddings",
+    "skill_normalized": "embeddings",
+    "secondary_skills": [],
+    "topic": "Bi-encoder vs Cross-encoder",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are bi-encoders used for initial vector search while cross-encoders are typically reserved for reranking top-k candidates?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cross-encoders cannot accept query strings"
+      },
+      {
+        "id": "b",
+        "text": "Bi-encoders require joint attention over every query-doc pair at query time"
+      },
+      {
+        "id": "c",
+        "text": "Bi-encoders precompute document vectors independently for fast ANN search, whereas cross-encoders jointly attend over query and document for higher accuracy at higher cost"
+      },
+      {
+        "id": "d",
+        "text": "Cross-encoders only output binary integers"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Independent encoding enables offline indexing and millisecond lookup; joint encoding is far more accurate for reranking a small candidate set.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3b6d5ef6f28f89587d2d34b84a0c1aa77fa334767058b88dd15369dab29a74da",
+    "is_active": true
+  },
+  {
+    "id": "embeddings-hard-negatives-medium-002",
+    "version": 1,
+    "skill": "Embeddings",
+    "skill_normalized": "embeddings",
+    "secondary_skills": [],
+    "topic": "Hard Negatives",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do hard negative examples improve domain-specific embedding fine-tuning?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They remove duplicate rows from PostgreSQL"
+      },
+      {
+        "id": "b",
+        "text": "They lower GPU clock speed safely"
+      },
+      {
+        "id": "c",
+        "text": "They replace the need for positive pairs"
+      },
+      {
+        "id": "d",
+        "text": "They are topically similar yet irrelevant passages that force the encoder to learn finer distinctions"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Easy random negatives give weak gradients; hard negatives teach the model subtle semantic boundaries relevant to real queries.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "272e0f3d4e3725e5e20742c415174cb095269992f7c080b0d30bb536fe41b6df",
+    "is_active": true
+  },
+  {
+    "id": "embeddings-matryoshka-embeddings-hard-002",
+    "version": 1,
+    "skill": "Embeddings",
+    "skill_normalized": "embeddings",
+    "secondary_skills": [],
+    "topic": "Matryoshka Embeddings",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What advantage do Matryoshka Representation Learning (MRL) embeddings provide?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They allow truncating vectors to shorter prefixes (e.g., 1536 -> 256 dims) with graceful accuracy degradation for cheaper storage and search"
+      },
+      {
+        "id": "b",
+        "text": "They convert embeddings into reversible plain text"
+      },
+      {
+        "id": "c",
+        "text": "They eliminate drift when swapping embedding models"
+      },
+      {
+        "id": "d",
+        "text": "They encrypt vectors homomorphically by default"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "MRL trains earlier dimensions to carry the coarsest, highest-utility information, enabling flexible latency/cost trade-offs without retraining.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a41b43c62e99539246cda6e6a598c51fd9b831f4638315021a4f74f37f3e160a",
+    "is_active": true
+  },
+  {
+    "id": "embeddings-quantization-hard-002",
+    "version": 1,
+    "skill": "Embeddings",
+    "skill_normalized": "embeddings",
+    "secondary_skills": [],
+    "topic": "Quantization",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What trade-off occurs when applying scalar (int8) or binary quantization to stored embeddings?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Exact recall always rises to 100%"
+      },
+      {
+        "id": "b",
+        "text": "Memory footprint and search latency drop sharply, at the cost of slight quantization error that may require oversampling and rescoring"
+      },
+      {
+        "id": "c",
+        "text": "Query latency increases exponentially"
+      },
+      {
+        "id": "d",
+        "text": "Vector dimensionality automatically doubles"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Quantized representations compress RAM drastically; pipelines commonly fetch more candidates with compressed vectors and rescore with full precision.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "977bab80b47385137d037a2a95a6ae9b2debb598789ffce0cf8d7cf5496a9f32",
+    "is_active": true
+  },
+  {
+    "id": "embeddings-anisotropy-hard-002",
+    "version": 1,
+    "skill": "Embeddings",
+    "skill_normalized": "embeddings",
+    "secondary_skills": [],
+    "topic": "Anisotropy",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does embedding anisotropy mean in pretrained Transformer representations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All vectors have exact zero cosine similarity to one another"
+      },
+      {
+        "id": "b",
+        "text": "Vectors are randomly uniform on the unit hypersphere"
+      },
+      {
+        "id": "c",
+        "text": "Embeddings cluster into a narrow cone, inflating cosine similarity between unrelated texts and hurting retrieval discrimination"
+      },
+      {
+        "id": "d",
+        "text": "Token norms alternate sign on every dimension"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Narrow-cone collapse reduces effective angular separation; whitening or contrastive fine-tuning restores isotropy.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e0e9fda206007b27beedb5e5ac71dbe94d27c2be4d40d9a10351855217aebe9a",
+    "is_active": true
+  },
+  {
+    "id": "embeddings-asymmetric-retrieval-hard-002",
+    "version": 1,
+    "skill": "Embeddings",
+    "skill_normalized": "embeddings",
+    "secondary_skills": [],
+    "topic": "Asymmetric Retrieval",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do some embedding models require distinct instruction prefixes like 'query:' and 'passage:'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To encrypt user prompts before HTTP transport"
+      },
+      {
+        "id": "b",
+        "text": "To double the tokenizer vocabulary"
+      },
+      {
+        "id": "c",
+        "text": "To bypass JSON schema validation"
+      },
+      {
+        "id": "d",
+        "text": "To align short question representations with longer declarative answer passages in an asymmetric retrieval task"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Task prefixes inform the encoder whether it is embedding a concise query or a long document, improving asymmetric matching accuracy.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "723ddc270c1540572a9741ccd17bdde0a2d357ea40b8906333211e928eea3694",
+    "is_active": true
+  }
+]

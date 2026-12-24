@@ -1,0 +1,647 @@
+[
+  {
+    "id": "statistics-spread-easy-001",
+    "version": 1,
+    "skill": "Statistics",
+    "skill_normalized": "statistics",
+    "secondary_skills": [],
+    "topic": "Spread",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which measure of central tendency is least affected by extreme outlier values?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Range"
+      },
+      {
+        "id": "b",
+        "text": "Variance"
+      },
+      {
+        "id": "c",
+        "text": "Mean"
+      },
+      {
+        "id": "d",
+        "text": "Median"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The median depends only on middle ordering, not outlier magnitudes.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ba0466db52409e138f4eadfff63c07ec537ec55f8f456a457e52a57648cd4163",
+    "is_active": true
+  },
+  {
+    "id": "statistics-inference-medium-001",
+    "version": 1,
+    "skill": "Statistics",
+    "skill_normalized": "statistics",
+    "secondary_skills": [],
+    "topic": "Inference",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does a p-value *actually* measure in classical hypothesis testing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The sample size"
+      },
+      {
+        "id": "b",
+        "text": "The probability that the null hypothesis is true"
+      },
+      {
+        "id": "c",
+        "text": "The probability of observing data as extreme as (or more extreme than) obtained, assuming the null hypothesis is true"
+      },
+      {
+        "id": "d",
+        "text": "The effect size magnitude"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "P(data ≥ observed | H0), not P(H0 | data).",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "877549c9b9537aea6e7df8d9347079b9d85f4d72f64220b67f80cd5c66b33898",
+    "is_active": true
+  },
+  {
+    "id": "statistics-errors-hard-001",
+    "version": 1,
+    "skill": "Statistics",
+    "skill_normalized": "statistics",
+    "secondary_skills": [],
+    "topic": "Errors",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In A/B testing, why does repeatedly checking p-values and stopping as soon as p < 0.05 inflate false positives?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Peeking violates fixed-horizon test assumptions and accumulates Type I error probability"
+      },
+      {
+        "id": "b",
+        "text": "p-values never decrease"
+      },
+      {
+        "id": "c",
+        "text": "Sample size becomes negative"
+      },
+      {
+        "id": "d",
+        "text": "Variance drops to zero"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Sequential testing or pre-committed sample sizes are needed to control false discovery.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f63562c2aba1f7c9bcbac1921bb52158cf44b1f9aaac6d491659621cdf6320a7",
+    "is_active": true
+  },
+  {
+    "id": "statistics-spread-easy-002",
+    "version": 1,
+    "skill": "Statistics",
+    "skill_normalized": "statistics",
+    "secondary_skills": [],
+    "topic": "Spread",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which measure of spread is the difference between the 75th percentile (Q3) and 25th percentile (Q1)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Interquartile Range (IQR)"
+      },
+      {
+        "id": "b",
+        "text": "Standard deviation"
+      },
+      {
+        "id": "c",
+        "text": "Variance"
+      },
+      {
+        "id": "d",
+        "text": "Mode"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "IQR captures the middle 50% of data and is robust to extreme outliers.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6d50b7f5238424dad156a7a88076dfa5845504e542ccc71038eacd782ff4514d",
+    "is_active": true
+  },
+  {
+    "id": "statistics-skewness-easy-002",
+    "version": 1,
+    "skill": "Statistics",
+    "skill_normalized": "statistics",
+    "secondary_skills": [],
+    "topic": "Skewness",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a strongly right-skewed income distribution, how do the mean and median typically compare?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mean is smaller than median"
+      },
+      {
+        "id": "b",
+        "text": "Mean is larger than median because high earners pull the average upward"
+      },
+      {
+        "id": "c",
+        "text": "Mean and median are always equal"
+      },
+      {
+        "id": "d",
+        "text": "Median is always zero"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Reporting both median and mean gives an honest view of skewed metrics like income or latency.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7d0120412eb3de5765e626c1e3b42f07731a45fb7230b6e97f3f1b60b35beaf8",
+    "is_active": true
+  },
+  {
+    "id": "statistics-correlation-easy-002",
+    "version": 1,
+    "skill": "Statistics",
+    "skill_normalized": "statistics",
+    "secondary_skills": [],
+    "topic": "Correlation",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does a Pearson correlation coefficient `r = -0.9` between two variables indicate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No relationship"
+      },
+      {
+        "id": "b",
+        "text": "A weak positive relationship"
+      },
+      {
+        "id": "c",
+        "text": "A strong negative linear relationship"
+      },
+      {
+        "id": "d",
+        "text": "That X causes Y"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Values near -1 indicate points cluster tightly around a downward-sloping line; correlation still does not prove causation.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1c3e306999a3cdc4ed5e158fdcb13bf9139ee193b805addc87d13c6c62f060ec",
+    "is_active": true
+  },
+  {
+    "id": "statistics-sample-vs-pop-easy-002",
+    "version": 1,
+    "skill": "Statistics",
+    "skill_normalized": "statistics",
+    "secondary_skills": [],
+    "topic": "Sample vs Pop",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does the sample variance formula divide by `n - 1` (Bessel's correction) instead of `n`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To make variance negative"
+      },
+      {
+        "id": "b",
+        "text": "To remove outliers"
+      },
+      {
+        "id": "c",
+        "text": "To speed up division"
+      },
+      {
+        "id": "d",
+        "text": "To produce an unbiased estimator of the true population variance since the sample mean fits the sample slightly too closely"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Dividing by `n - 1` compensates for the one degree of freedom consumed estimating the sample mean.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "649f0a9e0f68585c99ae0ae4641dd14b521965c38991b929a22c126b869d6594",
+    "is_active": true
+  },
+  {
+    "id": "statistics-confidence-interval-medium-002",
+    "version": 1,
+    "skill": "Statistics",
+    "skill_normalized": "statistics",
+    "secondary_skills": [],
+    "topic": "Confidence Interval",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the correct frequentist interpretation of a 95% confidence interval constructed from a random sample?",
+    "options": [
+      {
+        "id": "a",
+        "text": "If we repeated the sampling procedure many times, roughly 95% of the resulting intervals would contain the true population parameter"
+      },
+      {
+        "id": "b",
+        "text": "There is a 95% chance the parameter moves randomly"
+      },
+      {
+        "id": "c",
+        "text": "95% of raw data points lie inside the CI"
+      },
+      {
+        "id": "d",
+        "text": "The p-value equals 0.95"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Once computed from one sample, the fixed parameter is either inside or outside; confidence refers to the interval procedure.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "86603b8cadf2c45ee2bf37b367d7b04cc51e8692fd591fe88fae20afe224f474",
+    "is_active": true
+  },
+  {
+    "id": "statistics-statistical-power-medium-002",
+    "version": 1,
+    "skill": "Statistics",
+    "skill_normalized": "statistics",
+    "secondary_skills": [],
+    "topic": "Statistical Power",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In A/B testing, what does *statistical power* (`1 - β`) measure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The probability of a false positive when the null is true"
+      },
+      {
+        "id": "b",
+        "text": "The probability of detecting a true effect of a given minimum size when it actually exists"
+      },
+      {
+        "id": "c",
+        "text": "The total revenue lift"
+      },
+      {
+        "id": "d",
+        "text": "The duration of the test in days"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Standard experiments often target 80% power to avoid missing meaningful real improvements (Type II errors).",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "86567da392f207ff9e1ec2beeb3410ad3b8a64fcb681438adb8699595fcdf089",
+    "is_active": true
+  },
+  {
+    "id": "statistics-multiple-testing-medium-002",
+    "version": 1,
+    "skill": "Statistics",
+    "skill_normalized": "statistics",
+    "secondary_skills": [],
+    "topic": "Multiple Testing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "If you run 20 independent A/B tests with `α = 0.05` when *none* of the variants truly work, what happens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zero false positives are guaranteed"
+      },
+      {
+        "id": "b",
+        "text": "Power rises to 100%"
+      },
+      {
+        "id": "c",
+        "text": "The chance of seeing at least one false positive rises to `1 - 0.95²⁰ ≈ 64%` unless you adjust (e.g., Bonferroni/FDR)"
+      },
+      {
+        "id": "d",
+        "text": "Every p-value becomes 0.05"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Corrections for multiple comparisons control family-wise error rate or false discovery rate.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "491be4c3d8445d9f76008b552987fd2c5f30ed7379be09c54168d5e5df86b141",
+    "is_active": true
+  },
+  {
+    "id": "statistics-practical-sig-medium-002",
+    "version": 1,
+    "skill": "Statistics",
+    "skill_normalized": "statistics",
+    "secondary_skills": [],
+    "topic": "Practical Sig",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "With 10 million users per A/B variant, a +0.01% conversion lift achieves `p = 0.001`. Why might you still decide NOT to ship it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Low p-values prove harm"
+      },
+      {
+        "id": "b",
+        "text": "Sample sizes above 100k invalidate t-tests"
+      },
+      {
+        "id": "c",
+        "text": "Statistical significance always means zero cost"
+      },
+      {
+        "id": "d",
+        "text": "Tiny effects can be statistically significant at huge `n` yet practically/economically insignificant relative to maintenance cost"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Always inspect effect size and confidence interval width alongside p-values.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3ab8b1886c6abf13fe5f630acac7390ace38a960b41aa7584a894c963ec79742",
+    "is_active": true
+  },
+  {
+    "id": "statistics-srm-hard-002",
+    "version": 1,
+    "skill": "Statistics",
+    "skill_normalized": "statistics",
+    "secondary_skills": [],
+    "topic": "SRM",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In an online A/B test configured for a 50/50 split, you observe 505,000 users in Control and 495,000 in Treatment. Why should you halt and investigate before trusting metrics?",
+    "options": [
+      {
+        "id": "a",
+        "text": "That huge imbalance signals Sample Ratio Mismatch (SRM) — likely a logging, bucketing, redirect, or bot-filtering bug that invalidates causal validity"
+      },
+      {
+        "id": "b",
+        "text": "505k is too small for statistics"
+      },
+      {
+        "id": "c",
+        "text": "Treatment is obviously better"
+      },
+      {
+        "id": "d",
+        "text": "Use a one-tailed test instead"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A chi-square goodness-of-fit check detects SRM immediately; never trust lifts from a broken randomization.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "28a4c56e36b7552ab82628ac99a483ca7a19219dd1b642710cb04834c42f9129",
+    "is_active": true
+  },
+  {
+    "id": "statistics-cuped-hard-002",
+    "version": 1,
+    "skill": "Statistics",
+    "skill_normalized": "statistics",
+    "secondary_skills": [],
+    "topic": "CUPED",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does CUPED (variance reduction using pre-experiment covariates) help A/B testing teams?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It deletes outlier users arbitrarily"
+      },
+      {
+        "id": "b",
+        "text": "It adjusts the outcome metric using correlated pre-experiment user behavior, shrinking variance so smaller tests reach equal statistical power faster"
+      },
+      {
+        "id": "c",
+        "text": "It replaces randomization with matching"
+      },
+      {
+        "id": "d",
+        "text": "It disables confidence intervals"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Because pre-experiment data is independent of treatment assignment, linear adjustment stays unbiased while cutting required sample size.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "51e9144cf4d3235174f059b7533f27339dc65f7156ffc9ef44be03882a434a59",
+    "is_active": true
+  },
+  {
+    "id": "statistics-confounding-hard-002",
+    "version": 1,
+    "skill": "Statistics",
+    "skill_normalized": "statistics",
+    "secondary_skills": [],
+    "topic": "Confounding",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can a naive observational comparison show that users who use a new feature retain much better than non-users, even if the feature has zero causal effect?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Because retention cannot be measured as a percentage"
+      },
+      {
+        "id": "b",
+        "text": "Because p-values ignore time"
+      },
+      {
+        "id": "c",
+        "text": "Selection bias / confounding — highly engaged users are both more likely to try the feature and more likely to retain anyway"
+      },
+      {
+        "id": "d",
+        "text": "Variance is always zero in observational data"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Randomized experiments (or careful causal inference designs) are required to isolate true treatment effects.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "52095fd0927c3ebe2ae606441b820710a394f0825e4fa9c249607138997973b1",
+    "is_active": true
+  },
+  {
+    "id": "statistics-heteroscedasticity-hard-002",
+    "version": 1,
+    "skill": "Statistics",
+    "skill_normalized": "statistics",
+    "secondary_skills": [],
+    "topic": "Heteroscedasticity",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In ordinary least squares (OLS) regression, what happens when residual variance grows systematically with fitted values (heteroscedasticity)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Coefficients become impossible to compute"
+      },
+      {
+        "id": "b",
+        "text": "R² always becomes negative"
+      },
+      {
+        "id": "c",
+        "text": "OLS slopes become wildly biased"
+      },
+      {
+        "id": "d",
+        "text": "OLS coefficient estimates remain unbiased, but standard errors and p-values become unreliable unless you use robust (HC) standard errors or transform the target"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Checking residual-vs-fitted plots reveals non-constant variance before trusting regression inference.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d8239708b6835c61811cb235c754283db0028e192230ff54140340e66596481b",
+    "is_active": true
+  }
+]

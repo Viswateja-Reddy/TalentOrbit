@@ -1,0 +1,632 @@
+[
+  {
+    "id": "flask-routing-easy-001",
+    "version": 1,
+    "skill": "Flask",
+    "skill_normalized": "flask",
+    "secondary_skills": [],
+    "topic": "Routing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which decorator binds a URL path to a view function in Flask?",
+    "options": [
+      {
+        "id": "a",
+        "text": "@app.route()"
+      },
+      {
+        "id": "b",
+        "text": "@app.bind()"
+      },
+      {
+        "id": "c",
+        "text": "@app.endpoint()"
+      },
+      {
+        "id": "d",
+        "text": "@app.path()"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "@app.route('/path') registers the view function on Flask's URL map.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "9bd0dff7c85ce2beac2b91b92d0eb562a2cba9fe824c5692f639bba37762a899",
+    "is_active": true
+  },
+  {
+    "id": "flask-contexts-medium-001",
+    "version": 1,
+    "skill": "Flask",
+    "skill_normalized": "flask",
+    "secondary_skills": [],
+    "topic": "Contexts",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can't you access `flask.request` outside an active request context?",
+    "options": [
+      {
+        "id": "a",
+        "text": "request only exists in blueprints"
+      },
+      {
+        "id": "b",
+        "text": "It is deleted after pip install"
+      },
+      {
+        "id": "c",
+        "text": "request is a global proxy bound per incoming HTTP request"
+      },
+      {
+        "id": "d",
+        "text": "Flask disables HTTP GET"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "request is a context-local proxy populated only while handling a request.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "75d4993952d479a453efb3d5f172d7990dde3e366bab729617654ea41bfec51b",
+    "is_active": true
+  },
+  {
+    "id": "flask-architecture-hard-001",
+    "version": 1,
+    "skill": "Flask",
+    "skill_normalized": "flask",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the main advantage of using Flask's application factory pattern (`create_app`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It replaces SQLAlchemy"
+      },
+      {
+        "id": "b",
+        "text": "It eliminates WSGI servers"
+      },
+      {
+        "id": "c",
+        "text": "It enables isolated app instances with distinct configs for testing, environments, and circular-import avoidance"
+      },
+      {
+        "id": "d",
+        "text": "It runs JavaScript natively"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Application factories cleanly defer extension binding and simplify test configuration.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "6a81a7ff237be1eef128fd4edb5e0f9636da3fffc00b9a1df5669ae7948840b8",
+    "is_active": true
+  },
+  {
+    "id": "flask-responses-easy-001",
+    "version": 1,
+    "skill": "Flask",
+    "skill_normalized": "flask",
+    "secondary_skills": [],
+    "topic": "Responses",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which helper function in Flask serializes a Python dictionary into a JSON HTTP response with `application/json`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`jsonify()`"
+      },
+      {
+        "id": "b",
+        "text": "`json_send()`"
+      },
+      {
+        "id": "c",
+        "text": "`to_json()`"
+      },
+      {
+        "id": "d",
+        "text": "`dump_response()`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`jsonify()` (or returning a `dict` directly in modern Flask) constructs a proper `Response` with the JSON MIME type.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b268b04735d04852df467311954937689b8772fab8a3ac5f175feb0938db5a5c",
+    "is_active": true
+  },
+  {
+    "id": "flask-templates-easy-001",
+    "version": 1,
+    "skill": "Flask",
+    "skill_normalized": "flask",
+    "secondary_skills": [],
+    "topic": "Templates",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which templating engine does Flask integrate with by default to render HTML pages?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ERB"
+      },
+      {
+        "id": "b",
+        "text": "Jinja2"
+      },
+      {
+        "id": "c",
+        "text": "Velocity"
+      },
+      {
+        "id": "d",
+        "text": "Handlebars"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Jinja2 supports template inheritance, filters, and automatic HTML escaping to mitigate XSS.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4a7076bb71dee4e1656e1abde72f5015de54ef58cb0f0dafdf350eded3fceb5f",
+    "is_active": true
+  },
+  {
+    "id": "flask-organization-easy-001",
+    "version": 1,
+    "skill": "Flask",
+    "skill_normalized": "flask",
+    "secondary_skills": [],
+    "topic": "Organization",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Flask feature lets you organize routes, templates, and static files into modular reusable components?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Namespaces"
+      },
+      {
+        "id": "b",
+        "text": "Middleware pipelines"
+      },
+      {
+        "id": "c",
+        "text": "ViewSets"
+      },
+      {
+        "id": "d",
+        "text": "Blueprints"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Blueprints register related routes and hooks that are attached to the main `Flask` app via `app.register_blueprint()`.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f98903ccae7233184b970fa3b40db315760397755be148c5dc23da0ce8e057b0",
+    "is_active": true
+  },
+  {
+    "id": "flask-requests-easy-001",
+    "version": 1,
+    "skill": "Flask",
+    "skill_normalized": "flask",
+    "secondary_skills": [],
+    "topic": "Requests",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do you access parsed JSON body data sent by a client in a Flask route?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`request.get_json()`"
+      },
+      {
+        "id": "b",
+        "text": "`request.url_json`"
+      },
+      {
+        "id": "c",
+        "text": "`app.json_body`"
+      },
+      {
+        "id": "d",
+        "text": "`request.params()`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`request.get_json()` parses the JSON request body (returning `None` or raising 400 depending on `silent` and `Content-Type`).",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a4843cb0f88847f3eac427378e056821aef534e0f50232e174bca7d0b79f07bd",
+    "is_active": true
+  },
+  {
+    "id": "flask-contexts-medium-002",
+    "version": 1,
+    "skill": "Flask",
+    "skill_normalized": "flask",
+    "secondary_skills": [],
+    "topic": "Contexts",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of Flask's `g` object (`flask.g`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A built-in Redis cache"
+      },
+      {
+        "id": "b",
+        "text": "A request/application-context-scoped namespace for storing temporary data (like a DB connection or loaded user) shared across functions during a single request"
+      },
+      {
+        "id": "c",
+        "text": "A configuration file loader"
+      },
+      {
+        "id": "d",
+        "text": "A global variable shared permanently across all users and worker processes"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`flask.g` is reset for every application context, keeping per-request state isolated across concurrent threads.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b9c8830f47ffb590df0db2fb86dafb5a9ca582629621cf6ea2fa867a51f2ca78",
+    "is_active": true
+  },
+  {
+    "id": "flask-routing-medium-001",
+    "version": 1,
+    "skill": "Flask",
+    "skill_normalized": "flask",
+    "secondary_skills": [],
+    "topic": "Routing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the URL converter `<int:user_id>` in `@app.route('/users/<int:user_id>')` accomplish?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It converts strings like `'abc'` to `0` silently"
+      },
+      {
+        "id": "b",
+        "text": "It queries the database automatically"
+      },
+      {
+        "id": "c",
+        "text": "It matches only positive integer segments, converts the value to a Python `int`, and returns 404 for non-integer values"
+      },
+      {
+        "id": "d",
+        "text": "It encrypts `user_id` in the browser URL bar"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Werkzeug route converters (`int`, `float`, `path`, `uuid`) validate and coerce path parameters before the view runs.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7fd010bd805da1ac665907f140b1826f1a3d78490e1044ee7f40c1ba32792902",
+    "is_active": true
+  },
+  {
+    "id": "flask-lifecycle-medium-001",
+    "version": 1,
+    "skill": "Flask",
+    "skill_normalized": "flask",
+    "secondary_skills": [],
+    "topic": "Lifecycle",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "Which decorator runs a function after a view finishes handling a request, even if an exception occurred, making it ideal for closing DB connections?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`@app.before_first_request`"
+      },
+      {
+        "id": "b",
+        "text": "`@app.error_exit`"
+      },
+      {
+        "id": "c",
+        "text": "`@app.teardown_appcontext`"
+      },
+      {
+        "id": "d",
+        "text": "`@app.route('/close')`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`teardown_appcontext` guarantees cleanup when the context pops, whether the request succeeded or raised.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9dfa2f999fb64bbdcbf1e97879338157ca923ad18dd58a03cd53ab1e9ae92760",
+    "is_active": true
+  },
+  {
+    "id": "flask-sessions-medium-001",
+    "version": 1,
+    "skill": "Flask",
+    "skill_normalized": "flask",
+    "secondary_skills": [],
+    "topic": "Sessions",
+    "difficulty": "medium",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "How does Flask's default built-in `session` object store user session data?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In a local SQLite database inside `/tmp`"
+      },
+      {
+        "id": "b",
+        "text": "In a cryptographically *signed* (not encrypted) browser cookie using `app.secret_key`"
+      },
+      {
+        "id": "c",
+        "text": "In browser `localStorage` encrypted with RSA"
+      },
+      {
+        "id": "d",
+        "text": "In server RAM shared automatically across containers"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Because signed cookies are tamper-evident but *readable* by the client, never place secret values inside default Flask `session`.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b1f68653c42bdf3df8f4498950e47dabe1a32be5637a05b86e2382b6f70125fe",
+    "is_active": true
+  },
+  {
+    "id": "flask-deployment-hard-001",
+    "version": 1,
+    "skill": "Flask",
+    "skill_normalized": "flask",
+    "secondary_skills": [],
+    "topic": "Deployment",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "Why should Flask's built-in `app.run()` development server never be used directly in production?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It strips all HTTP headers"
+      },
+      {
+        "id": "b",
+        "text": "It refuses to bind to port 80 or 443"
+      },
+      {
+        "id": "c",
+        "text": "It disables JSON serialization"
+      },
+      {
+        "id": "d",
+        "text": "It is single-purpose, lacks production hardening, and cannot handle concurrent traffic safely compared to WSGI servers like Gunicorn or uWSGI behind a reverse proxy"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Production deployments run Flask apps via Gunicorn/uWSGI (with multiple workers/threads) behind Nginx or a managed ingress.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6f380b566d4f34517ec3cf27f6a1eabb73bf7cc53626d28656bf6e4d72039b98",
+    "is_active": true
+  },
+  {
+    "id": "flask-extensions-hard-001",
+    "version": 1,
+    "skill": "Flask",
+    "skill_normalized": "flask",
+    "secondary_skills": [],
+    "topic": "Extensions",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "In Flask's application factory pattern, why do extensions like `db = SQLAlchemy()` use a two-step `db.init_app(app)` initialization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "So extension instances can be defined at module level without binding to a single global `app`, enabling multiple app instances (e.g., per test config)"
+      },
+      {
+        "id": "b",
+        "text": "To skip database migrations"
+      },
+      {
+        "id": "c",
+        "text": "To make SQLAlchemy run in the browser"
+      },
+      {
+        "id": "d",
+        "text": "Because Flask forbids importing modules inside functions"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Deferred `init_app(app)` avoids circular imports and allows isolated test apps with different configs.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8cdff1dfa68be64e189ad2360b9fb148c4c1a9f1e6bb8dadbb3b817da16761c6",
+    "is_active": true
+  },
+  {
+    "id": "flask-concurrency-hard-001",
+    "version": 1,
+    "skill": "Flask",
+    "skill_normalized": "flask",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why do Flask's `request`, `current_app`, and `g` appear to be global imports yet remain thread-safe under Gunicorn threads?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Flask locks the entire Python process to one request per minute"
+      },
+      {
+        "id": "b",
+        "text": "They are Werkzeug `LocalProxy` objects backed by context-local storage (`contextvars`), resolving dynamically to the active request/app context"
+      },
+      {
+        "id": "c",
+        "text": "Python copies the entire module for every incoming HTTP request"
+      },
+      {
+        "id": "d",
+        "text": "They are only populated during unit tests"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Context locals isolate per-request/task state even when multiple threads or coroutines share the same module imports.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d4440924b3298cedbf87f641ddcb106e0bb0b7d0ed8b313002ddca8f625fc7de",
+    "is_active": true
+  },
+  {
+    "id": "flask-security-hard-001",
+    "version": 1,
+    "skill": "Flask",
+    "skill_normalized": "flask",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "Why is returning `jsonify(...)` safe from XSS compared to manually concatenating untrusted user input into `render_template_string(user_input)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`jsonify()` runs inside a separate Docker container"
+      },
+      {
+        "id": "b",
+        "text": "Jinja2 disables Python functions in `render_template_string`"
+      },
+      {
+        "id": "c",
+        "text": "HTML cannot contain JavaScript inside JSON responses"
+      },
+      {
+        "id": "d",
+        "text": "`render_template_string()` executes arbitrary Jinja2 expressions on untrusted input, leading to Server-Side Template Injection (SSTI) and potentially Remote Code Execution"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Never pass untrusted user input as a Jinja2 template string; always pass it as template context data so auto-escaping applies.",
+    "career_roles": [
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6b8225a620c46018a5b00cffb68f89956da42172ab39efee3c22d35b2034bdf7",
+    "is_active": true
+  }
+]

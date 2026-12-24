@@ -1,0 +1,647 @@
+[
+  {
+    "id": "terraform-workflow-easy-001",
+    "version": 1,
+    "skill": "Terraform",
+    "skill_normalized": "terraform",
+    "secondary_skills": [],
+    "topic": "Workflow",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Terraform command previews infrastructure changes *without* applying them?",
+    "options": [
+      {
+        "id": "a",
+        "text": "terraform apply"
+      },
+      {
+        "id": "b",
+        "text": "terraform plan"
+      },
+      {
+        "id": "c",
+        "text": "terraform destroy"
+      },
+      {
+        "id": "d",
+        "text": "terraform fmt"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "terraform plan compares desired config, state, and live APIs to show an execution diff.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ffe3b38b5665717396bb4838c28c7f69e576a6edb2b0b38cde6372621161d650",
+    "is_active": true
+  },
+  {
+    "id": "terraform-state-medium-001",
+    "version": 1,
+    "skill": "Terraform",
+    "skill_normalized": "terraform",
+    "secondary_skills": [],
+    "topic": "State",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do teams store Terraform state in a remote backend with locking (e.g., S3 + lock)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Local files cannot hold JSON"
+      },
+      {
+        "id": "b",
+        "text": "Remote state disables providers"
+      },
+      {
+        "id": "c",
+        "text": "It skips IAM"
+      },
+      {
+        "id": "d",
+        "text": "To enable safe team collaboration, prevent concurrent corrupting writes, and protect sensitive state data"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "State locking avoids race conditions during parallel applies.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "aa6b2a2ca55b8b9ae0a0ddb7a099a1a633f1a6b210113c134cdf75fb1688f388",
+    "is_active": true
+  },
+  {
+    "id": "terraform-safety-hard-001",
+    "version": 1,
+    "skill": "Terraform",
+    "skill_normalized": "terraform",
+    "secondary_skills": [],
+    "topic": "Safety",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why must Terraform state files be treated as sensitive secrets?",
+    "options": [
+      {
+        "id": "a",
+        "text": "State blocks Git commits"
+      },
+      {
+        "id": "b",
+        "text": "It is public by default"
+      },
+      {
+        "id": "c",
+        "text": "State can contain plaintext resource outputs, passwords, tokens, and internal identifiers"
+      },
+      {
+        "id": "d",
+        "text": "State contains CSS"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Encrypt remote state at rest and restrict access tightly.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "431b7c446805d3c7ea888e5d321b9df93a43e3f5a5323134cad3bff87b61609a",
+    "is_active": true
+  },
+  {
+    "id": "terraform-workflow-easy-002",
+    "version": 1,
+    "skill": "Terraform",
+    "skill_normalized": "terraform",
+    "secondary_skills": [],
+    "topic": "Workflow",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which Terraform command downloads required provider plugins and initializes the backend configuration?",
+    "options": [
+      {
+        "id": "a",
+        "text": "terraform init"
+      },
+      {
+        "id": "b",
+        "text": "terraform output"
+      },
+      {
+        "id": "c",
+        "text": "terraform apply"
+      },
+      {
+        "id": "d",
+        "text": "terraform taint"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`terraform init` sets up the working directory, backend state connection, and provider plugins.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8e5b60333a1426527c6f6c677fce5c8d3e76e31d162a204ef3e524acf406d04f",
+    "is_active": true
+  },
+  {
+    "id": "terraform-workflow-easy-003",
+    "version": 1,
+    "skill": "Terraform",
+    "skill_normalized": "terraform",
+    "secondary_skills": [],
+    "topic": "Workflow",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which file extension is used for standard Terraform configuration files written in HCL?",
+    "options": [
+      {
+        "id": "a",
+        "text": ".hclproj"
+      },
+      {
+        "id": "b",
+        "text": ".ini"
+      },
+      {
+        "id": "c",
+        "text": ".tf"
+      },
+      {
+        "id": "d",
+        "text": ".terra"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Terraform reads all `.tf` (and `.tf.json`) configuration files in the working directory.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "501369b1438bd6bda0f3b0cf2a00f6d70f07b87ed1f141bf595a114cf1d97aa8",
+    "is_active": true
+  },
+  {
+    "id": "terraform-providers-easy-004",
+    "version": 1,
+    "skill": "Terraform",
+    "skill_normalized": "terraform",
+    "secondary_skills": [],
+    "topic": "Providers",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a Terraform *provider*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A local Git branch storing state backups"
+      },
+      {
+        "id": "b",
+        "text": "A CI/CD runner container image"
+      },
+      {
+        "id": "c",
+        "text": "An automated unit testing framework"
+      },
+      {
+        "id": "d",
+        "text": "A plugin that translates HCL resource definitions into API calls for a specific platform such as AWS, Azure, GCP, or Kubernetes"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Providers implement resource schemas and CRUD lifecycle methods for external APIs.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b29af49855cae511f4f40c2bed29ccc854539005399c36d5dd334f52acd5930b",
+    "is_active": true
+  },
+  {
+    "id": "terraform-configuration-easy-005",
+    "version": 1,
+    "skill": "Terraform",
+    "skill_normalized": "terraform",
+    "secondary_skills": [],
+    "topic": "Configuration",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a `data` block differ from a `resource` block in Terraform?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They are interchangeable aliases"
+      },
+      {
+        "id": "b",
+        "text": "A `data` block reads information about existing externally managed infrastructure; a `resource` block creates and manages lifecycle"
+      },
+      {
+        "id": "c",
+        "text": "A `resource` block is read-only"
+      },
+      {
+        "id": "d",
+        "text": "A `data` block deletes existing resources"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Data sources allow referencing pre-existing VPCs, AMIs, or secrets without Terraform taking ownership of them.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1a4df16f44d8ce7ff0c0aaddd6be3a6534ae975d506d8263188e27a5aa8e2b1b",
+    "is_active": true
+  },
+  {
+    "id": "terraform-workflow-medium-002",
+    "version": 1,
+    "skill": "Terraform",
+    "skill_normalized": "terraform",
+    "secondary_skills": [],
+    "topic": "Workflow",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of the `.terraform.lock.hcl` dependency lock file?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Recording exact selected provider versions and checksums so all teammates and CI runs install identical plugins"
+      },
+      {
+        "id": "b",
+        "text": "Listing ignored filenames for Git"
+      },
+      {
+        "id": "c",
+        "text": "Storing encrypted AWS access keys"
+      },
+      {
+        "id": "d",
+        "text": "Locking remote state during `terraform apply`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Committing `.terraform.lock.hcl` guarantees reproducible provider versions and verifies plugin integrity.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9e31056746b104e8a4ee9e1b28164e31cdb46f5639c20f3ac144e6a58e079e8d",
+    "is_active": true
+  },
+  {
+    "id": "terraform-lifecycle-medium-003",
+    "version": 1,
+    "skill": "Terraform",
+    "skill_normalized": "terraform",
+    "secondary_skills": [],
+    "topic": "Lifecycle",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "In Terraform, what does the `create_before_destroy = true` lifecycle argument achieve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Provisions the replacement resource before destroying the old one to minimize downtime during forced replacements"
+      },
+      {
+        "id": "b",
+        "text": "Skips state file updates"
+      },
+      {
+        "id": "c",
+        "text": "Deletes all dependent modules automatically"
+      },
+      {
+        "id": "d",
+        "text": "Prevents any resource from ever being created"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "When a change forces replacement (e.g., an immutable launch template or cert), `create_before_destroy` swaps cleanly.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9ac011f3baa5d960ad40b6b5cc00aabc72f0206d6f46c13a7261bd370939443f",
+    "is_active": true
+  },
+  {
+    "id": "terraform-modules-medium-004",
+    "version": 1,
+    "skill": "Terraform",
+    "skill_normalized": "terraform",
+    "secondary_skills": [],
+    "topic": "Modules",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should Terraform modules consumed from Git or the Registry be pinned to explicit versions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Unpinned modules cannot accept input variables"
+      },
+      {
+        "id": "b",
+        "text": "Terraform refuses to run without semantic tags"
+      },
+      {
+        "id": "c",
+        "text": "Pinned versions skip state locking"
+      },
+      {
+        "id": "d",
+        "text": "To prevent unexpected breaking changes or unreviewed upstream code from executing during future `terraform init` runs"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Version pinning keeps infrastructure builds predictable and protects against surprise breaking releases.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "91495a6ccca06626e8660bfd7d492202d04f47ad328bf747fac1e0d37e305a19",
+    "is_active": true
+  },
+  {
+    "id": "terraform-state-medium-005",
+    "version": 1,
+    "skill": "Terraform",
+    "skill_normalized": "terraform",
+    "secondary_skills": [],
+    "topic": "State",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "When existing cloud infrastructure needs to be brought under Terraform management without recreating it, which mechanism is used?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`terraform destroy -target`"
+      },
+      {
+        "id": "b",
+        "text": "`terraform graph`"
+      },
+      {
+        "id": "c",
+        "text": "`import` block (or `terraform import`) combined with matching HCL configuration"
+      },
+      {
+        "id": "d",
+        "text": "`terraform fmt -recursive`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Importing maps an existing resource's real-world ID into Terraform state so future plans manage it cleanly.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "87101cb5c99ebe2538a042b381df9c7198fc7361d8e4f757a99675142d698fe9",
+    "is_active": true
+  },
+  {
+    "id": "terraform-state-hard-002",
+    "version": 1,
+    "skill": "Terraform",
+    "skill_normalized": "terraform",
+    "secondary_skills": [],
+    "topic": "State",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "How do you safely refactor a resource's address or move it into a module in modern Terraform *without* destroying and recreating the live cloud resource?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Renaming the resource and running `terraform apply -auto-approve`"
+      },
+      {
+        "id": "b",
+        "text": "Using a `moved` block (declarative state move) or `terraform state mv`"
+      },
+      {
+        "id": "c",
+        "text": "Commenting out the resource block"
+      },
+      {
+        "id": "d",
+        "text": "Deleting the state file and running `terraform apply`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`moved` blocks update the state address cleanly in CI/CD so Terraform recognizes it as the same underlying object.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e9d55590cbb0a69da998c35da9b63765970e93075d257b948877375b78e08d97",
+    "is_active": true
+  },
+  {
+    "id": "terraform-iteration-hard-003",
+    "version": 1,
+    "skill": "Terraform",
+    "skill_normalized": "terraform",
+    "secondary_skills": [],
+    "topic": "Iteration",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `for_each` generally preferred over `count` when creating multiple named resources (like IAM users or subnets)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`for_each` keys instances by stable map/set strings, so removing a middle item destroys only that item instead of shifting subsequent numeric indices"
+      },
+      {
+        "id": "b",
+        "text": "`for_each` bypasses remote state completely"
+      },
+      {
+        "id": "c",
+        "text": "`count` cannot create more than 3 resources"
+      },
+      {
+        "id": "d",
+        "text": "`count` creates resources in parallel while `for_each` runs serially"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Index shifting with `count` can trigger unintended destroy/recreate cascades when list elements are added or removed mid-list.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1bdbc1dc5afc10c4a573a4a53484d78a96036c882b3ba52156daf813a9a0e737",
+    "is_active": true
+  },
+  {
+    "id": "terraform-safety-hard-004",
+    "version": 1,
+    "skill": "Terraform",
+    "skill_normalized": "terraform",
+    "secondary_skills": [],
+    "topic": "Safety",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which lifecycle setting helps protect critical stateful resources (like a production RDS database) from accidental deletion via Terraform?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`parallelism = 1`"
+      },
+      {
+        "id": "b",
+        "text": "`refresh = false`"
+      },
+      {
+        "id": "c",
+        "text": "`ignore_changes = all`"
+      },
+      {
+        "id": "d",
+        "text": "`prevent_destroy = true`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`prevent_destroy = true` causes Terraform to error out whenever a plan would destroy that resource.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "54da5c6046245db10850c8dd6fd417a3e5aac084d1a13560ccef7e7fc05facba",
+    "is_active": true
+  },
+  {
+    "id": "terraform-drift-hard-005",
+    "version": 1,
+    "skill": "Terraform",
+    "skill_normalized": "terraform",
+    "secondary_skills": [],
+    "topic": "Drift",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What does `ignore_changes` inside a `lifecycle` block solve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disables TLS verification on provider API calls"
+      },
+      {
+        "id": "b",
+        "text": "Prevents Terraform from reverting specific attributes that are legitimately managed outside Terraform (e.g., autoscaler-adjusted `desired_capacity` or app-updated tags)"
+      },
+      {
+        "id": "c",
+        "text": "Skips state locking during concurrent runs"
+      },
+      {
+        "id": "d",
+        "text": "Suppresses all syntax errors inside HCL"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Selective `ignore_changes` avoids perpetual noisy diffs when external controllers mutate specific fields.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "789bf541e5abe6a423bcde95847911b874eb69765562f6ecdc067655d80f5702",
+    "is_active": true
+  }
+]

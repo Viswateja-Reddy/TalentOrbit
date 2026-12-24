@@ -1,0 +1,632 @@
+[
+  {
+    "id": "natural-language-processing-tokenization-easy-001",
+    "version": 1,
+    "skill": "Natural Language Processing",
+    "skill_normalized": "nlp",
+    "secondary_skills": [],
+    "topic": "Tokenization",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do modern Transformer models use subword tokenization (e.g., BPE, WordPiece)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To balance vocabulary size while gracefully handling rare, compound, and unseen words"
+      },
+      {
+        "id": "b",
+        "text": "To remove vowels"
+      },
+      {
+        "id": "c",
+        "text": "To translate automatically"
+      },
+      {
+        "id": "d",
+        "text": "To ban punctuation"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Subword units prevent unknown-token collapse without huge word vocabularies.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "de5860b1672f9f44510bcadbd58e61a076d5fd45e1bd9f6ae92f9d4399f7ce6a",
+    "is_active": true
+  },
+  {
+    "id": "natural-language-processing-evaluation-medium-001",
+    "version": 1,
+    "skill": "Natural Language Processing",
+    "skill_normalized": "nlp",
+    "secondary_skills": [],
+    "topic": "Evaluation",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In named entity recognition (NER), why is entity-level F1 preferred over token-level accuracy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accuracy forbids strings"
+      },
+      {
+        "id": "b",
+        "text": "NER has no labels"
+      },
+      {
+        "id": "c",
+        "text": "Most tokens are outside any entity ('O'), so token accuracy stays misleadingly high"
+      },
+      {
+        "id": "d",
+        "text": "F1 ignores false positives"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Class imbalance makes entity span F1 essential for true extraction quality.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f1b2eb3c5066b4108ce3d9ff0e804d3a02c6f17d7d2b0a98f2938f6bf43bb16b",
+    "is_active": true
+  },
+  {
+    "id": "natural-language-processing-semantics-hard-001",
+    "version": 1,
+    "skill": "Natural Language Processing",
+    "skill_normalized": "nlp",
+    "secondary_skills": [],
+    "topic": "Semantics",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do contextual embeddings (BERT) improve over static embeddings (Word2Vec)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Word2Vec needs GPUs for lookup"
+      },
+      {
+        "id": "b",
+        "text": "Static embeddings work only in Spanish"
+      },
+      {
+        "id": "c",
+        "text": "Contextual embeddings vary a word's vector based on surrounding sentence context (handling polysemy like 'bank')"
+      },
+      {
+        "id": "d",
+        "text": "BERT uses zero parameters"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Self-attention disambiguates word meanings dynamically per sentence.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "2bafcb9c42efaf0b7c6629e30f60feaccac840879d3708223c81b1d28c696489",
+    "is_active": true
+  },
+  {
+    "id": "natural-language-processing-bag-of-words-easy-002",
+    "version": 1,
+    "skill": "Natural Language Processing",
+    "skill_normalized": "nlp",
+    "secondary_skills": [],
+    "topic": "Bag of Words",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What major limitation does a classic Bag-of-Words representation have?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It ignores word order and syntactic context, treating 'dog bites man' and 'man bites dog' identically"
+      },
+      {
+        "id": "b",
+        "text": "It requires a GPU cluster to build"
+      },
+      {
+        "id": "c",
+        "text": "It cannot count word frequencies"
+      },
+      {
+        "id": "d",
+        "text": "It only supports numeric inputs"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Bag-of-Words counts token occurrences without capturing sequence ordering or deeper semantics.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8503e07f9e1aead4e243e28a5be7f30e496b892619e7b61be3b0af9686f5959f",
+    "is_active": true
+  },
+  {
+    "id": "natural-language-processing-tf-idf-easy-002",
+    "version": 1,
+    "skill": "Natural Language Processing",
+    "skill_normalized": "nlp",
+    "secondary_skills": [],
+    "topic": "TF-IDF",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does TF-IDF downweight words like 'the' or 'and' that appear in nearly every document?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To encrypt stop words"
+      },
+      {
+        "id": "b",
+        "text": "Common corpus-wide words have low inverse document frequency (IDF), giving higher weight to more discriminative terms"
+      },
+      {
+        "id": "c",
+        "text": "To increase vector dimensionality"
+      },
+      {
+        "id": "d",
+        "text": "To convert text into lowercase"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "TF-IDF balances local term frequency against how rarely the term appears across the corpus.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b05d41bdd2aef6c847c4e47329d2909a6ccb473adb6bb3fc05ebc9757bdf82dd",
+    "is_active": true
+  },
+  {
+    "id": "natural-language-processing-lemmatization-easy-002",
+    "version": 1,
+    "skill": "Natural Language Processing",
+    "skill_normalized": "nlp",
+    "secondary_skills": [],
+    "topic": "Lemmatization",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does lemmatization differ from simple stemming?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stemming translates text into another language"
+      },
+      {
+        "id": "b",
+        "text": "Lemmatization randomly deletes vowels"
+      },
+      {
+        "id": "c",
+        "text": "Lemmatization uses vocabulary/morphology to map words to valid dictionary base forms, while stemming applies heuristic suffix chopping"
+      },
+      {
+        "id": "d",
+        "text": "They produce identical outputs on all verbs"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "For example, lemmatization maps 'better' -> 'good', whereas heuristic stemmers only trim endings.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5d0e3d6b5faa85efd5d7a4909ec35cf67d12352d50643f278423202be76803d9",
+    "is_active": true
+  },
+  {
+    "id": "natural-language-processing-sentiment-easy-002",
+    "version": 1,
+    "skill": "Natural Language Processing",
+    "skill_normalized": "nlp",
+    "secondary_skills": [],
+    "topic": "Sentiment",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a common failure mode for simple keyword-based sentiment analysis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It cannot read ASCII characters"
+      },
+      {
+        "id": "b",
+        "text": "It requires 100GB of VRAM"
+      },
+      {
+        "id": "c",
+        "text": "It only runs on PDF files"
+      },
+      {
+        "id": "d",
+        "text": "It misses negation, sarcasm, and context-dependent phrasing like 'not bad at all'"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Bag-of-keywords rules struggle with compositional meaning where modifiers invert polarity.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "77154910de164f2d4da3499a955f973a394faca8b9393e75e753baf2320592fe",
+    "is_active": true
+  },
+  {
+    "id": "natural-language-processing-bm25-medium-002",
+    "version": 1,
+    "skill": "Natural Language Processing",
+    "skill_normalized": "nlp",
+    "secondary_skills": [],
+    "topic": "BM25",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Okapi BM25 improve over raw term-frequency matching in lexical search?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It applies saturating term-frequency scaling and document-length normalization so long repetitive docs do not unfairly dominate"
+      },
+      {
+        "id": "b",
+        "text": "It converts queries into dense 1536-dim embeddings"
+      },
+      {
+        "id": "c",
+        "text": "It ignores rare exact identifiers"
+      },
+      {
+        "id": "d",
+        "text": "It removes the need for an inverted index"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "BM25 prevents diminishing returns from spamming a keyword and normalizes scores relative to average document length.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f8ef279b0e32a14411ba571b3e29e420119d46ad09aac4f046e2fb8672895bae",
+    "is_active": true
+  },
+  {
+    "id": "natural-language-processing-pos-parsing-medium-002",
+    "version": 1,
+    "skill": "Natural Language Processing",
+    "skill_normalized": "nlp",
+    "secondary_skills": [],
+    "topic": "POS / Parsing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does syntactic ambiguity (e.g., 'I saw the man with a telescope') challenge classical rule-based NLP?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rules cannot match uppercase letters"
+      },
+      {
+        "id": "b",
+        "text": "A single sentence can have multiple grammatically valid parse trees depending on world context"
+      },
+      {
+        "id": "c",
+        "text": "Telescope is an out-of-vocabulary character"
+      },
+      {
+        "id": "d",
+        "text": "Grammar rules only apply to code"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Prepositional-phrase attachment requires semantic and pragmatic understanding beyond rigid grammar patterns.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3d1747beae6274497a63d25dcb57302f47e1f84e978df2dbe3f012a3df903889",
+    "is_active": true
+  },
+  {
+    "id": "natural-language-processing-bio-tagging-medium-002",
+    "version": 1,
+    "skill": "Natural Language Processing",
+    "skill_normalized": "nlp",
+    "secondary_skills": [],
+    "topic": "BIO Tagging",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What do the `B`, `I`, and `O` tags represent in Named Entity Recognition sequence labeling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Binary, Integer, Object"
+      },
+      {
+        "id": "b",
+        "text": "Batch, Inference, Output"
+      },
+      {
+        "id": "c",
+        "text": "Beginning, Inside, and Outside of an entity span"
+      },
+      {
+        "id": "d",
+        "text": "Base, Intermediate, Optimal"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "BIO tagging enables models to distinguish adjacent multi-token entities of the same type cleanly.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a1992a64d65e2a977bd73c5114d21ec848d8baddc733b5eda06d5692eebc5b2c",
+    "is_active": true
+  },
+  {
+    "id": "natural-language-processing-bleu-vs-semantic-medium-002",
+    "version": 1,
+    "skill": "Natural Language Processing",
+    "skill_normalized": "nlp",
+    "secondary_skills": [],
+    "topic": "BLEU vs Semantic",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can BLEU or ROUGE score poorly on a valid paraphrase summary generated by an LLM?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ROUGE only accepts JSON inputs"
+      },
+      {
+        "id": "b",
+        "text": "BLEU refuses to score English text"
+      },
+      {
+        "id": "c",
+        "text": "LLM outputs contain no tokens"
+      },
+      {
+        "id": "d",
+        "text": "They rely on surface n-gram overlap rather than semantic equivalence"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A faithful summary written with different wording can achieve low n-gram overlap despite preserving full meaning.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "462a94319505dde981639d09492a584aadd6d057179726de0d3784ea629638c9",
+    "is_active": true
+  },
+  {
+    "id": "natural-language-processing-byte-pair-encoding-hard-002",
+    "version": 1,
+    "skill": "Natural Language Processing",
+    "skill_normalized": "nlp",
+    "secondary_skills": [],
+    "topic": "Byte-Pair Encoding",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Byte-Pair Encoding (BPE) construct its subword vocabulary during tokenizer training?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It starts from characters/bytes and iteratively merges the most frequently adjacent pair of symbols until the target vocabulary size is reached"
+      },
+      {
+        "id": "b",
+        "text": "It hashes every sentence into a fixed 32-bit integer"
+      },
+      {
+        "id": "c",
+        "text": "It removes the least common 50% of English words permanently"
+      },
+      {
+        "id": "d",
+        "text": "It groups words strictly by dictionary part of speech"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Frequency-based merges keep common words intact while splitting rare words into reusable subword pieces with zero OOV failures on byte-level BPE.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c5469c2960c49d4a2c6d185f32bd74ac536a577a7194336a57509c7223609b21",
+    "is_active": true
+  },
+  {
+    "id": "natural-language-processing-coreference-hard-002",
+    "version": 1,
+    "skill": "Natural Language Processing",
+    "skill_normalized": "nlp",
+    "secondary_skills": [],
+    "topic": "Coreference",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is coreference resolution in NLP?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Splitting paragraphs into sentences at periods"
+      },
+      {
+        "id": "b",
+        "text": "Linking mentions across text (like pronouns and noun phrases) that refer to the same real-world entity"
+      },
+      {
+        "id": "c",
+        "text": "Computing cosine similarity between two PDFs"
+      },
+      {
+        "id": "d",
+        "text": "Translating idioms literally word-for-word"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Resolving 'it', 'they', or 'the company' accurately is critical for multi-hop QA, summarization, and knowledge extraction.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4f5c1cbffedb2ad717a7b39bcfba291d187a73d30cde5cd06e513ecad79d8ea4",
+    "is_active": true
+  },
+  {
+    "id": "natural-language-processing-cross-lingual-transfer-hard-002",
+    "version": 1,
+    "skill": "Natural Language Processing",
+    "skill_normalized": "nlp",
+    "secondary_skills": [],
+    "topic": "Cross-Lingual Transfer",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can multilingual encoder models like XLM-R classify text in a low-resource language with limited labeled examples in that language?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They silently drop non-English Unicode bytes"
+      },
+      {
+        "id": "b",
+        "text": "They use separate isolated random weights per language"
+      },
+      {
+        "id": "c",
+        "text": "Shared subword vocabularies and multilingual pretraining align semantically similar concepts across languages in a common embedding space"
+      },
+      {
+        "id": "d",
+        "text": "Low-resource languages always share exact English syntax"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Joint representation learning enables zero-shot or few-shot transfer from high-resource labeled tasks to other languages.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "233dc027a005005a4d47dec88b52a38b066bf5994ae6acfe6b4aa023fe1071e3",
+    "is_active": true
+  },
+  {
+    "id": "natural-language-processing-data-contamination-hard-002",
+    "version": 1,
+    "skill": "Natural Language Processing",
+    "skill_normalized": "nlp",
+    "secondary_skills": [],
+    "topic": "Data Contamination",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is benchmark data contamination when evaluating large NLP models?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Missing values inside CSV exports"
+      },
+      {
+        "id": "b",
+        "text": "Tokenizer stripping accented characters"
+      },
+      {
+        "id": "c",
+        "text": "Using stemming before TF-IDF"
+      },
+      {
+        "id": "d",
+        "text": "When public evaluation questions or answers appear inside the model's pretraining corpus, inflating reported scores via memorization"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Contaminated benchmarks overestimate true generalization; decontamination checks and fresh private holdouts help measure real capability.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "abce19e85ec1a62fd93e9dca1fb1cdfa41c9bbdb539b5ca6ccc31403d4bb97a5",
+    "is_active": true
+  }
+]

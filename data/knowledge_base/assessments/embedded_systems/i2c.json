@@ -1,0 +1,647 @@
+[
+  {
+    "id": "i2c-topology-easy-001",
+    "version": 1,
+    "skill": "I2C",
+    "skill_normalized": "i2c",
+    "secondary_skills": [],
+    "topic": "Topology",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How many signal lines does a standard I2C bus use for communication?",
+    "options": [
+      {
+        "id": "a",
+        "text": "4"
+      },
+      {
+        "id": "b",
+        "text": "8"
+      },
+      {
+        "id": "c",
+        "text": "1"
+      },
+      {
+        "id": "d",
+        "text": "2 (SDA data and SCL clock)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "I2C is a synchronous two-wire serial bus.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "0a0ace9354ea1cc7115b1d787da76e15c863e6fe10753d050372972ba0109b87",
+    "is_active": true
+  },
+  {
+    "id": "i2c-electrical-medium-001",
+    "version": 1,
+    "skill": "I2C",
+    "skill_normalized": "i2c",
+    "secondary_skills": [],
+    "topic": "Electrical",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does I2C require pull-up resistors on both SDA and SCL lines?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To speed up SPI"
+      },
+      {
+        "id": "b",
+        "text": "I2C drivers are open-drain/open-collector and can only pull lines LOW; resistors bring lines back HIGH"
+      },
+      {
+        "id": "c",
+        "text": "To increase voltage to 24V"
+      },
+      {
+        "id": "d",
+        "text": "To enable Wi-Fi"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Open-drain wiring allows safe wired-AND sharing across multiple devices.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "d6b9e38fe0080b23a38f578dc49fe1d17b7e291473537a9e7ddd06ddfffc63af",
+    "is_active": true
+  },
+  {
+    "id": "i2c-addressing-hard-001",
+    "version": 1,
+    "skill": "I2C",
+    "skill_normalized": "i2c",
+    "secondary_skills": [],
+    "topic": "Addressing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How many devices can theoretically share a standard 7-bit I2C bus (excluding reserved addresses)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Up to ~112 unique addresses"
+      },
+      {
+        "id": "b",
+        "text": "Only 1"
+      },
+      {
+        "id": "c",
+        "text": "Up to 10,000"
+      },
+      {
+        "id": "d",
+        "text": "Only 4"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "7 bits provide 128 values minus reserved ranges (~112 usable).",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "90d08f16e4e8bd739db69e394ea2e240b3aa35f96e33d648864170aaaa4a0c31",
+    "is_active": true
+  },
+  {
+    "id": "i2c-signals-easy-002",
+    "version": 1,
+    "skill": "I2C",
+    "skill_normalized": "i2c",
+    "secondary_skills": [],
+    "topic": "Signals",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What are the names of the two signal lines on an I2C bus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CAN_H and CAN_L"
+      },
+      {
+        "id": "b",
+        "text": "MOSI and MISO"
+      },
+      {
+        "id": "c",
+        "text": "SDA (Serial Data) and SCL (Serial Clock)"
+      },
+      {
+        "id": "d",
+        "text": "TX and RX"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "SDA carries bidirectional data while SCL carries the clock driven by the controller/master.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3d9a8982769cf0dc57608cc0aefe9c699a890f6ed1906ec964dcbabcaee01986",
+    "is_active": true
+  },
+  {
+    "id": "i2c-duplex-easy-003",
+    "version": 1,
+    "skill": "I2C",
+    "skill_normalized": "i2c",
+    "secondary_skills": [],
+    "topic": "Duplex",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Is standard I2C communication half-duplex or full-duplex?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Simplex — data flows only from peripheral to controller"
+      },
+      {
+        "id": "b",
+        "text": "Half-duplex — data flows in one direction at a time over the single shared SDA line"
+      },
+      {
+        "id": "c",
+        "text": "Parallel — 8 data wires transfer one byte per clock"
+      },
+      {
+        "id": "d",
+        "text": "Full-duplex — separate transmit and receive wires operate simultaneously"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Because all devices share one SDA line, I2C alternates transmit and receive phases within a transaction.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3c4197e6e94cd5e3d31f348b6afa99adc245fcc2ab9deace6cb4ac1cd2cd6703",
+    "is_active": true
+  },
+  {
+    "id": "i2c-protocol-easy-004",
+    "version": 1,
+    "skill": "I2C",
+    "skill_normalized": "i2c",
+    "secondary_skills": [],
+    "topic": "Protocol",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What signals the start and end of a transaction on an I2C bus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "START: SDA transitions HIGH-to-LOW while SCL is HIGH; STOP: SDA transitions LOW-to-HIGH while SCL is HIGH"
+      },
+      {
+        "id": "b",
+        "text": "A dedicated Chip Select (CS) wire pulled LOW"
+      },
+      {
+        "id": "c",
+        "text": "Two consecutive parity errors"
+      },
+      {
+        "id": "d",
+        "text": "Pulling SCL to 12V"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "During normal data bits SDA may only change while SCL is LOW, making START/STOP transitions unambiguous.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0258c3d2dafb7f0c2551ec61225ca10924785685cd33266b09815b119678977a",
+    "is_active": true
+  },
+  {
+    "id": "i2c-protocol-easy-005",
+    "version": 1,
+    "skill": "I2C",
+    "skill_normalized": "i2c",
+    "secondary_skills": [],
+    "topic": "Protocol",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of the 9th clock pulse (ACK/NACK bit) after every byte transferred on I2C?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It resets all peripherals on the bus"
+      },
+      {
+        "id": "b",
+        "text": "It carries the CRC-32 checksum"
+      },
+      {
+        "id": "c",
+        "text": "The receiver pulls SDA LOW to acknowledge (ACK) successful receipt, or leaves it HIGH (NACK) to signal no device/end of read/error"
+      },
+      {
+        "id": "d",
+        "text": "It doubles the clock frequency for the next byte"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ACK confirms the addressed device responded and is ready for the next byte.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1510f9664d429feb1cf5351bdf7fc39c88efe6e9c8bb93e40fe9339c37271eff",
+    "is_active": true
+  },
+  {
+    "id": "i2c-speeds-medium-002",
+    "version": 1,
+    "skill": "I2C",
+    "skill_normalized": "i2c",
+    "secondary_skills": [],
+    "topic": "Speeds",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What are the standard clock speeds for I2C *Standard Mode* and *Fast Mode*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "10 MHz and 50 MHz"
+      },
+      {
+        "id": "b",
+        "text": "1 MHz and 100 MHz"
+      },
+      {
+        "id": "c",
+        "text": "9.6 kHz and 19.2 kHz"
+      },
+      {
+        "id": "d",
+        "text": "100 kHz (Standard Mode) and 400 kHz (Fast Mode)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Standard (100 kHz) and Fast (400 kHz) are the most common; Fast-Mode Plus reaches 1 MHz.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d62051809034a6bfa201dadb1ce2912887b0859661446420a3133196ee84d6b4",
+    "is_active": true
+  },
+  {
+    "id": "i2c-protocol-medium-003",
+    "version": 1,
+    "skill": "I2C",
+    "skill_normalized": "i2c",
+    "secondary_skills": [],
+    "topic": "Protocol",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *clock stretching* in I2C?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A peripheral holding SCL LOW to pause the controller until it is ready to process or supply the next byte"
+      },
+      {
+        "id": "b",
+        "text": "Switching from 7-bit to 10-bit addressing mid-byte"
+      },
+      {
+        "id": "c",
+        "text": "Doubling the clock wire length with repeaters"
+      },
+      {
+        "id": "d",
+        "text": "Replacing pull-up resistors with inductors"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Because SCL is open-drain, a slower peripheral can temporarily stall the clock safely — provided the controller supports clock stretching.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "661e2e819cd161cde773abdef69e002bb6c7629155a10d75b154b134382af4e5",
+    "is_active": true
+  },
+  {
+    "id": "i2c-protocol-medium-004",
+    "version": 1,
+    "skill": "I2C",
+    "skill_normalized": "i2c",
+    "secondary_skills": [],
+    "topic": "Protocol",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is a *Repeated START* condition used for in I2C (e.g., reading a specific sensor register)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sending a broadcast message to all SPI devices"
+      },
+      {
+        "id": "b",
+        "text": "Switching from a write phase (sending register address) to a read phase without releasing the bus via STOP"
+      },
+      {
+        "id": "c",
+        "text": "Resetting the pull-up resistors"
+      },
+      {
+        "id": "d",
+        "text": "Power-cycling the sensor automatically"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Repeated START keeps bus ownership in multi-controller setups and prevents interrupting compound register-read sequences.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c585c9aa9a4b2517d22c726324f97d08a27235b6be399537a2d8679759108b33",
+    "is_active": true
+  },
+  {
+    "id": "i2c-addressing-medium-005",
+    "version": 1,
+    "skill": "I2C",
+    "skill_normalized": "i2c",
+    "secondary_skills": [],
+    "topic": "Addressing",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "How is the 7-bit I2C device address transmitted inside the first byte after START?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In two separate bytes with ASCII hex characters"
+      },
+      {
+        "id": "b",
+        "text": "Only on the SCL wire"
+      },
+      {
+        "id": "c",
+        "text": "As the lower 7 bits with parity in bit 7"
+      },
+      {
+        "id": "d",
+        "text": "As the upper 7 bits (bits 7–1), followed by the Read/Write (`R/W`) bit in bit 0 (1 = read, 0 = write)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A 7-bit address like `0x68` appears on the wire as `0xD0` (write) or `0xD1` (read) — a frequent source of driver bugs!",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "df48b57392e5adf1dc9bb15294bb5071c35d510ccb21920ae7bfb3d5ad1eb4a5",
+    "is_active": true
+  },
+  {
+    "id": "i2c-electrical-hard-002",
+    "version": 1,
+    "skill": "I2C",
+    "skill_normalized": "i2c",
+    "secondary_skills": [],
+    "topic": "Electrical",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What happens to I2C signals if pull-up resistor values are *too large* (e.g., 100 kΩ on a long bus with high capacitance)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The bus automatically switches to SPI mode"
+      },
+      {
+        "id": "b",
+        "text": "Peripherals immediately overheat from excess sink current"
+      },
+      {
+        "id": "c",
+        "text": "Slow RC rise times round off rising edges, causing communication errors especially at 400 kHz Fast Mode"
+      },
+      {
+        "id": "d",
+        "text": "Logic LOW drops below 0V"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Too-large pull-ups slow HIGH transitions (`t_r ≈ 0.8473 * R * C`); too-small pull-ups exceed open-drain sink current limits.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f0584295a65311bf0a2a7aa81c5f523579e21a0987e117ad8d423b2e287aec1f",
+    "is_active": true
+  },
+  {
+    "id": "i2c-troubleshooting-hard-003",
+    "version": 1,
+    "skill": "I2C",
+    "skill_normalized": "i2c",
+    "secondary_skills": [],
+    "topic": "Troubleshooting",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "If an I2C bus locks up with SDA permanently held LOW after a sudden MCU reset mid-transaction, how can firmware recover it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disable ACK checking permanently"
+      },
+      {
+        "id": "b",
+        "text": "Change the 7-bit address to `0x00`"
+      },
+      {
+        "id": "c",
+        "text": "Raise VCC from 3.3V to 5V"
+      },
+      {
+        "id": "d",
+        "text": "Bit-bang up to 9 clock pulses on SCL until the stuck peripheral releases SDA, then issue a STOP condition"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A reset controller leaves a peripheral waiting for clocks to finish outputting a byte; toggling SCL frees SDA cleanly.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c4fb7317c4aec1034a0363d1566cf0ec6922b7aef20b39b4d044f63bb48554f1",
+    "is_active": true
+  },
+  {
+    "id": "i2c-multi-master-hard-004",
+    "version": 1,
+    "skill": "I2C",
+    "skill_normalized": "i2c",
+    "secondary_skills": [],
+    "topic": "Multi-master",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does I2C resolve *arbitration* if two controllers attempt to drive SDA simultaneously?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wired-AND arbitration: a controller attempting to transmit a recessive `1` that reads back a dominant `0` loses arbitration silently and stops driving without corrupting the winner's transfer"
+      },
+      {
+        "id": "b",
+        "text": "Both controllers trigger a hardware reset"
+      },
+      {
+        "id": "c",
+        "text": "The controller with the shorter cable automatically wins"
+      },
+      {
+        "id": "d",
+        "text": "A random backoff timer identical to Wi-Fi CSMA/CA"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Open-drain lines allow non-destructive bit-by-bit arbitration.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c9ed3d0abc91230706a3471a1e998c671ade1ba5fbc060304454798b82257282",
+    "is_active": true
+  },
+  {
+    "id": "i2c-hardware-hard-005",
+    "version": 1,
+    "skill": "I2C",
+    "skill_normalized": "i2c",
+    "secondary_skills": [],
+    "topic": "Hardware",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "How do you connect two sensors with the exact same fixed, unchangeable I2C address to a single microcontroller?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use different pull-up resistor values for each sensor"
+      },
+      {
+        "id": "b",
+        "text": "Use an I2C multiplexer (e.g., TCA9548A), place them on separate hardware I2C buses, or toggle address-select pins if provided"
+      },
+      {
+        "id": "c",
+        "text": "Assign one sensor an 8-bit address and the other 7-bit"
+      },
+      {
+        "id": "d",
+        "text": "Wire them in series on SDA"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Two devices sharing one address on the same bus segment collide and fight over ACK/data bits.",
+    "career_roles": [
+      "Embedded Software Engineer",
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3038192de0bb077a2a4a18321005715428c7f04cf0fbce5290fd4c4c5163d8a0",
+    "is_active": true
+  }
+]

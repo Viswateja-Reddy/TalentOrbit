@@ -61,7 +61,7 @@ def test_postgresql_url_parsing_and_asyncpg_import():
 
 def test_all_tables_compile_for_postgresql_dialect():
     pg_dialect = postgresql.dialect()
-    assert len(Base.metadata.tables) == 25
+    assert len(Base.metadata.tables) == 31
     for table in Base.metadata.sorted_tables:
         ddl = str(CreateTable(table).compile(dialect=pg_dialect))
         assert f"CREATE TABLE {table.name}" in ddl

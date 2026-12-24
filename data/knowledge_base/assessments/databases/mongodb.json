@@ -1,0 +1,632 @@
+[
+  {
+    "id": "mongodb-data-model-easy-001",
+    "version": 1,
+    "skill": "MongoDB",
+    "skill_normalized": "mongodb",
+    "secondary_skills": [],
+    "topic": "Data Model",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In what binary-encoded format does MongoDB store documents internally?",
+    "options": [
+      {
+        "id": "a",
+        "text": "XML"
+      },
+      {
+        "id": "b",
+        "text": "CSV"
+      },
+      {
+        "id": "c",
+        "text": "BSON"
+      },
+      {
+        "id": "d",
+        "text": "YAML"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "MongoDB stores documents as BSON (Binary JSON), supporting extra types like ObjectId and Date.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "5902e929831377da210e88aabdaca70d43e83648e3525894872ac986113753ce",
+    "is_active": true
+  },
+  {
+    "id": "mongodb-aggregation-medium-001",
+    "version": 1,
+    "skill": "MongoDB",
+    "skill_normalized": "mongodb",
+    "secondary_skills": [],
+    "topic": "Aggregation",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a MongoDB aggregation pipeline, which stage filters documents similar to SQL's WHERE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "$group"
+      },
+      {
+        "id": "b",
+        "text": "$match"
+      },
+      {
+        "id": "c",
+        "text": "$project"
+      },
+      {
+        "id": "d",
+        "text": "$unwind"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "$match filters documents early in the pipeline and can leverage indexes.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "7bd8f1c666132cdcbaabf769a3dd29096ec8a7ab3f24f6c1c88b98e8e0ca9490",
+    "is_active": true
+  },
+  {
+    "id": "mongodb-modeling-hard-001",
+    "version": 1,
+    "skill": "MongoDB",
+    "skill_normalized": "mongodb",
+    "secondary_skills": [],
+    "topic": "Modeling",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When should you *reference* related documents instead of *embedding* them in MongoDB?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When the data is always tiny and static"
+      },
+      {
+        "id": "b",
+        "text": "When you never read the child data"
+      },
+      {
+        "id": "c",
+        "text": "Never — embedding is mandatory"
+      },
+      {
+        "id": "d",
+        "text": "When sub-items are unbounded and grow continuously (risking the 16 MB document limit)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Unbounded arrays risk hitting MongoDB's 16 MB document limit and causing excessive rewrites.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f5d4dfd185f6769085986703ec8d6e37e40eb72d44481de86d71fd43d4017409",
+    "is_active": true
+  },
+  {
+    "id": "mongodb-crud-easy-001",
+    "version": 1,
+    "skill": "MongoDB",
+    "skill_normalized": "mongodb",
+    "secondary_skills": [],
+    "topic": "CRUD",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which MongoDB method returns at most one document matching a filter?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`getSingle()`"
+      },
+      {
+        "id": "b",
+        "text": "`insertOne()`"
+      },
+      {
+        "id": "c",
+        "text": "`selectFirst()`"
+      },
+      {
+        "id": "d",
+        "text": "`findOne()`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`db.collection.findOne(filter, projection)` retrieves the first matching document or `null` if none match.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1eefc9b8509c2735b42f9945108934b6625bff6879a580b2a31825647cc2f5bd",
+    "is_active": true
+  },
+  {
+    "id": "mongodb-identifiers-easy-001",
+    "version": 1,
+    "skill": "MongoDB",
+    "skill_normalized": "mongodb",
+    "secondary_skills": [],
+    "topic": "Identifiers",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the default unique primary key field automatically created on every MongoDB document?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`row_id`"
+      },
+      {
+        "id": "b",
+        "text": "`doc_key`"
+      },
+      {
+        "id": "c",
+        "text": "`pk_uuid`"
+      },
+      {
+        "id": "d",
+        "text": "`_id`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Every document in a MongoDB collection has an immutable `_id` field (defaulting to an `ObjectId`) with a unique index.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9aa372e85e45732be65757280340560047918b9edad855d53fa22aa935c6a756",
+    "is_active": true
+  },
+  {
+    "id": "mongodb-updates-easy-001",
+    "version": 1,
+    "skill": "MongoDB",
+    "skill_normalized": "mongodb",
+    "secondary_skills": [],
+    "topic": "Updates",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which MongoDB update operator sets the value of specific fields without replacing the entire document?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`$group`"
+      },
+      {
+        "id": "b",
+        "text": "`$push`"
+      },
+      {
+        "id": "c",
+        "text": "`$set`"
+      },
+      {
+        "id": "d",
+        "text": "`$match`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`$set` updates only the specified fields, leaving all other fields in the document intact.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b161348b81b08265cee282a9bfa0bbe2d10e827aabf2b91b1a9c74e3a6fe3906",
+    "is_active": true
+  },
+  {
+    "id": "mongodb-indexes-easy-001",
+    "version": 1,
+    "skill": "MongoDB",
+    "skill_normalized": "mongodb",
+    "secondary_skills": [],
+    "topic": "Indexes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a MongoDB *TTL (Time-To-Live) index* commonly used for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accelerating regex prefix searches"
+      },
+      {
+        "id": "b",
+        "text": "Automatically expiring and deleting documents after a specified duration based on a date field"
+      },
+      {
+        "id": "c",
+        "text": "Sorting aggregation results descending"
+      },
+      {
+        "id": "d",
+        "text": "Encrypting documents after 24 hours"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "TTL indexes run a background monitor that removes expired documents (e.g., sessions, logs, OTP tokens) once their timestamp passes the threshold.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ba39da5e24b70910912b8e92611ed8cd454346d4701dbda74ca6e8ec02938a79",
+    "is_active": true
+  },
+  {
+    "id": "mongodb-indexes-medium-001",
+    "version": 1,
+    "skill": "MongoDB",
+    "skill_normalized": "mongodb",
+    "secondary_skills": [],
+    "topic": "Indexes",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "When designing a compound index `{ status: 1, createdAt: -1, userId: 1 }` in MongoDB, which rule guides the optimal field ordering for queries?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ESR (Equality, Sort, Range)"
+      },
+      {
+        "id": "b",
+        "text": "Alphabetical order of field names"
+      },
+      {
+        "id": "c",
+        "text": "RSE (Range, Sort, Equality)"
+      },
+      {
+        "id": "d",
+        "text": "Always place boolean fields last"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Ordering equality predicates first, sort keys next, and range filters last minimizes index scanning and avoids in-memory sorts.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cb9decd0ba992212bc41ed6e75fcc8f9509ae5037757aa0de77e886580ce7345",
+    "is_active": true
+  },
+  {
+    "id": "mongodb-aggregation-medium-002",
+    "version": 1,
+    "skill": "MongoDB",
+    "skill_normalized": "mongodb",
+    "secondary_skills": [],
+    "topic": "Aggregation",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "In a MongoDB aggregation pipeline, what does the `$unwind` stage do to an array field?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deletes the array field from matching documents"
+      },
+      {
+        "id": "b",
+        "text": "Deconstructs an array field into multiple output documents, one per element"
+      },
+      {
+        "id": "c",
+        "text": "Joins two collections using a foreign key"
+      },
+      {
+        "id": "d",
+        "text": "Sorts the array elements in place"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`$unwind` flattens array elements into separate documents so subsequent `$match` or `$group` stages can aggregate per element.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "04332dfacd147233973ccf214a2f7803526f78fb1456acad3d25ac872124907c",
+    "is_active": true
+  },
+  {
+    "id": "mongodb-transactions-medium-001",
+    "version": 1,
+    "skill": "MongoDB",
+    "skill_normalized": "mongodb",
+    "secondary_skills": [],
+    "topic": "Transactions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What guarantee does a single-document write provide in MongoDB even without opening a multi-document transaction?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatic schema migration across collections"
+      },
+      {
+        "id": "b",
+        "text": "Automatic cross-shard SQL join optimization"
+      },
+      {
+        "id": "c",
+        "text": "Atomicity at the single-document level"
+      },
+      {
+        "id": "d",
+        "text": "Guaranteed zero network latency"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "MongoDB guarantees that any single-document update (including nested embedded documents and arrays) is atomic.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "11788a8db300dadb8746ef82c6c2cddaec0cbc6cf71e83f15c96a8d1c4c746ce",
+    "is_active": true
+  },
+  {
+    "id": "mongodb-sharding-medium-001",
+    "version": 1,
+    "skill": "MongoDB",
+    "skill_normalized": "mongodb",
+    "secondary_skills": [],
+    "topic": "Sharding",
+    "difficulty": "medium",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "Why is a monotonically increasing field (like `createdAt` or default `ObjectId`) generally a poor choice for a *range-sharded* MongoDB shard key?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Range sharding ignores date fields"
+      },
+      {
+        "id": "b",
+        "text": "`ObjectId` cannot be serialized to BSON"
+      },
+      {
+        "id": "c",
+        "text": "All new inserts target the single chunk holding the maximum value, creating a write hotspot on one shard"
+      },
+      {
+        "id": "d",
+        "text": "Monotonic keys cannot be indexed"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Hashed shard keys or compound keys with high cardinality distribute new inserts evenly across shards.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "26283b435a714ff09c4dcb0fb031fb32d90532bec336f0dba81a144781a956f4",
+    "is_active": true
+  },
+  {
+    "id": "mongodb-concurrency-hard-001",
+    "version": 1,
+    "skill": "MongoDB",
+    "skill_normalized": "mongodb",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In MongoDB, what is a *multikey index* restriction when indexing array fields?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A collection cannot have any other indexes alongside a multikey index"
+      },
+      {
+        "id": "b",
+        "text": "A single compound index cannot index more than one parallel array field (to prevent combinatorial index entry explosion)"
+      },
+      {
+        "id": "c",
+        "text": "Multikey indexes only work on strings shorter than 16 bytes"
+      },
+      {
+        "id": "d",
+        "text": "Multikey indexes disable `findOne()` queries"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Indexing two array fields in the same compound index would require a Cartesian product of entries, so MongoDB rejects it.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "17e96e1f21a96a6d0d245aad8d4ff28e8a1712e2bb223f065e4316dd92a5c71b",
+    "is_active": true
+  },
+  {
+    "id": "mongodb-modeling-hard-002",
+    "version": 1,
+    "skill": "MongoDB",
+    "skill_normalized": "mongodb",
+    "secondary_skills": [],
+    "topic": "Modeling",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "What is the *Bucket Pattern* in MongoDB time-series or IoT data modeling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Grouping related readings (e.g., per device per hour) into a single document array to shrink index size and reduce working-set RAM usage"
+      },
+      {
+        "id": "b",
+        "text": "Creating one collection per sensor reading"
+      },
+      {
+        "id": "c",
+        "text": "Splitting every document across 10 shards using random keys"
+      },
+      {
+        "id": "d",
+        "text": "Storing binary images inside `_id` fields"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Bucketing dramatically lowers document count and index overhead while keeping each document well under the 16 MB BSON limit.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ed03a9b78cc05b1a569a3de55403615f588513a4d3bc50a4873a6b4424fa2f82",
+    "is_active": true
+  },
+  {
+    "id": "mongodb-read-write-concerns-hard-001",
+    "version": 1,
+    "skill": "MongoDB",
+    "skill_normalized": "mongodb",
+    "secondary_skills": [],
+    "topic": "Read/Write Concerns",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "What does configuring `writeConcern: { w: \"majority\" }` ensure in a MongoDB replica set?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reads bypass the WiredTiger cache"
+      },
+      {
+        "id": "b",
+        "text": "Multi-document transactions are disabled"
+      },
+      {
+        "id": "c",
+        "text": "The write is sent directly to every secondary before touching the primary"
+      },
+      {
+        "id": "d",
+        "text": "The write returns only after being acknowledged by a majority of voting replica set members, preventing rollback after failover"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Majority acknowledgement ensures durability across primary elections; combining it with `readConcern: \"majority\"` avoids reading rolled-back data.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "137d166dc2e9413f6d20358a83ba9ac91bf774baef0012c61b790caf3e3246a9",
+    "is_active": true
+  },
+  {
+    "id": "mongodb-query-plans-hard-001",
+    "version": 1,
+    "skill": "MongoDB",
+    "skill_normalized": "mongodb",
+    "secondary_skills": [],
+    "topic": "Query Plans",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why does calling `db.collection.find({ tags: \"python\" }).explain(\"executionStats\")` show a `COLLSCAN` stage?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No usable index supported the query predicate, so MongoDB scanned every document in the collection"
+      },
+      {
+        "id": "b",
+        "text": "The collection had fewer than 10 documents and rejected the query"
+      },
+      {
+        "id": "c",
+        "text": "The query used a covered index exclusively"
+      },
+      {
+        "id": "d",
+        "text": "MongoDB executed the query from the DNS cache"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`COLLSCAN` indicates a full collection scan, whereas `IXSCAN` shows an index was used (and `totalDocsExamined == 0` with projection indicates a covered query).",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "04adf7de304b2e3a5c0ac0a51953049a442e264f900a58eb765429bde7bdd205",
+    "is_active": true
+  }
+]

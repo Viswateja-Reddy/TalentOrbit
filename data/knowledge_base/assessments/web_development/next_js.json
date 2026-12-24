@@ -1,0 +1,632 @@
+[
+  {
+    "id": "next-js-rendering-easy-001",
+    "version": 1,
+    "skill": "Next.js",
+    "skill_normalized": "next.js",
+    "secondary_skills": [],
+    "topic": "Rendering",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Next.js, what advantage does Server-Side Rendering (SSR) offer over pure client-side rendering?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HTML is generated on the server per request for faster initial content and SEO"
+      },
+      {
+        "id": "b",
+        "text": "CSS is disabled"
+      },
+      {
+        "id": "c",
+        "text": "JavaScript is removed from the browser"
+      },
+      {
+        "id": "d",
+        "text": "Zero server hardware needed"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "SSR sends pre-rendered HTML directly to the client before hydration.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "bb21bb7b24ff9e05ad553e0d75eb8b9719a0b87313afc3448e5a7575cffeb554",
+    "is_active": true
+  },
+  {
+    "id": "next-js-app-router-medium-001",
+    "version": 1,
+    "skill": "Next.js",
+    "skill_normalized": "next.js",
+    "secondary_skills": [],
+    "topic": "App Router",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In the Next.js App Router, components are what type by default?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Web Workers"
+      },
+      {
+        "id": "b",
+        "text": "Middleware Functions"
+      },
+      {
+        "id": "c",
+        "text": "Client Components"
+      },
+      {
+        "id": "d",
+        "text": "Server Components"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "App Router renders React Server Components by default unless marked with 'use client'.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "e71abd0967493fc66235138886b49cc203f94354263179495b0da6b9126e5807",
+    "is_active": true
+  },
+  {
+    "id": "next-js-caching-hard-001",
+    "version": 1,
+    "skill": "Next.js",
+    "skill_normalized": "next.js",
+    "secondary_skills": [],
+    "topic": "Caching",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is Incremental Static Regeneration (ISR) designed to do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Convert SQL to GraphQL"
+      },
+      {
+        "id": "b",
+        "text": "Rewrite CSS at build time"
+      },
+      {
+        "id": "c",
+        "text": "Serve cached static pages while updating stale pages in the background after a revalidation interval"
+      },
+      {
+        "id": "d",
+        "text": "Disable CDN caching"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ISR blends static delivery speed with periodic freshness without rebuilding the entire site.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "bcd6d5b958f00a26fc99d84945a0a1df62d237e071df2e40345c90d9f44ca95c",
+    "is_active": true
+  },
+  {
+    "id": "next-js-routing-easy-001",
+    "version": 1,
+    "skill": "Next.js",
+    "skill_normalized": "next.js",
+    "secondary_skills": [],
+    "topic": "Routing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In the Next.js App Router, which special filename defines the UI for a route segment that is publicly accessible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`entry.tsx`"
+      },
+      {
+        "id": "b",
+        "text": "`page.tsx`"
+      },
+      {
+        "id": "c",
+        "text": "`index.route.ts`"
+      },
+      {
+        "id": "d",
+        "text": "`view.tsx`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "In the App Router, folders define URL segments and `page.tsx` makes a segment routable.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2452c4a8255ed40fefb86599964147d7c50a15432b82a9040ed2e369ad1822ea",
+    "is_active": true
+  },
+  {
+    "id": "next-js-client-components-easy-001",
+    "version": 1,
+    "skill": "Next.js",
+    "skill_normalized": "next.js",
+    "secondary_skills": [],
+    "topic": "Client Components",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which directive must be placed at the top of a file in the Next.js App Router to use React hooks like `useState` or browser event handlers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`'use hooks'`"
+      },
+      {
+        "id": "b",
+        "text": "`'use client'`"
+      },
+      {
+        "id": "c",
+        "text": "`'use dom'`"
+      },
+      {
+        "id": "d",
+        "text": "`'use browser'`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Components are Server Components by default; `'use client'` marks the boundary for client-interactive modules.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "de7221171fc0507024be483c66f2e69f5e6d932cc2167adfa8674061110c1c55",
+    "is_active": true
+  },
+  {
+    "id": "next-js-navigation-easy-001",
+    "version": 1,
+    "skill": "Next.js",
+    "skill_normalized": "next.js",
+    "secondary_skills": [],
+    "topic": "Navigation",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Next.js component enables client-side navigation and automatic prefetching between routes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`<Route>` from `next/router`"
+      },
+      {
+        "id": "b",
+        "text": "`<Redirect>` from `next/nav`"
+      },
+      {
+        "id": "c",
+        "text": "`<Href>` from `next/dom`"
+      },
+      {
+        "id": "d",
+        "text": "`<Link>` from `next/link`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`<Link>` performs soft navigation without full page reloads and prefetches linked routes in production.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4f6919af2d171e660f7b35c8cc66096b8c560aa9f7428bda7831cd81e720a28b",
+    "is_active": true
+  },
+  {
+    "id": "next-js-images-easy-001",
+    "version": 1,
+    "skill": "Next.js",
+    "skill_normalized": "next.js",
+    "secondary_skills": [],
+    "topic": "Images",
+    "difficulty": "easy",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "What primary benefit does the built-in Next.js `<Image>` component provide over a plain `<img>` tag?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Converting PNGs into inline SVG JavaScript"
+      },
+      {
+        "id": "b",
+        "text": "Storing images inside browser `localStorage`"
+      },
+      {
+        "id": "c",
+        "text": "Encrypting images with TLS keys inside the DOM"
+      },
+      {
+        "id": "d",
+        "text": "Automatic resizing, modern format optimization (e.g., WebP/AVIF), lazy loading, and layout-shift prevention"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`next/image` improves Core Web Vitals (LCP and CLS) automatically.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ed8b8afafb24892e7f1509b20e9e5e3f3a8c35c2b4de64ad015216b4cab325f1",
+    "is_active": true
+  },
+  {
+    "id": "next-js-layouts-medium-001",
+    "version": 1,
+    "skill": "Next.js",
+    "skill_normalized": "next.js",
+    "secondary_skills": [],
+    "topic": "Layouts",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `layout.tsx` differ from `template.tsx` in the Next.js App Router during navigation between sibling routes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`layout.tsx` only runs on the client; `template.tsx` only runs on the server"
+      },
+      {
+        "id": "b",
+        "text": "`layout.tsx` preserves its React state and does not re-mount across sibling navigations, whereas `template.tsx` creates a new instance on navigation"
+      },
+      {
+        "id": "c",
+        "text": "They are completely identical aliases"
+      },
+      {
+        "id": "d",
+        "text": "`template.tsx` cannot wrap child pages"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Shared navigation bars and persistent state belong in `layout.tsx`; `template.tsx` suits enter animations or per-route reset effects.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "228f9f37d09bb25d1d93df85b7ad0b7a5e0dc0733633cebe47016ad9d09557c1",
+    "is_active": true
+  },
+  {
+    "id": "next-js-streaming-medium-001",
+    "version": 1,
+    "skill": "Next.js",
+    "skill_normalized": "next.js",
+    "secondary_skills": [],
+    "topic": "Streaming",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "What does adding a `loading.tsx` file (or wrapping slow subtrees in React `<Suspense>`) enable in Next.js App Router?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disabling Server-Side Rendering completely"
+      },
+      {
+        "id": "b",
+        "text": "Caching the entire page permanently at build time"
+      },
+      {
+        "id": "c",
+        "text": "Blocking the entire HTTP response until every query finishes"
+      },
+      {
+        "id": "d",
+        "text": "Streaming the page shell immediately with a fallback skeleton while slower Server Components finish loading asynchronously"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Streaming improves Time to First Byte (TTFB) and perceived responsiveness when a page mixes fast and slow data sources.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b79369467828ece7fd6f010a455035cd7c198cbf906749cfa86e68665b56e953",
+    "is_active": true
+  },
+  {
+    "id": "next-js-api-routes-medium-001",
+    "version": 1,
+    "skill": "Next.js",
+    "skill_normalized": "next.js",
+    "secondary_skills": [],
+    "topic": "API Routes",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which filename creates a backend HTTP endpoint (Route Handler) inside the Next.js App Router?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`handler.page.ts`"
+      },
+      {
+        "id": "b",
+        "text": "`api.tsx`"
+      },
+      {
+        "id": "c",
+        "text": "`route.ts` (exporting `GET`, `POST`, etc.)"
+      },
+      {
+        "id": "d",
+        "text": "`server.html`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`route.ts` uses standard Web `Request` and `Response` APIs and cannot coexist in the same folder segment as `page.tsx`.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "335cbefc060b415cbea22a067c3d9f4b175094a8c2476e51ae06ab3ff2dd3919",
+    "is_active": true
+  },
+  {
+    "id": "next-js-server-actions-medium-001",
+    "version": 1,
+    "skill": "Next.js",
+    "skill_normalized": "next.js",
+    "secondary_skills": [],
+    "topic": "Server Actions",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "What are Next.js *Server Actions* (`'use server'`) primarily designed to simplify?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compiling CSS stylesheets in the browser"
+      },
+      {
+        "id": "b",
+        "text": "Running server-side mutations directly from forms or client components with integrated progressive enhancement and cache revalidation"
+      },
+      {
+        "id": "c",
+        "text": "Replacing PostgreSQL schemas automatically"
+      },
+      {
+        "id": "d",
+        "text": "Rendering Canvas WebGL animations on the server"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Server Actions are invoked over POST under the hood—so you must still perform authentication, authorization, and input validation inside them.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5d472f196e241e6a05ceb4b0876e18ecfcbef38f038aeb430e442f864046ab48",
+    "is_active": true
+  },
+  {
+    "id": "next-js-security-hard-001",
+    "version": 1,
+    "skill": "Next.js",
+    "skill_normalized": "next.js",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "Why must every Next.js Server Action still explicitly verify authentication and input validation inside the action body even if it is only rendered on a protected page?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Server Actions are exposed as publicly reachable HTTP endpoints that attackers can invoke directly with crafted payloads"
+      },
+      {
+        "id": "b",
+        "text": "Next.js disables HTTPS for Server Actions"
+      },
+      {
+        "id": "c",
+        "text": "Middleware never runs on `POST` requests"
+      },
+      {
+        "id": "d",
+        "text": "TypeScript types are enforced at runtime on the network"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Never rely on UI hiding or client types for security; treat every Server Action like a public API endpoint.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f95577287a8d4b90059b0134425d465031a4ef20b3163cdc8252c4da9873c426",
+    "is_active": true
+  },
+  {
+    "id": "next-js-architecture-hard-001",
+    "version": 1,
+    "skill": "Next.js",
+    "skill_normalized": "next.js",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "In the Next.js App Router, why can importing a Server Component directly *into* a `'use client'` file fail or pull server code into the client bundle, and what pattern solves it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Modules imported inside a `'use client'` file become part of the client bundle; pass Server Components as `children` (or props) from a parent Server Component instead"
+      },
+      {
+        "id": "b",
+        "text": "`'use client'` automatically deletes server code on disk"
+      },
+      {
+        "id": "c",
+        "text": "Next.js forbids rendering buttons inside Server Components"
+      },
+      {
+        "id": "d",
+        "text": "Server Components cannot accept props"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Composition via `children` preserves the server/client boundary cleanly without duplicating server logic in JS bundles.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "74a613e73a3e4938019577faebace37751babebcecbd837c6611a07125f67bff",
+    "is_active": true
+  },
+  {
+    "id": "next-js-caching-hard-002",
+    "version": 1,
+    "skill": "Next.js",
+    "skill_normalized": "next.js",
+    "secondary_skills": [],
+    "topic": "Caching",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "When mutating a resource via a Server Action or Route Handler in Next.js, what is the difference between `revalidatePath('/posts')` and `revalidateTag('posts')`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`revalidatePath` restarts the Node.js server process"
+      },
+      {
+        "id": "b",
+        "text": "`revalidateTag` only clears browser `localStorage`"
+      },
+      {
+        "id": "c",
+        "text": "`revalidatePath` invalidates cached data associated with a specific route path; `revalidateTag` invalidates all cached entries tagged with `'posts'` across multiple routes"
+      },
+      {
+        "id": "d",
+        "text": "Both only work on static HTML files downloaded to the user's desktop"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Tag-based revalidation gives fine-grained invalidation across shared data dependencies.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5b367f053ebac12c0bd7dc4e3fe25d96917f645fa0dba4a333546be861d0dd8d",
+    "is_active": true
+  },
+  {
+    "id": "next-js-hydration-hard-001",
+    "version": 1,
+    "skill": "Next.js",
+    "skill_normalized": "next.js",
+    "secondary_skills": [],
+    "topic": "Hydration",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What causes a React hydration mismatch error in Next.js when rendering `new Date().toLocaleTimeString()` directly inside a Client Component?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Client Components cannot call built-in JS functions"
+      },
+      {
+        "id": "b",
+        "text": "Hydration only runs in Internet Explorer"
+      },
+      {
+        "id": "c",
+        "text": "The HTML rendered on the server (server timezone/timestamp) differs from the initial render computed on the client during hydration"
+      },
+      {
+        "id": "d",
+        "text": "Next.js forbids using the `Date` constructor in TypeScript"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Defer volatile client-only values into `useEffect` or format deterministically with an explicit locale/timezone.",
+    "career_roles": [
+      "Frontend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "098dd4cfc63122c2fb607804634fba9be0cc7187a7356194561fc9badb2f9644",
+    "is_active": true
+  }
+]

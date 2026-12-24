@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "c-pointers-easy-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Pointers",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the `&` operator return when applied to a variable `x` in C?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The memory address of x"
+      },
+      {
+        "id": "b",
+        "text": "The bitwise inverse of x"
+      },
+      {
+        "id": "c",
+        "text": "The size of x in bytes"
+      },
+      {
+        "id": "d",
+        "text": "The value of x"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "The address-of operator (&) yields a pointer to the variable's memory location.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "5db13633c37144f7bfeb5d784ea6a585c7c83e822381e67a9908d5fab42d1b39",
+    "is_active": true
+  },
+  {
+    "id": "c-memory-medium-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What happens when a C program writes past the end of a `malloc`-allocated heap buffer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It always throws ArrayIndexOutOfBoundsException"
+      },
+      {
+        "id": "b",
+        "text": "The write is safely ignored"
+      },
+      {
+        "id": "c",
+        "text": "C automatically resizes the buffer"
+      },
+      {
+        "id": "d",
+        "text": "Undefined behavior that can corrupt heap metadata or crash the process"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "C performs no automatic bounds checking on pointers or heap allocations.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a76c2542180851de298d75e0d5760037a402b886dcd4700aba512863fcc30d51",
+    "is_active": true
+  },
+  {
+    "id": "c-undefined-behavior-hard-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Undefined Behavior",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can dereferencing a pointer after calling `free(ptr)` appear to work briefly yet remain unsafe?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pointers become read-only after free"
+      },
+      {
+        "id": "b",
+        "text": "free() only executes on program exit"
+      },
+      {
+        "id": "c",
+        "text": "The freed memory may still hold old bytes until reallocated or unmapped, causing silent corruption later"
+      },
+      {
+        "id": "d",
+        "text": "C ignores free() in release builds"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Use-after-free is undefined behavior because the allocator may reuse that memory at any time.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "c229719114eaf1050bb371e3e62a4e62fc6a36aaa93e7af598425303b38efca0",
+    "is_active": true
+  },
+  {
+    "id": "c-pointers-easy-002",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Pointers",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the unary `*` operator do when applied to a valid pointer `p` in C?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It multiplies the pointer address by `sizeof(int)`"
+      },
+      {
+        "id": "b",
+        "text": "It dereferences `p` to access the object stored at that memory address"
+      },
+      {
+        "id": "c",
+        "text": "It frees the heap memory pointed to by `p`"
+      },
+      {
+        "id": "d",
+        "text": "It returns the memory address of the pointer variable itself"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "The indirection (`*`) operator reads or writes the value located at the address held by the pointer.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "97f1aeb2599316fbf8bd9c6dd8cfb26ff19d89834a75ccb7bd60dd5a02cb4dfb",
+    "is_active": true
+  },
+  {
+    "id": "c-sizeof-easy-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Operators",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `sizeof(char)` always evaluate to according to the C standard?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`1` byte (regardless of platform)"
+      },
+      {
+        "id": "b",
+        "text": "`4` bytes to match `int`"
+      },
+      {
+        "id": "c",
+        "text": "`2` bytes on 64-bit systems"
+      },
+      {
+        "id": "d",
+        "text": "`8` bytes on modern CPUs"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "The C standard defines `sizeof(char)` as 1 by definition; other type sizes are measured in multiples of `char`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b1dfd475edaf998255312ade0d05dca1ff29a1c1d524c11c761f888f09b0d3f1",
+    "is_active": true
+  },
+  {
+    "id": "c-strings-easy-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Strings",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How are C-style strings terminated in memory?",
+    "options": [
+      {
+        "id": "a",
+        "text": "With a leading 32-bit length integer stored at index 0"
+      },
+      {
+        "id": "b",
+        "text": "With a newline character `'\\n'`"
+      },
+      {
+        "id": "c",
+        "text": "With an `EOF` byte (`-1`)"
+      },
+      {
+        "id": "d",
+        "text": "With a null character `'\\0'` (zero byte)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Standard library functions like `strlen()` and `strcpy()` scan forward until they encounter `'\\0'`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1db031e279775e2009f693cf708ce1683f434d59ae83f111d51a41ed622fae13",
+    "is_active": true
+  },
+  {
+    "id": "c-arrays-easy-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the valid index range for a C array declared as `int a[10];`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`1` through `10` inclusive"
+      },
+      {
+        "id": "b",
+        "text": "`0` through `9` inclusive"
+      },
+      {
+        "id": "c",
+        "text": "`-1` through `9` inclusive"
+      },
+      {
+        "id": "d",
+        "text": "`0` through `10` inclusive"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "C arrays are zero-indexed; accessing `a[10]` reads or writes out of bounds.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b0b6aa40d5b81702702ebb46cf90483d51948e7358240bc5a89f18dee2006e01",
+    "is_active": true
+  },
+  {
+    "id": "c-preprocessor-easy-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Preprocessor",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of `#ifndef` / `#define` / `#endif` include guards in a C header file?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To automatically link external `.c` files without a Makefile"
+      },
+      {
+        "id": "b",
+        "text": "To allocate global variables on the heap instead of BSS"
+      },
+      {
+        "id": "c",
+        "text": "To prevent the same header's declarations from being included multiple times in a single translation unit"
+      },
+      {
+        "id": "d",
+        "text": "To encrypt function prototypes during compilation"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Include guards avoid redefinition errors when headers include one another transitively.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d18f088c60e2805affa42079a09685b5c9eafaa7c999d84db1c952ff88d72549",
+    "is_active": true
+  },
+  {
+    "id": "c-const-easy-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Qualifiers",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does declaring `int const *p` mean in C?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both `p` and `*p` are constant and cannot be changed"
+      },
+      {
+        "id": "b",
+        "text": "`p` is automatically stored in CPU registers"
+      },
+      {
+        "id": "c",
+        "text": "`p` is a mutable pointer to a constant (read-only) `int`"
+      },
+      {
+        "id": "d",
+        "text": "`p` is a constant pointer to a mutable `int`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Reading right-to-left: `p` is a pointer to `const int`, so you can reassign `p` but cannot modify `*p` through `p`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a06f4b93f7d25ea0699f41f34d32d3228f75cbbc65a5951e4d69f2b983259a1e",
+    "is_active": true
+  },
+  {
+    "id": "c-memory-easy-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `calloc(n, size)` differ from `malloc(n * size)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`calloc` zero-initializes the allocated memory bytes, whereas `malloc` leaves them uninitialized"
+      },
+      {
+        "id": "b",
+        "text": "`calloc` can only allocate arrays of `char`"
+      },
+      {
+        "id": "c",
+        "text": "`calloc` automatically frees memory when the function returns"
+      },
+      {
+        "id": "d",
+        "text": "`calloc` allocates on the stack instead of the heap"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`calloc` clears the allocated block to all zero bits and typically guards against integer overflow in `n * size`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5f3b9a17ab203a0e7bb7665ceb0787f98d97a35ee3bf780057367f551a8518c9",
+    "is_active": true
+  },
+  {
+    "id": "c-null-easy-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Pointers",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is guaranteed when you call `free(NULL)` in standard C?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It always causes a segmentation fault"
+      },
+      {
+        "id": "b",
+        "text": "It triggers undefined behavior"
+      },
+      {
+        "id": "c",
+        "text": "It frees all remaining heap allocations in the process"
+      },
+      {
+        "id": "d",
+        "text": "It is a safe no-op that does nothing"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The C standard explicitly specifies that passing a null pointer to `free()` performs no action.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b476a5ad8da46e98f531765d3ebb8560c6c7c852e1720fcc3192099436529c44",
+    "is_active": true
+  },
+  {
+    "id": "c-structs-easy-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Structs",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which operator accesses a member of a `struct` through a pointer `p`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`p.member`"
+      },
+      {
+        "id": "b",
+        "text": "`p->member`"
+      },
+      {
+        "id": "c",
+        "text": "`p::member`"
+      },
+      {
+        "id": "d",
+        "text": "`p=>member`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`p->member` is shorthand for `(*p).member`, dereferencing the struct pointer and selecting the field.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d718dca79d2a529b81decd388d50325c6954aa31810eb615cf1e22edaa179362",
+    "is_active": true
+  },
+  {
+    "id": "c-compilation-easy-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Build Pipeline",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the typical order of stages when turning C source code into an executable binary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compilation → Preprocessing → Linking → Assembly"
+      },
+      {
+        "id": "b",
+        "text": "Linking → Assembly → Compilation → Preprocessing"
+      },
+      {
+        "id": "c",
+        "text": "Assembly → Linking → Preprocessing → Compilation"
+      },
+      {
+        "id": "d",
+        "text": "Preprocessing → Compilation → Assembly → Linking"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The preprocessor expands directives, the compiler emits assembly, the assembler builds object files, and the linker produces the executable.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c40deee036bf479dd2a01f76bda5ce446c11de59987bc4d8cec7e089308c1bcf",
+    "is_active": true
+  },
+  {
+    "id": "c-io-easy-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Standard I/O",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why must you pass `&num` rather than `num` to `scanf(\"%d\", &num)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Passing `num` directly prints it instead of reading it"
+      },
+      {
+        "id": "b",
+        "text": "`scanf` only accepts hexadecimal strings"
+      },
+      {
+        "id": "c",
+        "text": "C passes arguments by value, so `scanf` needs the variable's address to store the read integer into it"
+      },
+      {
+        "id": "d",
+        "text": "The `&` operator converts `int` to `float`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "To modify a caller's variable, a C function must receive a pointer to that variable.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f9af65cf18b02e69b37d6cab7cee6f68e914a8f5b6d2a491d7076621603e069b",
+    "is_active": true
+  },
+  {
+    "id": "c-bitwise-easy-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Bitwise Operations",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which expression tests whether bit `k` (0-indexed) of an unsigned integer `x` is set to 1?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`(x | (1u << k)) == 0`"
+      },
+      {
+        "id": "b",
+        "text": "`(x & (1u << k)) != 0`"
+      },
+      {
+        "id": "c",
+        "text": "`(x && (1u << k)) == 1`"
+      },
+      {
+        "id": "d",
+        "text": "`(x ^ (1u << k)) != 0`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Left-shifting `1u` by `k` creates a single-bit mask; bitwise AND isolates that bit.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1eb752849d7f185d704f20fc8ccdb3098833c589788f66d55ea84296e94c25af",
+    "is_active": true
+  },
+  {
+    "id": "c-static-easy-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Storage Duration",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens to a `static` local variable declared inside a C function across repeated calls?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is initialized once and retains its value between function calls"
+      },
+      {
+        "id": "b",
+        "text": "It is reset to zero every time the function is entered"
+      },
+      {
+        "id": "c",
+        "text": "It is freed automatically on every function return"
+      },
+      {
+        "id": "d",
+        "text": "It becomes globally visible to every `.c` file in the program"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A local `static` variable has static storage duration (lives for the entire program) while keeping block scope.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4d4f486eae3251a0b4bea0b00be2cf96a14cb9c9c87bca5696cab67c2457161e",
+    "is_active": true
+  },
+  {
+    "id": "c-main-easy-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Program Structure",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "By convention, what does returning `0` from `main()` communicate to the operating system?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The program allocated zero bytes of memory"
+      },
+      {
+        "id": "b",
+        "text": "The program encountered a fatal segmentation fault"
+      },
+      {
+        "id": "c",
+        "text": "The program should be restarted immediately"
+      },
+      {
+        "id": "d",
+        "text": "The program terminated successfully without error"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Non-zero exit codes typically indicate an error condition; `EXIT_SUCCESS` is equivalent to `0`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4ba5468ff797caa68126bcc761c444c243104dc43a9146801e394fe1ad1c7989",
+    "is_active": true
+  },
+  {
+    "id": "c-pointers-medium-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Pointers",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "If `int *p` points to an `int` (4 bytes) at address `0x1000`, what address does `p + 3` represent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`0x1003` (advances by 3 bytes)"
+      },
+      {
+        "id": "b",
+        "text": "`0x100C` (advances by `3 * sizeof(int) = 12` bytes)"
+      },
+      {
+        "id": "c",
+        "text": "`0x1018` (advances by 24 bytes)"
+      },
+      {
+        "id": "d",
+        "text": "`0x1004` (advances by 4 bytes)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Pointer arithmetic in C is scaled automatically by the size of the pointed-to element type.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dc804326f8ad360d611f635dd16e2deea55cee2894a551d1bcb1a712f6fa0d13",
+    "is_active": true
+  },
+  {
+    "id": "c-arrays-medium-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Inside a function `void f(int arr[])`, why does `sizeof(arr)` NOT return the total byte size of the caller's array?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`sizeof` always returns `0` for parameter names"
+      },
+      {
+        "id": "b",
+        "text": "C strips all array elements except index 0 when calling functions"
+      },
+      {
+        "id": "c",
+        "text": "Array parameters decay to pointers (`int *arr`), so `sizeof(arr)` returns the size of a pointer"
+      },
+      {
+        "id": "d",
+        "text": "`sizeof` is disabled inside functions with `void` return type"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Pass the array length explicitly as a separate `size_t len` parameter because pointer decay loses the array's extent.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ab9566e36dd49cb12fa9d3a98e9f8c8440e177f3849a7afc6a1ded4a2fbb534f",
+    "is_active": true
+  },
+  {
+    "id": "c-structs-medium-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Structs",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can `sizeof(struct S)` be larger than the sum of `sizeof` of its individual members?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The compiler inserts alignment padding bytes between members and at the end of the struct"
+      },
+      {
+        "id": "b",
+        "text": "Structs automatically allocate extra space for future fields"
+      },
+      {
+        "id": "c",
+        "text": "Every struct always includes an 8-byte garbage collector header"
+      },
+      {
+        "id": "d",
+        "text": "C reserves space for virtual function tables inside every struct"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "CPUs access aligned data more efficiently (and some architectures fault on unaligned reads), so compilers pad struct fields to satisfy alignment.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "85b295bf5f64247aadaf367b4373e4115a297da2b45d9dc8ef630cbddc1b2777",
+    "is_active": true
+  },
+  {
+    "id": "c-memory-medium-002",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What is the bug in writing `p = realloc(p, new_size);` without saving the result to a temporary pointer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`realloc` cannot shrink an already allocated block"
+      },
+      {
+        "id": "b",
+        "text": "`realloc` only accepts stack pointers, not heap pointers"
+      },
+      {
+        "id": "c",
+        "text": "If `realloc` fails and returns `NULL`, `p` is overwritten and the original allocation is leaked"
+      },
+      {
+        "id": "d",
+        "text": "`realloc` always frees `p` even when it returns `NULL`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Assign the return value to a temporary pointer `tmp`; only replace `p = tmp` after confirming `tmp != NULL`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b5d2b6dee520ed67f0a3a0f2eea695b0370d22ccc30163f765d177be4921f95b",
+    "is_active": true
+  },
+  {
+    "id": "c-memory-medium-003",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why is returning a pointer to a local non-static array from a C function a bug?",
+    "options": [
+      {
+        "id": "a",
+        "text": "C forbids declaring arrays inside functions"
+      },
+      {
+        "id": "b",
+        "text": "The local array's stack frame is destroyed when the function returns, leaving a dangling pointer"
+      },
+      {
+        "id": "c",
+        "text": "The array is automatically converted to an integer"
+      },
+      {
+        "id": "d",
+        "text": "Local arrays are read-only and cannot be returned"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Dereferencing that returned pointer is undefined behavior because subsequent function calls overwrite that stack memory.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1ba37f9951331fbc3ae9a54eb1082c48fab73e6f6d0102b8807243c2a3e23a9b",
+    "is_active": true
+  },
+  {
+    "id": "c-volatile-medium-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Qualifiers",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the `volatile` qualifier tell the C compiler about a variable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Its value may change outside normal program flow (e.g., hardware registers or signal handlers), so accesses must not be optimized away"
+      },
+      {
+        "id": "b",
+        "text": "It forces the variable into CPU L1 cache permanently"
+      },
+      {
+        "id": "c",
+        "text": "It makes compound operations like `x++` thread-safe and atomic"
+      },
+      {
+        "id": "d",
+        "text": "It locks the variable with a mutex across all CPU cores"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`volatile` prevents caching/eliding reads and writes by the compiler, but does NOT provide atomicity or memory ordering between threads.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e0057c4761cebece664d310a2ec35d1f4ff406d97faccfde9ce176f4e4cd64b8",
+    "is_active": true
+  },
+  {
+    "id": "c-linkage-medium-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Storage Duration",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the `static` keyword do when applied to a file-scope function or global variable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It makes the function inline across all object files"
+      },
+      {
+        "id": "b",
+        "text": "It stores the function code on the heap at runtime"
+      },
+      {
+        "id": "c",
+        "text": "It makes the global variable immutable like `const`"
+      },
+      {
+        "id": "d",
+        "text": "It gives it internal linkage so it is visible only within that translation unit (`.c` file)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Internal linkage prevents symbol name collisions across separate `.c` files during linking.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6a987921da3913d0f6c762a3f6eefd4adf4ffc5085b70b6a5e9fdc75ba40a3b1",
+    "is_active": true
+  },
+  {
+    "id": "c-strings-medium-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Strings",
+    "difficulty": "medium",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "Why is the legacy `gets()` function inherently unsafe and removed in C11?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It cannot handle lowercase letters"
+      },
+      {
+        "id": "b",
+        "text": "It allocates memory that can never be freed"
+      },
+      {
+        "id": "c",
+        "text": "It only reads one character per call"
+      },
+      {
+        "id": "d",
+        "text": "It reads input with no buffer length bound, guaranteeing potential buffer overflow vulnerabilities"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Always use bounded input functions like `fgets(buf, sizeof(buf), stdin)` instead of `gets()`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bd4b84a5b5b66e018c108929db1d108a43ed2e50d43c22b52d214db1e50fb5af",
+    "is_active": true
+  },
+  {
+    "id": "c-strings-medium-002",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Strings",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why is `strcmp(s1, s2)` used instead of `s1 == s2` to compare two C strings?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`==` is a syntax error when applied to `char *`"
+      },
+      {
+        "id": "b",
+        "text": "`==` only compares the first 4 bytes of each string"
+      },
+      {
+        "id": "c",
+        "text": "`s1 == s2` compares pointer addresses rather than the characters inside the strings"
+      },
+      {
+        "id": "d",
+        "text": "`strcmp` compares strings case-insensitively by default"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Two identical string buffers at different addresses evaluate to false with `==`; `strcmp` returns `0` when their contents match.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0b36a6c7b166a685c2ab68a92418633abcf261aa4b6647c46ae20c373d910553",
+    "is_active": true
+  },
+  {
+    "id": "c-preprocessor-medium-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Preprocessor",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What bug occurs with `#define SQUARE(x) x * x` when called as `SQUARE(a + 1)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The preprocessor rejects `+` inside macro arguments"
+      },
+      {
+        "id": "b",
+        "text": "Textual substitution expands it to `a + 1 * a + 1`, giving the wrong operator precedence"
+      },
+      {
+        "id": "c",
+        "text": "It overflows the stack via infinite recursion"
+      },
+      {
+        "id": "d",
+        "text": "It compiles as `(a + 1) * (a + 1)` only in C99"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Parenthesize macro parameters and the whole expression (`((x) * (x))`), or prefer a `static inline` function to avoid double evaluation.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "be5703e4c3cdc2e96075813c9e9783dcac939df13b8140e93323891f2c90b128",
+    "is_active": true
+  },
+  {
+    "id": "c-fn-pointers-medium-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Function Pointers",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which declaration defines `fp` as a pointer to a function taking `(int, int)` and returning `int`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`int (*fp)(int, int);`"
+      },
+      {
+        "id": "b",
+        "text": "`int *fp(int, int);`"
+      },
+      {
+        "id": "c",
+        "text": "`function<int>(int, int) fp;`"
+      },
+      {
+        "id": "d",
+        "text": "`int fp*(int, int);`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Parentheses around `*fp` are required because `()` binds tighter than `*`; `int *fp(int, int)` declares a function returning `int *`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7d28d484b2233978ccf60be7102e2447c59c2c4ae89c36753eb1b0a80259524a",
+    "is_active": true
+  },
+  {
+    "id": "c-union-medium-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Types",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a `union` differ from a `struct` in memory layout?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A `union` can only hold integer types"
+      },
+      {
+        "id": "b",
+        "text": "A `union` stores each member in a separate heap allocation"
+      },
+      {
+        "id": "c",
+        "text": "A `union` automatically keeps track of which member is active with a tag"
+      },
+      {
+        "id": "d",
+        "text": "All members of a `union` share the same starting memory address, so its size is at least its largest member"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A `union` overlays members at offset 0 to save memory or represent mutually exclusive fields.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "178e4b9f2b64258196af5b261da483df858affcbb3bdb63e918b5a77c4b06272",
+    "is_active": true
+  },
+  {
+    "id": "c-endian-medium-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "On a little-endian machine, how is the 32-bit value `0x12345678` laid out across four consecutive bytes from lowest to highest address?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`78 56 34 12`"
+      },
+      {
+        "id": "b",
+        "text": "`56 78 12 34`"
+      },
+      {
+        "id": "c",
+        "text": "`87 65 43 21`"
+      },
+      {
+        "id": "d",
+        "text": "`12 34 56 78`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Little-endian stores the least significant byte (`0x78`) at the lowest memory address.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b1052773c998c34abbff825dcfaeebb065f5fddb920abf93771428688760aaad",
+    "is_active": true
+  },
+  {
+    "id": "c-const-medium-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Qualifiers",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In C, how does `extern int count;` at file scope differ from `int count;`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`extern` restricts `count` to the current `.c` file only"
+      },
+      {
+        "id": "b",
+        "text": "`extern int count;` declares `count` without defining storage, expecting the definition in another translation unit"
+      },
+      {
+        "id": "c",
+        "text": "`extern` forces `count` to be allocated inside a dynamic library"
+      },
+      {
+        "id": "d",
+        "text": "`extern` initializes `count` to `-1` automatically"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Separating declaration (`extern` in headers) from definition (once in a `.c` file) avoids multiple-definition linker errors.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5c706da6e229f21c81ca05b879e1d20ad32c352545c0bc3fb0ff53edcbf71775",
+    "is_active": true
+  },
+  {
+    "id": "c-ub-hard-002",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Undefined Behavior",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is signed integer overflow considered undefined behavior in C, whereas unsigned overflow is well-defined?",
+    "options": [
+      {
+        "id": "a",
+        "text": "C throws a runtime exception on signed overflow in release builds"
+      },
+      {
+        "id": "b",
+        "text": "Unsigned integers automatically expand to 128 bits on overflow"
+      },
+      {
+        "id": "c",
+        "text": "Unsigned arithmetic is defined modulo $2^N$, while allowing compilers to assume signed overflow never happens enables loop and arithmetic optimizations"
+      },
+      {
+        "id": "d",
+        "text": "Signed integers cannot be represented in two's complement on 64-bit CPUs"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Compilers may optimize away checks like `if (x + 1 < x)` for signed `int` assuming overflow cannot occur; check bounds before adding.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "584ed8f5a54443b79388481c31581d55a7474727c03d6a338a01faf66f72b2dd",
+    "is_active": true
+  },
+  {
+    "id": "c-aliasing-hard-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Undefined Behavior",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Under C's strict aliasing rule, which pointer type is explicitly permitted to alias (inspect the bytes of) any object type?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Character types (`unsigned char *`, `char *`, or `signed char *`)"
+      },
+      {
+        "id": "b",
+        "text": "`int *` and `float *` interchangeably"
+      },
+      {
+        "id": "c",
+        "text": "`void *` dereferenced directly without casting"
+      },
+      {
+        "id": "d",
+        "text": "`double *` for reading any struct"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Type-punning via incompatible pointers (like casting `float *` to `int *`) violates strict aliasing; use `memcpy` or `unsigned char *`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "09022caca810f88304ad1001e98084856cb529cd91fa8814448df225036f88c5",
+    "is_active": true
+  },
+  {
+    "id": "c-restrict-hard-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Qualifiers",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "What contract does the C99 `restrict` qualifier establish on a pointer parameter?",
+    "options": [
+      {
+        "id": "a",
+        "text": "That the pointer cannot be incremented or decremented"
+      },
+      {
+        "id": "b",
+        "text": "That for the lifetime of that pointer, no other pointer will access the same overlapping memory region"
+      },
+      {
+        "id": "c",
+        "text": "That the memory is read-only and stored in ROM"
+      },
+      {
+        "id": "d",
+        "text": "That the pointer is automatically checked for `NULL` at runtime"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Promising non-aliasing lets compilers keep values in registers and auto-vectorize loops; violating `restrict` causes undefined behavior.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a0df700f67b1de5b8438b4ef681de41c48c71b42317e88c656588bb9845512c0",
+    "is_active": true
+  },
+  {
+    "id": "c-sequence-hard-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Undefined Behavior",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why is an expression like `i = i++ + 1;` invalid (undefined behavior) in C?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Integer addition evaluates strictly right-to-left"
+      },
+      {
+        "id": "b",
+        "text": "The postfix `++` operator cannot be used with addition"
+      },
+      {
+        "id": "c",
+        "text": "Variables named `i` are reserved by the C preprocessor"
+      },
+      {
+        "id": "d",
+        "text": "It modifies the same scalar object `i` more than once without an intervening sequence point"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Unsequenced modifications to the same object leave the result completely unspecified/undefined by the C standard.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "53e27dda535fba707a3daf5c75e8602cbe23fdb84921ebc6c834d8f29fb91db2",
+    "is_active": true
+  },
+  {
+    "id": "c-memcpy-hard-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "When must you use `memmove()` instead of `memcpy()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Whenever copying structs containing pointers"
+      },
+      {
+        "id": "b",
+        "text": "Whenever copying more than 4 KB of memory"
+      },
+      {
+        "id": "c",
+        "text": "Whenever the source and destination memory regions may overlap"
+      },
+      {
+        "id": "d",
+        "text": "Whenever the destination buffer is allocated on the heap"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`memcpy()` assumes non-overlapping buffers and causes undefined behavior on overlap; `memmove()` copies safely even when regions overlap.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "016ba7793c4b9dde61e01a801dd837430ac430703e48c49881d6642fa388efa4",
+    "is_active": true
+  },
+  {
+    "id": "c-double-free-hard-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "hard",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "What can happen if a C program calls `free(p)` twice on the same non-null heap pointer without reallocating?",
+    "options": [
+      {
+        "id": "a",
+        "text": "C decrements an internal reference count on the heap block"
+      },
+      {
+        "id": "b",
+        "text": "The second `free(p)` is guaranteed by the standard to be a safe no-op"
+      },
+      {
+        "id": "c",
+        "text": "Undefined behavior that corrupts allocator freelists and can cause crashes or exploitable security vulnerabilities"
+      },
+      {
+        "id": "d",
+        "text": "The compiler always rejects double-free bugs at compile time"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Setting `p = NULL;` right after `free(p)` prevents accidental double-frees via that pointer.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6951d7be760f4e5945c87b7b1c8641a7e99c94852316aa336e57f9a8ff894318",
+    "is_active": true
+  },
+  {
+    "id": "c-shift-hard-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Undefined Behavior",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "For a 32-bit unsigned integer `x`, what does the C standard say about evaluating `x << 32`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It wraps around and evaluates to `x << 0`"
+      },
+      {
+        "id": "b",
+        "text": "It is guaranteed to evaluate to `0` on every architecture"
+      },
+      {
+        "id": "c",
+        "text": "It automatically promotes `x` to 64-bit `uint64_t`"
+      },
+      {
+        "id": "d",
+        "text": "It is undefined behavior because the shift count is greater than or equal to the width of the promoted operand"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "On x86, shift instructions mask the count mod 32, producing `x` instead of `0`—always guard shift widths or use `uint64_t`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2ed379b41000d2c71736a37e087957ecbaa5c09866b235c29d8519130abfe76d",
+    "is_active": true
+  },
+  {
+    "id": "c-flex-array-hard-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Structs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the advantage of a C99 flexible array member (`int data[];` as the last struct member) over storing `int *data;`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It lets you allocate the struct header and trailing array in a single contiguous `malloc`, improving locality and simplifying cleanup"
+      },
+      {
+        "id": "b",
+        "text": "It automatically resizes when you index past the allocated length"
+      },
+      {
+        "id": "c",
+        "text": "It allows putting the struct directly in read-only flash memory"
+      },
+      {
+        "id": "d",
+        "text": "It can be placed at any position, including the first member of a struct"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A flexible array member must be the last member of a struct with at least one preceding named member, allocated via `malloc(sizeof(S) + n * sizeof(int))`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "12890c59af504ea9856751f7954181ae2bf297f3fe10438f2a53f413668f293c",
+    "is_active": true
+  },
+  {
+    "id": "c-const-cast-hard-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Undefined Behavior",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What happens if you cast away `const` and attempt to modify a variable that was originally defined as `const int x = 5;`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "C automatically copies the variable to a writable heap location"
+      },
+      {
+        "id": "b",
+        "text": "Undefined behavior; the object may reside in read-only memory or have its value constant-folded"
+      },
+      {
+        "id": "c",
+        "text": "The variable cleanly updates to the new value on every compiler"
+      },
+      {
+        "id": "d",
+        "text": "The cast fails to compile even with an explicit `(int *)`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Casting away `const` is only safe if the underlying object was originally defined non-const.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c73b76d041e41d20e5ed67c6ae808ba198bf1aadfb38bbddfc6f0d15200119e2",
+    "is_active": true
+  },
+  {
+    "id": "c-alignment-hard-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When allocating memory for a type with over-aligned requirements (e.g., 64-byte cache-line alignment for SIMD), which C11 function guarantees proper alignment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`calloc(alignment, size)`"
+      },
+      {
+        "id": "b",
+        "text": "`realloc(NULL, alignment)`"
+      },
+      {
+        "id": "c",
+        "text": "`malloc(size)`"
+      },
+      {
+        "id": "d",
+        "text": "`aligned_alloc(alignment, size)`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`malloc` only guarantees alignment up to `alignof(max_align_t)`; `aligned_alloc` supports stricter power-of-two alignments (size must be a multiple of alignment in C11).",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6646e1bc7ff9dcb04c8abe7cb07e73f1e6c9c32051f78fa0b8b8e4682c768f33",
+    "is_active": true
+  },
+  {
+    "id": "c-signal-hard-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why is calling `printf()` or `malloc()` inside a POSIX signal handler unsafe?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Signal handlers run inside the kernel and lack access to user memory"
+      },
+      {
+        "id": "b",
+        "text": "Signal handlers cannot take an `int signum` parameter"
+      },
+      {
+        "id": "c",
+        "text": "They are not async-signal-safe and can deadlock or corrupt internal locks/state if the signal interrupted them"
+      },
+      {
+        "id": "d",
+        "text": "`printf()` always resets all registered signal handlers to `SIG_DFL`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Inside a signal handler, only set a `volatile sig_atomic_t` flag or call async-signal-safe functions like `write()`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c982b0b7225f27cca09fb7c24b7a81c2580afa821fd2e91796db5231ddc3249f",
+    "is_active": true
+  },
+  {
+    "id": "c-string-lit-hard-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Strings",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What happens if a C program attempts `char *s = \"hello\"; s[0] = 'H';`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It safely produces `\"Hello\"` because `s` is not declared `const`"
+      },
+      {
+        "id": "b",
+        "text": "Undefined behavior (commonly a segmentation fault) because string literals may be stored in read-only memory"
+      },
+      {
+        "id": "c",
+        "text": "The compiler always converts `char *` to `char[]` automatically"
+      },
+      {
+        "id": "d",
+        "text": "It modifies a temporary stack copy of the literal"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "To mutate a string, declare a writable array initialized from the literal: `char s[] = \"hello\";`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bbfae4c1af823cba0d827e452f7dd7b079c0d789c7272f7e34310aeb09605b63",
+    "is_active": true
+  },
+  {
+    "id": "c-static-assert-hard-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Diagnostics",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does C11 `_Static_assert(expr, msg)` differ from runtime `assert(expr)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`_Static_assert` checks a constant expression at compile time with zero runtime overhead"
+      },
+      {
+        "id": "b",
+        "text": "`_Static_assert` can validate pointer values returned by `malloc`"
+      },
+      {
+        "id": "c",
+        "text": "`_Static_assert` is disabled automatically when `NDEBUG` is defined"
+      },
+      {
+        "id": "d",
+        "text": "`_Static_assert` writes error logs to `stderr` only in debug builds"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Use `_Static_assert` to enforce invariants like struct sizes, type widths, or buffer assumptions during compilation.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a853f886e5960155b805acdd230cc93dad6d3b1b0708d10f439d67f089b72dc3",
+    "is_active": true
+  },
+  {
+    "id": "c-int-promo-hard-001",
+    "version": 1,
+    "skill": "C",
+    "skill_normalized": "c",
+    "secondary_skills": [],
+    "topic": "Operators",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "In C, what is the result of evaluating `(-1 < 1u)` due to usual arithmetic conversions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A compile-time error in all versions of C"
+      },
+      {
+        "id": "b",
+        "text": "`1` (true), because `-1` is mathematically less than `1`"
+      },
+      {
+        "id": "c",
+        "text": "Undefined behavior"
+      },
+      {
+        "id": "d",
+        "text": "`0` (false), because `-1` is converted to a large unsigned value `UINT_MAX`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "When comparing signed `int` and `unsigned int` of the same rank, the signed operand is converted to `unsigned`, turning `-1` into `UINT_MAX`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b3d6b3520800c4dd76c9b04dff89b0d77e850dc39265e556d4c76524973a62c1",
+    "is_active": true
+  }
+]

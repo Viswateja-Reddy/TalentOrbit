@@ -168,6 +168,21 @@ class Settings(BaseSettings):
     KNOWLEDGE_BASE_DIR: str = "../data/knowledge_base"
     RAG_ALLOW_INGEST_ENDPOINT: bool = False
 
+    # Phase 7: Web Agent & Skill Gap settings
+    WEB_AGENT_ENABLED: bool = True
+    WEB_SEARCH_PROVIDER: str = "none"
+    TAVILY_API_KEY: SecretStr = SecretStr("")
+    WEB_AGENT_TIMEOUT_SECONDS: int = 10
+    WEB_AGENT_MAX_SOURCES: int = 3
+    WEB_AGENT_CACHE_HOURS: int = 24
+    WEB_AGENT_FAILURE_CACHE_MINUTES: int = 15
+    WEB_AGENT_MAX_RESPONSE_BYTES: int = 2_000_000
+
+    SKILL_GAP_AI_ENABLED: bool = True
+    SKILL_GAP_AGENT_TIMEOUT_SECONDS: int = 30
+    SKILL_GAP_MAX_RECOMMENDATIONS: int = 5
+    SKILL_GAP_ALGORITHM_VERSION: str = "1.0"
+
     model_config = SettingsConfigDict(
         env_file=str(BASE_DIR / ".env"),
         env_file_encoding="utf-8",
@@ -304,6 +319,10 @@ class Settings(BaseSettings):
     @property
     def has_qdrant_cloud_config(self) -> bool:
         return bool(self.QDRANT_URL.strip() and self.QDRANT_API_KEY.get_secret_value().strip())
+
+    @property
+    def has_tavily_api_key(self) -> bool:
+        return bool(self.TAVILY_API_KEY.get_secret_value().strip())
 
 
 @lru_cache()

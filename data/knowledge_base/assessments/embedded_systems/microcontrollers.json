@@ -1,0 +1,632 @@
+[
+  {
+    "id": "microcontrollers-architecture-easy-001",
+    "version": 1,
+    "skill": "Microcontrollers",
+    "skill_normalized": "microcontrollers",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a microcontroller (MCU) generally differ from a general-purpose microprocessor (MPU)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An MCU integrates CPU, flash, SRAM, and peripherals on a single chip for embedded control"
+      },
+      {
+        "id": "b",
+        "text": "An MCU has no CPU"
+      },
+      {
+        "id": "c",
+        "text": "An MPU cannot run OS"
+      },
+      {
+        "id": "d",
+        "text": "They are identical"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Integration lowers cost, power, and board footprint.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ad776292187689f3ae509a1a21579cf3f34e45d10734697fbcd2d3a849f5ba17",
+    "is_active": true
+  },
+  {
+    "id": "microcontrollers-peripherals-medium-001",
+    "version": 1,
+    "skill": "Microcontrollers",
+    "skill_normalized": "microcontrollers",
+    "secondary_skills": [],
+    "topic": "Peripherals",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the function of an ADC (Analog-to-Digital Converter) inside a microcontroller?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Converting continuous analog voltage levels into discrete digital values"
+      },
+      {
+        "id": "b",
+        "text": "Sending Ethernet frames"
+      },
+      {
+        "id": "c",
+        "text": "Managing flash"
+      },
+      {
+        "id": "d",
+        "text": "Generating PWM audio"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "ADCs let firmware quantify signals from analog sensors.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "3dbb0f2e73f0717c139312e974c609936dee949dc8339fa6711dd3befaaa321f",
+    "is_active": true
+  },
+  {
+    "id": "microcontrollers-dma-hard-001",
+    "version": 1,
+    "skill": "Microcontrollers",
+    "skill_normalized": "microcontrollers",
+    "secondary_skills": [],
+    "topic": "DMA",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Direct Memory Access (DMA) improve MCU throughput and power efficiency?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It doubles clock speed"
+      },
+      {
+        "id": "b",
+        "text": "It increases SRAM size"
+      },
+      {
+        "id": "c",
+        "text": "It transfers data between peripherals and RAM without keeping the CPU busy copying every byte"
+      },
+      {
+        "id": "d",
+        "text": "It disables interrupts"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Offloading bulk copies frees the CPU for computation or sleep.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "cc25b33f0415b225c43cb81d087b7c162caae48811d60d409211229bba7699dd",
+    "is_active": true
+  },
+  {
+    "id": "microcontrollers-peripherals-easy-002",
+    "version": 1,
+    "skill": "Microcontrollers",
+    "skill_normalized": "microcontrollers",
+    "secondary_skills": [],
+    "topic": "Peripherals",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which microcontroller peripheral is commonly used to generate variable duty-cycle waveforms for dimming LEDs or controlling DC motor speed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ADC"
+      },
+      {
+        "id": "b",
+        "text": "Timer / PWM"
+      },
+      {
+        "id": "c",
+        "text": "CRC engine"
+      },
+      {
+        "id": "d",
+        "text": "RTC"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Hardware timers generate precise PWM waveforms with negligible CPU overhead.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "46c83d993227aacc661ca28ff8a414b7a4c850766a0fff2c6e457dfa31d73193",
+    "is_active": true
+  },
+  {
+    "id": "microcontrollers-memory-easy-003",
+    "version": 1,
+    "skill": "Microcontrollers",
+    "skill_normalized": "microcontrollers",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the typical role of internal *Flash* memory vs. *SRAM* inside a microcontroller?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Flash holds the CPU call stack during interrupts"
+      },
+      {
+        "id": "b",
+        "text": "SRAM stores firmware permanently without power"
+      },
+      {
+        "id": "c",
+        "text": "They are physically identical and interchangeable"
+      },
+      {
+        "id": "d",
+        "text": "Flash non-volatily stores firmware code and constants; SRAM holds volatile runtime variables, stacks, and buffers"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Flash retains program code when power is lost; fast SRAM handles frequent read/write runtime data.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a2ef39650023c0e516ba55ae8ce20f8bf1a997d1f380858dc162dfc02040733b",
+    "is_active": true
+  },
+  {
+    "id": "microcontrollers-peripherals-easy-004",
+    "version": 1,
+    "skill": "Microcontrollers",
+    "skill_normalized": "microcontrollers",
+    "secondary_skills": [],
+    "topic": "Peripherals",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does a microcontroller's *RTC* (Real-Time Clock) peripheral do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Drives high-current brushless motors directly"
+      },
+      {
+        "id": "b",
+        "text": "Scans SPI bus addresses"
+      },
+      {
+        "id": "c",
+        "text": "Tracks calendar time and generates periodic low-power wakeups even when the main CPU sleeps"
+      },
+      {
+        "id": "d",
+        "text": "Converts analog audio to digital MP3"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Usually clocked by a 32.768 kHz crystal, the RTC enables accurate timestamps and timed wakeups.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4f6682a5bdc11fac780f820ddd38c0658d958bc2f311a01eabeaaa6a2d0b8e86",
+    "is_active": true
+  },
+  {
+    "id": "microcontrollers-gpio-easy-005",
+    "version": 1,
+    "skill": "Microcontrollers",
+    "skill_normalized": "microcontrollers",
+    "secondary_skills": [],
+    "topic": "GPIO",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between a *push-pull* and an *open-drain* GPIO output mode?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Open-drain can only be used as an analog input"
+      },
+      {
+        "id": "b",
+        "text": "Push-pull requires an external pull-up resistor for HIGH"
+      },
+      {
+        "id": "c",
+        "text": "Open-drain drives both HIGH and LOW with double current"
+      },
+      {
+        "id": "d",
+        "text": "Push-pull actively drives both HIGH and LOW; open-drain only pulls LOW and releases to Hi-Z (needing a pull-up for HIGH)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Open-drain enables wired-AND shared buses like I2C and safe level shifting.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b4fa14aba8397a6fb2b9d049bc6df66a0d2b501d86c3e6029617fbecee64b964",
+    "is_active": true
+  },
+  {
+    "id": "microcontrollers-power-medium-002",
+    "version": 1,
+    "skill": "Microcontrollers",
+    "skill_normalized": "microcontrollers",
+    "secondary_skills": [],
+    "topic": "Power",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do low-power microcontrollers use *sleep modes* paired with interrupt wakeups instead of busy-waiting loops?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sleep modes increase ADC resolution to 24 bits"
+      },
+      {
+        "id": "b",
+        "text": "Clocks to the CPU and unused peripherals are gated off during sleep, slashing current from milliamps to microamps or nanoamps"
+      },
+      {
+        "id": "c",
+        "text": "Interrupts cannot fire while the CPU is running"
+      },
+      {
+        "id": "d",
+        "text": "Busy-waiting loops wear out internal Flash memory"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Maximizing sleep duty cycle is the primary lever for multi-year battery-powered IoT devices.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6d3fefda90b09f074e6f2fe810ca0003a648df23156a90f235a978fa01c5116b",
+    "is_active": true
+  },
+  {
+    "id": "microcontrollers-peripherals-medium-003",
+    "version": 1,
+    "skill": "Microcontrollers",
+    "skill_normalized": "microcontrollers",
+    "secondary_skills": [],
+    "topic": "Peripherals",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a *hardware timer input capture* feature measure the frequency or pulse width of an external signal accurately?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hardware latches the timer counter value automatically on rising/falling edges without software polling latency"
+      },
+      {
+        "id": "b",
+        "text": "The DMA writes zeros to Flash"
+      },
+      {
+        "id": "c",
+        "text": "The ADC integrates the pulse over 10 seconds"
+      },
+      {
+        "id": "d",
+        "text": "The CPU samples the pin inside `printf()`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Input capture eliminates interrupt-latency jitter when measuring ultrasonic echoes, tachometers, or PWM inputs.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5480e2f3ff4c6c469a45632da87e74808e07a3aad6939bc9bd9b425a3f36b6cd",
+    "is_active": true
+  },
+  {
+    "id": "microcontrollers-architecture-medium-004",
+    "version": 1,
+    "skill": "Microcontrollers",
+    "skill_normalized": "microcontrollers",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between *Harvard* and *Von Neumann* memory architectures in microcontrollers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Harvard architecture forbids SRAM"
+      },
+      {
+        "id": "b",
+        "text": "Von Neumann is exclusively wireless"
+      },
+      {
+        "id": "c",
+        "text": "Harvard uses separate buses/spaces for instructions and data (allowing simultaneous fetch); Von Neumann shares a single bus for both"
+      },
+      {
+        "id": "d",
+        "text": "Von Neumann cannot execute conditional branches"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Harvard designs (like AVR and Cortex-M modified Harvard) prevent instruction fetches from stalling on data accesses.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d1467d3654c6178df2c2f3d90f860aaf708a48dd0c83206e7e2e0551769991d4",
+    "is_active": true
+  },
+  {
+    "id": "microcontrollers-hardware-medium-005",
+    "version": 1,
+    "skill": "Microcontrollers",
+    "skill_normalized": "microcontrollers",
+    "secondary_skills": [],
+    "topic": "Hardware",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do PCB designs place small ceramic *decoupling capacitors* (e.g., 100 nF) very close to every MCU VDD/VSS pin pair?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To store backup firmware when powered off"
+      },
+      {
+        "id": "b",
+        "text": "To step 5V down to 3.3V"
+      },
+      {
+        "id": "c",
+        "text": "To double the crystal oscillator frequency"
+      },
+      {
+        "id": "d",
+        "text": "To supply instantaneous high-frequency switching currents and suppress power-rail noise/droop"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Local decoupling minimizes loop inductance between the charge reservoir and internal switching transistors.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "169214c3ecca229282a06ad508afe923a182da3aa827917b6b8623fc2c856537",
+    "is_active": true
+  },
+  {
+    "id": "microcontrollers-clocks-hard-002",
+    "version": 1,
+    "skill": "Microcontrollers",
+    "skill_normalized": "microcontrollers",
+    "secondary_skills": [],
+    "topic": "Clocks",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do many microcontrollers include a *PLL* (Phase-Locked Loop) inside their clock tree?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To disable brown-out resets"
+      },
+      {
+        "id": "b",
+        "text": "To multiply a lower-frequency stable crystal oscillator (e.g., 8 MHz) up to a much higher system clock (e.g., 168 MHz) while maintaining stability"
+      },
+      {
+        "id": "c",
+        "text": "To convert digital GPIO outputs to sine waves"
+      },
+      {
+        "id": "d",
+        "text": "To encrypt SRAM contents at runtime"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "High-frequency external crystals are costly and emit EMI; PLLs synthesize fast internal clocks cleanly.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bfb2956c3aad4da53e38119651dcd9e9560103c7aa90549554eebf3635c1a3ec",
+    "is_active": true
+  },
+  {
+    "id": "microcontrollers-dma-hard-003",
+    "version": 1,
+    "skill": "Microcontrollers",
+    "skill_normalized": "microcontrollers",
+    "secondary_skills": [],
+    "topic": "DMA",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "How does a *ping-pong (double-buffered) DMA* pattern prevent data loss during continuous high-speed ADC sampling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "While DMA fills buffer A, the CPU processes buffer B; on half/full transfer interrupts they swap roles seamlessly"
+      },
+      {
+        "id": "b",
+        "text": "It pauses the ADC clock during every sample read"
+      },
+      {
+        "id": "c",
+        "text": "It doubles the physical bit width of the ADC"
+      },
+      {
+        "id": "d",
+        "text": "It writes samples directly over UART without RAM"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Double buffering removes processing gaps between capture bursts and eliminates dropped samples.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "28c04564a232aad6a9451ddc6763a108c4738241f40512a27da703e4ccb5703b",
+    "is_active": true
+  },
+  {
+    "id": "microcontrollers-interrupts-hard-004",
+    "version": 1,
+    "skill": "Microcontrollers",
+    "skill_normalized": "microcontrollers",
+    "secondary_skills": [],
+    "topic": "Interrupts",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *interrupt latency* and what factors directly increase worst-case latency on an MCU?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The capacity of external SD storage"
+      },
+      {
+        "id": "b",
+        "text": "The number of characters in a C variable name"
+      },
+      {
+        "id": "c",
+        "text": "Delay from hardware edge assertion to first ISR instruction; worsened by long critical sections (disabled interrupts), higher-priority ISRs, and slow Flash wait states"
+      },
+      {
+        "id": "d",
+        "text": "The voltage threshold of a GPIO pin"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Deterministic firmware keeps critical sections minimal and carefully assigns interrupt priorities.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d6f74a059b0a5dcf72af6f9e6c1853499eeafabf1b3b10995666804c88282609",
+    "is_active": true
+  },
+  {
+    "id": "microcontrollers-security-hard-005",
+    "version": 1,
+    "skill": "Microcontrollers",
+    "skill_normalized": "microcontrollers",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of enabling *Readout Protection (RDP)* / debug lock on production microcontrollers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Enabling floating-point acceleration"
+      },
+      {
+        "id": "b",
+        "text": "Preventing UART framing errors"
+      },
+      {
+        "id": "c",
+        "text": "Speeding up GPIO toggle frequency"
+      },
+      {
+        "id": "d",
+        "text": "Preventing attackers with physical access from dumping proprietary firmware or embedded keys via JTAG/SWD"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Hardware debug locks protect IP and secrets once manufacturing test and flashing complete.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "54f796ebf35c158930ee4aeb4a0957810f5b0954f4ad245fea741e0fa7021b16",
+    "is_active": true
+  }
+]

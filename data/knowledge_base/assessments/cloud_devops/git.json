@@ -1,0 +1,707 @@
+[
+  {
+    "id": "git-workflow-easy-001",
+    "version": 1,
+    "skill": "Git",
+    "skill_normalized": "git",
+    "secondary_skills": [],
+    "topic": "Workflow",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which command records staged changes into the local repository history?",
+    "options": [
+      {
+        "id": "a",
+        "text": "git push"
+      },
+      {
+        "id": "b",
+        "text": "git commit"
+      },
+      {
+        "id": "c",
+        "text": "git add"
+      },
+      {
+        "id": "d",
+        "text": "git fetch"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "git commit snapshots the staging area (index) as a new commit locally.",
+    "career_roles": [
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "bf9ae411b753c0c6b2b847be24c9c72feae3d12bf29c64a450c90cfda94a135f",
+    "is_active": true
+  },
+  {
+    "id": "git-sync-medium-001",
+    "version": 1,
+    "skill": "Git",
+    "skill_normalized": "git",
+    "secondary_skills": [],
+    "topic": "Sync",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `git fetch` differ from `git pull`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "git pull only updates tags"
+      },
+      {
+        "id": "b",
+        "text": "git fetch deletes local branches"
+      },
+      {
+        "id": "c",
+        "text": "They are identical"
+      },
+      {
+        "id": "d",
+        "text": "git fetch downloads remote commits without merging/rebasing your current branch; git pull fetches and integrates"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "fetch lets you inspect remote updates safely before merging or rebasing.",
+    "career_roles": [
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "1219f8262c5445bcb5f4b4c9a42222a4969370b7e1bce829598f9250a1cb04b8",
+    "is_active": true
+  },
+  {
+    "id": "git-rebase-hard-001",
+    "version": 1,
+    "skill": "Git",
+    "skill_normalized": "git",
+    "secondary_skills": [],
+    "topic": "Rebase",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should you generally avoid rebasing commits that have already been pushed to a shared branch?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rebase only works on binary files"
+      },
+      {
+        "id": "b",
+        "text": "Rebase disables SSH"
+      },
+      {
+        "id": "c",
+        "text": "Rebase deletes .gitignore"
+      },
+      {
+        "id": "d",
+        "text": "Rebase rewrites commit hashes, causing divergent histories and conflicts for collaborators"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Rewriting shared history forces force-pushes and breaks downstream branches.",
+    "career_roles": [
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "15fad988f9e4913a9f6b8f66fc6630805063ac5e8fe01bd8c0c5227ce2513242",
+    "is_active": true
+  },
+  {
+    "id": "git-workflow-easy-002",
+    "version": 1,
+    "skill": "Git",
+    "skill_normalized": "git",
+    "secondary_skills": [],
+    "topic": "Workflow",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which command shows the current branch, staged changes, unstaged modifications, and untracked files?",
+    "options": [
+      {
+        "id": "a",
+        "text": "git remote -v"
+      },
+      {
+        "id": "b",
+        "text": "git log"
+      },
+      {
+        "id": "c",
+        "text": "git status"
+      },
+      {
+        "id": "d",
+        "text": "git tag"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`git status` summarizes the working tree and staging area relative to `HEAD`.",
+    "career_roles": [
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c4a43bd066b15ac89f68f2ef039cf8aca5e839f17973ccb295855a6fb40724bf",
+    "is_active": true
+  },
+  {
+    "id": "git-branching-easy-003",
+    "version": 1,
+    "skill": "Git",
+    "skill_normalized": "git",
+    "secondary_skills": [],
+    "topic": "Branching",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which command creates a new branch named `feature/auth` and switches to it in one step (modern Git)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "git switch -c feature/auth"
+      },
+      {
+        "id": "b",
+        "text": "git init feature/auth"
+      },
+      {
+        "id": "c",
+        "text": "git branch -d feature/auth"
+      },
+      {
+        "id": "d",
+        "text": "git merge feature/auth"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`git switch -c <branch>` (or legacy `git checkout -b <branch>`) creates and checks out the branch.",
+    "career_roles": [
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b28cccd1607a43ee95484f06f8b366232b289cfc91182370745f5653a8473a1c",
+    "is_active": true
+  },
+  {
+    "id": "git-undo-easy-004",
+    "version": 1,
+    "skill": "Git",
+    "skill_normalized": "git",
+    "secondary_skills": [],
+    "topic": "Undo",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is the purpose of a `.gitignore` file?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To delete committed files from remote history"
+      },
+      {
+        "id": "b",
+        "text": "To prevent specified untracked files (like build outputs or `.env`) from being staged or shown as untracked"
+      },
+      {
+        "id": "c",
+        "text": "To lock a branch against force pushes"
+      },
+      {
+        "id": "d",
+        "text": "To merge conflicts silently"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`.gitignore` tells Git which untracked paths to ignore; already-tracked files must be removed from the index separately.",
+    "career_roles": [
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "59543c0499ad4c73c1b39a80073f1d5fffc9d79d17f1b39626191a4398ccf80e",
+    "is_active": true
+  },
+  {
+    "id": "git-history-easy-005",
+    "version": 1,
+    "skill": "Git",
+    "skill_normalized": "git",
+    "secondary_skills": [],
+    "topic": "History",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What does `git clone <url>` do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Copies the remote repository including its commit history and configures `origin`"
+      },
+      {
+        "id": "b",
+        "text": "Uploads local commits to a new repository"
+      },
+      {
+        "id": "c",
+        "text": "Downloads only the latest file snapshots without history"
+      },
+      {
+        "id": "d",
+        "text": "Initializes an empty directory with no remote"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`git clone` fetches the full repository metadata, creates a working tree, and registers the remote as `origin`.",
+    "career_roles": [
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5e65af91ef4ca5629dfbb0d1e4512985a89c353a3fdd81dea8c9d68d99180ddf",
+    "is_active": true
+  },
+  {
+    "id": "git-undo-medium-002",
+    "version": 1,
+    "skill": "Git",
+    "skill_normalized": "git",
+    "secondary_skills": [],
+    "topic": "Undo",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `git revert <commit>` differ from `git reset --hard <commit>`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`git revert` works only on untracked files"
+      },
+      {
+        "id": "b",
+        "text": "They produce identical commit graphs"
+      },
+      {
+        "id": "c",
+        "text": "`git revert` creates a new commit that undoes the target commit's changes safely for shared branches; `git reset --hard` moves the branch pointer and discards working/staged changes"
+      },
+      {
+        "id": "d",
+        "text": "`git revert` rewrites shared history; `git reset --hard` creates a new commit"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Use `git revert` on pushed/shared branches to preserve history, and `git reset` only for unshared local commits.",
+    "career_roles": [
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5faaf0e694e307a70780eb66cb66e629daf24a1326b6e1da15eabf1fab57b70d",
+    "is_active": true
+  },
+  {
+    "id": "git-workflow-medium-003",
+    "version": 1,
+    "skill": "Git",
+    "skill_normalized": "git",
+    "secondary_skills": [],
+    "topic": "Workflow",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "When you are midway through a feature and must urgently switch branches to fix a bug without committing half-finished work, which command temporarily shelves your changes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "git bisect"
+      },
+      {
+        "id": "b",
+        "text": "git cherry-pick"
+      },
+      {
+        "id": "c",
+        "text": "git stash"
+      },
+      {
+        "id": "d",
+        "text": "git blame"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`git stash` saves tracked modifications (and untracked with `-u`) onto a stack so you can restore them later with `git stash pop`.",
+    "career_roles": [
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a20d059596843014e47af835a520e65363cb6444e5eb567310232aea78d081e2",
+    "is_active": true
+  },
+  {
+    "id": "git-merging-medium-004",
+    "version": 1,
+    "skill": "Git",
+    "skill_normalized": "git",
+    "secondary_skills": [],
+    "topic": "Merging",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a *fast-forward* merge in Git?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A merge that automatically deletes conflicting lines"
+      },
+      {
+        "id": "b",
+        "text": "A merge where the target branch pointer simply moves forward because it has no diverging commits since the feature branch split"
+      },
+      {
+        "id": "c",
+        "text": "A merge performed across two unrelated repositories"
+      },
+      {
+        "id": "d",
+        "text": "A merge that squashes every commit in the entire repo into one"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "When history is linear, Git can advance the branch pointer directly without creating an extra merge commit.",
+    "career_roles": [
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "92ccce46b3d171d0fbe79cd5b1f407a2fd5f2c8864daaf5be9598b835660054f",
+    "is_active": true
+  },
+  {
+    "id": "git-history-medium-005",
+    "version": 1,
+    "skill": "Git",
+    "skill_normalized": "git",
+    "secondary_skills": [],
+    "topic": "History",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What does `git cherry-pick <commit-hash>` accomplish?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reverts the entire repository back to its initial commit"
+      },
+      {
+        "id": "b",
+        "text": "Deletes the commit from the remote repository"
+      },
+      {
+        "id": "c",
+        "text": "Converts a tag into a branch"
+      },
+      {
+        "id": "d",
+        "text": "Applies the changes introduced by a specific commit onto the currently checked-out branch as a new commit"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`cherry-pick` is useful for backporting a targeted bugfix commit onto a release branch without merging unrelated work.",
+    "career_roles": [
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4be01e793809a83cb6b159e518ea006a50e67112e9c3d9df854204b964d9a404",
+    "is_active": true
+  },
+  {
+    "id": "git-internals-hard-002",
+    "version": 1,
+    "skill": "Git",
+    "skill_normalized": "git",
+    "secondary_skills": [],
+    "topic": "Internals",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What are the four fundamental object types stored in Git's content-addressable object database (`.git/objects`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "blob, tree, commit, tag"
+      },
+      {
+        "id": "b",
+        "text": "branch, stash, remote, ref"
+      },
+      {
+        "id": "c",
+        "text": "index, pack, delta, head"
+      },
+      {
+        "id": "d",
+        "text": "patch, hunk, diff, merge"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Blobs store file bytes, trees map filenames/modes to blobs and subtrees, commits point to trees and parent commits, and annotated tags reference objects.",
+    "career_roles": [
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "172a94fe8c39e09dfb50318eb974ffba9ac2f0e9ed378bd13140a9785fb6e644",
+    "is_active": true
+  },
+  {
+    "id": "git-debugging-hard-003",
+    "version": 1,
+    "skill": "Git",
+    "skill_normalized": "git",
+    "secondary_skills": [],
+    "topic": "Debugging",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "How does `git bisect` efficiently locate the exact commit that introduced a regression in a history of 1,000 commits?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By replaying every commit sequentially from the root commit"
+      },
+      {
+        "id": "b",
+        "text": "By performing a binary search across the commit range between a known good and bad commit (about 10 steps)"
+      },
+      {
+        "id": "c",
+        "text": "By comparing file timestamps on disk"
+      },
+      {
+        "id": "d",
+        "text": "By scanning commit messages with a regex"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Binary search halves the suspect commit range on each step, finding the faulty commit in O(log N) tests.",
+    "career_roles": [
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5b767f931ce443a8d9d65f90e03d0c2e8c472dd7638daaffb2793eafd3fc1aff",
+    "is_active": true
+  },
+  {
+    "id": "git-recovery-hard-004",
+    "version": 1,
+    "skill": "Git",
+    "skill_normalized": "git",
+    "secondary_skills": [],
+    "topic": "Recovery",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "After accidentally running `git reset --hard` and losing sight of recent local commits, which Git command helps locate their SHA hashes so they can be recovered?",
+    "options": [
+      {
+        "id": "a",
+        "text": "git clean -fd"
+      },
+      {
+        "id": "b",
+        "text": "git gc --prune=now"
+      },
+      {
+        "id": "c",
+        "text": "git reflog"
+      },
+      {
+        "id": "d",
+        "text": "git archive"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "The reflog records local movements of `HEAD` and branch refs, letting you check out or reset back to dangling commits before garbage collection.",
+    "career_roles": [
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "adb45586562179400ae8888210f9ee1e51880970842dc973aec4569f32eeb750",
+    "is_active": true
+  },
+  {
+    "id": "git-safety-hard-005",
+    "version": 1,
+    "skill": "Git",
+    "skill_normalized": "git",
+    "secondary_skills": [],
+    "topic": "Safety",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why is `git push --force-with-lease` safer than `git push --force` after rebasing a feature branch?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It aborts the push if the remote branch was updated by someone else since your last fetch, preventing silent overwrite of teammate commits"
+      },
+      {
+        "id": "b",
+        "text": "It keeps two copies of the same branch on the remote"
+      },
+      {
+        "id": "c",
+        "text": "It disables TLS certificate checks on slow connections"
+      },
+      {
+        "id": "d",
+        "text": "It automatically resolves merge conflicts on the server"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`--force-with-lease` checks that the remote ref still matches your locally known tracking ref before updating.",
+    "career_roles": [
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "215f8ebf4661b837fd3a7371a0a891b4c905916db3ad887fd5db598e8c6f6a47",
+    "is_active": true
+  }
+]

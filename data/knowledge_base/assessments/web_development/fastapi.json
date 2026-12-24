@@ -1,0 +1,662 @@
+[
+  {
+    "id": "fastapi-routing-easy-001",
+    "version": 1,
+    "skill": "FastAPI",
+    "skill_normalized": "fastapi",
+    "secondary_skills": [],
+    "topic": "Routing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which library does FastAPI use for automatic request and response validation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pydantic"
+      },
+      {
+        "id": "b",
+        "text": "Cerberus"
+      },
+      {
+        "id": "c",
+        "text": "WTForms"
+      },
+      {
+        "id": "d",
+        "text": "Marshmallow"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "FastAPI relies on Pydantic models and Python type hints for validation, serialization, and OpenAPI generation.",
+    "career_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "3c30e3cde6c9eee9af59ccb53547d6f135e4ce002118e0163219656925809aa7",
+    "is_active": true
+  },
+  {
+    "id": "fastapi-docs-easy-001",
+    "version": 1,
+    "skill": "FastAPI",
+    "skill_normalized": "fastapi",
+    "secondary_skills": [],
+    "topic": "Docs",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "At which URL does FastAPI serve interactive Swagger UI documentation by default?",
+    "options": [
+      {
+        "id": "a",
+        "text": "/api-help"
+      },
+      {
+        "id": "b",
+        "text": "/schema"
+      },
+      {
+        "id": "c",
+        "text": "/swagger"
+      },
+      {
+        "id": "d",
+        "text": "/docs"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "FastAPI exposes Swagger UI at /docs and ReDoc at /redoc by default.",
+    "career_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a5102536a7356d2beb5859d25b53aede0c45ee70d7f452a52b752e239a703817",
+    "is_active": true
+  },
+  {
+    "id": "fastapi-dependencies-medium-001",
+    "version": 1,
+    "skill": "FastAPI",
+    "skill_normalized": "fastapi",
+    "secondary_skills": [],
+    "topic": "Dependencies",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary role of `Depends()` in FastAPI?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scheduling cron jobs"
+      },
+      {
+        "id": "b",
+        "text": "Compressing response JSON"
+      },
+      {
+        "id": "c",
+        "text": "Declarative dependency injection for shared logic like auth, DB sessions, and pagination"
+      },
+      {
+        "id": "d",
+        "text": "Compiling SQL queries"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Depends() injects reusable request-scoped dependencies and supports yield-based cleanup.",
+    "career_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "af6187b0f5fe804cf53f7611fafd90ee831e63ab3ab0a3ff5aa20a2d94d17a8f",
+    "is_active": true
+  },
+  {
+    "id": "fastapi-async-medium-001",
+    "version": 1,
+    "skill": "FastAPI",
+    "skill_normalized": "fastapi",
+    "secondary_skills": [],
+    "topic": "Async",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "If a FastAPI endpoint runs heavy blocking synchronous I/O inside `async def`, what happens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "FastAPI automatically moves it to a worker thread"
+      },
+      {
+        "id": "b",
+        "text": "It blocks the event loop thread and stalls concurrent async requests"
+      },
+      {
+        "id": "c",
+        "text": "It raises a 422 error"
+      },
+      {
+        "id": "d",
+        "text": "Uvicorn restarts immediately"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Sync def endpoints run in a threadpool, whereas async def endpoints run directly on the event loop.",
+    "career_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "687b110347dbc9660041a19c9c2a95c06bed81de83f215341c122f1c84043bab",
+    "is_active": true
+  },
+  {
+    "id": "fastapi-responses-hard-001",
+    "version": 1,
+    "skill": "FastAPI",
+    "skill_normalized": "fastapi",
+    "secondary_skills": [],
+    "topic": "Responses",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is declaring a strict `response_model` important on endpoints returning ORM objects?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It filters out sensitive internal fields (like password hashes) and guarantees the serialized contract"
+      },
+      {
+        "id": "b",
+        "text": "It disables CORS checks"
+      },
+      {
+        "id": "c",
+        "text": "It replaces database constraints"
+      },
+      {
+        "id": "d",
+        "text": "It speeds up SQLite disk writes"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "response_model strips undeclared attributes and validates outgoing payloads.",
+    "career_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "61575526988c458635c1c584c03fe62a439dd157b2bb9a4f818db43d1ea4799f",
+    "is_active": true
+  },
+  {
+    "id": "fastapi-lifecycle-hard-001",
+    "version": 1,
+    "skill": "FastAPI",
+    "skill_normalized": "fastapi",
+    "secondary_skills": [],
+    "topic": "Lifecycle",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which mechanism is preferred in modern FastAPI for startup and shutdown resource management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Override of __del__"
+      },
+      {
+        "id": "b",
+        "text": "Manual signal handlers inside routers"
+      },
+      {
+        "id": "c",
+        "text": "Global import-time threads"
+      },
+      {
+        "id": "d",
+        "text": "An @asynccontextmanager lifespan function passed to FastAPI(lifespan=...)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The lifespan async context manager replaces deprecated startup/shutdown events with deterministic teardown.",
+    "career_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "beef6b1f5ba16189c626a362c0b89ee1ab52291162b276b6496c54643d8de870",
+    "is_active": true
+  },
+  {
+    "id": "fastapi-routing-easy-002",
+    "version": 1,
+    "skill": "FastAPI",
+    "skill_normalized": "fastapi",
+    "secondary_skills": [],
+    "topic": "Routing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In FastAPI, how do you define an optional query parameter `q` that defaults to `None`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`def search(q: path):`"
+      },
+      {
+        "id": "b",
+        "text": "`def search(q: str | None = None):`"
+      },
+      {
+        "id": "c",
+        "text": "`@app.query('q')`"
+      },
+      {
+        "id": "d",
+        "text": "`def search(q: Body):`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Function parameters not present in the path template are automatically interpreted as query parameters in FastAPI.",
+    "career_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "de95695acc5c74820b1bb03b721122bc90a0e418eba28510387d7c1aa9cc7c01",
+    "is_active": true
+  },
+  {
+    "id": "fastapi-status-codes-easy-001",
+    "version": 1,
+    "skill": "FastAPI",
+    "skill_normalized": "fastapi",
+    "secondary_skills": [],
+    "topic": "Status Codes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do you configure a FastAPI `POST` endpoint to return HTTP `201 Created` by default?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`@app.post('/items', status_code=201)`"
+      },
+      {
+        "id": "b",
+        "text": "`return 201`"
+      },
+      {
+        "id": "c",
+        "text": "`@app.create('/items')`"
+      },
+      {
+        "id": "d",
+        "text": "`@app.post('/items', http=201)`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Passing `status_code=status.HTTP_201_CREATED` (201) sets the default response code and documents it in OpenAPI.",
+    "career_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "88a33eca0bbf90440b0be3ec59e3e3e6ac66e1a43f74e7116303e8fc077b151a",
+    "is_active": true
+  },
+  {
+    "id": "fastapi-error-handling-easy-001",
+    "version": 1,
+    "skill": "FastAPI",
+    "skill_normalized": "fastapi",
+    "secondary_skills": [],
+    "topic": "Error Handling",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which exception class is built into FastAPI for returning standard HTTP error responses such as 404 Not Found?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`FastAPIError`"
+      },
+      {
+        "id": "b",
+        "text": "`RouteError`"
+      },
+      {
+        "id": "c",
+        "text": "`HTTPException`"
+      },
+      {
+        "id": "d",
+        "text": "`PydanticNotFound`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Raising `HTTPException(status_code=404, detail='Not found')` immediately sends a structured JSON error response.",
+    "career_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dd3ad54479ee3a44747ca2fe868a217832897d9dec346fd56e86b857035e360b",
+    "is_active": true
+  },
+  {
+    "id": "fastapi-concurrency-medium-001",
+    "version": 1,
+    "skill": "FastAPI",
+    "skill_normalized": "fastapi",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does FastAPI execute a normal synchronous route handler declared with `def` (instead of `async def`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It spawns a brand new OS process per request"
+      },
+      {
+        "id": "b",
+        "text": "It rejects the endpoint at startup"
+      },
+      {
+        "id": "c",
+        "text": "It runs the synchronous function in an external thread pool so it does not block the main asyncio event loop"
+      },
+      {
+        "id": "d",
+        "text": "It blocks the entire event loop identically to `async def`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Declaring blocking handlers with `def` lets AnyIO/Starlette dispatch them to worker threads, keeping the event loop responsive.",
+    "career_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9c68d45b92c91e78c661e2a919b0c357e72226b72a431c03344c69dfd045aaa4",
+    "is_active": true
+  },
+  {
+    "id": "fastapi-background-tasks-medium-001",
+    "version": 1,
+    "skill": "FastAPI",
+    "skill_normalized": "fastapi",
+    "secondary_skills": [],
+    "topic": "Background Tasks",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "What is FastAPI's built-in `BackgroundTasks` parameter well suited for versus a dedicated broker like Celery?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Running distributed ACID transactions across 10 microservices"
+      },
+      {
+        "id": "b",
+        "text": "Lightweight fire-and-forget tasks inside the same process after returning the response (e.g., short notifications); heavy/reliable jobs need Celery/RQ"
+      },
+      {
+        "id": "c",
+        "text": "Replacing PostgreSQL completely"
+      },
+      {
+        "id": "d",
+        "text": "Persisting jobs durably across container crashes"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`BackgroundTasks` runs in-process without durability guarantees—if the pod restarts mid-task, the work is lost.",
+    "career_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "da215d5a8a9ff859f9e6ed34c0472ae8dc3b570e53f1cf164a23d2eebe404e31",
+    "is_active": true
+  },
+  {
+    "id": "fastapi-dependencies-medium-002",
+    "version": 1,
+    "skill": "FastAPI",
+    "skill_normalized": "fastapi",
+    "secondary_skills": [],
+    "topic": "Dependencies",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "What happens when a FastAPI dependency uses `yield` (e.g., opening a DB session, yielding it, then closing it in a `finally` block)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Code before `yield` runs before the endpoint; code after `yield` runs as teardown after the response is constructed/sent"
+      },
+      {
+        "id": "b",
+        "text": "The dependency runs only once when the server boots"
+      },
+      {
+        "id": "c",
+        "text": "Exceptions inside the endpoint skip the `finally` block"
+      },
+      {
+        "id": "d",
+        "text": "FastAPI converts the response into a WebSocket stream"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Yield dependencies ensure deterministic per-request resource cleanup such as closing DB sessions or HTTP clients.",
+    "career_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9a45f55a85bee2f543eefe84b2a8306da2f6e0f66993f54e44a38e43b5cebbda",
+    "is_active": true
+  },
+  {
+    "id": "fastapi-testing-hard-001",
+    "version": 1,
+    "skill": "FastAPI",
+    "skill_normalized": "fastapi",
+    "secondary_skills": [],
+    "topic": "Testing",
+    "difficulty": "hard",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "How does `app.dependency_overrides` simplify unit and integration testing in FastAPI?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables Pydantic validation globally in production"
+      },
+      {
+        "id": "b",
+        "text": "It forces all async endpoints to run sequentially"
+      },
+      {
+        "id": "c",
+        "text": "It bypasses OpenAPI schema generation permanently"
+      },
+      {
+        "id": "d",
+        "text": "It lets tests swap real dependencies (like DB sessions or auth verification) with fakes/mocks without changing route code"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`app.dependency_overrides[get_db] = override_get_db` cleanly isolates tests; remember to clear overrides after each test.",
+    "career_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4dc08195de1ea05391e9b26a8e3ee4e937ab56d47b548571ba3e7a1c740bfc82",
+    "is_active": true
+  },
+  {
+    "id": "fastapi-performance-hard-001",
+    "version": 1,
+    "skill": "FastAPI",
+    "skill_normalized": "fastapi",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "What trade-off applies when returning a massive list of objects from a FastAPI route with a complex `response_model` vs returning a pre-validated `JSONResponse`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`JSONResponse` automatically encrypts the payload"
+      },
+      {
+        "id": "b",
+        "text": "Pydantic runs in C++ threads automatically with zero overhead"
+      },
+      {
+        "id": "c",
+        "text": "Pydantic validates and serializes every field in the output (ensuring safety/filtering), which can add noticeable CPU overhead on huge payloads"
+      },
+      {
+        "id": "d",
+        "text": "`response_model` skips JSON encoding completely"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Pydantic v2 is much faster than v1, but for huge bulk exports streaming or `orjson`/direct serialization can reduce CPU latency.",
+    "career_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "45e42decdd4bba445860c70a82113b6f7baca0fa392b8158843e33c620c762ac",
+    "is_active": true
+  },
+  {
+    "id": "fastapi-middleware-hard-001",
+    "version": 1,
+    "skill": "FastAPI",
+    "skill_normalized": "fastapi",
+    "secondary_skills": [],
+    "topic": "Middleware",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "In FastAPI/Starlette, why do people prefer `Depends()` over pure ASGI/BaseHTTPMiddleware for per-route authentication and authorization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Middleware cannot inspect HTTP headers in FastAPI"
+      },
+      {
+        "id": "b",
+        "text": "`Depends()` integrates directly with OpenAPI security schemes, caches per request, supports selective scoping per router/endpoint, and avoids subtle `BaseHTTPMiddleware` streaming/context issues"
+      },
+      {
+        "id": "c",
+        "text": "Middleware only runs on `GET` requests"
+      },
+      {
+        "id": "d",
+        "text": "`Depends()` automatically sets up HTTPS certificates"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Dependencies give clean composability, automatic Swagger Auth integration, and granular route-level control.",
+    "career_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3a0a6f7af7371e778318a85720a86990d6ee21e6593c71d2fcdd87557f09edbe",
+    "is_active": true
+  }
+]

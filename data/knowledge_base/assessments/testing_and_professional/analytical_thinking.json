@@ -1,0 +1,602 @@
+[
+  {
+    "id": "analytical-thinking-approach-easy-001",
+    "version": 1,
+    "skill": "Analytical Thinking",
+    "skill_normalized": "analytical thinking",
+    "secondary_skills": [],
+    "topic": "Approach",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What helps break down an ambiguous complex problem effectively?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Guessing the first solution"
+      },
+      {
+        "id": "b",
+        "text": "Ignoring edge cases"
+      },
+      {
+        "id": "c",
+        "text": "Skipping data"
+      },
+      {
+        "id": "d",
+        "text": "Decomposing it into smaller testable sub-problems and clarifying constraints and assumptions"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Decomposition reduces cognitive load and surfaces hidden assumptions.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "326716b867079196217a4ecc1d4991d616d042283ed3d3ffa65564ba2454612a",
+    "is_active": true
+  },
+  {
+    "id": "analytical-thinking-evidence-medium-001",
+    "version": 1,
+    "skill": "Analytical Thinking",
+    "skill_normalized": "analytical thinking",
+    "secondary_skills": [],
+    "topic": "Evidence",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is distinguishing correlation from causation critical when diagnosing metrics?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Causation ignores data"
+      },
+      {
+        "id": "b",
+        "text": "They are identical"
+      },
+      {
+        "id": "c",
+        "text": "Acting on a spurious correlation can waste effort without fixing the underlying root cause"
+      },
+      {
+        "id": "d",
+        "text": "Correlation is impossible"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Validate hypotheses with controlled comparisons or mechanistic evidence.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "961097f91642aa76327716cc0eaaa7da2896b8b51d5e88bb2ca3bd229f1791b1",
+    "is_active": true
+  },
+  {
+    "id": "analytical-thinking-tradeoffs-hard-001",
+    "version": 1,
+    "skill": "Analytical Thinking",
+    "skill_normalized": "analytical thinking",
+    "secondary_skills": [],
+    "topic": "Tradeoffs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do senior engineers evaluate competing technical architectures?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Choosing randomly"
+      },
+      {
+        "id": "b",
+        "text": "Comparing measurable trade-offs (reliability, cost, complexity, latency, maintainability) against real requirements"
+      },
+      {
+        "id": "c",
+        "text": "Picking the newest framework blindly"
+      },
+      {
+        "id": "d",
+        "text": "Ignoring constraints"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Explicit trade-off matrices prevent hype-driven over-engineering.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "57a2c22dabc9d4622a2162a43ff00b17215a2252920bb1c02fbb7a1b6a822308",
+    "is_active": true
+  },
+  {
+    "id": "analytical-thinking-clarifying-assumptions-easy-002",
+    "version": 1,
+    "skill": "Analytical Thinking",
+    "skill_normalized": "analytical thinking",
+    "secondary_skills": [],
+    "topic": "Clarifying Assumptions",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When given an unexpected metric drop (e.g., signups fell 20% overnight), what should you check first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Verify data integrity and instrumentation (logging/tracking outages) before jumping to product conclusions"
+      },
+      {
+        "id": "b",
+        "text": "Immediately redesign the entire onboarding flow"
+      },
+      {
+        "id": "c",
+        "text": "Assume competitors launched a product"
+      },
+      {
+        "id": "d",
+        "text": "Wait a month without checking logs"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Rule out broken tracking or ETL failures first so you do not solve a phantom problem.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "503f3f2e3cbd2b67e2ca8e3dafff7c26d8d3026e2ed3a9702c0e11ee561244bc",
+    "is_active": true
+  },
+  {
+    "id": "analytical-thinking-segmentation-easy-002",
+    "version": 1,
+    "skill": "Analytical Thinking",
+    "skill_normalized": "analytical thinking",
+    "secondary_skills": [],
+    "topic": "Segmentation",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Overall average checkout conversion stayed flat at 4%, yet revenue dropped. What analytical step is most illuminating?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stop investigating because the average looks stable"
+      },
+      {
+        "id": "b",
+        "text": "Break the metric down by key segments (device, region, plan tier, traffic channel)"
+      },
+      {
+        "id": "c",
+        "text": "Round the average to a whole number"
+      },
+      {
+        "id": "d",
+        "text": "Delete low-revenue orders from the report"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Segmenting often uncovers a mix shift or sharp drop hidden inside a flat aggregate.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "aee4e3831a7e5a018945f16abf9d39e5b7efb0fd55c1b0f8f8b2a1c50c42d802",
+    "is_active": true
+  },
+  {
+    "id": "analytical-thinking-hypothesis-testing-easy-002",
+    "version": 1,
+    "skill": "Analytical Thinking",
+    "skill_normalized": "analytical thinking",
+    "secondary_skills": [],
+    "topic": "Hypothesis Testing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What makes a diagnostic hypothesis genuinely useful during an investigation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It agrees with leadership's initial intuition"
+      },
+      {
+        "id": "b",
+        "text": "It cannot be disproven by any data"
+      },
+      {
+        "id": "c",
+        "text": "It is specific and falsifiable, predicting observable evidence that supports or refutes it"
+      },
+      {
+        "id": "d",
+        "text": "It blames a single team quickly"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Falsifiable hypotheses prevent confirmation bias and guide targeted checks.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3a3c3605c3f540074ce1caec0917ee8df563fd599564621deff737383406c634",
+    "is_active": true
+  },
+  {
+    "id": "analytical-thinking-prioritization-easy-002",
+    "version": 1,
+    "skill": "Analytical Thinking",
+    "skill_normalized": "analytical thinking",
+    "secondary_skills": [],
+    "topic": "Prioritization",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "With ten possible causes for slow page loads and limited engineering time, how should you order investigation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Check alphabetical file names first"
+      },
+      {
+        "id": "b",
+        "text": "Investigate the rarest edge case first"
+      },
+      {
+        "id": "c",
+        "text": "Fix minor CSS warnings before measuring latency"
+      },
+      {
+        "id": "d",
+        "text": "Prioritize high-impact, high-likelihood bottlenecks using evidence like traces or latency percentiles"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Evidence-driven triage maximizes impact per hour invested.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8ac1654e48a0f49950c5c9e666bba9c9a09872d35627aa7f8ea7ea4071768820",
+    "is_active": true
+  },
+  {
+    "id": "analytical-thinking-survivorship-bias-medium-002",
+    "version": 1,
+    "skill": "Analytical Thinking",
+    "skill_normalized": "analytical thinking",
+    "secondary_skills": [],
+    "topic": "Survivorship Bias",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "A team surveys only active paying customers to learn why onboarding fails. What analytical flaw undermines their conclusions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Survivorship bias — churned users who actually failed onboarding are missing from the sample"
+      },
+      {
+        "id": "b",
+        "text": "Overfitting to future timestamps"
+      },
+      {
+        "id": "c",
+        "text": "Precision-recall inversion"
+      },
+      {
+        "id": "d",
+        "text": "Rounding error"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Always include non-survivors/drop-offs when analyzing failure causes.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "29bf6dfd8d3e7a8f4fc4bfc20b594e7fc2d12ebdd53f769ed49717f26441664d",
+    "is_active": true
+  },
+  {
+    "id": "analytical-thinking-base-rates-medium-002",
+    "version": 1,
+    "skill": "Analytical Thinking",
+    "skill_normalized": "analytical thinking",
+    "secondary_skills": [],
+    "topic": "Base Rates",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Alert system X triggered 90% of outages, yet 95% of its alerts are false alarms. What mistake occurs if engineers ignore base rates when judging a new alert?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ignoring database indexes"
+      },
+      {
+        "id": "b",
+        "text": "Assuming high sensitivity means a fired alert is very likely a real outage"
+      },
+      {
+        "id": "c",
+        "text": "Conflating mean and median"
+      },
+      {
+        "id": "d",
+        "text": "Missing unit test coverage"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Precision of alerts depends heavily on how frequent real incidents are relative to noise.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9813d07b7ded6c8a7868bdba2f333f2dd9ef7ca3594315f1a80c01ff1378f7ac",
+    "is_active": true
+  },
+  {
+    "id": "analytical-thinking-second-order-effects-medium-002",
+    "version": 1,
+    "skill": "Analytical Thinking",
+    "skill_normalized": "analytical thinking",
+    "secondary_skills": [],
+    "topic": "Second-Order Effects",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Support agents are rewarded strictly on fastest ticket-close time. Tickets close twice as fast, yet reopen rates triple. What explains this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Improved database latency"
+      },
+      {
+        "id": "b",
+        "text": "Better product documentation"
+      },
+      {
+        "id": "c",
+        "text": "Metric gaming / Goodhart's Law — optimizing a single proxy metric without guardrails degrades true customer resolution"
+      },
+      {
+        "id": "d",
+        "text": "Normal seasonal variation"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Always pair speed/volume metrics with quality guardrails (e.g., CSAT, reopen rate).",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "83f77883b419314b83dd82f4ff7e4f31a617e816b7a9aae66a91c53fe30784b6",
+    "is_active": true
+  },
+  {
+    "id": "analytical-thinking-mece-framing-medium-002",
+    "version": 1,
+    "skill": "Analytical Thinking",
+    "skill_normalized": "analytical thinking",
+    "secondary_skills": [],
+    "topic": "MECE Framing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do analysts structure root-cause trees to be Mutually Exclusive and Collectively Exhaustive (MECE)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To increase slide count"
+      },
+      {
+        "id": "b",
+        "text": "To hide uncertain assumptions"
+      },
+      {
+        "id": "c",
+        "text": "To avoid using SQL"
+      },
+      {
+        "id": "d",
+        "text": "To ensure no major cause is overlooked and sub-causes are not double-counted"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "MECE decomposition creates crisp, complete diagnostic coverage across teams.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "612ec400689a3ec881db827a0ad4b8a6932e790bef7f16040ecd0cf10eab577a",
+    "is_active": true
+  },
+  {
+    "id": "analytical-thinking-counterfactuals-hard-002",
+    "version": 1,
+    "skill": "Analytical Thinking",
+    "skill_normalized": "analytical thinking",
+    "secondary_skills": [],
+    "topic": "Counterfactuals",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Marketing claims a holiday email campaign drove $500k in sales because recipients spent $500k that week. What critical analytical question is missing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "What is the counterfactual — how much would those same customers have purchased organically *without* receiving the email?"
+      },
+      {
+        "id": "b",
+        "text": "How many fonts were in the email?"
+      },
+      {
+        "id": "c",
+        "text": "Did the email use HTML tables?"
+      },
+      {
+        "id": "d",
+        "text": "What day of the week was the report sent?"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Incremental lift requires comparing against an unexposed control group, not raw post-exposure totals.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6dbc89d87e0a8797cb6c3abf8b5727e08de194eb294fb75de48d0ba7f880771a",
+    "is_active": true
+  },
+  {
+    "id": "analytical-thinking-fermi-estimation-hard-002",
+    "version": 1,
+    "skill": "Analytical Thinking",
+    "skill_normalized": "analytical thinking",
+    "secondary_skills": [],
+    "topic": "Fermi Estimation",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are back-of-the-envelope (Fermi) estimates valuable before building a complex backend feature?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They replace production benchmarking permanently"
+      },
+      {
+        "id": "b",
+        "text": "They quickly sanity-check orders of magnitude for storage, QPS, latency, and cost to rule out infeasible designs early"
+      },
+      {
+        "id": "c",
+        "text": "They guarantee exact cloud bills to the penny"
+      },
+      {
+        "id": "d",
+        "text": "They eliminate load testing"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Catching a 100× capacity mismatch on a whiteboard saves weeks of wasted engineering.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7738746917aaf05f76de65790729d78234759567075aab5d0d9ee59ff832e49e",
+    "is_active": true
+  },
+  {
+    "id": "analytical-thinking-reversible-decisions-hard-002",
+    "version": 1,
+    "skill": "Analytical Thinking",
+    "skill_normalized": "analytical thinking",
+    "secondary_skills": [],
+    "topic": "Reversible Decisions",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How should decision rigor differ between a reversible ('two-way door') change and an irreversible ('one-way door') architectural commitment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both require identical 6-week committee reviews"
+      },
+      {
+        "id": "b",
+        "text": "Ship irreversible database migrations quickly without review"
+      },
+      {
+        "id": "c",
+        "text": "Move fast with small experiments on reversible changes; invest deeper analysis, prototyping, and rollback planning into irreversible ones"
+      },
+      {
+        "id": "d",
+        "text": "Avoid making reversible decisions altogether"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Calibrating analytical depth to reversibility prevents both paralysis and reckless lock-in.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2111480c850666bea8bec2892c9e46244c71b46fa1b0cdfae5106933bf136870",
+    "is_active": true
+  },
+  {
+    "id": "analytical-thinking-confirmation-bias-hard-002",
+    "version": 1,
+    "skill": "Analytical Thinking",
+    "skill_normalized": "analytical thinking",
+    "secondary_skills": [],
+    "topic": "Confirmation Bias",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which practice most effectively guards an engineering team against confirmation bias when reviewing a promising experiment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stopping the test as soon as one segment turns green"
+      },
+      {
+        "id": "b",
+        "text": "Hiding inconclusive metrics from the final write-up"
+      },
+      {
+        "id": "c",
+        "text": "Reviewing only charts supporting the hypothesis"
+      },
+      {
+        "id": "d",
+        "text": "Pre-registering success criteria, primary/guardrail metrics, and actively searching for disconfirming evidence before peeking at results"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Written pre-commitment separates genuine findings from post-hoc storytelling.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2079b4fdaacee56be0f1b905afb5fbd55743a07f47e7f5ce517f089ad8790b0f",
+    "is_active": true
+  }
+]

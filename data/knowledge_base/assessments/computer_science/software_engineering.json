@@ -1,0 +1,602 @@
+[
+  {
+    "id": "software-engineering-principles-easy-001",
+    "version": 1,
+    "skill": "Software Engineering",
+    "skill_normalized": "software engineering",
+    "secondary_skills": [],
+    "topic": "Principles",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the DRY principle encourage?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deploy directly to production"
+      },
+      {
+        "id": "b",
+        "text": "Write zero documentation"
+      },
+      {
+        "id": "c",
+        "text": "Don't Repeat Yourself — avoid duplicating authoritative business logic across files"
+      },
+      {
+        "id": "d",
+        "text": "Delete tests after passing"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "DRY centralizes single-source-of-truth logic so changes stay consistent.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "5549f134f40f94f2fa9f9df80925e4b446236fbd3de747b6454272c53dccc56d",
+    "is_active": true
+  },
+  {
+    "id": "software-engineering-reviews-medium-001",
+    "version": 1,
+    "skill": "Software Engineering",
+    "skill_normalized": "software engineering",
+    "secondary_skills": [],
+    "topic": "Reviews",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which practice makes code reviews most effective and maintainable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Submitting 3,000-line multi-feature PRs"
+      },
+      {
+        "id": "b",
+        "text": "Keeping PRs small, focused, tested, and reviewing correctness, clarity, and edge cases"
+      },
+      {
+        "id": "c",
+        "text": "Approving without reading diffs"
+      },
+      {
+        "id": "d",
+        "text": "Debating formatting instead of using automated linters"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Small focused PRs improve defect detection and shorten turnaround time.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "bc3d731fc061dd4a5491fc28bd862886f1bbad04318ca3cb7e17e28ae82c41be",
+    "is_active": true
+  },
+  {
+    "id": "software-engineering-technical-debt-hard-001",
+    "version": 1,
+    "skill": "Software Engineering",
+    "skill_normalized": "software engineering",
+    "secondary_skills": [],
+    "topic": "Technical Debt",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What distinguishes *intentional* technical debt from *reckless* debt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Intentional debt never affects maintenance"
+      },
+      {
+        "id": "b",
+        "text": "Reckless debt uses automated tests"
+      },
+      {
+        "id": "c",
+        "text": "There is no difference"
+      },
+      {
+        "id": "d",
+        "text": "Intentional debt is documented with a known trade-off and clear payback plan"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Explicitly tracking trade-offs lets teams manage risk and schedule remediation rationally.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "50d84a0080c2c049c34484255f79b66036b7733eeb23509992c336f900bccdce",
+    "is_active": true
+  },
+  {
+    "id": "software-engineering-design-principles-easy-001",
+    "version": 1,
+    "skill": "Software Engineering",
+    "skill_normalized": "software engineering",
+    "secondary_skills": [],
+    "topic": "Design Principles",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the KISS principle advise software engineers to do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep all code in a single global file"
+      },
+      {
+        "id": "b",
+        "text": "Never refactor working legacy code"
+      },
+      {
+        "id": "c",
+        "text": "Keep implementations as simple and straightforward as possible, avoiding unnecessary complexity"
+      },
+      {
+        "id": "d",
+        "text": "Split every single function into its own microservice"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Simpler designs are easier to understand, test, debug, and extend than over-engineered abstractions.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2679652bfa904210bf9ef8319951481a58bb466c0b6d242326c1e1f400cbcb2b",
+    "is_active": true
+  },
+  {
+    "id": "software-engineering-testing-easy-001",
+    "version": 1,
+    "skill": "Software Engineering",
+    "skill_normalized": "software engineering",
+    "secondary_skills": [],
+    "topic": "Testing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In the classic testing pyramid, which category of tests should be the most numerous and fastest to run?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Unit tests"
+      },
+      {
+        "id": "b",
+        "text": "End-to-end UI tests"
+      },
+      {
+        "id": "c",
+        "text": "Manual exploratory tests"
+      },
+      {
+        "id": "d",
+        "text": "Disaster-recovery drills"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Unit tests isolate small components without external I/O, offering rapid feedback and high volume at the base of the pyramid.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ba1199b17956dbbbf320d611eaef81c524b1d2db27f140dc9273c54fc860ca07",
+    "is_active": true
+  },
+  {
+    "id": "software-engineering-version-control-easy-001",
+    "version": 1,
+    "skill": "Software Engineering",
+    "skill_normalized": "software engineering",
+    "secondary_skills": [],
+    "topic": "Version Control",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of semantic versioning (`MAJOR.MINOR.PATCH`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To track how many developers worked on a release"
+      },
+      {
+        "id": "b",
+        "text": "To specify the minimum CPU clock speed required"
+      },
+      {
+        "id": "c",
+        "text": "To communicate whether a release introduces breaking changes, backward-compatible features, or bug fixes"
+      },
+      {
+        "id": "d",
+        "text": "To encode the exact Git commit hash in decimal"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "MAJOR increments for breaking API changes, MINOR for backward-compatible additions, and PATCH for backward-compatible bug fixes.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3fedec472be8cf0bb1b1f2ff7e34e2cb374f550ea4a23a79c831e4639d708f69",
+    "is_active": true
+  },
+  {
+    "id": "software-engineering-agile-easy-001",
+    "version": 1,
+    "skill": "Software Engineering",
+    "skill_normalized": "software engineering",
+    "secondary_skills": [],
+    "topic": "Agile",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary goal of a sprint retrospective?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inspecting how the team worked during the sprint and identifying actionable process improvements"
+      },
+      {
+        "id": "b",
+        "text": "Writing detailed database migration scripts"
+      },
+      {
+        "id": "c",
+        "text": "Demoing finished features to external customers"
+      },
+      {
+        "id": "d",
+        "text": "Assigning individual performance ratings to managers"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Retrospectives focus on team workflow, collaboration, and continuous improvement for subsequent iterations.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "29395be1f63907e85f73a8995ab56942eccb3063fbd8cecfe15c5f66101c13bb",
+    "is_active": true
+  },
+  {
+    "id": "software-engineering-solid-medium-001",
+    "version": 1,
+    "skill": "Software Engineering",
+    "skill_normalized": "software engineering",
+    "secondary_skills": [],
+    "topic": "SOLID",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the Dependency Inversion Principle (the 'D' in SOLID) recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "High-level modules should depend on abstractions (interfaces), not directly on concrete low-level implementations"
+      },
+      {
+        "id": "b",
+        "text": "Every dependency must be instantiated with `new` inside constructors"
+      },
+      {
+        "id": "c",
+        "text": "Modules should never use interfaces"
+      },
+      {
+        "id": "d",
+        "text": "Low-level database classes should inherit from UI controllers"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Depending on abstractions decouples business logic from volatile details like specific databases or HTTP clients, improving testability and flexibility.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d43349dccf8454ace50fab2a00cd0af9ead736e62e82f1838d9fa0c64efa4a05",
+    "is_active": true
+  },
+  {
+    "id": "software-engineering-coupling-medium-001",
+    "version": 1,
+    "skill": "Software Engineering",
+    "skill_normalized": "software engineering",
+    "secondary_skills": [],
+    "topic": "Coupling",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do software architects generally aim for *high cohesion* and *low coupling*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To increase the total number of classes in the repository"
+      },
+      {
+        "id": "b",
+        "text": "So modules have a focused responsibility and changes inside one module ripple minimally into others"
+      },
+      {
+        "id": "c",
+        "text": "So every module can read every other module's private fields"
+      },
+      {
+        "id": "d",
+        "text": "To eliminate the need for automated testing"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Cohesive modules group related logic tightly, while low coupling keeps interfaces narrow so components can evolve independently.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2da16bc4acab1772c0ba06e1a5d657ba280af5a4c0d57e222a8240f9a34bb379",
+    "is_active": true
+  },
+  {
+    "id": "software-engineering-ci-cd-medium-001",
+    "version": 1,
+    "skill": "Software Engineering",
+    "skill_normalized": "software engineering",
+    "secondary_skills": [],
+    "topic": "CI/CD",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "What is the key benefit of practicing trunk-based development with short-lived feature branches?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eliminating the need for CI pipelines"
+      },
+      {
+        "id": "b",
+        "text": "Avoiding long-running merge conflicts by integrating small changes frequently behind feature flags"
+      },
+      {
+        "id": "c",
+        "text": "Keeping unfinished features permanently invisible to automated tests"
+      },
+      {
+        "id": "d",
+        "text": "Preventing code reviews from ever happening"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Frequent integration into the main branch shrinks merge risk and keeps deployments small, reversible, and continuous.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b5772443c58c11308b30901c8fcb6c9bd82deb4558b8d0243a6a3a05bcc39a8d",
+    "is_active": true
+  },
+  {
+    "id": "software-engineering-requirements-medium-001",
+    "version": 1,
+    "skill": "Software Engineering",
+    "skill_normalized": "software engineering",
+    "secondary_skills": [],
+    "topic": "Requirements",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which of the following is an example of a *non-functional requirement*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "99th-percentile API latency must remain under 200 ms at 5,000 requests/second"
+      },
+      {
+        "id": "b",
+        "text": "Users can reset their password via email link"
+      },
+      {
+        "id": "c",
+        "text": "Admins can export invoices as CSV"
+      },
+      {
+        "id": "d",
+        "text": "Customers can apply a promo code at checkout"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Non-functional requirements constrain system quality attributes (latency, availability, security, scalability) rather than specific user behaviors.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4916c10960ad7408e9f05af6f3c32870529616b3c3fef99f640b10c54153edc2",
+    "is_active": true
+  },
+  {
+    "id": "software-engineering-solid-hard-001",
+    "version": 1,
+    "skill": "Software Engineering",
+    "skill_normalized": "software engineering",
+    "secondary_skills": [],
+    "topic": "SOLID",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "A `Square` subclass inherits from `Rectangle` and overrides `setWidth` and `setHeight` to set both dimensions identically. Which principle does this violate when callers expect independent width and height?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rule of Three"
+      },
+      {
+        "id": "b",
+        "text": "Don't Repeat Yourself (DRY)"
+      },
+      {
+        "id": "c",
+        "text": "Law of Demeter"
+      },
+      {
+        "id": "d",
+        "text": "Liskov Substitution Principle (LSP)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "LSP states subtypes must honor the behavioral contract expected of their base type; mutating height when setting width breaks `Rectangle` callers.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3874993dda2c5de95725be9970cf5b442614de4f962983e8cb513a35f07b5c17",
+    "is_active": true
+  },
+  {
+    "id": "software-engineering-architecture-hard-001",
+    "version": 1,
+    "skill": "Software Engineering",
+    "skill_normalized": "software engineering",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "What does the *Strangler Fig* pattern describe when modernizing a legacy monolith?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Running two uncoordinated copies of the legacy database in production"
+      },
+      {
+        "id": "b",
+        "text": "Automatically transpiling legacy code line-by-line into a new language"
+      },
+      {
+        "id": "c",
+        "text": "Rewriting the entire system from scratch during a multi-year feature freeze"
+      },
+      {
+        "id": "d",
+        "text": "Incrementally routing specific capabilities to new services around the legacy system until the old code can be safely retired"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Strangling incrementally lowers migration risk by delivering value early and allowing rollback per capability.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d1f9ee4bcce16f3de3ce5a37b3c2dda9a238fbd8f88439e9235357affb2f33fd",
+    "is_active": true
+  },
+  {
+    "id": "software-engineering-estimation-hard-001",
+    "version": 1,
+    "skill": "Software Engineering",
+    "skill_normalized": "software engineering",
+    "secondary_skills": [],
+    "topic": "Estimation",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does *Brooks's Law* warn that adding engineers to a late software project often makes it later?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Version control systems cannot handle more than 10 committers"
+      },
+      {
+        "id": "b",
+        "text": "Adding developers automatically increases runtime latency"
+      },
+      {
+        "id": "c",
+        "text": "New engineers slow down compiler build speeds proportionally"
+      },
+      {
+        "id": "d",
+        "text": "Ramp-up time and quadratic growth in communication paths (`n(n-1)/2`) reduce net team velocity in the short term"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Onboarding overhead and rapidly expanding coordination channels consume existing engineers' time on projects with interdependent tasks.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9c4471c73d5cf3c44faf5da699e1fa252d015fb6d72e0db608049fe0cf3e0b66",
+    "is_active": true
+  },
+  {
+    "id": "software-engineering-operations-hard-001",
+    "version": 1,
+    "skill": "Software Engineering",
+    "skill_normalized": "software engineering",
+    "secondary_skills": [],
+    "topic": "Operations",
+    "difficulty": "hard",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "What is the primary goal of a *blameless postmortem* after a production incident?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hiding the incident timeline from engineering leadership"
+      },
+      {
+        "id": "b",
+        "text": "Understanding systemic root causes and improving safeguards, monitoring, and processes so the incident class does not recur"
+      },
+      {
+        "id": "c",
+        "text": "Identifying which individual engineer to penalize"
+      },
+      {
+        "id": "d",
+        "text": "Closing the ticket immediately without follow-up action items"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Blameless postmortems encourage honest disclosure of contributing factors, focusing fixes on resilient systems rather than human blame.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "239dace40573eaa0b2ce2e60e5ad798b16e32faf29058ba2d172ecdda51f5807",
+    "is_active": true
+  }
+]

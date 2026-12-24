@@ -5,14 +5,17 @@ from typing import TYPE_CHECKING, Any, Optional
 import uuid
 
 from sqlalchemy import (
+    Boolean,
     CheckConstraint,
     DateTime,
     Float,
     ForeignKey,
+    Index,
     Integer,
     JSON,
     String,
     Uuid,
+    text,
 )
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
@@ -63,7 +66,7 @@ class CareerTwin(UUIDPrimaryKeyMixin, CreatedAtMixin, Base):
 
 
 class SkillEvidence(UUIDPrimaryKeyMixin, CreatedAtMixin, Base):
-    """Historical evidence record supporting a skill proficiency update."""
+    """Historical evidence record supporting a skill proficiency update or estimate."""
 
     __tablename__ = "skill_evidence"
     __table_args__ = (
@@ -83,6 +86,14 @@ class SkillEvidence(UUIDPrimaryKeyMixin, CreatedAtMixin, Base):
             "evidence_weight >= 0.0 AND evidence_weight <= 1.0",
             name="evidence_weight_range",
         ),
+        Index(
+            "uq_skill_evidence_user_skill_practice_test",
+            "user_skill_id",
+            "practice_test_id",
+            unique=True,
+            sqlite_where=text("practice_test_id IS NOT NULL"),
+            postgresql_where=text("practice_test_id IS NOT NULL"),
+        ),
     )
 
     user_skill_id: Mapped[uuid.UUID] = mapped_column(
@@ -96,6 +107,17 @@ class SkillEvidence(UUIDPrimaryKeyMixin, CreatedAtMixin, Base):
     evidence_score: Mapped[float] = mapped_column(Float, nullable=False)
     updated_proficiency: Mapped[float] = mapped_column(Float, nullable=False)
     evidence_weight: Mapped[float] = mapped_column(Float, nullable=False)
+
+    # Phase 9 assessment evidence metadata (nullable for non-assessment records)
+    questions_attempted: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)
+    total_assigned_questions: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)
+    correct_answers: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)
+    difficulty_distribution: Mapped[Optional[dict[str, Any]]] = mapped_column(
+        JSON, nullable=True
+    )
+    evidence_confidence: Mapped[Optional[str]] = mapped_column(String(40), nullable=True)
+    evidence_eligible: Mapped[Optional[bool]] = mapped_column(Boolean, nullable=True)
+    calculation_version: Mapped[Optional[str]] = mapped_column(String(40), nullable=True)
 
     practice_test_id: Mapped[Optional[uuid.UUID]] = mapped_column(
         Uuid(as_uuid=True),

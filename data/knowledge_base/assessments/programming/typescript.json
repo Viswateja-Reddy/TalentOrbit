@@ -1,0 +1,647 @@
+[
+  {
+    "id": "typescript-types-easy-001",
+    "version": 1,
+    "skill": "TypeScript",
+    "skill_normalized": "typescript",
+    "secondary_skills": [],
+    "topic": "Types",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens to TypeScript type annotations after compilation to JavaScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They slow down every loop by 10x"
+      },
+      {
+        "id": "b",
+        "text": "They remain as runtime checks"
+      },
+      {
+        "id": "c",
+        "text": "They are erased and do not exist in the emitted JavaScript"
+      },
+      {
+        "id": "d",
+        "text": "They turn into JSON schemas automatically"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "TypeScript performs static compile-time checking; types are stripped from JS output.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "cdf8b558805099a9bc1ee1e9821109ef6bd893ba40eafc6b62f0056f9b6cdbf4",
+    "is_active": true
+  },
+  {
+    "id": "typescript-safety-medium-001",
+    "version": 1,
+    "skill": "TypeScript",
+    "skill_normalized": "typescript",
+    "secondary_skills": [],
+    "topic": "Safety",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `unknown` safer than `any` when handling unvalidated API responses?",
+    "options": [
+      {
+        "id": "a",
+        "text": "unknown disables autocomplete"
+      },
+      {
+        "id": "b",
+        "text": "unknown forces explicit type narrowing or validation before property access"
+      },
+      {
+        "id": "c",
+        "text": "any throws runtime errors automatically"
+      },
+      {
+        "id": "d",
+        "text": "unknown runs only in Node.js"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Using unknown prevents unsafe operations until the value's shape is checked.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "b27735f5d33a2e09d0de86564cfaddcbe068946ab91bc480ae2f412248d7c9a0",
+    "is_active": true
+  },
+  {
+    "id": "typescript-generics-hard-001",
+    "version": 1,
+    "skill": "TypeScript",
+    "skill_normalized": "typescript",
+    "secondary_skills": [],
+    "topic": "Generics",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What do discriminated unions enable in TypeScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Exhaustive type-safe branching over states sharing a literal discriminant field (like `status`)"
+      },
+      {
+        "id": "b",
+        "text": "Runtime encryption"
+      },
+      {
+        "id": "c",
+        "text": "Automatic CSS scoping"
+      },
+      {
+        "id": "d",
+        "text": "Database sharding"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "TypeScript narrows union members accurately based on checks against the shared literal property.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "252baff250bfba80c47e006d2e29d07a37bd3165f70a90facbc2d8c5b4a73a6f",
+    "is_active": true
+  },
+  {
+    "id": "typescript-types-easy-002",
+    "version": 1,
+    "skill": "TypeScript",
+    "skill_normalized": "typescript",
+    "secondary_skills": [],
+    "topic": "Types",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which TypeScript syntax marks an object property `middleName` as optional?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`middleName: string | undefined!`"
+      },
+      {
+        "id": "b",
+        "text": "`optional middleName: string`"
+      },
+      {
+        "id": "c",
+        "text": "`middleName!: string`"
+      },
+      {
+        "id": "d",
+        "text": "`middleName?: string`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Adding `?` before the colon makes a property optional on object types and interfaces.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "470882e78a883a188730307dbcecf5a02dda6b8c331e6e2cd80099b02576e569",
+    "is_active": true
+  },
+  {
+    "id": "typescript-narrowing-easy-001",
+    "version": 1,
+    "skill": "TypeScript",
+    "skill_normalized": "typescript",
+    "secondary_skills": [],
+    "topic": "Narrowing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which built-in JavaScript operator is most commonly used to narrow a `string | number` union type in TypeScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`void`"
+      },
+      {
+        "id": "b",
+        "text": "`delete`"
+      },
+      {
+        "id": "c",
+        "text": "`typeof`"
+      },
+      {
+        "id": "d",
+        "text": "`instanceof`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`typeof x === 'string'` narrows primitive unions (`string`, `number`, `boolean`, `bigint`, `symbol`, `undefined`) via control-flow analysis.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3e9b4b61d494f7f14a927de4871aeeb47a847ad6bc90f7acc632d10eca798a43",
+    "is_active": true
+  },
+  {
+    "id": "typescript-arrays-easy-001",
+    "version": 1,
+    "skill": "TypeScript",
+    "skill_normalized": "typescript",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between `string[]` and `[string, number]` in TypeScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`[string, number]` is a Set containing either strings or numbers"
+      },
+      {
+        "id": "b",
+        "text": "They are identical aliases"
+      },
+      {
+        "id": "c",
+        "text": "`string[]` is read-only by default"
+      },
+      {
+        "id": "d",
+        "text": "`string[]` is a mutable array of strings of any length; `[string, number]` is a fixed-length tuple with typed positions"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A tuple specifies exact element count and per-index types, whereas `string[]` allows zero or more string elements.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "46274e13507e35be9f00076def2400587b1d766a660543b71deb5f936c48879e",
+    "is_active": true
+  },
+  {
+    "id": "typescript-compiler-easy-001",
+    "version": 1,
+    "skill": "TypeScript",
+    "skill_normalized": "typescript",
+    "secondary_skills": [],
+    "topic": "Compiler",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which file stores TypeScript compiler options such as `strict`, `target`, and `moduleResolution`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`tslint.yml`"
+      },
+      {
+        "id": "b",
+        "text": "`tsconfig.json`"
+      },
+      {
+        "id": "c",
+        "text": "`webpack.types.json`"
+      },
+      {
+        "id": "d",
+        "text": "`types.lock`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`tsconfig.json` defines the root files and compiler flags consumed by `tsc` and editors.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "39e3cd31769a1123db567d633aff5fde1723d13119edd51895d103b756dcd461",
+    "is_active": true
+  },
+  {
+    "id": "typescript-interfaces-vs-types-medium-001",
+    "version": 1,
+    "skill": "TypeScript",
+    "skill_normalized": "typescript",
+    "secondary_skills": [],
+    "topic": "Interfaces vs Types",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which capability is uniquely supported by `interface` declarations compared to `type` aliases in TypeScript?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Declaration merging (multiple `interface` blocks with the same name merge their members)"
+      },
+      {
+        "id": "b",
+        "text": "Using mapped types over keys"
+      },
+      {
+        "id": "c",
+        "text": "Declaring tuple types"
+      },
+      {
+        "id": "d",
+        "text": "Defining union types like `string | number`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Interfaces with the same name merge automatically, which is useful for augmenting third-party library or global types.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fff815484ec53b2c5f426f9a40cfb14b26a17ddd13b80ade65f3416952a1b879",
+    "is_active": true
+  },
+  {
+    "id": "typescript-utility-types-medium-001",
+    "version": 1,
+    "skill": "TypeScript",
+    "skill_normalized": "typescript",
+    "secondary_skills": [],
+    "topic": "Utility Types",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "What does the built-in utility type `Partial<User>` produce?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A type identical to `User` with every property marked `readonly`"
+      },
+      {
+        "id": "b",
+        "text": "A union of all property names of `User`"
+      },
+      {
+        "id": "c",
+        "text": "A type with all properties of `User` set to optional"
+      },
+      {
+        "id": "d",
+        "text": "A type excluding all nullable properties of `User`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`Partial<T>` transforms every top-level property in `T` to optional (`?`), commonly used for PATCH update payloads.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "48938536325ab6af4ac9093c491a5c397a8f0375b8a31030e9ab8da8886e4e49",
+    "is_active": true
+  },
+  {
+    "id": "typescript-type-safety-medium-001",
+    "version": 1,
+    "skill": "TypeScript",
+    "skill_normalized": "typescript",
+    "secondary_skills": [],
+    "topic": "Type Safety",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does enabling `strictNullChecks` in `tsconfig.json` change?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It removes `null` and `undefined` from every other type unless explicitly included in a union"
+      },
+      {
+        "id": "b",
+        "text": "It automatically converts `null` into `undefined` at runtime"
+      },
+      {
+        "id": "c",
+        "text": "It compiles `?.` optional chaining into try/catch blocks"
+      },
+      {
+        "id": "d",
+        "text": "It forbids using `typeof` checks"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "With `strictNullChecks: true`, `string` cannot hold `null` or `undefined`, catching null-dereference bugs at compile time.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c7bc7bd0bc1a7b8d247a7103540b33af5470eed9d2ed3e4d33fa4b6192526675",
+    "is_active": true
+  },
+  {
+    "id": "typescript-type-guards-medium-001",
+    "version": 1,
+    "skill": "TypeScript",
+    "skill_normalized": "typescript",
+    "secondary_skills": [],
+    "topic": "Type Guards",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "What does the return annotation `x is Admin` signify on a TypeScript function `function isAdmin(x: User): x is Admin`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It casts `x` permanently even if the function returns `false`"
+      },
+      {
+        "id": "b",
+        "text": "It throws a `TypeError` when `x` is not an `Admin`"
+      },
+      {
+        "id": "c",
+        "text": "It generates a runtime schema validator automatically"
+      },
+      {
+        "id": "d",
+        "text": "It is a type predicate that narrows `x` to `Admin` in the truthy branch when the function returns `true`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A user-defined type guard informs TypeScript's control-flow narrowing based on your boolean runtime check.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a381b5d4886d46899a1c206908d0665aa3bf48b9d32ee2fb5e5fdc6acbd3d12f",
+    "is_active": true
+  },
+  {
+    "id": "typescript-exhaustiveness-hard-001",
+    "version": 1,
+    "skill": "TypeScript",
+    "skill_normalized": "typescript",
+    "secondary_skills": [],
+    "topic": "Exhaustiveness",
+    "difficulty": "hard",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "How is the `never` type commonly used inside a `switch` statement's `default` branch over a discriminated union?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To convert runtime errors into rejected promises"
+      },
+      {
+        "id": "b",
+        "text": "To widen the union back to `any`"
+      },
+      {
+        "id": "c",
+        "text": "Assigning the switched value to `const _exhaustive: never = value;` causes a compile error if a new union variant is left unhandled"
+      },
+      {
+        "id": "d",
+        "text": "To ignore unknown union members silently"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "When every union member is handled, the `default` branch narrows the value to `never`; adding a new variant breaks compilation until handled.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "44d07d684068ebe4a487993058e73ff264f926162fa1dfcfc9e3630ae77f070d",
+    "is_active": true
+  },
+  {
+    "id": "typescript-conditional-types-hard-001",
+    "version": 1,
+    "skill": "TypeScript",
+    "skill_normalized": "typescript",
+    "secondary_skills": [],
+    "topic": "Conditional Types",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `infer R` accomplish inside a TypeScript conditional type such as `T extends (...args: any[]) => infer R ? R : never`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It restricts `T` to synchronous functions only"
+      },
+      {
+        "id": "b",
+        "text": "It introduces a type variable `R` capturing the inferred return type when `T` matches the function shape"
+      },
+      {
+        "id": "c",
+        "text": "It strips generics from `T`"
+      },
+      {
+        "id": "d",
+        "text": "It validates the return type at runtime"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`infer` lets conditional types extract and reuse constituent types—this is how built-in `ReturnType<T>` and `Parameters<T>` are implemented.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dd76c73e7c4f2f485f1cbd5f80dd17c0300e7ca5d93187e021035f233f4093dd",
+    "is_active": true
+  },
+  {
+    "id": "typescript-generics-hard-002",
+    "version": 1,
+    "skill": "TypeScript",
+    "skill_normalized": "typescript",
+    "secondary_skills": [],
+    "topic": "Generics",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does TypeScript emit an error when you write `function get<T>(obj: T, key: string) { return obj[key]; }` under strict mode?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bracket access is deprecated in TypeScript 5"
+      },
+      {
+        "id": "b",
+        "text": "`string` is not guaranteed to be a valid key of arbitrary `T`; constraining `K extends keyof T` proves index safety"
+      },
+      {
+        "id": "c",
+        "text": "Generics cannot be used with bracket property access at all"
+      },
+      {
+        "id": "d",
+        "text": "`obj` must be declared as a class instance"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Constraining `key: K` with `K extends keyof T` gives the compiler proof that `obj[key]` exists and yields exact return type `T[K]`.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c83bdb17e63d3b6d3d0ff5ed4ada353f365fce0a5f4165c780e40366fdffda8e",
+    "is_active": true
+  },
+  {
+    "id": "typescript-structural-typing-hard-001",
+    "version": 1,
+    "skill": "TypeScript",
+    "skill_normalized": "typescript",
+    "secondary_skills": [],
+    "topic": "Structural Typing",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "TypeScript uses structural typing, yet passing an inline object literal with an extra unknown property (`draw({ x: 1, z: 2 })`) fails when `draw` expects `{ x: number }`. Why?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Excess property checking flags undeclared properties specifically on fresh object literals to catch typos"
+      },
+      {
+        "id": "b",
+        "text": "TypeScript forbids objects with more than one property"
+      },
+      {
+        "id": "c",
+        "text": "Object literals are nominally typed while variables are structurally typed"
+      },
+      {
+        "id": "d",
+        "text": "The compiler rejects all properties named `z`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Fresh object literals trigger excess property checking as a heuristic for catching misspelled or unused properties; assigning to an intermediate variable relaxes that check.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f2012d1aa47347c0b7fad962fb13e3cdb8fbe09d34cfe9b5b98475cf0004252c",
+    "is_active": true
+  }
+]

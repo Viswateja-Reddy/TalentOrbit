@@ -1,0 +1,2522 @@
+[
+  {
+    "id": "java-oop-easy-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "OOP",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Java, which keyword prevents a subclass from overriding a method?",
+    "options": [
+      {
+        "id": "a",
+        "text": "private"
+      },
+      {
+        "id": "b",
+        "text": "final"
+      },
+      {
+        "id": "c",
+        "text": "abstract"
+      },
+      {
+        "id": "d",
+        "text": "static"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "A final method cannot be overridden by subclasses.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a7e1ce739a6322192df7e2c5da82ca87912b26fd1ca6f003327d8ab67896f1ef",
+    "is_active": true
+  },
+  {
+    "id": "java-strings-easy-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Strings",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How should you compare the textual contents of two Java `String` objects?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using .compare()"
+      },
+      {
+        "id": "b",
+        "text": "Using .isSame()"
+      },
+      {
+        "id": "c",
+        "text": "Using =="
+      },
+      {
+        "id": "d",
+        "text": "Using .equals()"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "== compares object references, whereas .equals() compares character sequences.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "4e0b8cc40a29053fc0fcce88328249a8b5a56e19182315433d506f99404bb296",
+    "is_active": true
+  },
+  {
+    "id": "java-collections-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Collections",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When overriding `equals()` in a Java class used as a `HashMap` key, what else must you override?",
+    "options": [
+      {
+        "id": "a",
+        "text": "clone()"
+      },
+      {
+        "id": "b",
+        "text": "toString()"
+      },
+      {
+        "id": "c",
+        "text": "hashCode()"
+      },
+      {
+        "id": "d",
+        "text": "finalize()"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Equal objects must return identical hashCode() values to uphold the HashMap contract.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "cb98bd5f8e26a5316f75c3d766adfe3fb135b1b516a7e3346480c0d8f3f2eb0f",
+    "is_active": true
+  },
+  {
+    "id": "java-memory-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Where are Java local primitive variables declared inside a method typically stored?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In the thread's stack frame"
+      },
+      {
+        "id": "b",
+        "text": "In the database cache"
+      },
+      {
+        "id": "c",
+        "text": "In the static classloader area"
+      },
+      {
+        "id": "d",
+        "text": "In PermGen"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Method-local primitives and object references reside in the executing thread's stack frame.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "95f3ed0d4c5a7301f167cd4a05b84a02baca0a7eaeffc47d319bcf0149f8b7ff",
+    "is_active": true
+  },
+  {
+    "id": "java-streams-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Streams",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In the Java Stream API, which operation is *lazy* (intermediate)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "forEach()"
+      },
+      {
+        "id": "b",
+        "text": "filter()"
+      },
+      {
+        "id": "c",
+        "text": "count()"
+      },
+      {
+        "id": "d",
+        "text": "collect()"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Intermediate operations like filter() build a pipeline and execute only when a terminal operation runs.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a99d2dd852cd970050de8243edcd22e447cbd2fe68a2da49dea06633dd28ec7d",
+    "is_active": true
+  },
+  {
+    "id": "java-concurrency-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What guarantee does the `volatile` keyword provide for a field in Java?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mutual exclusion like synchronized"
+      },
+      {
+        "id": "b",
+        "text": "Zero heap allocation"
+      },
+      {
+        "id": "c",
+        "text": "Atomic compound operations like i++"
+      },
+      {
+        "id": "d",
+        "text": "Visibility of writes across threads and ordering via happens-before"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "volatile guarantees memory visibility and prevents certain reorderings, but does not make compound read-modify-write operations atomic.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "631cdae1d98bc88ca7f8cadf7b48529c017d469a24ca72eacbd09d587a38c63b",
+    "is_active": true
+  },
+  {
+    "id": "java-generics-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Generics",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is type erasure in Java generics?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Converting primitives into strings"
+      },
+      {
+        "id": "b",
+        "text": "Removing unused classes at runtime"
+      },
+      {
+        "id": "c",
+        "text": "Compiler replacing generic type parameters with their bounds (or Object) in bytecode"
+      },
+      {
+        "id": "d",
+        "text": "Deleting null values automatically"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Java implements generics via compile-time type erasure for backward compatibility.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "773312b228d8da6904a4cec0c7cdac11be30a451197c82c05a7a5737f2f935a4",
+    "is_active": true
+  },
+  {
+    "id": "java-exceptions-easy-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Exceptions",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which class is the superclass of checked exceptions in Java that are NOT `RuntimeException`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Error"
+      },
+      {
+        "id": "b",
+        "text": "Exception"
+      },
+      {
+        "id": "c",
+        "text": "Throwable"
+      },
+      {
+        "id": "d",
+        "text": "NullPointerException"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Checked exceptions extend Exception directly (excluding RuntimeException and its subclasses).",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "245c285541b012843389b3a13915789ba7e74985557db256622eaa28e6bef029",
+    "is_active": true
+  },
+  {
+    "id": "java-primitives-easy-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Data Types",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which of the following is a primitive data type in Java?",
+    "options": [
+      {
+        "id": "a",
+        "text": "boolean"
+      },
+      {
+        "id": "b",
+        "text": "Integer"
+      },
+      {
+        "id": "c",
+        "text": "String"
+      },
+      {
+        "id": "d",
+        "text": "ArrayList"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Java has eight primitive types (byte, short, int, long, float, double, boolean, char); String and Integer are reference types.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "466c7b7e9bf82e5834ed3c33f9fe5906e5a67752606a435c117b0ff3a27c3277",
+    "is_active": true
+  },
+  {
+    "id": "java-arrays-easy-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "How do you obtain the number of elements in a Java array `int[] nums`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "nums.length"
+      },
+      {
+        "id": "b",
+        "text": "nums.length()"
+      },
+      {
+        "id": "c",
+        "text": "nums.size()"
+      },
+      {
+        "id": "d",
+        "text": "len(nums)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Arrays expose a final field named `length`, whereas Strings use `.length()` and Collections use `.size()`.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b6dabe3e89fc103ebfc4872f9f5c92fa480fde0279a7509f57528c74c9432040",
+    "is_active": true
+  },
+  {
+    "id": "java-oop-easy-002",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "OOP",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which keyword allows a Java class to inherit from a superclass?",
+    "options": [
+      {
+        "id": "a",
+        "text": "super"
+      },
+      {
+        "id": "b",
+        "text": "implements"
+      },
+      {
+        "id": "c",
+        "text": "extends"
+      },
+      {
+        "id": "d",
+        "text": "inherits"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Classes use `extends` to inherit from another class and `implements` to fulfill an interface.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "64564985e3784427cd5f7c859bdfb079cbb93bce5d14b16bdd8f2fb72f0e274a",
+    "is_active": true
+  },
+  {
+    "id": "java-modifiers-easy-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Access Modifiers",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which access modifier restricts visibility to within the declaring class only?",
+    "options": [
+      {
+        "id": "a",
+        "text": "default (package-private)"
+      },
+      {
+        "id": "b",
+        "text": "protected"
+      },
+      {
+        "id": "c",
+        "text": "public"
+      },
+      {
+        "id": "d",
+        "text": "private"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`private` members are accessible only inside the same class.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ab7ed0bb279cdac753ee2ae135dcb065b83b674647e88bed55ec04d6db378bd1",
+    "is_active": true
+  },
+  {
+    "id": "java-constructors-easy-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Constructors",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens if you define NO constructors in a Java class?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The compiler provides a default no-argument constructor automatically"
+      },
+      {
+        "id": "b",
+        "text": "The class becomes abstract"
+      },
+      {
+        "id": "c",
+        "text": "The class fails to compile"
+      },
+      {
+        "id": "d",
+        "text": "Objects can only be created via static methods"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "If no explicit constructor is declared, javac inserts a default no-arg constructor.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "df0c2ea3d888a62344cfbafba081a30f204076c1cdf22af9af2ce93890444f07",
+    "is_active": true
+  },
+  {
+    "id": "java-static-easy-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "OOP",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does declaring a method `static` mean in Java?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It cannot accept any parameters"
+      },
+      {
+        "id": "b",
+        "text": "It belongs to the class itself and can be called without creating an instance"
+      },
+      {
+        "id": "c",
+        "text": "Its return value is cached permanently"
+      },
+      {
+        "id": "d",
+        "text": "It always runs in a separate thread"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Static methods are associated with the class rather than any specific object instance.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "27b0e225a7fc567b7259098de685455aefa41051e60cc6e92334a4c9b8c2d481",
+    "is_active": true
+  },
+  {
+    "id": "java-strings-easy-002",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Strings",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which class is best for building a large string inside a loop without creating many intermediate `String` objects?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Character"
+      },
+      {
+        "id": "b",
+        "text": "String"
+      },
+      {
+        "id": "c",
+        "text": "StringBuilder"
+      },
+      {
+        "id": "d",
+        "text": "StringTokenizer"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "String is immutable, so concatenation in a loop allocates repeatedly; StringBuilder mutates an internal buffer.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a44b811153e8f0386d9dd32aecc09640b6a2dcc9c3fdb4cc24dd6cad05b41d45",
+    "is_active": true
+  },
+  {
+    "id": "java-loops-easy-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Control Flow",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which loop in Java is guaranteed to execute its body at least once?",
+    "options": [
+      {
+        "id": "a",
+        "text": "while loop"
+      },
+      {
+        "id": "b",
+        "text": "enhanced for-each loop"
+      },
+      {
+        "id": "c",
+        "text": "for loop"
+      },
+      {
+        "id": "d",
+        "text": "do-while loop"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A do-while loop evaluates its condition after executing the body.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a5ea3eb39f4f6a8968cbb960198cb4c8068d3adf9a79e1e28912e6f8ef4f4d2b",
+    "is_active": true
+  },
+  {
+    "id": "java-interfaces-easy-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Interfaces",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Can a single Java class implement multiple interfaces?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, separated by commas after the implements keyword"
+      },
+      {
+        "id": "b",
+        "text": "Only if all methods are static"
+      },
+      {
+        "id": "c",
+        "text": "Only if the class is abstract"
+      },
+      {
+        "id": "d",
+        "text": "No, Java forbids implementing more than one interface"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Java supports multiple inheritance of type through interfaces while limiting classes to single inheritance.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "87a697226ad8f9b6606f17844bb39c006cf18700aca39ef7ce5fbd43d818c0ec",
+    "is_active": true
+  },
+  {
+    "id": "java-division-easy-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Operators",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `System.out.println(5 / 2);` print in Java?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3"
+      },
+      {
+        "id": "b",
+        "text": "2"
+      },
+      {
+        "id": "c",
+        "text": "2.0"
+      },
+      {
+        "id": "d",
+        "text": "2.5"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Both operands are ints, so integer division truncates the fractional part to 2.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0098ace8b0336bcb04f410855ee2fee5693c0da4591fdee48a59e04cda13b300",
+    "is_active": true
+  },
+  {
+    "id": "java-switch-easy-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Control Flow",
+    "difficulty": "easy",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "In a traditional Java `switch` statement, what happens if a `case` block omits `break`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It throws IllegalStateException"
+      },
+      {
+        "id": "b",
+        "text": "Java exits the switch automatically"
+      },
+      {
+        "id": "c",
+        "text": "Execution falls through into the subsequent case blocks"
+      },
+      {
+        "id": "d",
+        "text": "It causes a compile error"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Without `break`, control continues executing the next case statements until a break or the end of the switch.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5ad07eaeaa74bb189d62a9caba396697194c660327eb4ba2bb0b2045ed4ecf92",
+    "is_active": true
+  },
+  {
+    "id": "java-wrapper-easy-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Autoboxing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `ArrayList<int>` a compile-time error in Java?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ArrayList only stores Strings"
+      },
+      {
+        "id": "b",
+        "text": "int arrays cannot grow dynamically"
+      },
+      {
+        "id": "c",
+        "text": "Primitive types require the static keyword"
+      },
+      {
+        "id": "d",
+        "text": "Java generics only accept reference types, so the wrapper class Integer must be used"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Generic type arguments cannot be primitives; use `ArrayList<Integer>`.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1a8dba5c0dc4a646f6b3a1079b3b6aadf81ea5488049cf2ee71b0b9702b55c60",
+    "is_active": true
+  },
+  {
+    "id": "java-packages-easy-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Packages",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Java package is imported automatically into every source file?",
+    "options": [
+      {
+        "id": "a",
+        "text": "java.lang"
+      },
+      {
+        "id": "b",
+        "text": "java.net"
+      },
+      {
+        "id": "c",
+        "text": "java.io"
+      },
+      {
+        "id": "d",
+        "text": "java.util"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Classes such as String, Object, Math, and System live in `java.lang`, which is implicitly imported.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a7ed6abe3126599cc8925b420da5932e0617e76322a61036f3623c1477418616",
+    "is_active": true
+  },
+  {
+    "id": "java-exceptions-easy-002",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Exceptions",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When does a `finally` block execute after a `try-catch` statement (assuming no JVM exit)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only for checked exceptions"
+      },
+      {
+        "id": "b",
+        "text": "Whether or not an exception was thrown or caught"
+      },
+      {
+        "id": "c",
+        "text": "Only when an exception is caught"
+      },
+      {
+        "id": "d",
+        "text": "Only when no exception occurs"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "The finally block is designed for cleanup and executes on both normal and exceptional exits.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "23da499ad20458be769794e085f10d85a358e59417294109f991b81e7188252e",
+    "is_active": true
+  },
+  {
+    "id": "java-overloading-easy-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "OOP",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What distinguishes method overloading from method overriding in Java?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Overloading changes only the return type"
+      },
+      {
+        "id": "b",
+        "text": "Overriding happens at compile time only"
+      },
+      {
+        "id": "c",
+        "text": "Overloading defines multiple methods with the same name and different parameter lists in the same class; overriding redefines a superclass method in a subclass"
+      },
+      {
+        "id": "d",
+        "text": "Overloading requires the @Override annotation"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Overloading is resolved at compile time by signature; overriding enables runtime polymorphism.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2d2ea5af4cde954a205993f97d542cc47c97593c7fb8e08bc4a927d44545f49b",
+    "is_active": true
+  },
+  {
+    "id": "java-casting-easy-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Data Types",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What happens when you assign an `int` directly to a `double` variable in Java?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Precision is always lost"
+      },
+      {
+        "id": "b",
+        "text": "A compile-time error occurs"
+      },
+      {
+        "id": "c",
+        "text": "A ClassCastException is thrown at runtime"
+      },
+      {
+        "id": "d",
+        "text": "Widening conversion occurs automatically without an explicit cast"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Converting a smaller numeric type (int) to a wider one (double) is implicit in Java.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "55c9ff7edd4afa2026ffdfcb309975eef54177f9eebc7721ea5fb5bf186412a8",
+    "is_active": true
+  },
+  {
+    "id": "java-hashmap-easy-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Collections",
+    "difficulty": "easy",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `map.get(\"missing\")` return on a `HashMap<String, Integer>` when the key is absent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "null"
+      },
+      {
+        "id": "b",
+        "text": "KeyError"
+      },
+      {
+        "id": "c",
+        "text": "NoSuchElementException"
+      },
+      {
+        "id": "d",
+        "text": "0"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Map.get returns null if the map contains no mapping for the key.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0f414e0e779b00d6d2fe744394179fe85840471333b303950d24100acf710b5c",
+    "is_active": true
+  },
+  {
+    "id": "java-string-pool-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Strings",
+    "difficulty": "medium",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `String a = \"hi\"; String b = new String(\"hi\"); System.out.println(a == b);` print?",
+    "options": [
+      {
+        "id": "a",
+        "text": "true"
+      },
+      {
+        "id": "b",
+        "text": "false"
+      },
+      {
+        "id": "c",
+        "text": "Compile error"
+      },
+      {
+        "id": "d",
+        "text": "null"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "The literal resides in the String Pool, while `new String(...)` allocates a distinct heap object, so `==` is false.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "33d34faad1c4c450c90358b0ae25b145029aee536559611647748c3e6d815b53",
+    "is_active": true
+  },
+  {
+    "id": "java-try-resources-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Exceptions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which interface must a resource class implement to be used in a Java `try-with-resources` block?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Comparable"
+      },
+      {
+        "id": "b",
+        "text": "Cloneable"
+      },
+      {
+        "id": "c",
+        "text": "AutoCloseable"
+      },
+      {
+        "id": "d",
+        "text": "Serializable"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "try-with-resources calls `close()` automatically on any object implementing `AutoCloseable` (or its subinterface `Closeable`).",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c471f4dd0cc2ba984b4a8d6fc8b9fbbe155c2f8a1f990bd37324350e3658a8f9",
+    "is_active": true
+  },
+  {
+    "id": "java-comparable-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Collections",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `Comparable<T>` differ from `Comparator<T>` in Java?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Comparator must be implemented inside the entity class itself"
+      },
+      {
+        "id": "b",
+        "text": "Comparable is used only for HashMaps"
+      },
+      {
+        "id": "c",
+        "text": "Comparator cannot sort Lists"
+      },
+      {
+        "id": "d",
+        "text": "Comparable defines a class's natural ordering via compareTo; Comparator defines external/custom orderings via compare"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Implement Comparable for default ordering and pass a Comparator for alternative sort orders.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7e01d4e3cadf9eea6a31f69eafa177f39d78e7c9e995badfac08d318352d4f08",
+    "is_active": true
+  },
+  {
+    "id": "java-collections-medium-002",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Collections",
+    "difficulty": "medium",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "You need a `Map` implementation that iterates entries strictly in the order keys were inserted. Which should you choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "LinkedHashMap"
+      },
+      {
+        "id": "b",
+        "text": "HashMap"
+      },
+      {
+        "id": "c",
+        "text": "TreeMap"
+      },
+      {
+        "id": "d",
+        "text": "ConcurrentHashMap"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "LinkedHashMap maintains a doubly linked list across entries to preserve insertion (or access) order.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e0ca028ea84ec18fdde5e0b112cc22974be4b271d349f82273c56da9869f401a",
+    "is_active": true
+  },
+  {
+    "id": "java-arraylist-linkedlist-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Collections",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the time complexity of random index access `list.get(i)` on `ArrayList` versus `LinkedList`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n) on ArrayList and O(1) on LinkedList"
+      },
+      {
+        "id": "b",
+        "text": "O(1) on ArrayList and O(n) on LinkedList"
+      },
+      {
+        "id": "c",
+        "text": "O(1) on both"
+      },
+      {
+        "id": "d",
+        "text": "O(log n) on both"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "ArrayList is backed by a contiguous array enabling direct indexing, whereas LinkedList must traverse nodes.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ddc836fb1b8b921c0c90c404f8ba7c97ab965542b56c9e3954dac8f1b954e77b",
+    "is_active": true
+  },
+  {
+    "id": "java-final-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Keywords",
+    "difficulty": "medium",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "If `final List<String> names = new ArrayList<>();`, which operation is allowed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "None; the list contents are frozen"
+      },
+      {
+        "id": "b",
+        "text": "names = null;"
+      },
+      {
+        "id": "c",
+        "text": "names.add(\"Ada\");"
+      },
+      {
+        "id": "d",
+        "text": "names = new ArrayList<>();"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`final` on a reference variable prevents reassigning the reference, not mutating the referenced object.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8fa97048f3336edaa04df2058cdba4265ecfd525b7e0706b6098a3ea9d830e12",
+    "is_active": true
+  },
+  {
+    "id": "java-immutable-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Strings & Immutability",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which practice is essential when designing an immutable class in Java?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Extend Object explicitly"
+      },
+      {
+        "id": "b",
+        "text": "Expose public mutable arrays directly"
+      },
+      {
+        "id": "c",
+        "text": "Mark all methods synchronized"
+      },
+      {
+        "id": "d",
+        "text": "Make fields private and final, omit setters, and defensively copy mutable fields"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Defensive copying prevents callers from mutating internal collections or Date objects passed in or returned.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f7d23bef691af0e122ff230282878bad0588a242d8aa02545149d189d75a63a8",
+    "is_active": true
+  },
+  {
+    "id": "java-functional-if-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Java 8+",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What requirement makes an interface a valid target for a Java lambda expression (`@FunctionalInterface`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It must declare exactly one abstract method"
+      },
+      {
+        "id": "b",
+        "text": "It must have zero default or static methods"
+      },
+      {
+        "id": "c",
+        "text": "It must extend Function"
+      },
+      {
+        "id": "d",
+        "text": "It must be declared inside a class"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A functional interface has a Single Abstract Method (SAM), though it may contain default and static methods.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b93e85c3f46014944a2b246a565d0b271604eda418190191a37315a546948315",
+    "is_active": true
+  },
+  {
+    "id": "java-optional-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Java 8+",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why is `optional.orElse(computeExpensiveDefault())` often a subtle bug compared to `optional.orElseGet(() -> computeExpensiveDefault())`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "orElse() only accepts primitives"
+      },
+      {
+        "id": "b",
+        "text": "orElse() evaluates its argument eagerly even when the Optional is non-empty, whereas orElseGet() invokes the Supplier lazily"
+      },
+      {
+        "id": "c",
+        "text": "orElseGet() returns null instead of a value"
+      },
+      {
+        "id": "d",
+        "text": "orElse() always throws NullPointerException"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Always prefer orElseGet() when constructing the fallback value has a noticeable cost or side effect.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "934e928699068485007089be7a99c55e29363c6db25a5ede1c8bff67e41758cf",
+    "is_active": true
+  },
+  {
+    "id": "java-streams-medium-002",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Streams",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What happens if you call two terminal operations sequentially on the same Java `Stream` instance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The second operation returns an empty result"
+      },
+      {
+        "id": "b",
+        "text": "It triggers a compile-time error"
+      },
+      {
+        "id": "c",
+        "text": "IllegalStateException is thrown because a stream can be consumed only once"
+      },
+      {
+        "id": "d",
+        "text": "The stream automatically rewinds and runs again"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Streams are single-use pipelines; create a fresh stream from the backing collection for another pass.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "aa19ee0b757fa069cf79b2f0070d251de2eb3088c9d31880e39761dc457eed01",
+    "is_active": true
+  },
+  {
+    "id": "java-integer-cache-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Autoboxing",
+    "difficulty": "medium",
+    "category": "code_output",
+    "question_type": "single_choice",
+    "question": "What does `Integer a = 127; Integer b = 127; Integer c = 128; Integer d = 128; System.out.println((a == b) + \" \" + (c == d));` print?",
+    "options": [
+      {
+        "id": "a",
+        "text": "false true"
+      },
+      {
+        "id": "b",
+        "text": "true true"
+      },
+      {
+        "id": "c",
+        "text": "false false"
+      },
+      {
+        "id": "d",
+        "text": "true false"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Java caches boxed Integer instances from -128 to 127 by default, so 127 shares a reference while 128 does not.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "df80d00df82090088f1e88d84420db22637bf98b00f9f88641bbbde0d69f3b27",
+    "is_active": true
+  },
+  {
+    "id": "java-abstract-interface-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "OOP",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which statement correctly distinguishes an `abstract` class from an `interface` in modern Java?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An abstract class can hold instance fields and constructors, whereas an interface cannot define instance state or constructors"
+      },
+      {
+        "id": "b",
+        "text": "An interface cannot have default method implementations"
+      },
+      {
+        "id": "c",
+        "text": "A class can extend multiple abstract classes"
+      },
+      {
+        "id": "d",
+        "text": "An abstract class can be instantiated directly with new"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Abstract classes represent shared state and constructors; interfaces define contracts (plus default/static/private methods).",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0cbdc34ba343b30b4bc5bafbde78ae2bb8f62e613314837fb09394719bccbe54",
+    "is_active": true
+  },
+  {
+    "id": "java-fail-fast-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Collections",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why does removing elements directly via `list.remove(x)` inside an enhanced `for (String x : list)` loop throw `ConcurrentModificationException`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "String objects are immutable"
+      },
+      {
+        "id": "b",
+        "text": "ArrayList's iterator is fail-fast and detects structural modification outside the iterator's own remove() method"
+      },
+      {
+        "id": "c",
+        "text": "Enhanced for-loops run on background threads"
+      },
+      {
+        "id": "d",
+        "text": "Java forbids removing items from Lists at runtime"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Use `Iterator.remove()`, `removeIf()`, or collect to a new list to avoid ConcurrentModificationException.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "10fa31b9ee404fe3581afff9846b58634071ecb8e41345c734fc38d58088f295",
+    "is_active": true
+  },
+  {
+    "id": "java-pass-by-value-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How are object arguments passed to methods in Java?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By deep-cloning the entire object graph"
+      },
+      {
+        "id": "b",
+        "text": "Strictly by reference like C++ reference parameters"
+      },
+      {
+        "id": "c",
+        "text": "By value of the object reference (so mutating the object is visible, but reassigning the parameter is not)"
+      },
+      {
+        "id": "d",
+        "text": "Via global stack pointers"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Java is strictly pass-by-value; for objects, the copied value is the reference pointing to the heap object.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c851d8932618ec583ca2b4c54a5a91d8bc7eaefea1b505a0879c3678c7a86554",
+    "is_active": true
+  },
+  {
+    "id": "java-records-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Modern Java",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does declaring `public record Point(int x, int y) {}` in Java 16+ automatically generate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An interface with default methods"
+      },
+      {
+        "id": "b",
+        "text": "A database entity mapped via JPA"
+      },
+      {
+        "id": "c",
+        "text": "A mutable JavaBean with getters and setters"
+      },
+      {
+        "id": "d",
+        "text": "A final class with private final fields, canonical constructor, accessors x()/y(), equals(), hashCode(), and toString()"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Records concisely model immutable data carriers.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "075c1cb17f5e8893d55d40980fb754aa547453bf0b2f4ab621dc96c43c916464",
+    "is_active": true
+  },
+  {
+    "id": "java-streams-flatmap-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Streams",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When transforming a `Stream<List<String>>` into a single `Stream<String>`, which intermediate operation should you use?",
+    "options": [
+      {
+        "id": "a",
+        "text": "flatMap()"
+      },
+      {
+        "id": "b",
+        "text": "distinct()"
+      },
+      {
+        "id": "c",
+        "text": "filter()"
+      },
+      {
+        "id": "d",
+        "text": "map()"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "flatMap() maps each element to a stream and flattens the resulting streams into one stream.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "70f255d2596dd2805f3f5d584241d81de12305a865dfbc95910b8ec4e99953b3",
+    "is_active": true
+  },
+  {
+    "id": "java-exceptions-multi-medium-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Exceptions",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "In a `try { ... } catch (Exception e) { ... } catch (IOException e) { ... }` block, what happens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both catch blocks execute sequentially"
+      },
+      {
+        "id": "b",
+        "text": "A compile-time error occurs because IOException is already caught by the preceding Exception block"
+      },
+      {
+        "id": "c",
+        "text": "It throws UnreachableException at runtime"
+      },
+      {
+        "id": "d",
+        "text": "IOException is caught first because it is more specific"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "More specific exception subclasses must always appear before their superclasses in catch blocks.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "448238972ea08abe22a28bf7600b87e97a81ea3531179acd9d24f60ab5726f6d",
+    "is_active": true
+  },
+  {
+    "id": "java-hashmap-internals-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Collections",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Starting in Java 8, what happens inside a `HashMap` bucket when hash collisions exceed the treeify threshold (and table capacity is sufficient)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The map automatically switches to TreeMap globally"
+      },
+      {
+        "id": "b",
+        "text": "The bucket is moved to off-heap memory"
+      },
+      {
+        "id": "c",
+        "text": "The bucket converts from a linked list into a balanced red-black tree to improve worst-case lookup to O(log n)"
+      },
+      {
+        "id": "d",
+        "text": "Colliding keys are silently overwritten"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Treeifying heavily collided buckets mitigates worst-case O(n) degradation and hash-collision DoS attacks.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "afae55f49fa2d87f9d702bc2cec9ad1376f0382a20cc0ff18b18a6535794f351",
+    "is_active": true
+  },
+  {
+    "id": "java-jmm-happens-before-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In the Java Memory Model, what does a happens-before relationship between action A and action B guarantee?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A and B always execute on the exact same CPU core"
+      },
+      {
+        "id": "b",
+        "text": "A and B run in a single atomic transaction"
+      },
+      {
+        "id": "c",
+        "text": "Thread scheduling prioritizes A globally"
+      },
+      {
+        "id": "d",
+        "text": "Memory writes performed by A are guaranteed to be visible to B and ordered before B"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Happens-before rules (via synchronized, volatile, lock/unlock, thread start/join) govern visibility across threads.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6826d902a3b6ec09793c6b776b5c5550457d227d1574809a73093f05c39089f5",
+    "is_active": true
+  },
+  {
+    "id": "java-dcl-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "In classic double-checked locking for lazy singleton initialization, why must the singleton field be declared `volatile`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To prevent instruction reordering from exposing a partially constructed object reference to another thread"
+      },
+      {
+        "id": "b",
+        "text": "To satisfy the Serializable contract"
+      },
+      {
+        "id": "c",
+        "text": "To keep the object in CPU registers permanently"
+      },
+      {
+        "id": "d",
+        "text": "To allow multiple threads to run the constructor simultaneously"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Without volatile, object allocation and reference assignment can be reordered relative to constructor initialization.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "12e7fd4d9542bbbda8c6f238bc4cc6e54fa8b995d58bc49a31ca5810060801f7",
+    "is_active": true
+  },
+  {
+    "id": "java-reentrantlock-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which capability does `java.util.concurrent.locks.ReentrantLock` offer that a `synchronized` block does not?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatic release without calling unlock() in finally"
+      },
+      {
+        "id": "b",
+        "text": "Timed/interruptible lock acquisition (`tryLock`), optional fairness policy, and multiple Condition queues"
+      },
+      {
+        "id": "c",
+        "text": "Elimination of deadlocks in all programs"
+      },
+      {
+        "id": "d",
+        "text": "Zero memory overhead compared to primitives"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "ReentrantLock provides explicit, flexible locking semantics at the cost of manual release inside a finally block.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b65ced1f5a1ece5b0cc4d39533f8fb6ddb0da07c8752cf0906bc53d0a5cdbad1",
+    "is_active": true
+  },
+  {
+    "id": "java-completablefuture-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When chaining `CompletableFuture` stages, how does `thenCompose()` differ from `thenApply()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "thenCompose() blocks the caller thread immediately"
+      },
+      {
+        "id": "b",
+        "text": "They have identical signatures and behavior"
+      },
+      {
+        "id": "c",
+        "text": "thenCompose() flattens a function that returns another CompletableFuture; thenApply() wraps the return value synchronously"
+      },
+      {
+        "id": "d",
+        "text": "thenApply() runs on a separate JVM"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "thenCompose() is analogous to flatMap for asynchronous pipelines, avoiding nested CompletableFuture<CompletableFuture<T>>.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d0f553d7488a860e7ecd522f13137f44b39fcf1e36acecbc239f4f5f787e002d",
+    "is_active": true
+  },
+  {
+    "id": "java-gc-g1-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "JVM & GC",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does the G1 (Garbage-First) garbage collector organize the Java heap?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Into per-thread arenas that are never shared"
+      },
+      {
+        "id": "b",
+        "text": "Into stack frames stored on disk"
+      },
+      {
+        "id": "c",
+        "text": "Into a single contiguous array requiring full stop-the-world compaction every time"
+      },
+      {
+        "id": "d",
+        "text": "Into equal-sized regions collected incrementally, prioritizing regions with the most reclaimable garbage to meet pause-time goals"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "G1 partitions the heap into regions to balance high throughput with predictable pause times.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6589b307f2060371c45e2fb992d2be1d091824d0cab4fc0c39dcb651d4127d3b",
+    "is_active": true
+  },
+  {
+    "id": "java-classloader-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "JVM Internals",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the parent-delegation model in Java class loading?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A class loader delegates class resolution to its parent loader first and attempts to load the class itself only if the parent fails"
+      },
+      {
+        "id": "b",
+        "text": "Parent loaders only load interfaces"
+      },
+      {
+        "id": "c",
+        "text": "All classes are loaded simultaneously in parallel by every loader"
+      },
+      {
+        "id": "d",
+        "text": "Child loaders override java.lang.String before checking parent loaders"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Parent delegation prevents duplicate loading of core JDK classes and enforces security boundaries.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b7970451cee10a6db842a5bb1ba51fd3a962ac51e9bd1867ee4a0d4b2e087a7a",
+    "is_active": true
+  },
+  {
+    "id": "java-pecs-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Generics",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "According to the PECS rule (Producer Extends, Consumer Super), which signature correctly copies elements from `src` into `dest`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "copy(List<? super T> src, List<? extends T> dest)"
+      },
+      {
+        "id": "b",
+        "text": "copy(List<? extends T> src, List<? super T> dest)"
+      },
+      {
+        "id": "c",
+        "text": "copy(List<Object> src, List<T> dest)"
+      },
+      {
+        "id": "d",
+        "text": "copy(List<?> src, List<?> dest)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Use `? extends T` when reading/producing T values from a collection and `? super T` when writing/consuming T values into it.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6a6070c7c65fc4b6858f9761dc6d76f30758f470d0b9d9d9a138ecfd14380ccc",
+    "is_active": true
+  },
+  {
+    "id": "java-variance-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Generics",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why is `List<String> s = ...; List<Object> o = s;` rejected by the Java compiler even though arrays allow `Object[] a = new String[1];`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Type erasure removes List completely"
+      },
+      {
+        "id": "b",
+        "text": "Lists cannot store references"
+      },
+      {
+        "id": "c",
+        "text": "Java generics are invariant to prevent inserting non-String objects into a List<String> at compile time"
+      },
+      {
+        "id": "d",
+        "text": "String does not extend Object"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Arrays are covariant (checked at runtime with ArrayStoreException), whereas generics are invariant for compile-time safety.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "670376493a5804737b002d0336ca4b3c33be24558e9f6a3a483fd3cac0fd4f85",
+    "is_active": true
+  },
+  {
+    "id": "java-virtual-threads-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Modern Java",
+    "difficulty": "hard",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "What makes Java 21 virtual threads (Project Loom) especially effective for high-concurrency microservices?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They eliminate the Java heap completely"
+      },
+      {
+        "id": "b",
+        "text": "They run pure CPU loops 10x faster than platform threads"
+      },
+      {
+        "id": "c",
+        "text": "They replace TCP with UDP automatically"
+      },
+      {
+        "id": "d",
+        "text": "They are lightweight JVM-managed threads mounted on carrier OS threads and automatically unmount during blocking I/O"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Virtual threads allow writing simple blocking code while scaling to millions of concurrent I/O-bound tasks.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "058cc86b2f02b984cbeac12aa8b5e6fbdbfc5042f22336eb6ddeae12ca145137",
+    "is_active": true
+  },
+  {
+    "id": "java-threadpool-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What risk arises from creating a thread pool via `Executors.newFixedThreadPool(n)` under unbounded incoming load?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It uses an unbounded LinkedBlockingQueue, which can cause OutOfMemoryError if tasks arrive faster than they complete"
+      },
+      {
+        "id": "b",
+        "text": "It shrinks n to 1 automatically"
+      },
+      {
+        "id": "c",
+        "text": "It drops every task silently after 100 items"
+      },
+      {
+        "id": "d",
+        "text": "It disables garbage collection"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "In production systems, configuring ThreadPoolExecutor with a bounded queue and explicit rejection policy prevents unbounded memory growth.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9ca65c35ecd00505ea136b63462db43d0ae7faaca784a4f859ed1c7fbf0e2437",
+    "is_active": true
+  },
+  {
+    "id": "java-concurrent-hashmap-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `ConcurrentHashMap` achieve high concurrency for reads and writes in Java 8+?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disabling hash codes"
+      },
+      {
+        "id": "b",
+        "text": "Lock-free reads combined with CAS operations and fine-grained synchronization on individual bucket heads for writes"
+      },
+      {
+        "id": "c",
+        "text": "Copying the entire array on every put()"
+      },
+      {
+        "id": "d",
+        "text": "A single global synchronized lock around the entire map"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Fine-grained per-bin locking allows concurrent updates to different buckets without blocking readers.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "be25837169f5cd63fe3ca4a5debc7ebf8f97261edcd603a9767c774673147ac4",
+    "is_active": true
+  },
+  {
+    "id": "java-equals-contract-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "OOP",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What happens if a class overrides `equals()` without overriding `hashCode()` and instances are used as keys in a `HashSet`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HashSet automatically computes hashCode from field names"
+      },
+      {
+        "id": "b",
+        "text": "The JVM crashes with StackOverflowError"
+      },
+      {
+        "id": "c",
+        "text": "Two logically equal objects can land in different hash buckets, causing duplicate entries and failed contains() lookups"
+      },
+      {
+        "id": "d",
+        "text": "A compile-time error occurs"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Hash-based collections check hashCode() first to locate the bucket before calling equals().",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e47c100fc2dd17bd8f76dbd70a78a71b34446dc228081aa162f50811e24e698f",
+    "is_active": true
+  },
+  {
+    "id": "java-memory-leak-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "JVM & GC",
+    "difficulty": "hard",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "Despite automatic garbage collection, how can a Java application still suffer a memory leak?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Because primitives are stored on the heap forever"
+      },
+      {
+        "id": "b",
+        "text": "Because GC never collects String objects"
+      },
+      {
+        "id": "c",
+        "text": "By creating too many local variables inside a loop"
+      },
+      {
+        "id": "d",
+        "text": "By keeping unintentional strong references to unneeded objects (e.g., growing static collections, unremoved listeners, or uncleaned ThreadLocals)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "GC only reclaims unreachable objects; retained references keep object graphs alive indefinitely.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c15d7604e5296cbdd109605a017f131b16d34c9236e93582b4e28740c0076342",
+    "is_active": true
+  },
+  {
+    "id": "java-atomic-cas-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What low-level CPU primitive underpins `AtomicInteger.incrementAndGet()` to avoid OS mutex locks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compare-And-Swap (CAS) retry loop"
+      },
+      {
+        "id": "b",
+        "text": "Global JVM stop-the-world pause"
+      },
+      {
+        "id": "c",
+        "text": "Spinning on Thread.sleep(1)"
+      },
+      {
+        "id": "d",
+        "text": "Disk-backed write-ahead lock"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "CAS atomically updates a memory word only if its current value matches the expected value.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7998bcf4fdc19690f42aed27c20f78b878c0bb4d0805866e619d2585a7d4c3b6",
+    "is_active": true
+  },
+  {
+    "id": "java-sealed-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Modern Java",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the benefit of combining `sealed` classes/interfaces with `switch` pattern matching in Java 21?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables polymorphism"
+      },
+      {
+        "id": "b",
+        "text": "The compiler knows the complete set of permitted subtypes and can verify switch exhaustiveness without a default branch"
+      },
+      {
+        "id": "c",
+        "text": "It automatically serializes classes to XML"
+      },
+      {
+        "id": "d",
+        "text": "It allows dynamic runtime subclass generation"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Sealed hierarchies make domain modeling explicit and enable compiler-checked exhaustive switches.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1b681078d75bd903e04a0a079e741819b9d9f4683959d4b8460fe4117b7ceaf9",
+    "is_active": true
+  },
+  {
+    "id": "java-forkjoin-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `ForkJoinPool` keep worker threads balanced during divide-and-conquer workloads?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Round-robin assignment from a single global mutex queue"
+      },
+      {
+        "id": "b",
+        "text": "Randomly discarding slow subtasks"
+      },
+      {
+        "id": "c",
+        "text": "Work-stealing: idle workers take queued subtasks from the tail of busy workers' deques"
+      },
+      {
+        "id": "d",
+        "text": "Running all subtasks on the main thread"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Work-stealing reduces contention and improves utilization across cores for recursive parallel tasks.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9a7ecddffa294e1e29e0cab95b2b1f1dd6c7c899fff30c35717c3ebd105ca728",
+    "is_active": true
+  },
+  {
+    "id": "java-phantom-weak-hard-001",
+    "version": 1,
+    "skill": "Java",
+    "skill_normalized": "java",
+    "secondary_skills": [],
+    "topic": "JVM & GC",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which `java.lang.ref` type is cleared eagerly at the next GC cycle once no strong or soft references remain, making it ideal for canonicalizing caches?",
+    "options": [
+      {
+        "id": "a",
+        "text": "FinalReference"
+      },
+      {
+        "id": "b",
+        "text": "StrongReference"
+      },
+      {
+        "id": "c",
+        "text": "SoftReference"
+      },
+      {
+        "id": "d",
+        "text": "WeakReference"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "SoftReference is typically retained until memory pressure; WeakReference is reclaimed promptly on the next GC when weakly reachable.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d52202bc27015f7d6cf225414c7d48a3d05d033988b2c67b0945fb8602842918",
+    "is_active": true
+  }
+]

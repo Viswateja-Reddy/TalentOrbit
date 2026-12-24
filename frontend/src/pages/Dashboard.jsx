@@ -28,8 +28,6 @@ import {
 import { proficiencyToPercent } from '../utils/validation.js'
 
 const COMING_NEXT = [
-  { id: 'skill-gap', title: 'Skill Gap Analysis', icon: Compass },
-  { id: 'roadmap', title: 'Personalized Roadmaps', icon: BookOpen },
   { id: 'interview', title: 'AI Mock Interviews', icon: Mic },
 ]
 
@@ -446,6 +444,42 @@ export default function Dashboard() {
             )}
           </section>
         </div>
+
+        {/* Skill Gap Analysis CTA */}
+        <section className="flex flex-col gap-4 rounded-2xl border border-[var(--to-border)] bg-[var(--to-surface)] p-5 shadow-sm sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex items-start gap-3">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--to-primary)]/10 text-[var(--to-primary)]">
+              <Compass className="h-5 w-5" aria-hidden="true" />
+            </div>
+            <div>
+              <h3 className="font-heading text-sm font-semibold text-[var(--to-text)]">
+                Discover your skill gaps
+              </h3>
+              <p className="mt-0.5 text-xs text-[var(--to-text-muted)]">
+                Compare your recorded skills against target career roles and get prioritized next steps.
+              </p>
+            </div>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            <Link to={ROUTES.PRACTICE_TESTS}>
+              <Button type="button" variant="outline">
+                Practice Tests
+              </Button>
+            </Link>
+            <Link to={ROUTES.ROADMAP}>
+              <Button type="button" variant="outline">
+                <BookOpen className="h-4 w-4" aria-hidden="true" />
+                Learning Roadmap
+              </Button>
+            </Link>
+            <Link to={ROUTES.SKILL_GAP}>
+              <Button type="button">
+                Analyze skills
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Button>
+            </Link>
+          </div>
+        </section>
 
         {/* Compact What's Coming Next */}
         <section className="flex flex-col gap-4 rounded-2xl border border-[var(--to-border)] bg-[var(--to-surface)]/70 p-5 sm:flex-row sm:items-center sm:justify-between">

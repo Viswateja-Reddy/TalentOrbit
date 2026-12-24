@@ -1,0 +1,1292 @@
+[
+  {
+    "id": "css-box-model-easy-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Box Model",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "With `box-sizing: border-box`, what is included inside an element's declared `width`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Content + padding + border"
+      },
+      {
+        "id": "b",
+        "text": "Content + margin"
+      },
+      {
+        "id": "c",
+        "text": "Margin + border only"
+      },
+      {
+        "id": "d",
+        "text": "Content only"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "border-box folds padding and border inside the specified width and height.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "d1827ef63dbd0f479e2614fb930d044fde83a781eba75b6ae76c563d0ce64cf0",
+    "is_active": true
+  },
+  {
+    "id": "css-flexbox-easy-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Flexbox",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a flex container with default `flex-direction: row`, which property aligns items horizontally along the main axis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "place-items"
+      },
+      {
+        "id": "b",
+        "text": "vertical-align"
+      },
+      {
+        "id": "c",
+        "text": "align-items"
+      },
+      {
+        "id": "d",
+        "text": "justify-content"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "justify-content aligns flex items along the main axis; align-items aligns along the cross axis.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "238b4478df09274737809a1d90969089477558dc5ece4c9470e506c1736b866e",
+    "is_active": true
+  },
+  {
+    "id": "css-specificity-medium-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Specificity",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which CSS selector has the highest specificity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "a[href^='https']"
+      },
+      {
+        "id": "b",
+        "text": "div.card p"
+      },
+      {
+        "id": "c",
+        "text": "#header .nav-link"
+      },
+      {
+        "id": "d",
+        "text": ".btn.btn-primary.active"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "An ID selector (#header) outweighs any number of class, attribute, or element selectors.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "1f033dbfec233536157beaad7573505a8cc723af9d92de5a645527be50badd6b",
+    "is_active": true
+  },
+  {
+    "id": "css-grid-medium-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Grid",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `grid-template-columns: repeat(3, 1fr)` define?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Three rows of 1px each"
+      },
+      {
+        "id": "b",
+        "text": "Three equal-width flexible columns sharing available space"
+      },
+      {
+        "id": "c",
+        "text": "One column repeated every 3 seconds"
+      },
+      {
+        "id": "d",
+        "text": "Three columns fixed at 1rem"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "The fr unit divides remaining free space proportionally across grid tracks.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "66f9b4a93c3c6e74c121be7042cd4d4c3e49063fa9b9283a6c6ceb1f78e61305",
+    "is_active": true
+  },
+  {
+    "id": "css-stacking-context-hard-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Stacking Context",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can a child with `z-index: 9999` still appear behind a sibling with `z-index: 2`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The child's parent creates a lower-level stacking context that caps its descendants relative to outside siblings"
+      },
+      {
+        "id": "b",
+        "text": "Browser caches z-index randomly"
+      },
+      {
+        "id": "c",
+        "text": "position: sticky disables z-index"
+      },
+      {
+        "id": "d",
+        "text": "z-index only accepts values up to 100"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "z-index only orders siblings within the same stacking context; elements cannot escape their ancestor's stacking context.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "9276c7e0c1103940809b66bc4fcd4345a89267454c3ee1139ffc0920c45cf04c",
+    "is_active": true
+  },
+  {
+    "id": "css-positioning-hard-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Positioning",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When does `position: sticky` fail to stick as expected inside a scrolling page?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When font-size is in rem"
+      },
+      {
+        "id": "b",
+        "text": "When display: flex is used on siblings"
+      },
+      {
+        "id": "c",
+        "text": "When top/left/right/bottom offset is omitted or an ancestor has overflow: hidden/auto creating a clipping container"
+      },
+      {
+        "id": "d",
+        "text": "When a background color is set"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Sticky elements require a threshold offset and behave relative to the nearest scrolling ancestor.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "5009e1afa1d202aeba674429dde0f0876c8462f64a34b6d4e0e9fc6e703e86eb",
+    "is_active": true
+  },
+  {
+    "id": "css-selectors-easy-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Selectors",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does the child combinator (`div > p`) differ from the descendant combinator (`div p`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`div p` only matches the first `<p>` inside each `<div>`"
+      },
+      {
+        "id": "b",
+        "text": "`div > p` matches only direct `<p>` children of a `<div>`; `div p` matches `<p>` elements at any nesting depth inside a `<div>`"
+      },
+      {
+        "id": "c",
+        "text": "They are functionally identical in modern CSS"
+      },
+      {
+        "id": "d",
+        "text": "`div > p` matches `<p>` elements immediately following a `<div>`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "The direct child combinator (`>`) scopes rules more tightly without matching deeply nested descendants.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "473c45716d17b26f5af2e7fb8f406664dcbbf51e388e236ec65ea75a27af4bc5",
+    "is_active": true
+  },
+  {
+    "id": "css-units-easy-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Units",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `1rem` compute relative to in CSS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1% of the viewport width"
+      },
+      {
+        "id": "b",
+        "text": "The font size of the element's immediate parent"
+      },
+      {
+        "id": "c",
+        "text": "Always exactly 12 physical pixels"
+      },
+      {
+        "id": "d",
+        "text": "The font size of the root element (`<html>`)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Unlike `em` (which compounds relative to parent font size), `rem` stays consistent relative to the root font size.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "911b0658de80462f811b30ccc90502e0874213fe9ff2de553098efc03aa3800f",
+    "is_active": true
+  },
+  {
+    "id": "css-display-easy-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Box Model",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `display: inline` behave regarding explicit `width`, `height`, and vertical margins?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It forces a line break before and after the element"
+      },
+      {
+        "id": "b",
+        "text": "It always expands to fill 100% of its parent's width"
+      },
+      {
+        "id": "c",
+        "text": "It behaves identically to `display: flex`"
+      },
+      {
+        "id": "d",
+        "text": "It ignores declared `width`, `height`, and top/bottom margins"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Use `display: inline-block` (or flex/grid) when you need an element to sit inline while honoring width, height, and vertical margin.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4669e9ebc85af391dc3d5cef62b03dd86829760e49ce982db181c0ef309cf972",
+    "is_active": true
+  },
+  {
+    "id": "css-flexbox-easy-002",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Flexbox",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When a flex container switches to `flex-direction: column`, which axis does `align-items` control?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The z-axis stacking order"
+      },
+      {
+        "id": "b",
+        "text": "The vertical (main) axis"
+      },
+      {
+        "id": "c",
+        "text": "The horizontal (cross) axis"
+      },
+      {
+        "id": "d",
+        "text": "Text baseline spacing inside paragraphs only"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`justify-content` always acts on the main axis and `align-items` on the cross axis; switching to `column` rotates those axes.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d086d519ba83a61312476930b701dc049a52a98b5cf1e847cdc825cff821e014",
+    "is_active": true
+  },
+  {
+    "id": "css-variables-easy-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Custom Properties",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do you declare and consume a CSS custom property (variable) named `primary-color`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Declare `--primary-color: #2563eb;` and consume it with `var(--primary-color)`"
+      },
+      {
+        "id": "b",
+        "text": "Declare `var primary-color = #2563eb;` and consume it with `use(primary-color)`"
+      },
+      {
+        "id": "c",
+        "text": "Declare `$primary-color: #2563eb;` and consume it with `$primary-color`"
+      },
+      {
+        "id": "d",
+        "text": "Declare `@primary-color: #2563eb;` and consume it with `env(primary-color)`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "CSS custom properties start with `--`, inherit down the DOM cascade, and can be updated dynamically at runtime.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b12867420343a714f52dc36cd9d8bae66a0702bcd8a0d016bb7d22ab4a34b284",
+    "is_active": true
+  },
+  {
+    "id": "css-pseudo-easy-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Selectors",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the conceptual difference between a pseudo-class (`:hover`) and a pseudo-element (`::before`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pseudo-classes only work with JavaScript enabled"
+      },
+      {
+        "id": "b",
+        "text": "A pseudo-class matches an element in a specific state; a pseudo-element styles a virtual sub-part of an element"
+      },
+      {
+        "id": "c",
+        "text": "Pseudo-classes use double colons while pseudo-elements use single colons"
+      },
+      {
+        "id": "d",
+        "text": "Pseudo-elements have higher specificity than ID selectors"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Examples of pseudo-classes include `:focus` and `:nth-child()`; pseudo-elements include `::before`, `::after`, and `::selection`.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f600e4f39e8f917c9e8d22ce024945d5c3310c563e3d53848256b01d51114500",
+    "is_active": true
+  },
+  {
+    "id": "css-visibility-easy-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Layout",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `visibility: hidden` differ from `display: none`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`visibility: hidden` deletes the node from the DOM permanently"
+      },
+      {
+        "id": "b",
+        "text": "`display: none` preserves the element's empty space in the layout"
+      },
+      {
+        "id": "c",
+        "text": "`visibility: hidden` hides the element visually while preserving its layout space; `display: none` removes it from layout flow"
+      },
+      {
+        "id": "d",
+        "text": "They produce identical layout and rendering results"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "With `visibility: hidden`, descendants can even override back to `visibility: visible`, whereas `display: none` hides the entire subtree.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0263a232443b44571ad4a42a1ff446b4a5d43154eb36443751f0f1946774fd85",
+    "is_active": true
+  },
+  {
+    "id": "css-position-easy-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Positioning",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is an element with `position: absolute` positioned relative to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Its nearest positioned ancestor (any ancestor with `position` other than `static`), or the initial containing block if none exists"
+      },
+      {
+        "id": "b",
+        "text": "Always its immediate parent element regardless of `position`"
+      },
+      {
+        "id": "c",
+        "text": "The document's `<main>` tag"
+      },
+      {
+        "id": "d",
+        "text": "Always the browser viewport window"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Adding `position: relative` to a parent establishes a containing block for absolutely positioned children.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c0eaf3b15de2fd7ecf87ff8092d407e33ce1a25ff0d30456fa2cbb247367a43a",
+    "is_active": true
+  },
+  {
+    "id": "css-grid-medium-002",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Grid",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `grid-template-columns: repeat(auto-fit, minmax(250px, 1fr))` accomplish?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It hides grid items narrower than 250px"
+      },
+      {
+        "id": "b",
+        "text": "It creates responsive columns at least `250px` wide that automatically wrap and stretch to fill remaining space"
+      },
+      {
+        "id": "c",
+        "text": "It always fixes the grid to exactly 2 columns of 250px"
+      },
+      {
+        "id": "d",
+        "text": "It disables horizontal gaps between columns"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`auto-fit` collapses empty tracks so existing columns expand smoothly across different viewport widths without media queries.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "71196429851b17b8ec6a47706d97d49e225c88495de364ffdb6a17da4272633f",
+    "is_active": true
+  },
+  {
+    "id": "css-flexbox-medium-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Flexbox",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the shorthand `flex: 1` expand to in CSS Flexbox?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`flex-grow: 1; flex-shrink: 1; flex-basis: 1px;`"
+      },
+      {
+        "id": "b",
+        "text": "`flex-grow: 1; flex-shrink: 0; flex-basis: auto;`"
+      },
+      {
+        "id": "c",
+        "text": "`flex-grow: 0; flex-shrink: 1; flex-basis: 100%;`"
+      },
+      {
+        "id": "d",
+        "text": "`flex-grow: 1; flex-shrink: 1; flex-basis: 0%;`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Setting `flex-basis: 0%` distributes total available space purely by `flex-grow` ratio rather than starting from each item's content width.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "788966e976c190e0d672fadbfef821af34049092d49e52381026fd576799db85",
+    "is_active": true
+  },
+  {
+    "id": "css-flexbox-medium-002",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Flexbox",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why can a flex item containing long unbreakable text or a code block overflow its container even when `overflow: hidden` or `text-overflow: ellipsis` is set on a child?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`display: flex` ignores all `width` properties on children"
+      },
+      {
+        "id": "b",
+        "text": "`text-overflow: ellipsis` works only inside `<table>` elements"
+      },
+      {
+        "id": "c",
+        "text": "Flexbox only shrinks items when `flex-wrap: wrap` is active"
+      },
+      {
+        "id": "d",
+        "text": "Flex items default to `min-width: auto`, preventing them from shrinking smaller than their intrinsic content width unless you set `min-width: 0`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Setting `min-width: 0` (or `overflow: hidden`) on the flex item lets it shrink below its content size so truncation works.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9cc35066b603a2148db632433feadb3655affb7a8e794fe216ab95c5e17e4013",
+    "is_active": true
+  },
+  {
+    "id": "css-margin-medium-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Box Model",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When two adjacent vertical block margins of `20px` and `30px` collapse in normal flow, what is the resulting gap?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`20px` (the smaller of the two margins)"
+      },
+      {
+        "id": "b",
+        "text": "`50px` (their sum)"
+      },
+      {
+        "id": "c",
+        "text": "`30px` (the larger of the two margins)"
+      },
+      {
+        "id": "d",
+        "text": "`25px` (their average)"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Vertical margins between normal-flow blocks collapse to the larger value; flex and grid containers do not collapse child margins.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1049c88944b0cbd4ab04a5851b3de20d93ade66492552e3cb74cc58d6d62151a",
+    "is_active": true
+  },
+  {
+    "id": "css-specificity-medium-002",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Specificity",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do the `:where()` and `:is()` pseudo-classes differ in specificity calculation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`:where()` always has zero specificity `(0,0,0)`, while `:is()` takes the specificity of its most specific argument"
+      },
+      {
+        "id": "b",
+        "text": "Both always add one class weight `(0,1,0)`"
+      },
+      {
+        "id": "c",
+        "text": "`:where()` overrides `!important` declarations"
+      },
+      {
+        "id": "d",
+        "text": "`:is()` always has zero specificity while `:where()` adds an ID weight"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`:where()` is ideal for low-specificity reset or base styles that consumers can easily override.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2c2f62b8bc9e03066a9394f09ca1b2207b657f7465fc72c7e69b00f74281703d",
+    "is_active": true
+  },
+  {
+    "id": "css-media-medium-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Accessibility",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which CSS media feature lets you disable or tone down animations for users who prefer reduced motion in OS settings?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`@media (animation: none)`"
+      },
+      {
+        "id": "b",
+        "text": "`@media (prefers-reduced-motion: reduce)`"
+      },
+      {
+        "id": "c",
+        "text": "`@media (cpu-power: low)`"
+      },
+      {
+        "id": "d",
+        "text": "`@media (accessibility-mode: on)`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Respecting `prefers-reduced-motion: reduce` prevents discomfort for users sensitive to parallax or sweeping transitions.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3ec7806ab01ae53299c3fab882f1b7ea5bffa6f62cdcbefa9070a4f855b45d2e",
+    "is_active": true
+  },
+  {
+    "id": "css-focus-medium-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Accessibility",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is styling `:focus-visible` generally preferred over styling `:focus` alone on buttons?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It removes keyboard focus capability from buttons"
+      },
+      {
+        "id": "b",
+        "text": "It automatically traps focus inside modals"
+      },
+      {
+        "id": "c",
+        "text": "It works only on `<input type=\"text\">` fields"
+      },
+      {
+        "id": "d",
+        "text": "It shows clear focus outlines for keyboard navigation without leaving persistent focus rings after mouse clicks"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Never remove focus outlines with `outline: none` without providing an accessible `:focus-visible` replacement.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1ea276467ed798a8935e1326acf3916b89a02e8c43cc55b666e637c666b2573e",
+    "is_active": true
+  },
+  {
+    "id": "css-grid-flex-medium-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Grid",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When is CSS Grid typically a better choice than Flexbox?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When centering a single icon vertically inside a button"
+      },
+      {
+        "id": "b",
+        "text": "When laying out a single horizontal row of navigation buttons"
+      },
+      {
+        "id": "c",
+        "text": "When designing two-dimensional layouts aligning items along both rows and columns simultaneously"
+      },
+      {
+        "id": "d",
+        "text": "When styling inline text links inside a paragraph"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Flexbox excels at one-dimensional flow (row or column); Grid excels at explicit two-dimensional page and card layouts.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a3127111c4b80706126b71a2e9d6383faf832ae20746b147ac4aaff731b151e2",
+    "is_active": true
+  },
+  {
+    "id": "css-stacking-context-hard-002",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Stacking Context",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which CSS property/value combination creates a new stacking context on an element even WITHOUT `z-index` set?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`border-radius: 8px`"
+      },
+      {
+        "id": "b",
+        "text": "`opacity` less than `1` (or `transform` other than `none`, or `isolation: isolate`)"
+      },
+      {
+        "id": "c",
+        "text": "`text-align: center`"
+      },
+      {
+        "id": "d",
+        "text": "`color: red`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Properties like `opacity < 1`, `transform`, `filter`, `will-change: transform`, and `isolation: isolate` implicitly establish new stacking contexts.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e871018da2891e04a4e94c26ae4be20fe59bcfa7552c711ea4650d524e81e28e",
+    "is_active": true
+  },
+  {
+    "id": "css-cascade-layers-hard-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Cascade",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In CSS Cascade Layers (`@layer`), which rule wins when comparing two normal (non-`!important`) author declarations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An unlayered rule beats any layered rule, and later-declared layers beat earlier layers regardless of selector specificity"
+      },
+      {
+        "id": "b",
+        "text": "Earlier-declared layers always override later layers"
+      },
+      {
+        "id": "c",
+        "text": "Layered rules always beat unlayered rules"
+      },
+      {
+        "id": "d",
+        "text": "Higher selector specificity always beats layer order"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Layers sit between origin/importance and specificity, letting design systems structure resets, base, and utility styles cleanly.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6db2a214cf9253d4048df2107c8ae27d157abc66e6780c9d3051b9a8ec01a0be",
+    "is_active": true
+  },
+  {
+    "id": "css-container-hard-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Responsive Design",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do CSS container queries (`@container`) improve upon viewport media queries (`@media`) for reusable UI components?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They execute JavaScript layout callbacks faster than `ResizeObserver`"
+      },
+      {
+        "id": "b",
+        "text": "They work only when placed inside `<iframe>` elements"
+      },
+      {
+        "id": "c",
+        "text": "They let a component adapt its layout based on its parent container's size rather than the entire browser viewport"
+      },
+      {
+        "id": "d",
+        "text": "They automatically convert pixels to percentages"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "A card component can switch between stacked and side-by-side layout whether placed in a narrow sidebar or a wide main column.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "985484f6f6cc9c8acb1452611995b2978a63252ef4a7f5e12e43a257d49d8b81",
+    "is_active": true
+  },
+  {
+    "id": "css-performance-hard-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "Why are animations of `transform` and `opacity` dramatically smoother than animating `top`, `left`, or `width`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`transform` automatically converts DOM elements into SVG images"
+      },
+      {
+        "id": "b",
+        "text": "`transform` and `opacity` can run on the compositor thread without triggering expensive layout (reflow) or paint passes"
+      },
+      {
+        "id": "c",
+        "text": "`opacity` disables browser garbage collection during animations"
+      },
+      {
+        "id": "d",
+        "text": "`width` animations are throttled to 10 FPS by the HTML5 specification"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Changing geometry properties forces the browser to recalculate layout and repaint affected regions every frame.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "759797e3e9829c7fcc47599268f4656773e28ba675314fc172bf2f1e034f538e",
+    "is_active": true
+  },
+  {
+    "id": "css-fixed-hard-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Positioning",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why does a `position: fixed` modal suddenly anchor to a parent `<div>` instead of the browser viewport?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`position: fixed` only anchors to the viewport when `z-index` is negative"
+      },
+      {
+        "id": "b",
+        "text": "The page is missing a `<meta name=\"viewport\">` tag"
+      },
+      {
+        "id": "c",
+        "text": "The parent `<div>` has `display: block` set"
+      },
+      {
+        "id": "d",
+        "text": "An ancestor element has a `transform`, `filter`, or `perspective` property set, which creates a new containing block for fixed descendants"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Render modals outside transformed ancestors (e.g., via a React Portal or native `<dialog>`) so `position: fixed` stays viewport-relative.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ab08a72a2ed14dc0a903901c414fde4fd16d9e0926f1773df524a24925f49617",
+    "is_active": true
+  },
+  {
+    "id": "css-bfc-hard-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Layout",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does establishing a new Block Formatting Context (BFC) via `display: flow-root` cleanly accomplish?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It contains internal floats and prevents margin collapse between the container and its children without clipping overflow"
+      },
+      {
+        "id": "b",
+        "text": "It enables CSS Grid auto-placement on sibling elements"
+      },
+      {
+        "id": "c",
+        "text": "It converts all direct children into horizontal flex items"
+      },
+      {
+        "id": "d",
+        "text": "It hides all descendants from screen readers"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`display: flow-root` is the modern, side-effect-free alternative to `overflow: hidden` or clearfix hacks for creating a BFC.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3645d0fb4bbd21eba51b0ea281a92f059e0bc3a8cbc9d3bc288331bfad0a3bcf",
+    "is_active": true
+  },
+  {
+    "id": "css-has-hard-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Selectors",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What long-standing limitation does the CSS `:has()` relational pseudo-class solve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It enables nested rules inside older CSS2 parsers"
+      },
+      {
+        "id": "b",
+        "text": "It allows styling a parent or earlier sibling based on the presence or state of its descendants or following siblings"
+      },
+      {
+        "id": "c",
+        "text": "It allows CSS variables to perform string regex matching"
+      },
+      {
+        "id": "d",
+        "text": "It disables inheritance for selected child nodes"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "For example, `.card:has(img)` styles cards that contain an image, eliminating JavaScript state classes for many layout variants.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "07bd9fcda64f8fa7a142bcac52ba6b564c77b309c88f56875eecd4088cc5c4e4",
+    "is_active": true
+  },
+  {
+    "id": "css-subgrid-hard-001",
+    "version": 1,
+    "skill": "CSS",
+    "skill_normalized": "css",
+    "secondary_skills": [],
+    "topic": "Grid",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What problem does CSS `grid-template-rows: subgrid` solve for a grid of cards?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It replaces all `gap` values with `margin: auto`"
+      },
+      {
+        "id": "b",
+        "text": "It converts nested grids into absolute positioning"
+      },
+      {
+        "id": "c",
+        "text": "It lets nested card children (headers, bodies, footers) align strictly to the parent grid's shared row tracks"
+      },
+      {
+        "id": "d",
+        "text": "It forces every card to have identical text length"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Subgrid allows grandchildren to participate directly in the ancestor grid's track sizing for crisp cross-card alignment.",
+    "career_roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "64f985529c292605fe11e823aeaace25f22bdf7522f27edfc95d8f295f0eb0d2",
+    "is_active": true
+  }
+]

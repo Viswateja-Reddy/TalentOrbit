@@ -1,0 +1,602 @@
+[
+  {
+    "id": "sqlite-architecture-easy-001",
+    "version": 1,
+    "skill": "SQLite",
+    "skill_normalized": "sqlite",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Where does a persistent SQLite database store all of its tables and indexes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In a separate Windows service"
+      },
+      {
+        "id": "b",
+        "text": "In a single self-contained file on disk"
+      },
+      {
+        "id": "c",
+        "text": "In browser cookies"
+      },
+      {
+        "id": "d",
+        "text": "Inside Redis"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "SQLite is an embedded serverless library storing an entire database in one file.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "09c2050c976d7c56d37a27ce0020d6f6ead33f3a2ac08186236164008d1e3e64",
+    "is_active": true
+  },
+  {
+    "id": "sqlite-concurrency-medium-001",
+    "version": 1,
+    "skill": "SQLite",
+    "skill_normalized": "sqlite",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What SQLite journal mode significantly improves concurrent read/write throughput by allowing readers alongside a writer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "WAL (Write-Ahead Logging)"
+      },
+      {
+        "id": "b",
+        "text": "MEMORY"
+      },
+      {
+        "id": "c",
+        "text": "OFF"
+      },
+      {
+        "id": "d",
+        "text": "DELETE"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "WAL mode appends writes to a separate log file so readers do not block the writer.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "3762a19d4dd64e866f047470e903f2efd91aab747491250c62de96ab053c99e2",
+    "is_active": true
+  },
+  {
+    "id": "sqlite-integrity-hard-001",
+    "version": 1,
+    "skill": "SQLite",
+    "skill_normalized": "sqlite",
+    "secondary_skills": [],
+    "topic": "Integrity",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why must `PRAGMA foreign_keys = ON` be enabled per connection in SQLite?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Foreign keys work only on views"
+      },
+      {
+        "id": "b",
+        "text": "It speeds up DROP TABLE"
+      },
+      {
+        "id": "c",
+        "text": "SQLite disables foreign key enforcement by default for legacy compatibility"
+      },
+      {
+        "id": "d",
+        "text": "SQLite drops tables otherwise"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Each new SQLite connection defaults to foreign_keys = OFF unless explicitly enabled.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a5dc1c0e34555c02f24017831e9eb6f3f20d433b156ad1f759ef4ac31e83642f",
+    "is_active": true
+  },
+  {
+    "id": "sqlite-architecture-easy-002",
+    "version": 1,
+    "skill": "SQLite",
+    "skill_normalized": "sqlite",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does SQLite differ fundamentally from client–server RDBMSs like PostgreSQL or MySQL?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SQLite only runs on Windows"
+      },
+      {
+        "id": "b",
+        "text": "SQLite is an embedded, serverless library that reads and writes directly to a local file inside the host process"
+      },
+      {
+        "id": "c",
+        "text": "SQLite requires a Kubernetes cluster to run"
+      },
+      {
+        "id": "d",
+        "text": "SQLite does not support SQL `JOIN` queries"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "With no separate daemon or network socket, SQLite offers zero-admin setup and ultra-low latency for embedded and local workloads.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "841df3651e80d0354a6546e777ba9e12c527fe567ded219ab1a7e1b51f9427c4",
+    "is_active": true
+  },
+  {
+    "id": "sqlite-data-types-easy-001",
+    "version": 1,
+    "skill": "SQLite",
+    "skill_normalized": "sqlite",
+    "secondary_skills": [],
+    "topic": "Data Types",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which statement describes SQLite's default typing system for standard tables?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SQLite only supports JSON documents"
+      },
+      {
+        "id": "b",
+        "text": "Dynamic typing (type affinity): values carry their own storage class (`NULL`, `INTEGER`, `REAL`, `TEXT`, `BLOB`) rather than strictly enforcing column types unless `STRICT` tables are used"
+      },
+      {
+        "id": "c",
+        "text": "Every column is forced to be fixed-width ASCII"
+      },
+      {
+        "id": "d",
+        "text": "SQLite rejects floating-point numbers"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "SQLite 3.37+ added optional `STRICT` tables when you want rigid column-type enforcement like other SQL databases.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6dc664d470c526318f9f657460dc9f9fece4a2b06c498955e7a7df7ec6095c3d",
+    "is_active": true
+  },
+  {
+    "id": "sqlite-keys-easy-001",
+    "version": 1,
+    "skill": "SQLite",
+    "skill_normalized": "sqlite",
+    "secondary_skills": [],
+    "topic": "Keys",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the special role of an `INTEGER PRIMARY KEY` column in a standard SQLite table?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It aliases the table's internal 64-bit `rowid`, giving fast direct B-tree lookups and automatic integer assignment"
+      },
+      {
+        "id": "b",
+        "text": "It disables all secondary indexes"
+      },
+      {
+        "id": "c",
+        "text": "It limits the table to 256 rows"
+      },
+      {
+        "id": "d",
+        "text": "It encrypts the row with AES-256"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Using `INTEGER PRIMARY KEY` avoids storing a separate redundant index for the primary key.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5c1387192a3af23356265c75891ed68c5f6c26348c322429ce9089885f6bc99d",
+    "is_active": true
+  },
+  {
+    "id": "sqlite-transactions-easy-001",
+    "version": 1,
+    "skill": "SQLite",
+    "skill_normalized": "sqlite",
+    "secondary_skills": [],
+    "topic": "Transactions",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does inserting 10,000 rows in SQLite run orders of magnitude faster when wrapped in a single `BEGIN ... COMMIT` transaction?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Autocommit disables the CPU cache"
+      },
+      {
+        "id": "b",
+        "text": "Explicit transactions skip writing data to disk permanently"
+      },
+      {
+        "id": "c",
+        "text": "SQLite compresses rows only during `COMMIT`"
+      },
+      {
+        "id": "d",
+        "text": "Without an explicit transaction, SQLite wraps each `INSERT` in its own transaction and performs a costly disk fsync per row"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Batching writes amortizes journal/fsync overhead across the whole batch instead of syncing 10,000 times.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "33f444977fcaf2fa8dd21896c08b3bdb18e62c675b61d29546e7d405adf49b7f",
+    "is_active": true
+  },
+  {
+    "id": "sqlite-concurrency-medium-002",
+    "version": 1,
+    "skill": "SQLite",
+    "skill_normalized": "sqlite",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How many concurrent *writers* can execute inside a single SQLite database file at the exact same instant (even in WAL mode)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One writer at a time (writes are serialized)"
+      },
+      {
+        "id": "b",
+        "text": "Exactly one writer per CPU core"
+      },
+      {
+        "id": "c",
+        "text": "Unlimited concurrent writers across different tables"
+      },
+      {
+        "id": "d",
+        "text": "Zero writers when readers are active"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "WAL mode allows concurrent readers alongside one writer, but write transactions remain serialized per database file.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9ac563b02acfcc4f83319385900c0587873b764c092d78cb25edd4047c1d7487",
+    "is_active": true
+  },
+  {
+    "id": "sqlite-wal-medium-001",
+    "version": 1,
+    "skill": "SQLite",
+    "skill_normalized": "sqlite",
+    "secondary_skills": [],
+    "topic": "WAL",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "When a SQLite database runs in WAL mode, what are the `-wal` and `-shm` files alongside the main `.db` file?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Backup copies of dropped tables"
+      },
+      {
+        "id": "b",
+        "text": "Encrypted SSL certificates"
+      },
+      {
+        "id": "c",
+        "text": "`-wal` is the write-ahead log holding committed frames not yet checkpointed; `-shm` is the shared-memory index coordinating readers/writers on the same host"
+      },
+      {
+        "id": "d",
+        "text": "Temporary HTML templates generated by SQLite"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Deleting `-wal` while uncheckpointed commits exist will lose those transactions; always copy or back up via SQLite's online backup API or `VACUUM INTO`.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7e0214d133311a59135cf821a94d8592850280574720c9f9060ad3db37d7a527",
+    "is_active": true
+  },
+  {
+    "id": "sqlite-networking-medium-001",
+    "version": 1,
+    "skill": "SQLite",
+    "skill_normalized": "sqlite",
+    "secondary_skills": [],
+    "topic": "Networking",
+    "difficulty": "medium",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "Why is placing a SQLite database file on a shared network filesystem (like NFS or SMB) accessed by multiple servers strongly discouraged?",
+    "options": [
+      {
+        "id": "a",
+        "text": "NFS automatically converts SQLite files to CSV"
+      },
+      {
+        "id": "b",
+        "text": "SQLite blocks TCP ports used by NFS"
+      },
+      {
+        "id": "c",
+        "text": "Network filesystems often have unreliable/broken file-locking semantics, risking database corruption and poor latency"
+      },
+      {
+        "id": "d",
+        "text": "SQLite files cannot exceed 1 MB on NFS"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "SQLite relies on POSIX/OS advisory locking semantics that are notoriously flaky across networked mounts.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3daaa9100045c2d95b38a2256c5c432f5e9a90da6407b4ccaa8a20d13f0b54ea",
+    "is_active": true
+  },
+  {
+    "id": "sqlite-search-medium-001",
+    "version": 1,
+    "skill": "SQLite",
+    "skill_normalized": "sqlite",
+    "secondary_skills": [],
+    "topic": "Search",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "Which built-in SQLite extension provides fast full-text search with BM25 ranking?",
+    "options": [
+      {
+        "id": "a",
+        "text": "JSON1"
+      },
+      {
+        "id": "b",
+        "text": "MathLib"
+      },
+      {
+        "id": "c",
+        "text": "R-Tree"
+      },
+      {
+        "id": "d",
+        "text": "FTS5"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "FTS5 creates inverted full-text indexes supporting phrase queries, prefix searches, and BM25 relevance scoring.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6a251942ce53ac4ac45898ef1db523a5cd04c1bc867ecee1f5c204b53e3f77de",
+    "is_active": true
+  },
+  {
+    "id": "sqlite-locking-hard-001",
+    "version": 1,
+    "skill": "SQLite",
+    "skill_normalized": "sqlite",
+    "secondary_skills": [],
+    "topic": "Locking",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "In SQLite WAL mode, why can `BEGIN` (which defaults to `DEFERRED`) followed by a `SELECT` and then an `UPDATE` immediately fail with `SQLITE_BUSY` *ignoring `busy_timeout`*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deferred transactions cannot contain `SELECT` statements"
+      },
+      {
+        "id": "b",
+        "text": "WAL mode does not support `UPDATE` statements"
+      },
+      {
+        "id": "c",
+        "text": "Attempting to upgrade a read transaction to a write transaction when another writer has already committed causes an immediate conflict to preserve snapshot consistency; starting write transactions with `BEGIN IMMEDIATE` avoids it"
+      },
+      {
+        "id": "d",
+        "text": "`busy_timeout` only applies to `DROP TABLE`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Using `BEGIN IMMEDIATE` acquires the reserved write lock upfront so SQLite honors `busy_timeout` cleanly instead of aborting mid-transaction.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9d1c3e0d1c85725192d2737db52883a5d103d442c8abeea341ff8b27193e11e1",
+    "is_active": true
+  },
+  {
+    "id": "sqlite-schema-changes-hard-001",
+    "version": 1,
+    "skill": "SQLite",
+    "skill_normalized": "sqlite",
+    "secondary_skills": [],
+    "topic": "Schema Changes",
+    "difficulty": "hard",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "Why can `PRAGMA synchronous = NORMAL` be an attractive setting when SQLite is running in `WAL` mode?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables all locks for unlimited parallel writers"
+      },
+      {
+        "id": "b",
+        "text": "It avoids fsyncing after every single commit while remaining crash-safe against application crashes (only risking rollback of the very latest uncheckpointed WAL commits on sudden OS power loss)"
+      },
+      {
+        "id": "c",
+        "text": "It guarantees zero data loss even if the disk is physically destroyed"
+      },
+      {
+        "id": "d",
+        "text": "It encrypts the WAL file automatically"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "In WAL mode, `NORMAL` stays immune to database corruption and dramatically speeds up writes compared to `FULL`.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "54e4df6e60e3a38cf3bbb94c5588bfd9a3e22d01d74bec6cac994c42ad865947",
+    "is_active": true
+  },
+  {
+    "id": "sqlite-checkpointing-hard-001",
+    "version": 1,
+    "skill": "SQLite",
+    "skill_normalized": "sqlite",
+    "secondary_skills": [],
+    "topic": "Checkpointing",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "What causes a SQLite `-wal` file to grow indefinitely in a busy application?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using `INTEGER PRIMARY KEY` instead of `TEXT`"
+      },
+      {
+        "id": "b",
+        "text": "Enabling `PRAGMA foreign_keys = ON`"
+      },
+      {
+        "id": "c",
+        "text": "Running `VACUUM` too often"
+      },
+      {
+        "id": "d",
+        "text": "A long-running read transaction holding an open snapshot prevents checkpoints from recycling WAL frames past that snapshot's mark"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Keeping read transactions short allows automatic or manual checkpoints to reset and reuse the WAL file.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f0cea121ee25fa100dd08fcd229564d3a53893da8caedfcf522eab165930d729",
+    "is_active": true
+  },
+  {
+    "id": "sqlite-maintenance-hard-001",
+    "version": 1,
+    "skill": "SQLite",
+    "skill_normalized": "sqlite",
+    "secondary_skills": [],
+    "topic": "Maintenance",
+    "difficulty": "hard",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "How does `VACUUM INTO 'backup.db'` improve upon simply running `cp app.db backup.db` on a live SQLite database?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It produces a consistent, transactionally safe, defragmented copy of the database without risking a torn copy mid-write"
+      },
+      {
+        "id": "b",
+        "text": "It copies only rows inserted in the last minute"
+      },
+      {
+        "id": "c",
+        "text": "It encrypts the backup with the OS login password"
+      },
+      {
+        "id": "d",
+        "text": "It runs remotely on AWS S3"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`cp` can capture inconsistent pages if a writer is active; `VACUUM INTO` or the online backup API creates a clean consistent snapshot.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c6efdf1ca4f5aa02fa2f8d3bd7ff1c382ccc6a0e9c50e54fcfb647fb05e3761e",
+    "is_active": true
+  }
+]

@@ -1,0 +1,647 @@
+[
+  {
+    "id": "numpy-arrays-easy-001",
+    "version": 1,
+    "skill": "NumPy",
+    "skill_normalized": "numpy",
+    "secondary_skills": [],
+    "topic": "Arrays",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are vectorized NumPy operations much faster than pure Python `for` loops?",
+    "options": [
+      {
+        "id": "a",
+        "text": "NumPy uses SQL"
+      },
+      {
+        "id": "b",
+        "text": "Python loops cannot add floats"
+      },
+      {
+        "id": "c",
+        "text": "NumPy delegates elementwise work to contiguous typed C buffers with minimal interpreter overhead"
+      },
+      {
+        "id": "d",
+        "text": "NumPy ignores CPU cache"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Homogeneous contiguous arrays unlock C-level tight loops and SIMD.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "e5dda23c8604e69cd481a67aefd9e406276fc34bb58c18c70bb71e9f19533847",
+    "is_active": true
+  },
+  {
+    "id": "numpy-broadcasting-medium-001",
+    "version": 1,
+    "skill": "NumPy",
+    "skill_normalized": "numpy",
+    "secondary_skills": [],
+    "topic": "Broadcasting",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Adding shape `(3, 4)` and shape `(4,)` in NumPy succeeds because of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatic sorting"
+      },
+      {
+        "id": "b",
+        "text": "Broadcasting rules aligning trailing dimensions"
+      },
+      {
+        "id": "c",
+        "text": "Zero truncation"
+      },
+      {
+        "id": "d",
+        "text": "Type casting to object"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "NumPy virtually stretches size-1/missing leading dimensions without copying memory.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "2e7950ca00d2dc31923e3e98de8f6d1bc9046fbdc27eeb8982b7bce0b5fc1746",
+    "is_active": true
+  },
+  {
+    "id": "numpy-views-hard-001",
+    "version": 1,
+    "skill": "NumPy",
+    "skill_normalized": "numpy",
+    "secondary_skills": [],
+    "topic": "Views",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What subtle bug happens if you slice `b = a[1:3]` in NumPy and modify `b[0] = 99`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Basic slicing returns a *view* sharing memory with `a`, so `a[1]` mutates too unless `.copy()` is used"
+      },
+      {
+        "id": "b",
+        "text": "b becomes immutable"
+      },
+      {
+        "id": "c",
+        "text": "Only the last element changes"
+      },
+      {
+        "id": "d",
+        "text": "It throws TypeError"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "NumPy basic slices share underlying buffer storage for efficiency.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "0aabf81868584220d21d17fee1e90178a12a992abd36c33e9af11007ef4a2361",
+    "is_active": true
+  },
+  {
+    "id": "numpy-axis-meaning-easy-002",
+    "version": 1,
+    "skill": "NumPy",
+    "skill_normalized": "numpy",
+    "secondary_skills": [],
+    "topic": "Axis Meaning",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "For a 2D NumPy array `a` of shape `(rows, cols)`, what does `a.mean(axis=0)` compute?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The mean of each column (collapsing down across rows)"
+      },
+      {
+        "id": "b",
+        "text": "The mean of each row"
+      },
+      {
+        "id": "c",
+        "text": "The single global scalar mean"
+      },
+      {
+        "id": "d",
+        "text": "The median of the diagonal"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`axis=0` reduces along the row dimension, returning one value per column.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3667ad61005fed596df63b81a016b336565a113306fbb16b191e4f310c257829",
+    "is_active": true
+  },
+  {
+    "id": "numpy-dtype-easy-002",
+    "version": 1,
+    "skill": "NumPy",
+    "skill_normalized": "numpy",
+    "secondary_skills": [],
+    "topic": "Dtype",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens when you create a NumPy array from a mixed Python list `np.array([1, 2.5, 3])`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It raises a TypeError"
+      },
+      {
+        "id": "b",
+        "text": "NumPy upcasts all elements to a common homogeneous dtype (`float64`)"
+      },
+      {
+        "id": "c",
+        "text": "It truncates `2.5` to `2`"
+      },
+      {
+        "id": "d",
+        "text": "It stores strings"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Homogeneous contiguous typed storage is what enables fast C/SIMD vectorization.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ebd1fbe71e5f05e7ab02296990c34ed1453d7fbf36fb752ec9fc53772132ee0f",
+    "is_active": true
+  },
+  {
+    "id": "numpy-boolean-masking-easy-002",
+    "version": 1,
+    "skill": "NumPy",
+    "skill_normalized": "numpy",
+    "secondary_skills": [],
+    "topic": "Boolean Masking",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `a[a > 0]` return for a 1D NumPy array `a`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A boolean mask array"
+      },
+      {
+        "id": "b",
+        "text": "Indices where `a` is negative"
+      },
+      {
+        "id": "c",
+        "text": "A new 1D array containing only the positive elements of `a`"
+      },
+      {
+        "id": "d",
+        "text": "The sum of positive values"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Boolean indexing filters elements cleanly in a single vectorized expression.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5a7629496a8616e6ac3c78d2aa2cd8892057d5d12264aa7e306eb8f9459cf4b1",
+    "is_active": true
+  },
+  {
+    "id": "numpy-where-easy-002",
+    "version": 1,
+    "skill": "NumPy",
+    "skill_normalized": "numpy",
+    "secondary_skills": [],
+    "topic": "Where",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which NumPy function acts as a vectorized `if/else` choosing elements from `x` where condition holds and `y` otherwise?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`np.select_case`"
+      },
+      {
+        "id": "b",
+        "text": "`np.filter`"
+      },
+      {
+        "id": "c",
+        "text": "`np.choose_if`"
+      },
+      {
+        "id": "d",
+        "text": "`np.where(cond, x, y)`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`np.where` operates element-wise across entire arrays without Python loops.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "33a237cd68592fdcf9453c52ebee44b2ed61bc3e7461200ed03de51606a28489",
+    "is_active": true
+  },
+  {
+    "id": "numpy-matrix-multiply-medium-002",
+    "version": 1,
+    "skill": "NumPy",
+    "skill_normalized": "numpy",
+    "secondary_skills": [],
+    "topic": "Matrix Multiply",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `A @ B` differ from `A * B` for two 2D NumPy arrays?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`@` performs matrix multiplication (dot products), while `*` performs element-wise multiplication"
+      },
+      {
+        "id": "b",
+        "text": "They are identical"
+      },
+      {
+        "id": "c",
+        "text": "`*` transposes `B` first"
+      },
+      {
+        "id": "d",
+        "text": "`@` computes the outer product only"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Mixing up `*` and `@` is a classic linear-algebra bug in Python ML code.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a9678b84589d35fba7ac40465b21b4d5aced860d4945413febe9abcd23bdb2d5",
+    "is_active": true
+  },
+  {
+    "id": "numpy-reshape-1-medium-002",
+    "version": 1,
+    "skill": "NumPy",
+    "skill_normalized": "numpy",
+    "secondary_skills": [],
+    "topic": "Reshape -1",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does passing `-1` in `arr.reshape(-1, 4)` tell NumPy to do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reverse the array order"
+      },
+      {
+        "id": "b",
+        "text": "Automatically infer the missing dimension length from the total element count"
+      },
+      {
+        "id": "c",
+        "text": "Drop the last element"
+      },
+      {
+        "id": "d",
+        "text": "Pad with zeros to match 4"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "NumPy allows one `-1` dimension per reshape and computes it so total size stays constant.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "24a2784407d9962eda411303e9494dd68db3198a9cbf5c683c45558c56cc9f63",
+    "is_active": true
+  },
+  {
+    "id": "numpy-nan-aware-ops-medium-002",
+    "version": 1,
+    "skill": "NumPy",
+    "skill_normalized": "numpy",
+    "secondary_skills": [],
+    "topic": "NaN-Aware Ops",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "If a float array contains `np.nan`, what does `np.mean(a)` return versus `np.nanmean(a)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both ignore NaN identically"
+      },
+      {
+        "id": "b",
+        "text": "`np.mean` replaces NaN with 0"
+      },
+      {
+        "id": "c",
+        "text": "`np.mean` propagates `nan`, whereas `np.nanmean` ignores NaN values when averaging"
+      },
+      {
+        "id": "d",
+        "text": "`np.nanmean` raises a ValueError"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "NaN-aware helpers (`nanmean`, `nanstd`, `nansum`) handle missing floats cleanly.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "686c62ac20bc29528600344b4a2f56e6ec0444eadf26362ac566803a2822c323",
+    "is_active": true
+  },
+  {
+    "id": "numpy-fancy-indexing-copy-medium-002",
+    "version": 1,
+    "skill": "NumPy",
+    "skill_normalized": "numpy",
+    "secondary_skills": [],
+    "topic": "Fancy Indexing Copy",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does fancy indexing (`b = a[[0, 2, 4]]`) differ from basic slicing (`c = a[1:4]`) regarding memory?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Basic slicing always copies RAM"
+      },
+      {
+        "id": "b",
+        "text": "Both mutate `a` identically"
+      },
+      {
+        "id": "c",
+        "text": "Fancy indexing only works on strings"
+      },
+      {
+        "id": "d",
+        "text": "Basic slicing returns a view sharing memory with `a`, whereas fancy/boolean indexing returns a separate copy"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Modifying a copy won't affect `a`, whereas modifying a slice view mutates `a` in place.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0630cb07de306b35083060ee538c4cd7924c51c5293777fd6d28af5c126fe710",
+    "is_active": true
+  },
+  {
+    "id": "numpy-keepdims-hard-002",
+    "version": 1,
+    "skill": "NumPy",
+    "skill_normalized": "numpy",
+    "secondary_skills": [],
+    "topic": "Keepdims",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is passing `keepdims=True` to `a.sum(axis=1, keepdims=True)` useful when normalizing rows (`a / row_sums`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It preserves shape `(m, 1)` so broadcasting divides each row cleanly instead of failing or broadcasting along the wrong axis on square matrices"
+      },
+      {
+        "id": "b",
+        "text": "It increases float precision to 128-bit"
+      },
+      {
+        "id": "c",
+        "text": "It converts sums to integers"
+      },
+      {
+        "id": "d",
+        "text": "It skips negative numbers"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "On a square `(4, 4)` array, omitting `keepdims=True` yields shape `(4,)` which silently broadcasts across *columns* instead of rows!",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0b4baa01bc761f650661dde07ebf1b453acb678d0f7c643de2dcda51e915a434",
+    "is_active": true
+  },
+  {
+    "id": "numpy-float-overflow-hard-002",
+    "version": 1,
+    "skill": "NumPy",
+    "skill_normalized": "numpy",
+    "secondary_skills": [],
+    "topic": "Float Overflow",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When computing softmax on large logits `[1000, 1001, 1002]`, why do implementations subtract `np.max(x)` before `np.exp(x)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To turn softmax into argmax"
+      },
+      {
+        "id": "b",
+        "text": "To avoid `exp(1000) = inf` overflow while keeping exact mathematical equivalence because the constant cancels in numerator and denominator"
+      },
+      {
+        "id": "c",
+        "text": "To remove negative outputs"
+      },
+      {
+        "id": "d",
+        "text": "To lower array memory by half"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "The log-sum-exp shift trick is fundamental for numerically stable deep learning math.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0cabde22455139811ec9a3ac33ef8c6f71490fe324050dfdf37566944db13a96",
+    "is_active": true
+  },
+  {
+    "id": "numpy-einsum-hard-002",
+    "version": 1,
+    "skill": "NumPy",
+    "skill_normalized": "numpy",
+    "secondary_skills": [],
+    "topic": "Einsum",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `np.einsum('ij,jk->ik', A, B)` compute?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Element-wise product of `A` and `B`"
+      },
+      {
+        "id": "b",
+        "text": "Outer product"
+      },
+      {
+        "id": "c",
+        "text": "Standard matrix multiplication of `A` and `B`"
+      },
+      {
+        "id": "d",
+        "text": "Trace of `A + B`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`einsum` expresses arbitrary tensor contractions concisely and unambiguously, especially in multi-head attention.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "51b869695dbcaf36b7eb6387dc2cfa6c35c2f4cfd0e28299f5a9350f58e83ae3",
+    "is_active": true
+  },
+  {
+    "id": "numpy-strides-hard-002",
+    "version": 1,
+    "skill": "NumPy",
+    "skill_normalized": "numpy",
+    "secondary_skills": [],
+    "topic": "Strides",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does `np.ascontiguousarray(arr)` matter before passing a transposed or sliced NumPy array to certain C/CUDA extensions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "NumPy forbids transposing arrays over 1MB"
+      },
+      {
+        "id": "b",
+        "text": "Transposing deletes array metadata"
+      },
+      {
+        "id": "c",
+        "text": "C extensions cannot read floats"
+      },
+      {
+        "id": "d",
+        "text": "Transposed views have non-contiguous memory strides; many low-level C APIs expect packed C-contiguous buffers for speed or correctness"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Checking `.flags['C_CONTIGUOUS']` prevents subtle stride bugs and restores sequential cache-friendly memory access.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0fb2f827b574db3a5d79bbdb6c9d3d1763720f6b6ea91bcf028761b0d81bdeb9",
+    "is_active": true
+  }
+]

@@ -1,0 +1,2822 @@
+[
+  {
+    "id": "sql-queries-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Queries",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which SQL clause filters rows *before* grouping with `GROUP BY`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DISTINCT"
+      },
+      {
+        "id": "b",
+        "text": "HAVING"
+      },
+      {
+        "id": "c",
+        "text": "WHERE"
+      },
+      {
+        "id": "d",
+        "text": "ORDER BY"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "WHERE filters individual rows before aggregation, whereas HAVING filters aggregated groups.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a380e9ca2865cde2118e4c5f18f07c48388d62a2862596214b1955f61f2d57e2",
+    "is_active": true
+  },
+  {
+    "id": "sql-joins-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Joins",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does a `LEFT JOIN` return when a row in the left table has no matching row in the right table?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The left row is excluded"
+      },
+      {
+        "id": "b",
+        "text": "The left row is included with NULL values for the right table columns"
+      },
+      {
+        "id": "c",
+        "text": "An error is raised"
+      },
+      {
+        "id": "d",
+        "text": "A duplicate of the previous row is returned"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "LEFT OUTER JOIN preserves all rows from the left table and fills unmatched right-side columns with NULL.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ef2d45bbac0d9d68449f336eba09f8e2fe637432a3ac6a8ebeaf0729a79e0161",
+    "is_active": true
+  },
+  {
+    "id": "sql-aggregations-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Aggregations",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between `COUNT(*)` and `COUNT(email)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "COUNT(*) counts all rows including NULLs, whereas COUNT(email) counts only non-NULL email values"
+      },
+      {
+        "id": "b",
+        "text": "COUNT(email) automatically counts distinct emails"
+      },
+      {
+        "id": "c",
+        "text": "There is no difference"
+      },
+      {
+        "id": "d",
+        "text": "COUNT(*) counts only NULL rows"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "COUNT(column) ignores NULL values in that column, while COUNT(*) counts every row.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "18ef746b5b223b45e1f06bb90be07329e19fa5697dfe030f44f33cee568f9517",
+    "is_active": true
+  },
+  {
+    "id": "sql-ddl-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "DDL",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which constraint uniquely identifies each row in a table and disallows NULL values?",
+    "options": [
+      {
+        "id": "a",
+        "text": "PRIMARY KEY"
+      },
+      {
+        "id": "b",
+        "text": "DEFAULT"
+      },
+      {
+        "id": "c",
+        "text": "FOREIGN KEY"
+      },
+      {
+        "id": "d",
+        "text": "CHECK"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A PRIMARY KEY enforces both uniqueness and NOT NULL for its column(s).",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ec489255f6e2008bcffe81646c4c2e35e20b3bc34699eb1e117060c736b3cc34",
+    "is_active": true
+  },
+  {
+    "id": "sql-transactions-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Transactions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which ACID property ensures that a committed transaction persists even after a power failure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Durability"
+      },
+      {
+        "id": "b",
+        "text": "Atomicity"
+      },
+      {
+        "id": "c",
+        "text": "Consistency"
+      },
+      {
+        "id": "d",
+        "text": "Isolation"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Durability guarantees committed changes survive system crashes, typically via write-ahead logging.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "6820aee05d934df7348fee7ccb2e36b434b28e048c64bc0842d1d127e06e6073",
+    "is_active": true
+  },
+  {
+    "id": "sql-window-functions-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Window Functions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `DENSE_RANK()` differ from `RANK()` when two rows tie for 1st place?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DENSE_RANK assigns 1, 1, 2 while RANK assigns 1, 1, 3"
+      },
+      {
+        "id": "b",
+        "text": "RANK assigns 1, 1, 2 while DENSE_RANK assigns 1, 1, 3"
+      },
+      {
+        "id": "c",
+        "text": "DENSE_RANK ignores ties"
+      },
+      {
+        "id": "d",
+        "text": "RANK cannot be used with ORDER BY"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "RANK leaves gaps after ties (1, 1, 3), whereas DENSE_RANK assigns consecutive ranks without gaps (1, 1, 2).",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "915b2a520e0c91348a3a841b8d63b172d5487d4ddd0feecc223e6497f5839b0b",
+    "is_active": true
+  },
+  {
+    "id": "sql-null-logic-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "NULL Logic",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why does `SELECT * FROM users WHERE deleted_at != '2026-01-01'` omit rows where `deleted_at` is NULL?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Comparisons with NULL evaluate to UNKNOWN, which WHERE filters out"
+      },
+      {
+        "id": "b",
+        "text": "!= only works on integers"
+      },
+      {
+        "id": "c",
+        "text": "NULL is treated as equal to any string"
+      },
+      {
+        "id": "d",
+        "text": "SQL ignores NULL in SELECT lists"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "SQL uses three-valued logic (TRUE, FALSE, UNKNOWN). Rows pass WHERE only when the predicate evaluates to TRUE.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "8f1632670d74e673a5e7852562a6469b72d2b9100260b0c4e553f195ffc3912f",
+    "is_active": true
+  },
+  {
+    "id": "sql-set-operations-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Set Operations",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the key difference between `UNION` and `UNION ALL`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "UNION requires different column counts"
+      },
+      {
+        "id": "b",
+        "text": "UNION ALL only works on indexed columns"
+      },
+      {
+        "id": "c",
+        "text": "UNION ALL sorts the output automatically"
+      },
+      {
+        "id": "d",
+        "text": "UNION removes duplicate rows, whereas UNION ALL keeps all rows including duplicates"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "UNION performs deduplication (often adding sort/hash overhead), while UNION ALL concatenates results directly.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "b94d72e2d78a4dd658686dab4373dfd63145034814f062547ecae7ec9d3db84e",
+    "is_active": true
+  },
+  {
+    "id": "sql-indexes-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Indexes",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "With a composite B-tree index on `(country, city)`, which filter is least likely to benefit from an index range scan?",
+    "options": [
+      {
+        "id": "a",
+        "text": "WHERE country = 'IN' ORDER BY city"
+      },
+      {
+        "id": "b",
+        "text": "WHERE country = 'IN' AND city = 'Hyderabad'"
+      },
+      {
+        "id": "c",
+        "text": "WHERE country = 'IN'"
+      },
+      {
+        "id": "d",
+        "text": "WHERE city = 'Hyderabad'"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Due to the leftmost-prefix rule, a B-tree index on (country, city) is generally ineffective for filtering solely on the trailing column city.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "bc84861785e87fe67d1fb79ba298a8c2f88e1e19ddccda224411e24f2aa4f8f8",
+    "is_active": true
+  },
+  {
+    "id": "sql-isolation-levels-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Isolation Levels",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which isolation anomaly occurs when re-running the same range query inside a transaction sees newly inserted rows committed by another transaction?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dirty read"
+      },
+      {
+        "id": "b",
+        "text": "Lost update"
+      },
+      {
+        "id": "c",
+        "text": "Phantom read"
+      },
+      {
+        "id": "d",
+        "text": "Write skew only"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "A phantom read happens when a concurrent committed insert/delete changes the set of rows matching a query's predicate.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "650bd6c1576f7ffd52ff09d4c33341887997a8a242f2e878241609cc876907c8",
+    "is_active": true
+  },
+  {
+    "id": "sql-ctes-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "CTEs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When writing a recursive CTE in SQL, what separates the base (anchor) query from the recursive member?",
+    "options": [
+      {
+        "id": "a",
+        "text": "UNION ALL (or UNION)"
+      },
+      {
+        "id": "b",
+        "text": "CROSS JOIN"
+      },
+      {
+        "id": "c",
+        "text": "HAVING"
+      },
+      {
+        "id": "d",
+        "text": "INTERSECT"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Standard SQL recursive CTEs combine the anchor query and the recursive reference using UNION ALL or UNION.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "43c8dd993c811aa072ecb27dec5b4e408dc6bf87e72f80a5ab14f98906629cd5",
+    "is_active": true
+  },
+  {
+    "id": "sql-query-tuning-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Query Tuning",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can wrapping an indexed column in a function like `WHERE LOWER(email) = 'a@b.com'` prevent index usage?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Functions automatically trigger table locks"
+      },
+      {
+        "id": "b",
+        "text": "Email columns cannot be indexed"
+      },
+      {
+        "id": "c",
+        "text": "LOWER() is prohibited in WHERE clauses"
+      },
+      {
+        "id": "d",
+        "text": "A standard B-tree index stores raw column values, not the function output, unless an expression index exists"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Unless a functional/expression index matches LOWER(email), the planner usually cannot look up transformed values in the raw B-tree index.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "96223b2fec9af8ab2f09aed2f434b8c8d5274de91d848a576e806d0037859803",
+    "is_active": true
+  },
+  {
+    "id": "sql-distinct-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Queries",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which SQL keyword eliminates duplicate rows from a query's result set?",
+    "options": [
+      {
+        "id": "a",
+        "text": "GROUP"
+      },
+      {
+        "id": "b",
+        "text": "DISTINCT"
+      },
+      {
+        "id": "c",
+        "text": "FILTER"
+      },
+      {
+        "id": "d",
+        "text": "UNIQUE"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "SELECT DISTINCT returns only unique combinations of the selected columns.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d2c00fd282f58d09047c4c38d74c35e27ef804711749614825cf1a678d37cb0a",
+    "is_active": true
+  },
+  {
+    "id": "sql-order-by-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Queries",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the default sort direction of `ORDER BY salary` in SQL?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Insertion order"
+      },
+      {
+        "id": "b",
+        "text": "Ascending (ASC)"
+      },
+      {
+        "id": "c",
+        "text": "Descending (DESC)"
+      },
+      {
+        "id": "d",
+        "text": "Random order"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "SQL sorts rows in ascending order unless DESC is explicitly specified.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1d095f0fa9a56419b6df25681d2808ce71dd11eff52a3bbcf53cd8cfc0ed3635",
+    "is_active": true
+  },
+  {
+    "id": "sql-having-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Aggregations",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which SQL clause filters groups *after* `GROUP BY` aggregation has been performed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "LIMIT"
+      },
+      {
+        "id": "b",
+        "text": "ORDER BY"
+      },
+      {
+        "id": "c",
+        "text": "HAVING"
+      },
+      {
+        "id": "d",
+        "text": "WHERE"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "HAVING filters grouped results based on aggregate conditions such as COUNT(*) > 5.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "839a600548f691475e9ba3e57a39278678ca44b844049433f2cff438ed6e2212",
+    "is_active": true
+  },
+  {
+    "id": "sql-inner-join-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Joins",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which rows does an `INNER JOIN` return between table A and table B?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All rows from table A regardless of matches"
+      },
+      {
+        "id": "b",
+        "text": "Only rows where the join condition matches in both tables"
+      },
+      {
+        "id": "c",
+        "text": "All rows from both tables with NULLs"
+      },
+      {
+        "id": "d",
+        "text": "Only unmatched rows from table B"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "INNER JOIN keeps strictly matching pairs from both input tables.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7d2caed3f45954f5385cf2cb6ba62fc41216cff8dd355b1728764c6573a938f3",
+    "is_active": true
+  },
+  {
+    "id": "sql-like-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Filtering",
+    "difficulty": "easy",
+    "category": "query_interpretation",
+    "question_type": "single_choice",
+    "question": "In standard SQL, what does the `%` wildcard represent in `WHERE name LIKE 'A%'`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only uppercase letters"
+      },
+      {
+        "id": "b",
+        "text": "A single digit"
+      },
+      {
+        "id": "c",
+        "text": "Zero or more characters"
+      },
+      {
+        "id": "d",
+        "text": "Exactly one character"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`%` matches any sequence of zero or more characters; `_` matches exactly one character.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f46575577e0f250e7697d2562e72d30ed31fb03eb2237d5ce6d7c86b2edd696d",
+    "is_active": true
+  },
+  {
+    "id": "sql-between-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Filtering",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In SQL, is `WHERE age BETWEEN 18 AND 25` inclusive of the endpoints 18 and 25?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It excludes 18 but includes 25"
+      },
+      {
+        "id": "b",
+        "text": "No, it excludes both 18 and 25"
+      },
+      {
+        "id": "c",
+        "text": "It includes 18 but excludes 25"
+      },
+      {
+        "id": "d",
+        "text": "Yes, it includes both 18 and 25"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "BETWEEN is equivalent to `age >= 18 AND age <= 25`.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e9fec5eb6fe37255983b2b997763bede186d22e0c51f59c6b9e95f0dd42a31f2",
+    "is_active": true
+  },
+  {
+    "id": "sql-insert-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "DML",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which SQL statement adds new rows into an existing table?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CREATE ROW"
+      },
+      {
+        "id": "b",
+        "text": "INSERT INTO"
+      },
+      {
+        "id": "c",
+        "text": "UPDATE"
+      },
+      {
+        "id": "d",
+        "text": "ALTER TABLE"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "INSERT INTO inserts data rows; ALTER TABLE changes table schema.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ee4202f3c894374f7455594755bddadb224d28c54ae52deff97321df7a385230",
+    "is_active": true
+  },
+  {
+    "id": "sql-delete-vs-drop-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "DDL vs DML",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between `DELETE FROM orders;` and `DROP TABLE orders;`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DELETE removes the table permanently from the schema"
+      },
+      {
+        "id": "b",
+        "text": "DROP removes only duplicate rows"
+      },
+      {
+        "id": "c",
+        "text": "DELETE removes rows while keeping the table schema; DROP removes the entire table definition and its data"
+      },
+      {
+        "id": "d",
+        "text": "They perform the exact same operation"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "DELETE is DML (row-level removal), whereas DROP is DDL (removes the table object).",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9ae81de55e7d3e5b78667ed2b24aa6db6aa0ef792ff56b0abefb3dcf8bebc53e",
+    "is_active": true
+  },
+  {
+    "id": "sql-foreign-key-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Constraints",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary purpose of a `FOREIGN KEY` constraint?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To encrypt sensitive columns automatically"
+      },
+      {
+        "id": "b",
+        "text": "To speed up full table scans without indexes"
+      },
+      {
+        "id": "c",
+        "text": "To sort rows alphabetically on insert"
+      },
+      {
+        "id": "d",
+        "text": "To enforce referential integrity between a child column and a parent table's primary/unique key"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Foreign keys prevent orphaned references to non-existent parent records.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a4505bbb5e191f4c44913b2415326db47628d8769f68553ab3cc86671875fb07",
+    "is_active": true
+  },
+  {
+    "id": "sql-coalesce-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Functions",
+    "difficulty": "easy",
+    "category": "query_interpretation",
+    "question_type": "single_choice",
+    "question": "What does `COALESCE(NULL, NULL, 'N/A', 'Other')` return in SQL?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An error"
+      },
+      {
+        "id": "b",
+        "text": "'N/A'"
+      },
+      {
+        "id": "c",
+        "text": "'Other'"
+      },
+      {
+        "id": "d",
+        "text": "NULL"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "COALESCE evaluates arguments left to right and returns the first non-NULL value.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "44b9420a4b0b489848446f0b92af0fde175da9de181f3919489fb1f0adf2f6d1",
+    "is_active": true
+  },
+  {
+    "id": "sql-is-null-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "NULL Logic",
+    "difficulty": "easy",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Which condition correctly selects rows where `phone` has no value (is NULL)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "WHERE phone != ''"
+      },
+      {
+        "id": "b",
+        "text": "WHERE phone = NULL"
+      },
+      {
+        "id": "c",
+        "text": "WHERE phone IS NULL"
+      },
+      {
+        "id": "d",
+        "text": "WHERE phone == NULL"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "SQL requires IS NULL / IS NOT NULL because `= NULL` evaluates to UNKNOWN.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d3be5299eea7b1ea6250c24fa8bd55ab745fbcbe58981d7ba13dd6919ca3855e",
+    "is_active": true
+  },
+  {
+    "id": "sql-avg-null-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Aggregations",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `AVG(score)` handle NULL values in the `score` column?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It treats NULL as zero"
+      },
+      {
+        "id": "b",
+        "text": "It returns NULL for the whole query"
+      },
+      {
+        "id": "c",
+        "text": "It raises a division-by-zero error"
+      },
+      {
+        "id": "d",
+        "text": "It ignores NULL values and averages only the non-NULL entries"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Standard SQL aggregate functions like AVG, SUM, MIN, and MAX skip NULLs.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "efc2bddc3dce0868e92e862e342def383df68646b644bca191f9ec7b55536550",
+    "is_active": true
+  },
+  {
+    "id": "sql-alias-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Queries",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which keyword assigns a temporary readable name to a column or table in a SQL query?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AS"
+      },
+      {
+        "id": "b",
+        "text": "RENAME"
+      },
+      {
+        "id": "c",
+        "text": "NAME"
+      },
+      {
+        "id": "d",
+        "text": "ALIAS"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`AS` defines column or table aliases within the scope of a query.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a1b271b4ed2efe05cf4defbd944e2fe99f5c4414ce71cd8804de25ba453c365a",
+    "is_active": true
+  },
+  {
+    "id": "sql-update-where-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "DML",
+    "difficulty": "easy",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What happens if you run `UPDATE users SET active = false;` without a `WHERE` clause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SQL rejects the statement as a syntax error"
+      },
+      {
+        "id": "b",
+        "text": "Every row in the users table is updated to active = false"
+      },
+      {
+        "id": "c",
+        "text": "No rows are changed"
+      },
+      {
+        "id": "d",
+        "text": "Only the first row is updated"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Omitting WHERE in UPDATE or DELETE applies the change to all rows in the table.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e72c9e6022955c12ccf3484d591e01223263b5d939d9f76dd4d633afd3383dc3",
+    "is_active": true
+  },
+  {
+    "id": "sql-limit-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Queries",
+    "difficulty": "easy",
+    "category": "query_interpretation",
+    "question_type": "single_choice",
+    "question": "In PostgreSQL/MySQL, what does `SELECT * FROM products ORDER BY price DESC LIMIT 5;` return?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The first 5 rows in storage order"
+      },
+      {
+        "id": "b",
+        "text": "The 5 cheapest products"
+      },
+      {
+        "id": "c",
+        "text": "The 5 most expensive products"
+      },
+      {
+        "id": "d",
+        "text": "All products priced above 5"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Sorting DESC places highest prices first; LIMIT 5 keeps the top 5 rows.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5f790ea8b23088876a1c7280f38286400b5617a2cd2adf37742f6d433b8bbd5e",
+    "is_active": true
+  },
+  {
+    "id": "sql-check-easy-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Constraints",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which SQL constraint ensures that values inserted into a `salary` column are strictly greater than 0?",
+    "options": [
+      {
+        "id": "a",
+        "text": "PRIMARY KEY (salary)"
+      },
+      {
+        "id": "b",
+        "text": "DEFAULT (salary)"
+      },
+      {
+        "id": "c",
+        "text": "UNIQUE (salary)"
+      },
+      {
+        "id": "d",
+        "text": "CHECK (salary > 0)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "CHECK enforces a boolean predicate on every inserted or updated row.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a9a7cd23ec88df75940153857915b873e9db4c7e10b790040ef73f07a9cc829e",
+    "is_active": true
+  },
+  {
+    "id": "sql-logical-order-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Queries",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In what logical order does SQL evaluate these query clauses?",
+    "options": [
+      {
+        "id": "a",
+        "text": "FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY"
+      },
+      {
+        "id": "b",
+        "text": "SELECT -> FROM -> WHERE -> GROUP BY -> HAVING -> ORDER BY"
+      },
+      {
+        "id": "c",
+        "text": "FROM -> SELECT -> WHERE -> ORDER BY -> GROUP BY -> HAVING"
+      },
+      {
+        "id": "d",
+        "text": "WHERE -> FROM -> GROUP BY -> SELECT -> HAVING -> ORDER BY"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Understanding logical execution order explains why column aliases from SELECT cannot be referenced in WHERE.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "05b289e66afacf2a374d5912214de49330f08561a16a7f221ae0f214cbdbd876",
+    "is_active": true
+  },
+  {
+    "id": "sql-alias-where-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Queries",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why does `SELECT price * qty AS total FROM items WHERE total > 100;` fail in standard SQL?",
+    "options": [
+      {
+        "id": "a",
+        "text": "WHERE only accepts string comparisons"
+      },
+      {
+        "id": "b",
+        "text": "WHERE is logically evaluated before SELECT, so the alias `total` is not yet defined"
+      },
+      {
+        "id": "c",
+        "text": "AS cannot be used inside SELECT"
+      },
+      {
+        "id": "d",
+        "text": "Aliases cannot be used with numeric expressions"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Repeat the expression in WHERE or wrap the SELECT inside a CTE/subquery.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a47c4249616647201823956bf636bfc06d35515b07bd5ba72c5532fd7cefd6a5",
+    "is_active": true
+  },
+  {
+    "id": "sql-left-join-where-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Joins",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What happens when you `LEFT JOIN orders o ON u.id = o.user_id` and then add `WHERE o.status = 'paid'`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It keeps unmatched users with NULL status"
+      },
+      {
+        "id": "b",
+        "text": "It raises a syntax error"
+      },
+      {
+        "id": "c",
+        "text": "It effectively turns the LEFT JOIN into an INNER JOIN because unmatched rows have NULL o.status and are filtered out by WHERE"
+      },
+      {
+        "id": "d",
+        "text": "It duplicates every user row"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Place right-table filter predicates inside the ON clause to preserve unmatched left rows.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9b340c9d45806fa8a7480e5479cbad43f56211f1ddaa7a974a9a5ed7045ca905",
+    "is_active": true
+  },
+  {
+    "id": "sql-anti-join-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Joins",
+    "difficulty": "medium",
+    "category": "query_interpretation",
+    "question_type": "single_choice",
+    "question": "Which pattern finds all customers who have NEVER placed an order?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CROSS JOIN orders"
+      },
+      {
+        "id": "b",
+        "text": "INNER JOIN orders o ON c.id = o.customer_id"
+      },
+      {
+        "id": "c",
+        "text": "SELECT DISTINCT customer_id FROM orders"
+      },
+      {
+        "id": "d",
+        "text": "LEFT JOIN orders o ON c.id = o.customer_id WHERE o.id IS NULL (or NOT EXISTS)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "An anti-join filters for unmatched left-side rows where the joined key is NULL.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "515d23e69b5e059fa9f8f46bc2f57d5fa7818d9f8705589c537a42ea16d03d75",
+    "is_active": true
+  },
+  {
+    "id": "sql-not-in-null-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "NULL Logic",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why can `WHERE id NOT IN (SELECT user_id FROM banned)` unexpectedly return zero rows?",
+    "options": [
+      {
+        "id": "a",
+        "text": "If the subquery returns even one NULL value, every comparison yields UNKNOWN so no rows pass"
+      },
+      {
+        "id": "b",
+        "text": "Subqueries cannot be used with WHERE"
+      },
+      {
+        "id": "c",
+        "text": "NOT IN only works on constant lists"
+      },
+      {
+        "id": "d",
+        "text": "It sorts the table alphabetically first"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Prefer `NOT EXISTS` or filter `WHERE user_id IS NOT NULL` inside the subquery.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4448f8d87f5dfe85abf532e2512f038cbb40fa45b0b6935cc8dae230ec82f2a2",
+    "is_active": true
+  },
+  {
+    "id": "sql-row-number-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Window Functions",
+    "difficulty": "medium",
+    "category": "query_interpretation",
+    "question_type": "single_choice",
+    "question": "How do you retrieve the single most recent order per customer without collapsing rows using `GROUP BY`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use GROUP BY created_at"
+      },
+      {
+        "id": "b",
+        "text": "Use ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY created_at DESC) and filter rn = 1"
+      },
+      {
+        "id": "c",
+        "text": "Use CROSS JOIN orders"
+      },
+      {
+        "id": "d",
+        "text": "Use SUM() OVER ()"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Window functions rank rows within each customer partition while retaining all order columns.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "884ddb54fdc739a47797b549fa1d009725361cc6b2468f9a98db519d7dec670c",
+    "is_active": true
+  },
+  {
+    "id": "sql-lag-lead-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Window Functions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which window function accesses a column's value from the *previous* row in the same ordered partition without a self-join?",
+    "options": [
+      {
+        "id": "a",
+        "text": "FIRST_VALUE()"
+      },
+      {
+        "id": "b",
+        "text": "LEAD()"
+      },
+      {
+        "id": "c",
+        "text": "LAG()"
+      },
+      {
+        "id": "d",
+        "text": "NTILE()"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "LAG() looks backward by N rows; LEAD() looks forward by N rows.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3be9efbb29b02b5febc68321679ccd3fb76e699809e9813740e7a0ed1bf05d63",
+    "is_active": true
+  },
+  {
+    "id": "sql-case-when-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Aggregations",
+    "difficulty": "medium",
+    "category": "query_interpretation",
+    "question_type": "single_choice",
+    "question": "What does `SUM(CASE WHEN status = 'paid' THEN amount ELSE 0 END)` compute inside a `GROUP BY month` query?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Count of all orders regardless of status"
+      },
+      {
+        "id": "b",
+        "text": "Average order value across all months"
+      },
+      {
+        "id": "c",
+        "text": "Only months with zero paid orders"
+      },
+      {
+        "id": "d",
+        "text": "Total revenue from paid orders for each month"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Conditional aggregation sums values matching a predicate within a single table scan.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2d5ad70005bc839e035cb81a2ab4b40e44bec89bb8b8e967122f134baf1f95a1",
+    "is_active": true
+  },
+  {
+    "id": "sql-self-join-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Joins",
+    "difficulty": "medium",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "An `employees` table has `(id, name, manager_id)` where `manager_id` references `employees.id`. How do you display each employee alongside their manager's name?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Join employees to itself using distinct aliases (e.g., e LEFT JOIN employees m ON e.manager_id = m.id)"
+      },
+      {
+        "id": "b",
+        "text": "Create a separate foreign table automatically"
+      },
+      {
+        "id": "c",
+        "text": "Use GROUP BY manager_id"
+      },
+      {
+        "id": "d",
+        "text": "Use UNION ALL on employees"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Self-joins model hierarchical relationships stored within a single table.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9114dfd00c404793034275d5ba7831e0774e121b34a87a182995c3c5fbafed89",
+    "is_active": true
+  },
+  {
+    "id": "sql-normalization-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Schema Design",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary goal of normalizing a relational schema to Third Normal Form (3NF)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Store comma-separated lists inside single columns"
+      },
+      {
+        "id": "b",
+        "text": "Reduce data redundancy and prevent insert/update/delete anomalies by removing transitive dependencies on non-key attributes"
+      },
+      {
+        "id": "c",
+        "text": "Eliminate all primary keys"
+      },
+      {
+        "id": "d",
+        "text": "Denormalize everything into one wide table for OLAP"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "3NF ensures every non-key attribute depends on the key, the whole key, and nothing but the key.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3a8210a22653cd37bc45d78618b1321ecd220e3510aa42969bca0157d6507501",
+    "is_active": true
+  },
+  {
+    "id": "sql-exists-vs-in-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Subqueries",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a key difference between `EXISTS (subquery)` and `IN (subquery)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "IN cannot correlate with the outer query"
+      },
+      {
+        "id": "b",
+        "text": "EXISTS requires selecting all columns"
+      },
+      {
+        "id": "c",
+        "text": "EXISTS short-circuits on the first matching row and is safe with NULLs, whereas NOT IN breaks if NULL is present"
+      },
+      {
+        "id": "d",
+        "text": "EXISTS returns row counts instead of boolean"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "EXISTS checks only for row presence rather than materializing/comparing values.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "48a5bd5c772423fc101d6f22cdbe2df7683af5051f76c1b78a0297349dd1efa4",
+    "is_active": true
+  },
+  {
+    "id": "sql-count-distinct-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Aggregations",
+    "difficulty": "medium",
+    "category": "query_interpretation",
+    "question_type": "single_choice",
+    "question": "How does `COUNT(DISTINCT customer_id)` behave when a customer places 4 orders?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It excludes that customer entirely"
+      },
+      {
+        "id": "b",
+        "text": "It returns 4"
+      },
+      {
+        "id": "c",
+        "text": "It multiplies the count by 4"
+      },
+      {
+        "id": "d",
+        "text": "It counts that customer once instead of 4 times"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "COUNT(DISTINCT col) counts unique non-NULL values.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f593c3ffb4b3c1f283ff86fdef946ac584610bb35d584bbb441f816ef3c7a146",
+    "is_active": true
+  },
+  {
+    "id": "sql-cross-join-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Joins",
+    "difficulty": "medium",
+    "category": "query_interpretation",
+    "question_type": "single_choice",
+    "question": "If table A has 10 rows and table B has 5 rows, how many rows does `A CROSS JOIN B` produce?",
+    "options": [
+      {
+        "id": "a",
+        "text": "50"
+      },
+      {
+        "id": "b",
+        "text": "5"
+      },
+      {
+        "id": "c",
+        "text": "15"
+      },
+      {
+        "id": "d",
+        "text": "10"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A CROSS JOIN produces the Cartesian product of both tables (10 * 5 = 50 rows).",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "431a748ee69f8ef6587523baac0aab500cd56e52b38f373fa6298e9961ed482c",
+    "is_active": true
+  },
+  {
+    "id": "sql-truncate-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "DDL vs DML",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `TRUNCATE TABLE logs` typically much faster than `DELETE FROM logs` on a large table?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DELETE always rebuilds the entire database"
+      },
+      {
+        "id": "b",
+        "text": "TRUNCATE deallocates data pages minimally logged without scanning or firing per-row DELETE triggers"
+      },
+      {
+        "id": "c",
+        "text": "TRUNCATE compresses rows into JSON"
+      },
+      {
+        "id": "d",
+        "text": "TRUNCATE deletes only half the rows"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "TRUNCATE resets table storage in bulk rather than removing rows one by one.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9c61dd9d5ce85a26b427eeb42953870018c0d1d17aab7189e8ff2bdc727986af",
+    "is_active": true
+  },
+  {
+    "id": "sql-group-by-error-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Aggregations",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why does `SELECT department, name, AVG(salary) FROM employees GROUP BY department;` fail in strict SQL?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SELECT cannot contain 3 items"
+      },
+      {
+        "id": "b",
+        "text": "GROUP BY must list every numeric column"
+      },
+      {
+        "id": "c",
+        "text": "`name` is neither aggregated nor listed in the GROUP BY clause, so its value per department is ambiguous"
+      },
+      {
+        "id": "d",
+        "text": "AVG() cannot be used with strings"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Every selected non-aggregate expression must be functionally dependent on or included in GROUP BY.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9d8833b0827c2eab8a5c7f3dcb158c953df0520e20174f49f9c12dc4b2abc197",
+    "is_active": true
+  },
+  {
+    "id": "sql-savepoint-medium-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Transactions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `SAVEPOINT sp1` allow you to do inside an active SQL transaction?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bypass foreign key constraints"
+      },
+      {
+        "id": "b",
+        "text": "Automatically commit all pending changes to disk"
+      },
+      {
+        "id": "c",
+        "text": "Run a transaction across two disconnected databases"
+      },
+      {
+        "id": "d",
+        "text": "Roll back part of the transaction to `sp1` without aborting earlier committed work in the same transaction"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Savepoints enable partial rollback inside complex multi-step transactions.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2095dd499e30c0bf211aa75bd273c2ac8111eb02163eda5a4bae1bcb7e22142e",
+    "is_active": true
+  },
+  {
+    "id": "sql-covering-index-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Indexes",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a *covering index* (enabling an Index-Only Scan)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An index that contains all columns needed by the query, avoiding extra lookups to the main table heap"
+      },
+      {
+        "id": "b",
+        "text": "An index that encrypts column data"
+      },
+      {
+        "id": "c",
+        "text": "A full-text index across all tables"
+      },
+      {
+        "id": "d",
+        "text": "A unique index on the primary key only"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Covering indexes (e.g., via INCLUDE columns in PostgreSQL) satisfy queries purely from index pages.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dfb6bcacaf7ee21b71c5af8d9bd8a690c36f8741b4c84146d2d48ed2a0e93d56",
+    "is_active": true
+  },
+  {
+    "id": "sql-mvcc-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Internals",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does MVCC (Multi-Version Concurrency Control) allow readers and writers to operate with minimal blocking?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It locks the entire database on every SELECT"
+      },
+      {
+        "id": "b",
+        "text": "Writers create new row versions rather than overwriting in place, while readers view a consistent snapshot of committed versions"
+      },
+      {
+        "id": "c",
+        "text": "It stores all writes only in client cookies"
+      },
+      {
+        "id": "d",
+        "text": "It disables transaction rollbacks"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "PostgreSQL and InnoDB use MVCC so readers never block writers and writers never block readers.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8dd34f0ea6f6a17ffcfa0bea9d78f3a10377b28383e70f7dcdbc824e148f65ce",
+    "is_active": true
+  },
+  {
+    "id": "sql-deadlock-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Transactions",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Transaction T1 locks row A then waits for row B; Transaction T2 locks row B then waits for row A. What occurs and how do you prevent it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A lost update; prevent it by dropping indexes"
+      },
+      {
+        "id": "b",
+        "text": "A dirty read; prevent it with ORDER BY"
+      },
+      {
+        "id": "c",
+        "text": "A deadlock; prevent it by acquiring locks in a consistent deterministic order across all transactions"
+      },
+      {
+        "id": "d",
+        "text": "A phantom read; prevent it with UNION ALL"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Consistent lock ordering eliminates circular wait conditions that cause deadlocks.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9bbe7fab96d8de0cbe5e0236b75eeb95847e52bc00cd3f3d5b35431ea15444e9",
+    "is_active": true
+  },
+  {
+    "id": "sql-write-skew-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Isolation Levels",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which anomaly occurs under Snapshot Isolation when two concurrent transactions read overlapping data, make disjoint updates based on what they read, and violate a shared invariant?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Non-repeatable read only"
+      },
+      {
+        "id": "b",
+        "text": "Dirty read"
+      },
+      {
+        "id": "c",
+        "text": "Phantom read only"
+      },
+      {
+        "id": "d",
+        "text": "Write skew (prevented by Serializable isolation or explicit row locking)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Write skew is a classic anomaly that Snapshot Isolation alone does not prevent without Serializable or SELECT ... FOR UPDATE.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2b813c4d2dfaace76f20748c3e4ac409cc2544a6597ca60ecc5c1a0ee78dae5c",
+    "is_active": true
+  },
+  {
+    "id": "sql-select-for-update-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "Two concurrent workers check `balance >= 100` and deduct 100 in separate transactions. Which clause prevents double-spending under Read Committed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SELECT balance FROM accounts WHERE id = $1 FOR UPDATE"
+      },
+      {
+        "id": "b",
+        "text": "ORDER BY balance DESC"
+      },
+      {
+        "id": "c",
+        "text": "SELECT balance FROM accounts LIMIT 1"
+      },
+      {
+        "id": "d",
+        "text": "SELECT DISTINCT balance FROM accounts"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "FOR UPDATE acquires a row-level exclusive lock until the transaction commits or rolls back.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6b6bfe19df539f6934f1ced94b821a9bffd9a65c82558267f285ea5898ce3624",
+    "is_active": true
+  },
+  {
+    "id": "sql-window-frame-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Window Functions",
+    "difficulty": "hard",
+    "category": "query_interpretation",
+    "question_type": "single_choice",
+    "question": "What does `ROWS BETWEEN 2 PRECEDING AND CURRENT ROW` specify inside an `OVER (...)` clause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All rows from the start of the table to the end"
+      },
+      {
+        "id": "b",
+        "text": "A sliding 3-row window frame consisting of the current row and the two rows immediately before it"
+      },
+      {
+        "id": "c",
+        "text": "Only the 2 rows after the current row"
+      },
+      {
+        "id": "d",
+        "text": "A fixed partition of 2 rows total"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Explicit ROWS/RANGE frames define rolling averages and moving sums cleanly.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c1ef084be206abbbde038a35d14086218ee9ebabc53ed88871ef526463efbc37",
+    "is_active": true
+  },
+  {
+    "id": "sql-join-algos-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Query Execution",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When joining two large unsorted tables without helpful indexes on an equality predicate, which join strategy do optimizers typically favor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cartesian cross product"
+      },
+      {
+        "id": "b",
+        "text": "Nested loop join without index"
+      },
+      {
+        "id": "c",
+        "text": "Hash join"
+      },
+      {
+        "id": "d",
+        "text": "Single-row index lookup"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Hash join builds an in-memory hash table on the smaller input and probes it with the larger input in roughly O(M + N).",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d864021b395b7b5bfc9782dd2cb1c60dad8e7fd85b1bafa6d711c8d42916df78",
+    "is_active": true
+  },
+  {
+    "id": "sql-n-plus-one-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "An ORM fetches 100 orders and then executes 100 separate queries to load each order's customer. What is this issue and its standard fix?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Missing normalization; fix it by removing primary keys"
+      },
+      {
+        "id": "b",
+        "text": "Deadlock; fix it with TRUNCATE"
+      },
+      {
+        "id": "c",
+        "text": "Dirty read; fix it with DISTINCT"
+      },
+      {
+        "id": "d",
+        "text": "The N+1 query problem; fix it with an eager JOIN or a batched IN query"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Eliminating round-trips via JOINs or batched fetches dramatically reduces latency.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d4d8f630578f2f1988b27ea67adf93df48471c77eb4bec7069d26de71eda783c",
+    "is_active": true
+  },
+  {
+    "id": "sql-keyset-pagination-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "hard",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "Why is keyset (cursor) pagination (`WHERE id > last_seen_id ORDER BY id LIMIT 20`) preferred over `OFFSET 100000 LIMIT 20` on huge tables?",
+    "options": [
+      {
+        "id": "a",
+        "text": "OFFSET must still scan and discard 100,000 rows, whereas keyset pagination seeks directly into the index at O(log n)"
+      },
+      {
+        "id": "b",
+        "text": "OFFSET disables primary keys"
+      },
+      {
+        "id": "c",
+        "text": "Keyset pagination returns duplicate rows on purpose"
+      },
+      {
+        "id": "d",
+        "text": "OFFSET cannot be combined with ORDER BY"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Keyset pagination also stays stable when new rows are inserted concurrently.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "888a91c4d75d80958b8dc79df9c5c18864c313179987ffb20b6727ede059a5f6",
+    "is_active": true
+  },
+  {
+    "id": "sql-index-selectivity-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Indexes",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why might a query planner choose a Sequential Scan over a B-tree index on a boolean column `is_active` where 95% of rows are `true`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sequential scans always lock fewer pages"
+      },
+      {
+        "id": "b",
+        "text": "Low selectivity means reading almost the whole table sequentially is cheaper than random index-to-heap lookups"
+      },
+      {
+        "id": "c",
+        "text": "B-tree indexes only work on strings"
+      },
+      {
+        "id": "d",
+        "text": "Boolean columns cannot be indexed in SQL"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Cost-based optimizers prefer sequential scans when a large fraction of table rows match.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9b9f40bd698af05452695c1dd28a1f74d67f0d24db9e6e93d3bc3f0f81e70d3f",
+    "is_active": true
+  },
+  {
+    "id": "sql-partial-index-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Indexes",
+    "difficulty": "hard",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "A table has 50 million completed jobs and 10,000 pending jobs. How can you index pending lookups with minimal storage overhead in PostgreSQL?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Create a composite index on every column in the table"
+      },
+      {
+        "id": "b",
+        "text": "Convert created_at to TEXT"
+      },
+      {
+        "id": "c",
+        "text": "Create a partial index: `CREATE INDEX idx_pending ON jobs (created_at) WHERE status = 'pending'`"
+      },
+      {
+        "id": "d",
+        "text": "Run VACUUM FULL after every INSERT"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Partial indexes index only the subset of rows matching the WHERE predicate, staying tiny and fast.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "17a15ab65d506849184f2f643972ac8d5ad219d5bb92c6e45213e60afa72ca77",
+    "is_active": true
+  },
+  {
+    "id": "sql-sargable-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Query Tuning",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Which rewrite makes `WHERE YEAR(created_at) = 2026` sargable (able to use a B-tree index on `created_at`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "WHERE created_at + 0 = 2026"
+      },
+      {
+        "id": "b",
+        "text": "WHERE EXTRACT(YEAR FROM created_at) = 2026"
+      },
+      {
+        "id": "c",
+        "text": "WHERE CAST(created_at AS TEXT) LIKE '2026%'"
+      },
+      {
+        "id": "d",
+        "text": "WHERE created_at >= '2026-01-01' AND created_at < '2027-01-01'"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Range bounds keep the indexed column bare so the optimizer can perform an index range scan.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "46a16785089bb21b4090576285e55fe0f5ea523dc8f915c30e5319f994332b14",
+    "is_active": true
+  },
+  {
+    "id": "sql-cte-materialization-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "CTEs",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In PostgreSQL 12+, how does the planner treat a non-recursive CTE referenced only once by default?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It may inline (fold) the CTE into the main query for better predicate pushdown and optimization"
+      },
+      {
+        "id": "b",
+        "text": "It blocks all parallel query execution"
+      },
+      {
+        "id": "c",
+        "text": "It always writes the CTE to a temporary CSV file"
+      },
+      {
+        "id": "d",
+        "text": "It drops duplicate rows automatically"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Users can explicitly control optimization fences with `MATERIALIZED` or `NOT MATERIALIZED`.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "94f6c0b7aa0b2cc4e7791c029961e5b5677b41419796d80bf469c3b20b6ad132",
+    "is_active": true
+  },
+  {
+    "id": "sql-wal-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Internals",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What role does Write-Ahead Logging (WAL) play in database crash recovery?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It compresses historical backups into Parquet"
+      },
+      {
+        "id": "b",
+        "text": "Changes are appended sequentially to the WAL before modifying data pages, allowing committed transactions to be replayed after a crash"
+      },
+      {
+        "id": "c",
+        "text": "It replaces all table indexes"
+      },
+      {
+        "id": "d",
+        "text": "It eliminates the need for disk storage"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Sequential WAL writes make durability fast while enabling point-in-time recovery and replication.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5ea6ae1928c75e25e8157a54a3fff165d84a4ae5d27faaf4156eeb837d231b83",
+    "is_active": true
+  },
+  {
+    "id": "sql-upsert-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "DML",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is atomic upsert (`INSERT ... ON CONFLICT DO UPDATE` in PostgreSQL) safer than checking `SELECT` then running `INSERT` or `UPDATE`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It runs outside transactions"
+      },
+      {
+        "id": "b",
+        "text": "It bypasses all foreign key checks"
+      },
+      {
+        "id": "c",
+        "text": "It prevents race conditions where two concurrent transactions both see no row and collide on the unique constraint"
+      },
+      {
+        "id": "d",
+        "text": "It automatically deletes stale rows"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Atomic upserts handle uniqueness conflicts cleanly in a single statement.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dc31f1c6ef59ad60823ea1d8cf115c175bcff9aead5810255c6bb9fb8a53c811",
+    "is_active": true
+  },
+  {
+    "id": "sql-partitioning-hard-001",
+    "version": 1,
+    "skill": "SQL",
+    "skill_normalized": "sql",
+    "secondary_skills": [],
+    "topic": "Scaling",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *partition pruning* in a range-partitioned time-series table?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Duplicating every row across all partitions"
+      },
+      {
+        "id": "b",
+        "text": "Merging all partitions into one file at runtime"
+      },
+      {
+        "id": "c",
+        "text": "Randomly deleting old rows during SELECT"
+      },
+      {
+        "id": "d",
+        "text": "The query planner skips scanning partitions whose bounds cannot possibly satisfy the query's WHERE filter"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Partition pruning reduces I/O dramatically for time-bounded queries and simplifies retention drops.",
+    "career_roles": [
+      "Data Analyst",
+      "Data Scientist",
+      "Full Stack Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a9d94c279b276c904b7e76a370b26f8b56b0dc2028267d81bc157419c71f5854",
+    "is_active": true
+  }
+]

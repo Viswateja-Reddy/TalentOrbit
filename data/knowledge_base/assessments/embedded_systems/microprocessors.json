@@ -1,0 +1,602 @@
+[
+  {
+    "id": "microprocessors-core-easy-001",
+    "version": 1,
+    "skill": "Microprocessors",
+    "skill_normalized": "microprocessors",
+    "secondary_skills": [],
+    "topic": "Core",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which unit inside a microprocessor performs arithmetic and bitwise logic operations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DMA"
+      },
+      {
+        "id": "b",
+        "text": "MMU"
+      },
+      {
+        "id": "c",
+        "text": "ALU (Arithmetic Logic Unit)"
+      },
+      {
+        "id": "d",
+        "text": "Cache tag"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "The ALU executes integer arithmetic and logical instructions.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "7f9ea56c2a1d41fbcb9ad07451c842d6b77dc97c77d64d931992368b9b62231d",
+    "is_active": true
+  },
+  {
+    "id": "microprocessors-memory-medium-001",
+    "version": 1,
+    "skill": "Microprocessors",
+    "skill_normalized": "microprocessors",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary role of an MMU (Memory Management Unit)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Powering LEDs"
+      },
+      {
+        "id": "b",
+        "text": "Translating virtual addresses to physical addresses and enforcing memory protection"
+      },
+      {
+        "id": "c",
+        "text": "Generating clocks"
+      },
+      {
+        "id": "d",
+        "text": "Encoding UART"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "MMUs enable process isolation and virtual memory in modern OSes.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "e27fd6d0cc494bf85324d5041b4729510fea3bef61510b60e1496b749ef4349e",
+    "is_active": true
+  },
+  {
+    "id": "microprocessors-performance-hard-001",
+    "version": 1,
+    "skill": "Microprocessors",
+    "skill_normalized": "microprocessors",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do modern microprocessors hit practical frequency ceilings and scale via multi-core designs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transistors cannot switch"
+      },
+      {
+        "id": "b",
+        "text": "RAM is infinite"
+      },
+      {
+        "id": "c",
+        "text": "Compilers forbid single threads"
+      },
+      {
+        "id": "d",
+        "text": "Power density and thermal dissipation scale sharply with clock frequency"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Parallel cores achieve higher throughput within thermal budgets.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "175f5bd1943a6e182f00b1734d57b3076efaf79034d5b4ee7c098e0146aca29b",
+    "is_active": true
+  },
+  {
+    "id": "microprocessors-architecture-easy-002",
+    "version": 1,
+    "skill": "Microprocessors",
+    "skill_normalized": "microprocessors",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which register inside a CPU holds the memory address of the next instruction to be fetched?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Program Counter (PC) / Instruction Pointer (IP)"
+      },
+      {
+        "id": "b",
+        "text": "Status / Flags Register"
+      },
+      {
+        "id": "c",
+        "text": "Stack Pointer (SP)"
+      },
+      {
+        "id": "d",
+        "text": "Accumulator"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "The PC increments sequentially after each fetch unless altered by a branch, call, return, or interrupt.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2abbf58c54a249f9648b08673fd7791a33b9c2a33f9923a26045059ef1cc2ebe",
+    "is_active": true
+  },
+  {
+    "id": "microprocessors-memory-easy-003",
+    "version": 1,
+    "skill": "Microprocessors",
+    "skill_normalized": "microprocessors",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do microprocessors place small, fast SRAM *caches* (L1/L2/L3) between the CPU cores and main DRAM?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Caches persist data permanently after power loss"
+      },
+      {
+        "id": "b",
+        "text": "DRAM is much slower than CPU clock cycles; caches exploit temporal and spatial locality to reduce memory stalls"
+      },
+      {
+        "id": "c",
+        "text": "DRAM cannot store executable instructions"
+      },
+      {
+        "id": "d",
+        "text": "Caches eliminate the need for power supplies"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Caching dramatically lowers average memory access latency by keeping hot instructions and data close to the ALU.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "99409b1364c6e35efa9377bf7e3bb48ba01e812dc74795e1dbdf745a8d229fa2",
+    "is_active": true
+  },
+  {
+    "id": "microprocessors-performance-easy-004",
+    "version": 1,
+    "skill": "Microprocessors",
+    "skill_normalized": "microprocessors",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does *instruction pipelining* enable inside a microprocessor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Overlapping fetch, decode, execute, and writeback stages of multiple instructions simultaneously to increase throughput"
+      },
+      {
+        "id": "b",
+        "text": "Running code without a clock signal"
+      },
+      {
+        "id": "c",
+        "text": "Eliminating all RAM from the motherboard"
+      },
+      {
+        "id": "d",
+        "text": "Reducing instruction word length to 1 bit"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Pipelining acts like an assembly line, approaching one or more completed instructions per clock cycle.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cd185569ebba5fb337fe4c8bd5c98f1d2fd07e23b6994f232b5d0c3247a2d94b",
+    "is_active": true
+  },
+  {
+    "id": "microprocessors-components-easy-005",
+    "version": 1,
+    "skill": "Microprocessors",
+    "skill_normalized": "microprocessors",
+    "secondary_skills": [],
+    "topic": "Components",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary difference between a *CPU register* and a location in main *RAM*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Registers can only store floating-point numbers"
+      },
+      {
+        "id": "b",
+        "text": "RAM is faster than CPU registers"
+      },
+      {
+        "id": "c",
+        "text": "Registers reside inside the processor core for single-cycle access; RAM is external/off-core with much higher capacity and latency"
+      },
+      {
+        "id": "d",
+        "text": "Registers are non-volatile; RAM is volatile"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "The CPU operates directly on registers (or via load/store instructions moving data between RAM and registers).",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f83d6069b9316483c1d8907f93fba98cd910eb29dcb132b15f2e708da85522c5",
+    "is_active": true
+  },
+  {
+    "id": "microprocessors-pipelining-medium-002",
+    "version": 1,
+    "skill": "Microprocessors",
+    "skill_normalized": "microprocessors",
+    "secondary_skills": [],
+    "topic": "Pipelining",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What causes a *branch hazard* (control hazard) in a pipelined microprocessor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Two transistors overheating inside the cache"
+      },
+      {
+        "id": "b",
+        "text": "Exceeding the virtual address bit width"
+      },
+      {
+        "id": "c",
+        "text": "Running out of external USB ports"
+      },
+      {
+        "id": "d",
+        "text": "A conditional jump changes the instruction stream after following instructions were already speculatively fetched, forcing a pipeline flush if mispredicted"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Branch predictors guess branch outcomes early to keep deep pipelines fed with minimal stalls.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ea597a9bf54bac607ad2678329770b14e0048f0e7fef5e7651123e249317feef",
+    "is_active": true
+  },
+  {
+    "id": "microprocessors-isa-medium-003",
+    "version": 1,
+    "skill": "Microprocessors",
+    "skill_normalized": "microprocessors",
+    "secondary_skills": [],
+    "topic": "ISA",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do *RISC* and *CISC* instruction set philosophies traditionally differ?",
+    "options": [
+      {
+        "id": "a",
+        "text": "RISC CPUs have no ALU"
+      },
+      {
+        "id": "b",
+        "text": "CISC eliminates the need for registers"
+      },
+      {
+        "id": "c",
+        "text": "RISC emphasizes simple, fixed-length load/store instructions for clean pipelining; CISC offers richer, variable-length instructions that can combine memory and compute"
+      },
+      {
+        "id": "d",
+        "text": "CISC CPUs cannot run operating systems"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Modern CISC processors (like x86-64) internally decode complex instructions into simpler RISC-like micro-operations.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "67ec62a4f026f23508dbb84fb84c8d6397671df76d20ee6eea1d45e451f27deb",
+    "is_active": true
+  },
+  {
+    "id": "microprocessors-caches-medium-004",
+    "version": 1,
+    "skill": "Microprocessors",
+    "skill_normalized": "microprocessors",
+    "secondary_skills": [],
+    "topic": "Caches",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In CPU cache organization, what is the difference between a *write-through* and a *write-back* cache policy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Write-through stores data only in registers"
+      },
+      {
+        "id": "b",
+        "text": "Write-through updates cache and lower memory immediately; write-back updates cache only and writes dirty lines back later on eviction"
+      },
+      {
+        "id": "c",
+        "text": "Both policies perform identical bus traffic"
+      },
+      {
+        "id": "d",
+        "text": "Write-back ignores CPU writes completely"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Write-back improves performance by coalescing repeated writes, while write-through keeps backing memory immediately consistent.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "194d59b992c8b75f6ec54c89a040613204ae645c1975efd0978b69756cf6f777",
+    "is_active": true
+  },
+  {
+    "id": "microprocessors-virtual-memory-medium-005",
+    "version": 1,
+    "skill": "Microprocessors",
+    "skill_normalized": "microprocessors",
+    "secondary_skills": [],
+    "topic": "Virtual Memory",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the role of the *TLB* (Translation Lookaside Buffer) inside a modern microprocessor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Caching recent virtual-to-physical page translations so the MMU avoids walking multi-level page tables on every memory access"
+      },
+      {
+        "id": "b",
+        "text": "Managing USB interrupt requests"
+      },
+      {
+        "id": "c",
+        "text": "Encrypting network packets over PCIe"
+      },
+      {
+        "id": "d",
+        "text": "Predicting floating-point rounding errors"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A TLB hit resolves address translation in roughly one cycle; misses trigger slower page-table walks.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7fc9f1481aea698927e5a8e46d9ed808b049ea536ef3a01904d30318b38af7f3",
+    "is_active": true
+  },
+  {
+    "id": "microprocessors-execution-hard-002",
+    "version": 1,
+    "skill": "Microprocessors",
+    "skill_normalized": "microprocessors",
+    "secondary_skills": [],
+    "topic": "Execution",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does *out-of-order (OoO) execution* improve performance on superscalar microprocessors?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Skipping memory writes entirely"
+      },
+      {
+        "id": "b",
+        "text": "Executing random functions out of source files"
+      },
+      {
+        "id": "c",
+        "text": "Running every instruction twice for parity"
+      },
+      {
+        "id": "d",
+        "text": "Dynamically scheduling independent instructions ahead of stalled ones while retiring results strictly in program order to preserve correctness"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Reorder buffers and register renaming hide memory/ALU latencies while preserving architectural semantics.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cb0aaa3d6b4bbb03aa2639f2995b0a6ef8462bca517a2bfc0917ce1a47035807",
+    "is_active": true
+  },
+  {
+    "id": "microprocessors-multicore-hard-003",
+    "version": 1,
+    "skill": "Microprocessors",
+    "skill_normalized": "microprocessors",
+    "secondary_skills": [],
+    "topic": "Multicore",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What problem does *cache coherence* (e.g., MESI protocol) solve in multi-core shared-memory microprocessors?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Preventing two cores from sharing the same power supply"
+      },
+      {
+        "id": "b",
+        "text": "Ensuring all cores observe a consistent view of shared memory locations when private L1/L2 caches hold copies of the same cache line"
+      },
+      {
+        "id": "c",
+        "text": "Doubling the L3 cache size virtually"
+      },
+      {
+        "id": "d",
+        "text": "Balancing cooling fan speeds across cores"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Without coherence protocols, one core modifying a cached variable could leave stale values invisible to other cores.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3cb1d3cb5be8c76430b143f8f6165268daa58c30e1d48101a1992b436914e146",
+    "is_active": true
+  },
+  {
+    "id": "microprocessors-performance-hard-004",
+    "version": 1,
+    "skill": "Microprocessors",
+    "skill_normalized": "microprocessors",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is *false sharing* in multi-threaded programs running on multi-core processors?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Two processes accidentally sharing the same TCP port"
+      },
+      {
+        "id": "b",
+        "text": "Sharing a read-only constant table across threads"
+      },
+      {
+        "id": "c",
+        "text": "Two threads on different cores frequently modify *independent* variables that happen to reside on the same CPU cache line, triggering constant cache-line invalidations"
+      },
+      {
+        "id": "d",
+        "text": "Writing past the end of a heap array"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Aligning or padding hot per-thread variables to cache-line boundaries (typically 64 bytes) eliminates coherence ping-pong.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "155916fedd975f82edc6c782fea0005013f72948bde58e04e27616cd1d356602",
+    "is_active": true
+  },
+  {
+    "id": "microprocessors-security-hard-005",
+    "version": 1,
+    "skill": "Microprocessors",
+    "skill_normalized": "microprocessors",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can speculative execution optimizations introduce microarchitectural side-channel vulnerabilities (such as Spectre-class leaks)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Speculatively executed instructions that are later rolled back can still leave observable state changes (like cache timing) that leak secrets"
+      },
+      {
+        "id": "b",
+        "text": "Branch predictors bypass disk encryption directly"
+      },
+      {
+        "id": "c",
+        "text": "Speculative execution disables virtual memory permanently"
+      },
+      {
+        "id": "d",
+        "text": "CPUs transmit private cache contents over unencrypted UDP"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Mitigations combine microcode updates, speculation barriers, kernel/browser isolation, and constant-time programming.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6ff7669ffc3f64541cf1548fe2ec049a304044b4be2ba77b97c1bfd01391a47f",
+    "is_active": true
+  }
+]

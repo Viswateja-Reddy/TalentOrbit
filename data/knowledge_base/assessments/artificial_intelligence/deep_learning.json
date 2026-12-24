@@ -1,0 +1,632 @@
+[
+  {
+    "id": "deep-learning-activations-easy-001",
+    "version": 1,
+    "skill": "Deep Learning",
+    "skill_normalized": "deep learning",
+    "secondary_skills": [],
+    "topic": "Activations",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are non-linear activation functions like ReLU required between dense neural network layers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To reduce GPU memory"
+      },
+      {
+        "id": "b",
+        "text": "Without non-linearities, stacked linear layers collapse into a single linear transformation"
+      },
+      {
+        "id": "c",
+        "text": "To normalize images"
+      },
+      {
+        "id": "d",
+        "text": "To compute accuracy"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Non-linear activations allow networks to approximate complex curved decision boundaries.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "35cebf32fb6fce14c6c9279d88bbd1f43208bd4c606c4019db9a8aef0fa7f511",
+    "is_active": true
+  },
+  {
+    "id": "deep-learning-regularization-medium-001",
+    "version": 1,
+    "skill": "Deep Learning",
+    "skill_normalized": "deep learning",
+    "secondary_skills": [],
+    "topic": "Regularization",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does Dropout do during neural network training?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Randomly zeroes a fraction of activations each step to reduce co-adaptation"
+      },
+      {
+        "id": "b",
+        "text": "Increases learning rate automatically"
+      },
+      {
+        "id": "c",
+        "text": "Freezes input embeddings"
+      },
+      {
+        "id": "d",
+        "text": "Permanently deletes half the dataset"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Dropout acts as stochastic regularization and is disabled during evaluation/inference.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "e142061f50ab058433ff7d6421a3ea19aa4f3cfff1a037311cf58841998d241d",
+    "is_active": true
+  },
+  {
+    "id": "deep-learning-optimization-hard-001",
+    "version": 1,
+    "skill": "Deep Learning",
+    "skill_normalized": "deep learning",
+    "secondary_skills": [],
+    "topic": "Optimization",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What problem do residual skip connections (`x + F(x)`) directly alleviate in very deep networks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tokenization overhead"
+      },
+      {
+        "id": "b",
+        "text": "Over-compression of JSON"
+      },
+      {
+        "id": "c",
+        "text": "Image resolution loss"
+      },
+      {
+        "id": "d",
+        "text": "Vanishing gradients and degradation in optimization depth"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Identity shortcuts provide an unimpeded gradient highway during backpropagation.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "69605b91198c5a45a055d0ab46dddd0c59ba0dd4ddd0eaf4512162912f82c940",
+    "is_active": true
+  },
+  {
+    "id": "deep-learning-epochs-easy-002",
+    "version": 1,
+    "skill": "Deep Learning",
+    "skill_normalized": "deep learning",
+    "secondary_skills": [],
+    "topic": "Epochs",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is one epoch in neural network training?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One complete pass over the entire training dataset"
+      },
+      {
+        "id": "b",
+        "text": "A single forward pass of one sample"
+      },
+      {
+        "id": "c",
+        "text": "One gradient update on a mini-batch"
+      },
+      {
+        "id": "d",
+        "text": "A full evaluation on the test set"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "An epoch completes once the model has seen every sample in the training set one time (typically across multiple mini-batches).",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "81199fe6d070402bb1cfcfaa1a10636cc21e317840f9eb97191241546ec3aff3",
+    "is_active": true
+  },
+  {
+    "id": "deep-learning-convolutions-easy-002",
+    "version": 1,
+    "skill": "Deep Learning",
+    "skill_normalized": "deep learning",
+    "secondary_skills": [],
+    "topic": "Convolutions",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary advantage of convolutional layers over fully connected layers for images?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They eliminate the need for activation functions"
+      },
+      {
+        "id": "b",
+        "text": "They only work on grayscale inputs"
+      },
+      {
+        "id": "c",
+        "text": "They preserve spatial locality and share weights across positions"
+      },
+      {
+        "id": "d",
+        "text": "They never require pooling or downsampling"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Weight sharing and local receptive fields drastically reduce parameter count while exploiting translation-equivariant image structure.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6fc2535cbbbe2775d28202247949cfa0b3d175186770e77663dbf2141f22dfdd",
+    "is_active": true
+  },
+  {
+    "id": "deep-learning-gradient-descent-easy-002",
+    "version": 1,
+    "skill": "Deep Learning",
+    "skill_normalized": "deep learning",
+    "secondary_skills": [],
+    "topic": "Gradient Descent",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What role does the learning rate hyperparameter play during backpropagation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It sets the number of hidden layers"
+      },
+      {
+        "id": "b",
+        "text": "It scales the step size taken along the negative gradient"
+      },
+      {
+        "id": "c",
+        "text": "It determines the batch size on GPU"
+      },
+      {
+        "id": "d",
+        "text": "It fixes the output softmax temperature"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "The learning rate controls how strongly weights are updated each step; too large diverges and too small converges slowly.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "91ec47da412781d6859c869079f24eaacd922208f70509bd5480bdf8c1ba4dd4",
+    "is_active": true
+  },
+  {
+    "id": "deep-learning-pooling-easy-002",
+    "version": 1,
+    "skill": "Deep Learning",
+    "skill_normalized": "deep learning",
+    "secondary_skills": [],
+    "topic": "Pooling",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does a 2x2 max-pooling layer with stride 2 do to a feature map?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Doubles both height and width"
+      },
+      {
+        "id": "b",
+        "text": "Normalizes every channel to zero mean"
+      },
+      {
+        "id": "c",
+        "text": "Flattens the tensor into a 1D vector"
+      },
+      {
+        "id": "d",
+        "text": "Halves height and width by keeping the maximum value in each 2x2 window"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Max pooling downsamples spatial dimensions while retaining the strongest activation within each local neighborhood.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5486c1baf255a0c46faaf4cee008a3f6455767b8948af38a5d9c461f9cc2784e",
+    "is_active": true
+  },
+  {
+    "id": "deep-learning-mixed-precision-medium-002",
+    "version": 1,
+    "skill": "Deep Learning",
+    "skill_normalized": "deep learning",
+    "secondary_skills": [],
+    "topic": "Mixed Precision",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do modern GPUs commonly use FP16 or BF16 mixed-precision training with an FP32 master copy or loss scaling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To turn floating-point ops into integer arithmetic"
+      },
+      {
+        "id": "b",
+        "text": "To avoid needing backpropagation entirely"
+      },
+      {
+        "id": "c",
+        "text": "To accelerate tensor-core throughput and halve activation memory while preserving numerical stability"
+      },
+      {
+        "id": "d",
+        "text": "To guarantee zero overfitting on small datasets"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Lower precision speeds up matmuls and cuts VRAM, while FP32 accumulation/loss scaling prevents gradient underflow and precision loss.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bd83ea8dbe8c3b61c796906f77dcbaf517487e91919397646113cc71c17cef3b",
+    "is_active": true
+  },
+  {
+    "id": "deep-learning-vanishing-gradients-medium-002",
+    "version": 1,
+    "skill": "Deep Learning",
+    "skill_normalized": "deep learning",
+    "secondary_skills": [],
+    "topic": "Vanishing Gradients",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can sigmoid activations cause vanishing gradients in deep feedforward networks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Their derivative peaks at 0.25 and approaches 0 in saturated regions, shrinking backpropagated signals exponentially"
+      },
+      {
+        "id": "b",
+        "text": "Their output is unbounded above 1"
+      },
+      {
+        "id": "c",
+        "text": "They compute non-differentiable step jumps"
+      },
+      {
+        "id": "d",
+        "text": "They set negative weights permanently to zero"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Repeated multiplication by derivatives <= 0.25 across many layers drives early-layer gradients toward zero.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b01d903d3370ab71f53bf253552556d6cbf0d48aac50b158d70bc322c31e8fa0",
+    "is_active": true
+  },
+  {
+    "id": "deep-learning-optimizers-medium-002",
+    "version": 1,
+    "skill": "Deep Learning",
+    "skill_normalized": "deep learning",
+    "secondary_skills": [],
+    "topic": "Optimizers",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does AdamW improve upon standard Adam when applying weight decay?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It removes momentum completely"
+      },
+      {
+        "id": "b",
+        "text": "It decouples weight decay from the adaptive gradient scaling step"
+      },
+      {
+        "id": "c",
+        "text": "It freezes learning rates after epoch 1"
+      },
+      {
+        "id": "d",
+        "text": "It uses only L1 sparsity penalties"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Decoupled weight decay applies shrinkage directly to parameters rather than mixing it into the second-moment denominator, yielding better generalization.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f693c101b840e7e35be0cfd631eb672f65534510b3d7c6542db6aae7a9ac9b7e",
+    "is_active": true
+  },
+  {
+    "id": "deep-learning-transfer-learning-medium-002",
+    "version": 1,
+    "skill": "Deep Learning",
+    "skill_normalized": "deep learning",
+    "secondary_skills": [],
+    "topic": "Transfer Learning",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When fine-tuning a pretrained CNN on a small target dataset, why do practitioners often freeze early layers initially?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Early layers store task-specific class labels"
+      },
+      {
+        "id": "b",
+        "text": "PyTorch cannot differentiate through early convolutions"
+      },
+      {
+        "id": "c",
+        "text": "Early layers require larger batch sizes than later layers"
+      },
+      {
+        "id": "d",
+        "text": "Early layers capture general low-level edges/textures that transfer well and overfit easily if updated aggressively"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Keeping generic low-level features fixed reduces trainable parameters and protects pretrained representations from noisy small-data gradients.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3648989a8c7c9c3ea5ba4b96c361a13f77dca105b7db81315bdba0ff41b4f276",
+    "is_active": true
+  },
+  {
+    "id": "deep-learning-batch-norm-vs-eval-hard-002",
+    "version": 1,
+    "skill": "Deep Learning",
+    "skill_normalized": "deep learning",
+    "secondary_skills": [],
+    "topic": "Batch Norm vs Eval",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can a network using Batch Normalization degrade sharply at inference if the batch size was 1 or moving statistics were not updated properly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "BatchNorm disables residual connections at test time"
+      },
+      {
+        "id": "b",
+        "text": "Inference relies on running mean/variance estimates rather than mini-batch statistics, so stale or mismatched stats skew activations"
+      },
+      {
+        "id": "c",
+        "text": "BatchNorm converts ReLU into sigmoid during eval"
+      },
+      {
+        "id": "d",
+        "text": "Evaluation forces all gamma parameters to 0"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "During eval, BatchNorm uses accumulated population stats; covariate shift or poor EMA estimates distort normalized activations.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "45eed850be9bfc5d2dc4ca7cb89e99ba7114d8739c97f65b3d7faed40f508505",
+    "is_active": true
+  },
+  {
+    "id": "deep-learning-gradient-clipping-hard-002",
+    "version": 1,
+    "skill": "Deep Learning",
+    "skill_normalized": "deep learning",
+    "secondary_skills": [],
+    "topic": "Gradient Clipping",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is global gradient norm clipping preferred over element-wise clipping when stabilizing RNN or Transformer training?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Element-wise clipping increases memory by 4x"
+      },
+      {
+        "id": "b",
+        "text": "Global norm clipping removes the need for Adam"
+      },
+      {
+        "id": "c",
+        "text": "It preserves the overall gradient update direction while bounding step magnitude"
+      },
+      {
+        "id": "d",
+        "text": "It sets all small gradients to zero for sparsity"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Rescaling the entire gradient vector by max_norm / ||g|| maintains the relative direction across parameters instead of warping it.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3965368629992baf2828cf0cfa41715ba9618ec017b48fff77f4b67adb68da23",
+    "is_active": true
+  },
+  {
+    "id": "deep-learning-double-descent-hard-002",
+    "version": 1,
+    "skill": "Deep Learning",
+    "skill_normalized": "deep learning",
+    "secondary_skills": [],
+    "topic": "Double Descent",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the 'double descent' phenomenon describe in deep learning?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Test error decreases, peaks near the interpolation threshold where training error hits zero, and then decreases again as model capacity grows further"
+      },
+      {
+        "id": "b",
+        "text": "Training loss oscillates twice per epoch with cosine decay"
+      },
+      {
+        "id": "c",
+        "text": "Validation accuracy doubles when batch size is halved"
+      },
+      {
+        "id": "d",
+        "text": "Loss drops faster when two optimizers alternate steps"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Beyond the classical bias-variance U-curve, strongly overparameterized models can find smoother minimum-norm interpolating solutions that generalize well.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3de4e361d731cab628529206dd54fd30b37f616c814fe87669fb8ef40cf5b2b4",
+    "is_active": true
+  },
+  {
+    "id": "deep-learning-gradient-checkpointing-hard-002",
+    "version": 1,
+    "skill": "Deep Learning",
+    "skill_normalized": "deep learning",
+    "secondary_skills": [],
+    "topic": "Gradient Checkpointing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What resource trade-off does activation (gradient) checkpointing make?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trades higher GPU VRAM for fewer epochs"
+      },
+      {
+        "id": "b",
+        "text": "Trades lower precision for higher batch size"
+      },
+      {
+        "id": "c",
+        "text": "Trades doubled parameter count for faster inference"
+      },
+      {
+        "id": "d",
+        "text": "Trades extra forward-pass compute during backprop for substantially lower activation memory"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Only selected intermediate activations are stored; discarded activations are recomputed during the backward pass, enabling deeper models or longer contexts.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3da6666a863122cf173b143d1e9135198a5a570422b07aa41fc5404f087cfc2d",
+    "is_active": true
+  }
+]

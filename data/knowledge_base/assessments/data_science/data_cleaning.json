@@ -1,0 +1,632 @@
+[
+  {
+    "id": "data-cleaning-missing-data-easy-001",
+    "version": 1,
+    "skill": "Data Cleaning",
+    "skill_normalized": "data cleaning",
+    "secondary_skills": [],
+    "topic": "Missing Data",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When is median imputation preferred over mean imputation for missing numeric values?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When no values are missing"
+      },
+      {
+        "id": "b",
+        "text": "Never"
+      },
+      {
+        "id": "c",
+        "text": "When the feature distribution is heavily skewed or contains outliers"
+      },
+      {
+        "id": "d",
+        "text": "When values are text"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "The median resists distortion by extreme values.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "c46c89222dcaf866120e3b201e0d16685c2f27becb2bc04cc4cfc43afa79c9e4",
+    "is_active": true
+  },
+  {
+    "id": "data-cleaning-duplicates-medium-001",
+    "version": 1,
+    "skill": "Data Cleaning",
+    "skill_normalized": "data cleaning",
+    "secondary_skills": [],
+    "topic": "Duplicates",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should exact duplicate rows typically be checked *before* splitting into train and test sets?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Duplicates speed up gradient descent"
+      },
+      {
+        "id": "b",
+        "text": "Duplicates across train and test cause silent evaluation leakage"
+      },
+      {
+        "id": "c",
+        "text": "Duplicates crash NumPy"
+      },
+      {
+        "id": "d",
+        "text": "Test sets cannot be sorted"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Seeing identical samples in both train and test overstates generalization.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "7fa47128a536bef35ada44dbb740383d29443a6e81c9ef90f09f5c8a13689198",
+    "is_active": true
+  },
+  {
+    "id": "data-cleaning-schema-hard-001",
+    "version": 1,
+    "skill": "Data Cleaning",
+    "skill_normalized": "data cleaning",
+    "secondary_skills": [],
+    "topic": "Schema",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What risk arises from silently coercing malformed date strings to `NaT` without logging counts?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Downstream aggregations and trend filters silently drop valid business records"
+      },
+      {
+        "id": "b",
+        "text": "JSON fails to serialize"
+      },
+      {
+        "id": "c",
+        "text": "CPU slows down"
+      },
+      {
+        "id": "d",
+        "text": "Nothing — coercion is always harmless"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Track parsing rejection rates so format drift is surfaced immediately.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "8236f4e5921c9b68fe7f4abdb6926cbedec33b216377022a4011f6fa8b64ad57",
+    "is_active": true
+  },
+  {
+    "id": "data-cleaning-string-normalization-easy-002",
+    "version": 1,
+    "skill": "Data Cleaning",
+    "skill_normalized": "data cleaning",
+    "secondary_skills": [],
+    "topic": "String Normalization",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should you trim whitespace and standardize casing (e.g., `'NY'`, `'ny '`, `'Ny'`) before grouping by a categorical text column?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inconsistent formatting splits the same real-world category into multiple separate groups"
+      },
+      {
+        "id": "b",
+        "text": "SQL refuses to store lowercase text"
+      },
+      {
+        "id": "c",
+        "text": "Whitespace crashes matplotlib scatter plots"
+      },
+      {
+        "id": "d",
+        "text": "Uppercasing converts strings to integers"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Canonicalizing strings prevents undercounting totals across duplicated label variants.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b683c78f24ee338b8f63c02143293fd9c6608c40cdb67bce8f19b76d4f015ecf",
+    "is_active": true
+  },
+  {
+    "id": "data-cleaning-data-types-easy-002",
+    "version": 1,
+    "skill": "Data Cleaning",
+    "skill_normalized": "data cleaning",
+    "secondary_skills": [],
+    "topic": "Data Types",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What problem occurs when numeric values like zip codes or user IDs are stored as floating-point numbers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Floats cannot be exported to CSV"
+      },
+      {
+        "id": "b",
+        "text": "Leading zeros are stripped and meaningless arithmetic or rounding artifacts can be introduced"
+      },
+      {
+        "id": "c",
+        "text": "Floating-point columns forbid filtering"
+      },
+      {
+        "id": "d",
+        "text": "SQL indexes reject floats"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Identifiers without arithmetic meaning should be stored as strings to preserve exact formatting.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2793ad8ca28ec5cef195f59b69aa7f5e5eb0872dca062d5a8417afe435f01a0f",
+    "is_active": true
+  },
+  {
+    "id": "data-cleaning-outliers-easy-002",
+    "version": 1,
+    "skill": "Data Cleaning",
+    "skill_normalized": "data cleaning",
+    "secondary_skills": [],
+    "topic": "Outliers",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Before deleting an extreme numeric value from a dataset, what should you investigate first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Whether deleting it improves the R² score"
+      },
+      {
+        "id": "b",
+        "text": "Whether the chart fits nicely on one slide"
+      },
+      {
+        "id": "c",
+        "text": "Whether it is a genuine data-entry error or a real high-value event (e.g., enterprise purchase or fraud)"
+      },
+      {
+        "id": "d",
+        "text": "Whether it is an odd number"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Blindly dropping valid extremes biases business metrics and weakens fraud/anomaly detection.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1aa6a08a8f9a0adbe19115b8afe9f91ff0b6d43e58b6e7491417a0366bfd4ed5",
+    "is_active": true
+  },
+  {
+    "id": "data-cleaning-missingness-easy-002",
+    "version": 1,
+    "skill": "Data Cleaning",
+    "skill_normalized": "data cleaning",
+    "secondary_skills": [],
+    "topic": "Missingness",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a key drawback of blindly dropping every row that contains any missing value (`dropna()`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It creates duplicate primary keys"
+      },
+      {
+        "id": "b",
+        "text": "It converts integers into strings"
+      },
+      {
+        "id": "c",
+        "text": "It increases memory consumption"
+      },
+      {
+        "id": "d",
+        "text": "It can discard a large share of useful data and introduce severe sampling bias if missingness is non-random"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Targeted column handling and missingness analysis preserve statistical power and representativeness.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "38045ba3b157bd36e7a863ba6d6f03bd37c10e0c31f95c3c35baf283839e7082",
+    "is_active": true
+  },
+  {
+    "id": "data-cleaning-sentinel-values-medium-002",
+    "version": 1,
+    "skill": "Data Cleaning",
+    "skill_normalized": "data cleaning",
+    "secondary_skills": [],
+    "topic": "Sentinel Values",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are legacy sentinel codes like `-999`, `99999`, or `'N/A'` dangerous if left uncleaned inside numeric or string columns?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Models and aggregations treat `-999` as a real numeric magnitude, severely distorting means, variances, and correlations"
+      },
+      {
+        "id": "b",
+        "text": "They compress Parquet files improperly"
+      },
+      {
+        "id": "c",
+        "text": "Pandas ignores negative numbers automatically"
+      },
+      {
+        "id": "d",
+        "text": "They trigger HTTP 404 errors"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Sentinels must be mapped explicitly to proper `NULL`/`NaN` before computing summary statistics or fitting models.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3efb059a848d09d7f4075e1ec7381db8b36bdc14aa261aa1d21cf990d87ba9cc",
+    "is_active": true
+  },
+  {
+    "id": "data-cleaning-encoding-issues-medium-002",
+    "version": 1,
+    "skill": "Data Cleaning",
+    "skill_normalized": "data cleaning",
+    "secondary_skills": [],
+    "topic": "Encoding Issues",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When reading CSV files produces mojibake characters like `'cafÃ©'`, what is the root cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The file has too many columns"
+      },
+      {
+        "id": "b",
+        "text": "Mismatch between the file's actual character encoding (e.g., UTF-8) and the encoding used to decode it (e.g., Latin-1/Windows-1252)"
+      },
+      {
+        "id": "c",
+        "text": "The CSV lacks a header row"
+      },
+      {
+        "id": "d",
+        "text": "Duplicate primary keys"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Explicitly specifying the true `encoding` on ingestion prevents silent corruption of international names and text.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4bbdc8120a184e34b11241e87c3c92981611a37d258f070764087d46eaf16882",
+    "is_active": true
+  },
+  {
+    "id": "data-cleaning-fuzzy-deduplication-medium-002",
+    "version": 1,
+    "skill": "Data Cleaning",
+    "skill_normalized": "data cleaning",
+    "secondary_skills": [],
+    "topic": "Fuzzy Deduplication",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When merging customer tables without a shared unique ID, why is exact matching often insufficient?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SQL JOINs forbid string columns"
+      },
+      {
+        "id": "b",
+        "text": "Exact matches ignore numeric IDs"
+      },
+      {
+        "id": "c",
+        "text": "Minor typos, abbreviations (`'St.'` vs `'Street'`), or casing differences miss real duplicates requiring normalization or fuzzy matching"
+      },
+      {
+        "id": "d",
+        "text": "Exact matching always runs slower than Levenshtein"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Entity resolution combines normalized blocking keys with controlled similarity thresholds and manual review for borderline pairs.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ee7f144cb72b68a8a19949ebbcf78a21505535152acace453e31f7dcaefa287c",
+    "is_active": true
+  },
+  {
+    "id": "data-cleaning-timezones-medium-002",
+    "version": 1,
+    "skill": "Data Cleaning",
+    "skill_normalized": "data cleaning",
+    "secondary_skills": [],
+    "topic": "Timezones",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What subtle bug happens when combining timestamps from multiple regions without normalizing to UTC?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SQL converts dates to booleans"
+      },
+      {
+        "id": "b",
+        "text": "Minute values become negative"
+      },
+      {
+        "id": "c",
+        "text": "Sorting alphabetically fixes everything"
+      },
+      {
+        "id": "d",
+        "text": "Naive local timestamps misalign event ordering and break duration math across time zones and Daylight Saving transitions"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Store and compute timestamps in timezone-aware UTC, converting to local time only at display time.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f86d2b90ea70b41c0b3f8eb466cbe5c8f5279982ff00fc24df1269290d00965e",
+    "is_active": true
+  },
+  {
+    "id": "data-cleaning-reproducibility-hard-002",
+    "version": 1,
+    "skill": "Data Cleaning",
+    "skill_normalized": "data cleaning",
+    "secondary_skills": [],
+    "topic": "Reproducibility",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should data cleaning transformations be scripted in version-controlled code rather than applied manually in a spreadsheet?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scripted pipelines are repeatable, auditable, testable on new batches, and prevent silent one-off manual mistakes"
+      },
+      {
+        "id": "b",
+        "text": "Spreadsheets cannot calculate sums"
+      },
+      {
+        "id": "c",
+        "text": "Python scripts never encounter nulls"
+      },
+      {
+        "id": "d",
+        "text": "Manual edits consume more disk space"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Automated cleaning ensures identical rules run reliably across historical backfills and daily refreshes.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dbdcad7aa333602bb2cb0c900ecd77b92041d06b9386b851c0cf2772b07eb02d",
+    "is_active": true
+  },
+  {
+    "id": "data-cleaning-data-contracts-hard-002",
+    "version": 1,
+    "skill": "Data Cleaning",
+    "skill_normalized": "data cleaning",
+    "secondary_skills": [],
+    "topic": "Data Contracts",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What role do automated schema/validation checks (e.g., Great Expectations, Pandera, Pydantic) play in analytics pipelines?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They automatically invent missing business data"
+      },
+      {
+        "id": "b",
+        "text": "They catch upstream breaking changes (type shifts, null spikes, unexpected enum values) before bad data silently corrupts dashboards or models"
+      },
+      {
+        "id": "c",
+        "text": "They replace SQL databases completely"
+      },
+      {
+        "id": "d",
+        "text": "They double query speed"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Failing loudly at ingestion boundaries stops cascading data quality incidents downstream.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "396002db4f635e86a6431ed93d6a78287881209f9477b6d5cd93e5d714353910",
+    "is_active": true
+  },
+  {
+    "id": "data-cleaning-simpson-s-anomaly-hard-002",
+    "version": 1,
+    "skill": "Data Cleaning",
+    "skill_normalized": "data cleaning",
+    "secondary_skills": [],
+    "topic": "Simpson's Anomaly",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How can imputing missing salaries globally across a company distort department-level pay analyses?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It leaves strings untouched"
+      },
+      {
+        "id": "b",
+        "text": "It removes the mean column"
+      },
+      {
+        "id": "c",
+        "text": "Global imputation pulls lower-paid and higher-paid departments toward the overall average, erasing real between-group differences"
+      },
+      {
+        "id": "d",
+        "text": "It doubles row counts"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Group-aware imputation (computed within training folds when modeling) preserves meaningful subgroup structure.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ef8e77a98940cf67ebe349c912e5aabcec3ff6a495722878b92a9d0ca9370a07",
+    "is_active": true
+  },
+  {
+    "id": "data-cleaning-mnar-risk-hard-002",
+    "version": 1,
+    "skill": "Data Cleaning",
+    "skill_normalized": "data cleaning",
+    "secondary_skills": [],
+    "topic": "MNAR Risk",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When data is Missing Not At Random (MNAR)—for example, respondents with very high debt skip the debt field—what happens under simple mean imputation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Variance increases sharply"
+      },
+      {
+        "id": "b",
+        "text": "Bias disappears completely"
+      },
+      {
+        "id": "c",
+        "text": "Correlation always equals 1.0"
+      },
+      {
+        "id": "d",
+        "text": "Observed mean understates true population debt, leaving systematic bias that standard imputation cannot eliminate without extra signal"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "MNAR requires documenting assumptions, adding missingness indicators, or collecting auxiliary data rather than assuming missingness is ignorable.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "34b5becb1d03dd4fc23c0b48166bfe6506e97f9400608d175fab4a0b09e1760e",
+    "is_active": true
+  }
+]

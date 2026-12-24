@@ -1,0 +1,632 @@
+[
+  {
+    "id": "azure-identity-easy-001",
+    "version": 1,
+    "skill": "Azure",
+    "skill_normalized": "azure",
+    "secondary_skills": [],
+    "topic": "Identity",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Microsoft Azure service provides cloud identity and access management (formerly Azure AD)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Microsoft Entra ID"
+      },
+      {
+        "id": "b",
+        "text": "Azure Monitor"
+      },
+      {
+        "id": "c",
+        "text": "Azure DNS"
+      },
+      {
+        "id": "d",
+        "text": "Azure Blob Storage"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Microsoft Entra ID manages identities, SSO, and RBAC across Azure.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "9c32677614d60e7fd557afe9a498d5d2a03a54cfe77b8cf76f1ce27e2f9bef25",
+    "is_active": true
+  },
+  {
+    "id": "azure-compute-medium-001",
+    "version": 1,
+    "skill": "Azure",
+    "skill_normalized": "azure",
+    "secondary_skills": [],
+    "topic": "Compute",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Azure, what is the role of an *Availability Zone*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A billing tag"
+      },
+      {
+        "id": "b",
+        "text": "A DNS suffix"
+      },
+      {
+        "id": "c",
+        "text": "A single hard drive"
+      },
+      {
+        "id": "d",
+        "text": "Physically separate datacenter(s) within an Azure region with independent power, cooling, and networking"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Deploying across zones protects workloads from single-datacenter failures.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f05371c174b2a576284e13e0314f74d210c277b9d07ee60dbd8fb9e1862e55c4",
+    "is_active": true
+  },
+  {
+    "id": "azure-security-hard-001",
+    "version": 1,
+    "skill": "Azure",
+    "skill_normalized": "azure",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are Azure Managed Identities preferred over storing service-principal secrets in app configs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They disable logging"
+      },
+      {
+        "id": "b",
+        "text": "Azure rotates and handles credentials automatically with zero hardcoded secrets in code"
+      },
+      {
+        "id": "c",
+        "text": "They bypass RBAC"
+      },
+      {
+        "id": "d",
+        "text": "They work offline only"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Managed identities eliminate secret-management sprawl and accidental key leaks.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "619e7dcbbd1ae722bc775bb7e70f61279844a7373ca2a439b5c39224849a9306",
+    "is_active": true
+  },
+  {
+    "id": "azure-storage-easy-002",
+    "version": 1,
+    "skill": "Azure",
+    "skill_normalized": "azure",
+    "secondary_skills": [],
+    "topic": "Storage",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Azure Storage service is designed for storing massive amounts of unstructured data such as images, logs, and backups?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Azure Queue Storage"
+      },
+      {
+        "id": "b",
+        "text": "Azure Bastion"
+      },
+      {
+        "id": "c",
+        "text": "Azure Blob Storage"
+      },
+      {
+        "id": "d",
+        "text": "Azure Table Storage"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Azure Blob Storage stores unstructured object data organized into containers and supports Hot, Cool, Cold, and Archive tiers.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "689028daaa85f1d6d3d192e702bbb7495a586b2f1501a00d280bcc7855a0e76d",
+    "is_active": true
+  },
+  {
+    "id": "azure-networking-easy-003",
+    "version": 1,
+    "skill": "Azure",
+    "skill_normalized": "azure",
+    "secondary_skills": [],
+    "topic": "Networking",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Azure resource provides logically isolated private IP address spaces and subnets in the cloud?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Azure Front Door"
+      },
+      {
+        "id": "b",
+        "text": "Azure Virtual Network (VNet)"
+      },
+      {
+        "id": "c",
+        "text": "Azure Traffic Manager"
+      },
+      {
+        "id": "d",
+        "text": "Azure ExpressRoute"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "A Virtual Network (VNet) isolates Azure resources and lets you define subnets, route tables, and security rules.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "686b3f03fb9cab6488075188c651edaee98d34372a28812046f04fc903835bc1",
+    "is_active": true
+  },
+  {
+    "id": "azure-governance-easy-004",
+    "version": 1,
+    "skill": "Azure",
+    "skill_normalized": "azure",
+    "secondary_skills": [],
+    "topic": "Governance",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the logical container used in Azure to group related resources for lifecycle management and billing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Log Analytics Workspace"
+      },
+      {
+        "id": "b",
+        "text": "Key Vault"
+      },
+      {
+        "id": "c",
+        "text": "Resource Group"
+      },
+      {
+        "id": "d",
+        "text": "Availability Set"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Resource Groups hold related Azure resources so teams can deploy, monitor, tag, or delete them together.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a7178bdd0d493de3956c0d2905c12d16502bf126936d3307913a8eba6fc5f6ea",
+    "is_active": true
+  },
+  {
+    "id": "azure-security-easy-005",
+    "version": 1,
+    "skill": "Azure",
+    "skill_normalized": "azure",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Azure service centralizes storage and access control for cryptographic keys, secrets, and TLS certificates?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Azure Container Registry"
+      },
+      {
+        "id": "b",
+        "text": "Azure Advisor"
+      },
+      {
+        "id": "c",
+        "text": "Azure Monitor"
+      },
+      {
+        "id": "d",
+        "text": "Azure Key Vault"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Key Vault safeguards secrets, keys, and certificates with RBAC/access policies, logging, and automated rotation.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2617b8bfc038fed796f202cedbb05fa25bfaae2165974ebddd85669fddb7e335",
+    "is_active": true
+  },
+  {
+    "id": "azure-identity-medium-002",
+    "version": 1,
+    "skill": "Azure",
+    "skill_normalized": "azure",
+    "secondary_skills": [],
+    "topic": "Identity",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Azure RBAC, how do permissions behave across the Management Group -> Subscription -> Resource Group -> Resource hierarchy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Role assignments are inherited from parent scopes down to child scopes"
+      },
+      {
+        "id": "b",
+        "text": "Only Owner roles inherit while Reader roles remain local"
+      },
+      {
+        "id": "c",
+        "text": "Deny assignments are ignored at the subscription scope"
+      },
+      {
+        "id": "d",
+        "text": "Permissions apply strictly to the assigned resource and never inherit downward"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Azure RBAC uses additive inheritance downward through the scope hierarchy, constrained by any explicit Azure Deny assignments.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ffd72a47bd78b6c38f0fecff46415fd39f5d28c6fb9b138c82d5d1f1567bbcfd",
+    "is_active": true
+  },
+  {
+    "id": "azure-compute-medium-003",
+    "version": 1,
+    "skill": "Azure",
+    "skill_normalized": "azure",
+    "secondary_skills": [],
+    "topic": "Compute",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Azure App Service differ from Azure Kubernetes Service (AKS)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AKS cannot run Linux containers"
+      },
+      {
+        "id": "b",
+        "text": "AKS does not support autoscaling"
+      },
+      {
+        "id": "c",
+        "text": "App Service is a managed PaaS for web apps/APIs; AKS is a managed Kubernetes orchestrator for multi-container workloads"
+      },
+      {
+        "id": "d",
+        "text": "App Service requires manual OS kernel patching by the developer"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "App Service abstracts away cluster operations for web hosting, whereas AKS exposes full Kubernetes control for complex microservices.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "103c6d9775ba8eab5f41bb58c3ea389d59e4c5f32a3a0016a5d8413307c38ae6",
+    "is_active": true
+  },
+  {
+    "id": "azure-networking-medium-004",
+    "version": 1,
+    "skill": "Azure",
+    "skill_normalized": "azure",
+    "secondary_skills": [],
+    "topic": "Networking",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is the role of an Azure Network Security Group (NSG)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Filtering inbound and outbound network traffic to subnets or network interfaces using prioritized allow/deny rules"
+      },
+      {
+        "id": "b",
+        "text": "Translating DNS names to private IPs"
+      },
+      {
+        "id": "c",
+        "text": "Distributing HTTP requests across regions via anycast"
+      },
+      {
+        "id": "d",
+        "text": "Encrypting virtual machine OS disks at rest"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "NSGs act as stateful Layer 4 filters evaluating 5-tuple rules in priority order on NICs or subnets.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5405b62e239841fa748667ebcb56c07b5e78cd3d6819b083fdfc6130e2f05929",
+    "is_active": true
+  },
+  {
+    "id": "azure-governance-medium-005",
+    "version": 1,
+    "skill": "Azure",
+    "skill_normalized": "azure",
+    "secondary_skills": [],
+    "topic": "Governance",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "How does Azure Policy complement Azure RBAC?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Azure Policy accelerates VM disk IOPS"
+      },
+      {
+        "id": "b",
+        "text": "Azure Policy replaces Microsoft Entra ID authentication"
+      },
+      {
+        "id": "c",
+        "text": "Azure RBAC can only audit tags while Policy grants Contributor access"
+      },
+      {
+        "id": "d",
+        "text": "Azure RBAC controls who can perform actions; Azure Policy enforces organizational rules and compliance on resource properties"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "RBAC governs user/principal permissions, while Azure Policy restricts allowed regions, SKUs, tags, or encryption settings regardless of user role.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "84c91160ea98b7a74bd6d30b9fe420abef793940184c779bb3788a5650bace1e",
+    "is_active": true
+  },
+  {
+    "id": "azure-networking-hard-002",
+    "version": 1,
+    "skill": "Azure",
+    "skill_normalized": "azure",
+    "secondary_skills": [],
+    "topic": "Networking",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "When accessing an Azure Storage Account from a VNet over the Microsoft backbone without exposing a public endpoint, which feature assigns the storage account a private IP inside your subnet?",
+    "options": [
+      {
+        "id": "a",
+        "text": "VNet Peering"
+      },
+      {
+        "id": "b",
+        "text": "Azure Private Endpoint (Private Link)"
+      },
+      {
+        "id": "c",
+        "text": "Service Endpoint"
+      },
+      {
+        "id": "d",
+        "text": "Azure NAT Gateway"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Private Endpoint projects a dedicated private IP address inside your VNet for a specific PaaS resource, enabling private DNS resolution and disabling public network access.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b1d1a440be3dbc181617ac9a33294dd5fcbcf8dd7df87d94b55a1d3b398db155",
+    "is_active": true
+  },
+  {
+    "id": "azure-resilience-hard-003",
+    "version": 1,
+    "skill": "Azure",
+    "skill_normalized": "azure",
+    "secondary_skills": [],
+    "topic": "Resilience",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Azure SQL / storage replication strategy protects against an entire regional outage by asynchronously copying data to a paired region hundreds of miles away?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zone-Redundant Storage (ZRS)"
+      },
+      {
+        "id": "b",
+        "text": "Geo-Redundant Storage (GRS)"
+      },
+      {
+        "id": "c",
+        "text": "Locally Redundant Storage (LRS)"
+      },
+      {
+        "id": "d",
+        "text": "Availability Set Fault Domains"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "GRS replicates data synchronously within the primary region and asynchronously to a secondary paired region for disaster recovery.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ab2fe5192633ed20b814cdc08268039c1431aebddb61f39fbffbe8b282ec39f9",
+    "is_active": true
+  },
+  {
+    "id": "azure-identity-hard-004",
+    "version": 1,
+    "skill": "Azure",
+    "skill_normalized": "azure",
+    "secondary_skills": [],
+    "topic": "Identity",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is the difference between a system-assigned and a user-assigned Managed Identity in Azure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "User-assigned identities are deleted whenever any linked VM restarts"
+      },
+      {
+        "id": "b",
+        "text": "User-assigned identities cannot access Azure Key Vault"
+      },
+      {
+        "id": "c",
+        "text": "System-assigned identities require storing client secrets in environment variables"
+      },
+      {
+        "id": "d",
+        "text": "System-assigned identities are tied to one resource's lifecycle; user-assigned identities are standalone resources shareable across multiple resources"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A system-assigned identity is created and deleted with its host resource, while a user-assigned identity persists independently and can be attached to many resources.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a0eb82cf735cbefc30dd5cbe8c52ed9f3521884790664332e1ab280be6a00822",
+    "is_active": true
+  },
+  {
+    "id": "azure-architecture-hard-005",
+    "version": 1,
+    "skill": "Azure",
+    "skill_normalized": "azure",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why do enterprise Azure architectures often use a hub-and-spoke VNet topology?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To centralize shared services such as Azure Firewall, VPN/ExpressRoute gateways, and DNS in the hub while isolating workloads in spokes"
+      },
+      {
+        "id": "b",
+        "text": "To double the maximum number of IP addresses inside a single CIDR block"
+      },
+      {
+        "id": "c",
+        "text": "To eliminate the need for subnets inside spoke VNets"
+      },
+      {
+        "id": "d",
+        "text": "To allow unrestricted public internet ingress directly to every spoke VM"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Hub-and-spoke centralizes egress inspection, hybrid connectivity, and governance while keeping spoke workloads isolated from one another.",
+    "career_roles": [
+      "Cloud Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3d37a455fb2e2d413b090a925489f16629749e1f628ca8c2b45bec6081a54d2d",
+    "is_active": true
+  }
+]

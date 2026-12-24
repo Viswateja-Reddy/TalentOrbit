@@ -1,0 +1,632 @@
+[
+  {
+    "id": "matplotlib-plotting-easy-001",
+    "version": 1,
+    "skill": "Matplotlib",
+    "skill_normalized": "matplotlib",
+    "secondary_skills": [],
+    "topic": "Plotting",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Matplotlib function creates a scatter plot of (x, y) pairs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "plt.hist()"
+      },
+      {
+        "id": "b",
+        "text": "plt.scatter()"
+      },
+      {
+        "id": "c",
+        "text": "plt.pie()"
+      },
+      {
+        "id": "d",
+        "text": "plt.bar()"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "plt.scatter(x, y) displays individual coordinate pairs.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "d1bbc0c23b833bde9ac510fff6e4922e2d565367415d50243891bebe44f84dfb",
+    "is_active": true
+  },
+  {
+    "id": "matplotlib-api-medium-001",
+    "version": 1,
+    "skill": "Matplotlib",
+    "skill_normalized": "matplotlib",
+    "secondary_skills": [],
+    "topic": "API",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is the object-oriented API (`fig, ax = plt.subplots()`) recommended for multi-panel figures?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables titles"
+      },
+      {
+        "id": "b",
+        "text": "It exports only PDFs"
+      },
+      {
+        "id": "c",
+        "text": "It runs on SQL"
+      },
+      {
+        "id": "d",
+        "text": "It gives explicit control over individual Axes without relying on hidden global pyplot state"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Explicit Figure/Axes handles prevent accidental edits to the wrong subplot.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f20ef0a7320ff8c1d1427ea5960a9b8bd1e4c54151e15d19ebc069eca22d9b88",
+    "is_active": true
+  },
+  {
+    "id": "matplotlib-clarity-hard-001",
+    "version": 1,
+    "skill": "Matplotlib",
+    "skill_normalized": "matplotlib",
+    "secondary_skills": [],
+    "topic": "Clarity",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When visualizing dense overlapping points in Matplotlib, which adjustment best reduces overplotting?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Removing axis labels"
+      },
+      {
+        "id": "b",
+        "text": "Using a pie chart"
+      },
+      {
+        "id": "c",
+        "text": "Lowering marker alpha transparency, reducing marker size, or switching to hexbin/2D histogram"
+      },
+      {
+        "id": "d",
+        "text": "Increasing line width to 10"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Transparency or density binning reveals underlying distribution structure.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f1197d77502dbbaaa463970c13333e9a9d869141d1ac3f343abbf2f2a87b0977",
+    "is_active": true
+  },
+  {
+    "id": "matplotlib-labels-easy-002",
+    "version": 1,
+    "skill": "Matplotlib",
+    "skill_normalized": "matplotlib",
+    "secondary_skills": [],
+    "topic": "Labels",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Using Matplotlib's Axes object `ax`, which methods set the title and x-axis label?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`ax.set_title(...)` and `ax.set_xlabel(...)`"
+      },
+      {
+        "id": "b",
+        "text": "`ax.title(...)` and `ax.x(...)`"
+      },
+      {
+        "id": "c",
+        "text": "`ax.header(...)` and `ax.caption(...)`"
+      },
+      {
+        "id": "d",
+        "text": "`ax.label_x(...)` and `ax.name(...)`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Object-oriented `Axes` methods consistently use the `set_*` prefix.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "07b686936d44b74bd82800ee9d2e07b2d16c511acfc828f4a43c7c8f396e7666",
+    "is_active": true
+  },
+  {
+    "id": "matplotlib-saving-easy-002",
+    "version": 1,
+    "skill": "Matplotlib",
+    "skill_normalized": "matplotlib",
+    "secondary_skills": [],
+    "topic": "Saving",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Matplotlib function saves the current figure to a PNG or SVG file?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`plt.export()`"
+      },
+      {
+        "id": "b",
+        "text": "`fig.savefig('chart.png', dpi=300, bbox_inches='tight')`"
+      },
+      {
+        "id": "c",
+        "text": "`ax.write_file()`"
+      },
+      {
+        "id": "d",
+        "text": "`plt.dump()`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`bbox_inches='tight'` prevents clipped labels and titles around figure edges.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "50cf98da7fc3a25ecf50cbdcc20042bbdef626612c08a7559a28c9563e561451",
+    "is_active": true
+  },
+  {
+    "id": "matplotlib-histogram-easy-002",
+    "version": 1,
+    "skill": "Matplotlib",
+    "skill_normalized": "matplotlib",
+    "secondary_skills": [],
+    "topic": "Histogram",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which method plots a frequency histogram of a 1D numeric array on `ax`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`ax.bar(data)`"
+      },
+      {
+        "id": "b",
+        "text": "`ax.pie(data)`"
+      },
+      {
+        "id": "c",
+        "text": "`ax.hist(data, bins=30)`"
+      },
+      {
+        "id": "d",
+        "text": "`ax.plot(data)`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Setting `bins` explicitly helps inspect distribution shape without overly coarse or noisy binning.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a74dfea71e952e121203a6342963257363f15c0bc6444160f782f7708128eb81",
+    "is_active": true
+  },
+  {
+    "id": "matplotlib-legend-easy-002",
+    "version": 1,
+    "skill": "Matplotlib",
+    "skill_normalized": "matplotlib",
+    "secondary_skills": [],
+    "topic": "Legend",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "After passing `label='Train'` and `label='Val'` to `ax.plot()`, what call displays those labels in the legend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`ax.show_labels()`"
+      },
+      {
+        "id": "b",
+        "text": "`ax.captions()`"
+      },
+      {
+        "id": "c",
+        "text": "`fig.print_legend()`"
+      },
+      {
+        "id": "d",
+        "text": "`ax.legend()`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`ax.legend()` automatically collects labeled artists drawn on that axes.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f3164438c52299cf9caa8b71aa7665a7ee7f9535b04c70cb9b10d94ae78e9d85",
+    "is_active": true
+  },
+  {
+    "id": "matplotlib-tight-layout-medium-002",
+    "version": 1,
+    "skill": "Matplotlib",
+    "skill_normalized": "matplotlib",
+    "secondary_skills": [],
+    "topic": "Tight Layout",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do engineers call `fig, ax = plt.subplots(..., constrained_layout=True)` on multi-panel figures?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It automatically adjusts subplot spacing so titles, ticks, and colorbars do not overlap"
+      },
+      {
+        "id": "b",
+        "text": "It turns line charts into bar charts"
+      },
+      {
+        "id": "c",
+        "text": "It lowers DPI to 10"
+      },
+      {
+        "id": "d",
+        "text": "It removes y-axes from subplots"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`constrained_layout=True` (or `fig.tight_layout()`) prevents ugly clipped labels in dashboards and reports.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "861827852f2a37b774d51fe21c8b9411ea0138d9908cb67510bc53d30436e7fd",
+    "is_active": true
+  },
+  {
+    "id": "matplotlib-shared-axes-medium-002",
+    "version": 1,
+    "skill": "Matplotlib",
+    "skill_normalized": "matplotlib",
+    "secondary_skills": [],
+    "topic": "Shared Axes",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does passing `sharex=True, sharey=True` to `plt.subplots(2, 2)` accomplish?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deletes duplicate data points"
+      },
+      {
+        "id": "b",
+        "text": "Synchronizes axis limits across subplots so visual comparisons across panels stay honest and uncluttered"
+      },
+      {
+        "id": "c",
+        "text": "Draws all lines inside one single box"
+      },
+      {
+        "id": "d",
+        "text": "Converts units to percentages"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Shared scales stop readers from misjudging magnitudes across side-by-side panels.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7aa494c7ad8650ef860023e002b15a5064d026743f38f3f87ed7624f4e90a635",
+    "is_active": true
+  },
+  {
+    "id": "matplotlib-twin-axes-medium-002",
+    "version": 1,
+    "skill": "Matplotlib",
+    "skill_normalized": "matplotlib",
+    "secondary_skills": [],
+    "topic": "Twin Axes",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `ax.twinx()` differ from creating a second subplot?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It clears the existing figure"
+      },
+      {
+        "id": "b",
+        "text": "It rotates the plot 90 degrees"
+      },
+      {
+        "id": "c",
+        "text": "It overlays a second Axes sharing the same x-axis with an independent right-hand y-axis"
+      },
+      {
+        "id": "d",
+        "text": "It exports data to Excel"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Use `twinx()` sparingly and color-code axis labels clearly so readers match series to the right scale.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d3e08045d61fb802a83d99a615871d9455d2d667b38b2b0968a03823485d3d4c",
+    "is_active": true
+  },
+  {
+    "id": "matplotlib-close-figures-medium-002",
+    "version": 1,
+    "skill": "Matplotlib",
+    "skill_normalized": "matplotlib",
+    "secondary_skills": [],
+    "topic": "Close Figures",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should batch scripts generating hundreds of Matplotlib charts call `plt.close(fig)` after saving each figure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To encrypt PNG output"
+      },
+      {
+        "id": "b",
+        "text": "To improve font rendering"
+      },
+      {
+        "id": "c",
+        "text": "To trigger garbage collection on CSV files"
+      },
+      {
+        "id": "d",
+        "text": "To release retained figure objects from Matplotlib's global state and avoid unbounded memory leaks"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Open figures stay referenced in Matplotlib's manager until explicitly closed.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bdc0b39dea4289d1c8b1247c9d41fd865dde2b2a9a73e8ea4ce6003bc346c01e",
+    "is_active": true
+  },
+  {
+    "id": "matplotlib-vector-format-hard-002",
+    "version": 1,
+    "skill": "Matplotlib",
+    "skill_normalized": "matplotlib",
+    "secondary_skills": [],
+    "topic": "Vector Format",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is saving plots as SVG or PDF preferred over low-DPI PNG for technical papers and scalable UI reports?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vector formats store resolution-independent geometry and crisp text at any zoom level"
+      },
+      {
+        "id": "b",
+        "text": "SVG files compress photographs better than JPEG"
+      },
+      {
+        "id": "c",
+        "text": "PNG cannot display color legends"
+      },
+      {
+        "id": "d",
+        "text": "PDF automatically converts pie charts to bars"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "For huge scatter plots with millions of points, rasterized PNG/embedded raster keeps file sizes manageable.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c86a0c0de7dcb53d0ae6d1b005ae174b72a7978ff4bfe4e235c91d33d186b0bf",
+    "is_active": true
+  },
+  {
+    "id": "matplotlib-colorbars-hard-002",
+    "version": 1,
+    "skill": "Matplotlib",
+    "skill_normalized": "matplotlib",
+    "secondary_skills": [],
+    "topic": "Colorbars",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When visualizing a 2D heatmap with `im = ax.imshow(matrix, vmin=0, vmax=1)`, why is setting `vmin`/`vmax` explicitly important across multiple plots?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`imshow` crashes without `vmin`"
+      },
+      {
+        "id": "b",
+        "text": "Without fixed bounds, Matplotlib auto-scales each heatmap independently so identical colors represent completely different values across figures"
+      },
+      {
+        "id": "c",
+        "text": "`vmax` controls font size"
+      },
+      {
+        "id": "d",
+        "text": "It removes NaN pixels automatically"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Fixed color normalization ensures consistent visual comparison across experiments or time slices.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "015b75dd3c6bbebb1ba6f20c8c4418953168c56af7322072937f2563c92c9fd3",
+    "is_active": true
+  },
+  {
+    "id": "matplotlib-headless-backend-hard-002",
+    "version": 1,
+    "skill": "Matplotlib",
+    "skill_normalized": "matplotlib",
+    "secondary_skills": [],
+    "topic": "Headless Backend",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a headless Docker container or CI job with no display server, what Matplotlib setting avoids GUI backend errors?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Calling `plt.show()` inside a loop"
+      },
+      {
+        "id": "b",
+        "text": "Using `TkAgg` explicitly"
+      },
+      {
+        "id": "c",
+        "text": "Selecting the non-interactive `'Agg'` backend (`matplotlib.use('Agg')`) before importing `pyplot`"
+      },
+      {
+        "id": "d",
+        "text": "Increasing DPI to 1200"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "The `'Agg'` raster backend renders PNGs cleanly without requiring X11/Wayland.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "630aa223d568cc2b5104671e3e5d9aa41386494aa380131ccccd109c6a2a6213",
+    "is_active": true
+  },
+  {
+    "id": "matplotlib-log-normalization-hard-002",
+    "version": 1,
+    "skill": "Matplotlib",
+    "skill_normalized": "matplotlib",
+    "secondary_skills": [],
+    "topic": "Log Normalization",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When plotting skewed positive values spanning `10⁻³` to `10⁵` in `ax.imshow()` or `ax.scatter()`, which Matplotlib helper prevents all small values from appearing identically dark?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`plt.title()`"
+      },
+      {
+        "id": "b",
+        "text": "`ax.invert_yaxis()`"
+      },
+      {
+        "id": "c",
+        "text": "`ax.grid(True)`"
+      },
+      {
+        "id": "d",
+        "text": "`matplotlib.colors.LogNorm()`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`LogNorm` maps color gradients logarithmically across orders of magnitude while clearly reflecting the scale in the colorbar.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2b685c2f07a607e0680f49301a8bd3787c2f768ce50d7f6ac71d7f139ff54400",
+    "is_active": true
+  }
+]

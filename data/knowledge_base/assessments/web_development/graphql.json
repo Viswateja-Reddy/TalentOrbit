@@ -1,0 +1,632 @@
+[
+  {
+    "id": "graphql-queries-easy-001",
+    "version": 1,
+    "skill": "GraphQL",
+    "skill_normalized": "graphql",
+    "secondary_skills": [],
+    "topic": "Queries",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What primary over-fetching issue of traditional REST endpoints does GraphQL solve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It eliminates HTTP entirely"
+      },
+      {
+        "id": "b",
+        "text": "It disables authentication"
+      },
+      {
+        "id": "c",
+        "text": "It compresses images"
+      },
+      {
+        "id": "d",
+        "text": "Clients request exactly the fields they need in a single query"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "GraphQL responses mirror the client's selection set, avoiding unused fields.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f281aa2708608bbe2c7903642fb9ef4e1c81fc129e2dbf2fb0cd865640749b56",
+    "is_active": true
+  },
+  {
+    "id": "graphql-operations-medium-001",
+    "version": 1,
+    "skill": "GraphQL",
+    "skill_normalized": "graphql",
+    "secondary_skills": [],
+    "topic": "Operations",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which GraphQL operation type is intended for modifying server-side data?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Directive"
+      },
+      {
+        "id": "b",
+        "text": "Query"
+      },
+      {
+        "id": "c",
+        "text": "Mutation"
+      },
+      {
+        "id": "d",
+        "text": "Fragment"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Mutations represent write operations, whereas queries are intended for reads.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "8c794214815de438aa84c3c6853a9d4fc50b1e644fe25858bb213b89416aef82",
+    "is_active": true
+  },
+  {
+    "id": "graphql-performance-hard-001",
+    "version": 1,
+    "skill": "GraphQL",
+    "skill_normalized": "graphql",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What pattern commonly solves the N+1 resolver problem in GraphQL servers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using DataLoader to batch and cache per-request fetches"
+      },
+      {
+        "id": "b",
+        "text": "Disabling nested fields"
+      },
+      {
+        "id": "c",
+        "text": "Returning raw HTML"
+      },
+      {
+        "id": "d",
+        "text": "Polling every second"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "DataLoader coalesces individual key lookups within a single event-loop tick into batched queries.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "78d6d7535f2ffe41c95c09eb97529a046da2bff98e6c88f80314a2e6b52fd633",
+    "is_active": true
+  },
+  {
+    "id": "graphql-schema-easy-001",
+    "version": 1,
+    "skill": "GraphQL",
+    "skill_normalized": "graphql",
+    "secondary_skills": [],
+    "topic": "Schema",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In GraphQL SDL (Schema Definition Language), what does the exclamation mark `!` in `email: String!` mean?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The field accepts only uppercase strings"
+      },
+      {
+        "id": "b",
+        "text": "The field is deprecated"
+      },
+      {
+        "id": "c",
+        "text": "The field is encrypted automatically"
+      },
+      {
+        "id": "d",
+        "text": "The field is non-nullable (must always return a `String`, never `null`)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`!` marks fields or arguments as non-null in GraphQL's strict type system.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e6ec2eb6d0cf8cfe018514f48fa7fcf0db2ffd74b524cbc3515258465ce32ad1",
+    "is_active": true
+  },
+  {
+    "id": "graphql-queries-easy-002",
+    "version": 1,
+    "skill": "GraphQL",
+    "skill_normalized": "graphql",
+    "secondary_skills": [],
+    "topic": "Queries",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which GraphQL feature lets clients reuse a common selection of fields across multiple queries or types?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Subscriptions"
+      },
+      {
+        "id": "b",
+        "text": "Directives"
+      },
+      {
+        "id": "c",
+        "text": "Fragments"
+      },
+      {
+        "id": "d",
+        "text": "Webhooks"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Fragments (`fragment UserFields on User { id name }`) keep queries DRY and are widely used in component-colocated clients.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "03327281379679598790db435ad2e481f523d428d413a574024491bdb5d77c8f",
+    "is_active": true
+  },
+  {
+    "id": "graphql-operations-easy-001",
+    "version": 1,
+    "skill": "GraphQL",
+    "skill_normalized": "graphql",
+    "secondary_skills": [],
+    "topic": "Operations",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which GraphQL operation type enables real-time server-to-client updates (commonly over WebSockets or SSE)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Query"
+      },
+      {
+        "id": "b",
+        "text": "Subscription"
+      },
+      {
+        "id": "c",
+        "text": "Introspection"
+      },
+      {
+        "id": "d",
+        "text": "Mutation"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Subscriptions push event-driven payloads to subscribed clients whenever relevant server-side events occur.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a6212002822a9ea281a46e74cd348c199a18265b1988886d77ab50de3529812e",
+    "is_active": true
+  },
+  {
+    "id": "graphql-variables-easy-001",
+    "version": 1,
+    "skill": "GraphQL",
+    "skill_normalized": "graphql",
+    "secondary_skills": [],
+    "topic": "Variables",
+    "difficulty": "easy",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "Why should dynamic client values be passed via GraphQL *variables* rather than interpolated directly into the query string?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Variables prevent query-injection bugs, avoid manual escaping, and allow servers to cache/parse static query documents"
+      },
+      {
+        "id": "b",
+        "text": "GraphQL forbids string literals in queries"
+      },
+      {
+        "id": "c",
+        "text": "Variables bypass schema type validation"
+      },
+      {
+        "id": "d",
+        "text": "Variables automatically encrypt the network transport"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Parameterized queries improve security, readability, and server-side query plan/persisted-query caching.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "82ea56e9d5918803123734bfb58f2f21acb882389bf8b0c4336eecfa2ada6a37",
+    "is_active": true
+  },
+  {
+    "id": "graphql-errors-medium-001",
+    "version": 1,
+    "skill": "GraphQL",
+    "skill_normalized": "graphql",
+    "secondary_skills": [],
+    "topic": "Errors",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does GraphQL typically report field-level resolver errors in HTTP responses?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It often returns HTTP `200 OK` with a JSON body containing both partial `data` and an `errors` array"
+      },
+      {
+        "id": "b",
+        "text": "It encodes errors inside HTML comments"
+      },
+      {
+        "id": "c",
+        "text": "It only uses HTTP `418`"
+      },
+      {
+        "id": "d",
+        "text": "It always drops the TCP connection without a response"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Partial success means clients must inspect the `errors` array even when the HTTP status is 200.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c2acc745b37012764d716f455aa93d27204493d5215521e87cddb3edda490fed",
+    "is_active": true
+  },
+  {
+    "id": "graphql-schema-design-medium-001",
+    "version": 1,
+    "skill": "GraphQL",
+    "skill_normalized": "graphql",
+    "secondary_skills": [],
+    "topic": "Schema Design",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between a GraphQL `interface` and a `union` type?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An `interface` defines shared fields that implementing object types must provide; a `union` groups object types that do not need to share common fields"
+      },
+      {
+        "id": "b",
+        "text": "An `interface` is only for mutations"
+      },
+      {
+        "id": "c",
+        "text": "They are completely identical aliases"
+      },
+      {
+        "id": "d",
+        "text": "A `union` can contain scalar types like `Int`; an `interface` cannot"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Unions are ideal for heterogeneous search results (`union SearchResult = User | Post | Comment`).",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0fa2c0ad572de8855c36f2592d8ec432f44f4b93c86dc6a3cfbaa820cf8b01e0",
+    "is_active": true
+  },
+  {
+    "id": "graphql-security-medium-001",
+    "version": 1,
+    "skill": "GraphQL",
+    "skill_normalized": "graphql",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "medium",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "What risk does unrestricted GraphQL *introspection* pose in production if you don't intend a public API?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It allows anyone to drop database tables directly"
+      },
+      {
+        "id": "b",
+        "text": "It lets callers enumerate every type, field, query, and mutation in the entire schema, aiding reconnaissance"
+      },
+      {
+        "id": "c",
+        "text": "It disables HTTPS"
+      },
+      {
+        "id": "d",
+        "text": "It leaks environment variables automatically"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Many private APIs disable introspection in production (while keeping it enabled in dev/staging for tooling).",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cf8fd268d3b97cc804b91d0b0f10e5bee2b5b5d868631fd48949c4ed143fbca0",
+    "is_active": true
+  },
+  {
+    "id": "graphql-pagination-medium-001",
+    "version": 1,
+    "skill": "GraphQL",
+    "skill_normalized": "graphql",
+    "secondary_skills": [],
+    "topic": "Pagination",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "In the Relay-style GraphQL cursor pagination specification, what wrapper structure represents a paginated list?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`Stream` containing raw SQL pointers"
+      },
+      {
+        "id": "b",
+        "text": "`Connection` containing `edges` (each with `node` and `cursor`) and `pageInfo` (`hasNextPage`, `endCursor`)"
+      },
+      {
+        "id": "c",
+        "text": "`Table` containing `offset` and `rows`"
+      },
+      {
+        "id": "d",
+        "text": "`Bucket` containing only integer indexes"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Cursor-based connections handle live insertions/deletions cleanly without skipping or duplicating items.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c0eb4196278506787a30a630024662229ba10770710af13993d033df11f3a0bb",
+    "is_active": true
+  },
+  {
+    "id": "graphql-security-hard-001",
+    "version": 1,
+    "skill": "GraphQL",
+    "skill_normalized": "graphql",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "How can an attacker launch a Denial-of-Service attack against a GraphQL server using a *deeply nested cyclic query* (e.g., `user { friends { friends { friends ... } } }`), and how do you mitigate it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Remove all foreign keys from the database"
+      },
+      {
+        "id": "b",
+        "text": "Return HTTP 204 for every nested field"
+      },
+      {
+        "id": "c",
+        "text": "Exponential fan-out exhausts CPU/DB; mitigate with query depth limits, query complexity/cost analysis, and persisted queries"
+      },
+      {
+        "id": "d",
+        "text": "Disable HTTP POST requests completely"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Query depth and cost budgets reject expensive queries before resolvers run.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "85f6c3c1fdbae89f37b2deea83f9731eb1e8507bcda2ac2604bb931dec9db269",
+    "is_active": true
+  },
+  {
+    "id": "graphql-performance-hard-002",
+    "version": 1,
+    "skill": "GraphQL",
+    "skill_normalized": "graphql",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "Why is traditional HTTP CDN response caching harder with GraphQL compared to REST `GET` endpoints?",
+    "options": [
+      {
+        "id": "a",
+        "text": "GraphQL responses cannot contain JSON headers"
+      },
+      {
+        "id": "b",
+        "text": "CDNs refuse to proxy HTTPS traffic containing curly braces"
+      },
+      {
+        "id": "c",
+        "text": "GraphQL queries expire every 1 millisecond"
+      },
+      {
+        "id": "d",
+        "text": "GraphQL typically sends arbitrary queries via HTTP `POST` to a single `/graphql` endpoint, bypassing URL-based HTTP caches unless using persisted queries over `GET` or normalized client/field caches"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Automatic Persisted Queries (APQ) over `GET` plus `Cache-Control` hints help restore edge caching.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6cb962284d4d41d6a6ae44965fd91bfee88968a3fc4376b899e0d11ac56145a5",
+    "is_active": true
+  },
+  {
+    "id": "graphql-architecture-hard-001",
+    "version": 1,
+    "skill": "GraphQL",
+    "skill_normalized": "graphql",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "What does *GraphQL Federation* (e.g., Apollo Federation) solve for large organizations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It eliminates authentication across subgraphs"
+      },
+      {
+        "id": "b",
+        "text": "It merges all microservices into one monolithic SQLite file"
+      },
+      {
+        "id": "c",
+        "text": "It lets independent teams own separate subgraph services that compose into a single unified supergraph schema for clients"
+      },
+      {
+        "id": "d",
+        "text": "It converts GraphQL into SOAP XML automatically"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "A router/gateway plans queries across subgraphs using `@key` entity references while keeping team autonomy.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "00a763d4037130a57d8dbb71426db187f9538d42182f401724c4375e4c2b5060",
+    "is_active": true
+  },
+  {
+    "id": "graphql-nullability-hard-001",
+    "version": 1,
+    "skill": "GraphQL",
+    "skill_normalized": "graphql",
+    "secondary_skills": [],
+    "topic": "Nullability",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "In GraphQL execution, what happens if a *non-nullable* child field (`author: User!`) throws an error or returns `null`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "GraphQL automatically inserts an empty string `\"\"`"
+      },
+      {
+        "id": "b",
+        "text": "Nullability *bubbles up* to the nearest nullable parent field (potentially nulling out the entire `data` object if every ancestor is non-null)"
+      },
+      {
+        "id": "c",
+        "text": "The server crashes immediately"
+      },
+      {
+        "id": "d",
+        "text": "Only the child field becomes `undefined` while keeping the object intact"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Making output fields nullable where failure is possible prevents a minor sub-field outage from wiping out an entire response.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "684d6d7d36c2b8258fad47d7b95a76778f6e12ce2dac77ac835704a9e3c726f7",
+    "is_active": true
+  }
+]

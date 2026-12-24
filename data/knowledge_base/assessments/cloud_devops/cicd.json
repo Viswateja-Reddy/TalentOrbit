@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ci-cd-concepts-easy-001",
+    "version": 1,
+    "skill": "CI/CD",
+    "skill_normalized": "ci/cd",
+    "secondary_skills": [],
+    "topic": "Concepts",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the core goal of Continuous Integration (CI)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Skip code review"
+      },
+      {
+        "id": "b",
+        "text": "Replace version control"
+      },
+      {
+        "id": "c",
+        "text": "Deploy only once per year"
+      },
+      {
+        "id": "d",
+        "text": "Automatically build and test code changes frequently to catch integration defects early"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Frequent automated verification keeps the main branch healthy.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "92773593d2be870f0fc63ac67e133b73938fdf2cab406ac5b978ea3731d9b6b9",
+    "is_active": true
+  },
+  {
+    "id": "ci-cd-deployment-medium-001",
+    "version": 1,
+    "skill": "CI/CD",
+    "skill_normalized": "ci/cd",
+    "secondary_skills": [],
+    "topic": "Deployment",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a *Blue-Green* deployment minimize downtime and rollback risk?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables health checks"
+      },
+      {
+        "id": "b",
+        "text": "It runs two identical environments and switches traffic cleanly from old (blue) to verified new (green)"
+      },
+      {
+        "id": "c",
+        "text": "It edits files live via SSH"
+      },
+      {
+        "id": "d",
+        "text": "It deletes the DB before release"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Keeping the old environment warm enables near-instant rollback.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "b04ff32ff90c888c2a5282c5d365d6e6c053f2dce65cebf287d47dc440eb21f0",
+    "is_active": true
+  },
+  {
+    "id": "ci-cd-security-hard-001",
+    "version": 1,
+    "skill": "CI/CD",
+    "skill_normalized": "ci/cd",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should CI jobs never echo secret environment variables or expose them to untrusted fork pull requests?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Untrusted PR code can exfiltrate secrets via build logs or outbound requests"
+      },
+      {
+        "id": "b",
+        "text": "Logs cost money"
+      },
+      {
+        "id": "c",
+        "text": "Secrets expire in 1 second"
+      },
+      {
+        "id": "d",
+        "text": "Git rejects YAML"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Isolate privileged secrets from untrusted external code execution.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "e4bf650f02487efdbe7aede5a6538bd853b543ba03461f28148e845526392a2e",
+    "is_active": true
+  },
+  {
+    "id": "ci-cd-deployment-easy-002",
+    "version": 1,
+    "skill": "CI/CD",
+    "skill_normalized": "ci/cd",
+    "secondary_skills": [],
+    "topic": "Deployment",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Continuous Delivery differ from Continuous Deployment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Continuous Deployment eliminates automated testing"
+      },
+      {
+        "id": "b",
+        "text": "Continuous Delivery applies only to databases"
+      },
+      {
+        "id": "c",
+        "text": "Continuous Delivery keeps code in a deployable state with an optional manual gate to production; Continuous Deployment deploys every passing change automatically"
+      },
+      {
+        "id": "d",
+        "text": "Continuous Delivery automatically pushes every commit to production; Continuous Deployment stops at unit tests"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Both automate build, test, and staging verification, but Continuous Deployment removes the manual approval step before production release.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2aad69c585be3553717910ad55efb80c25b4ec333646049544a82475f07d2afe",
+    "is_active": true
+  },
+  {
+    "id": "ci-cd-pipeline-easy-003",
+    "version": 1,
+    "skill": "CI/CD",
+    "skill_normalized": "ci/cd",
+    "secondary_skills": [],
+    "topic": "Pipeline",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a build *artifact* in a CI/CD pipeline?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The immutable versioned output produced by a build stage (such as a binary, JAR, or container image) promoted across environments"
+      },
+      {
+        "id": "b",
+        "text": "A local IDE syntax highlighting theme"
+      },
+      {
+        "id": "c",
+        "text": "A deprecated branch name"
+      },
+      {
+        "id": "d",
+        "text": "A plain-text log of developer comments"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Building once and promoting the exact same immutable artifact ensures testing and production run identical bits.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8e6aa7f463304de19ce5d948df20e80d2b597c3f4e8640179bf88c230621c98e",
+    "is_active": true
+  },
+  {
+    "id": "ci-cd-testing-easy-004",
+    "version": 1,
+    "skill": "CI/CD",
+    "skill_normalized": "ci/cd",
+    "secondary_skills": [],
+    "topic": "Testing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which type of automated test runs fastest and is typically executed earliest in a CI pipeline to give immediate feedback?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Manual exploratory QA"
+      },
+      {
+        "id": "b",
+        "text": "Unit tests"
+      },
+      {
+        "id": "c",
+        "text": "Multi-region load tests"
+      },
+      {
+        "id": "d",
+        "text": "Full chaos engineering drills"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Unit tests run in isolation in milliseconds to seconds, catching logic regressions before expensive integration or E2E stages.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f25f1cfab98e9ca7407475460c3066af25d4e3299b7fbff253ce2749bbcd5847",
+    "is_active": true
+  },
+  {
+    "id": "ci-cd-pipeline-easy-005",
+    "version": 1,
+    "skill": "CI/CD",
+    "skill_normalized": "ci/cd",
+    "secondary_skills": [],
+    "topic": "Pipeline",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary purpose of a *webhook* configured between a Git repository and a CI server?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To encrypt source code inside Git history"
+      },
+      {
+        "id": "b",
+        "text": "To merge conflicting branches automatically without review"
+      },
+      {
+        "id": "c",
+        "text": "To compress Docker images inside the browser"
+      },
+      {
+        "id": "d",
+        "text": "To push commit/PR events immediately to trigger pipeline runs instead of polling"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Event-driven webhooks notify the CI orchestrator as soon as code is pushed or a pull request opens.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a2bbe7cfd33260f2bac1d7952f38da1ef6589fd4fe0a3c0ac560cd6cb224e9ce",
+    "is_active": true
+  },
+  {
+    "id": "ci-cd-deployment-medium-002",
+    "version": 1,
+    "skill": "CI/CD",
+    "skill_normalized": "ci/cd",
+    "secondary_skills": [],
+    "topic": "Deployment",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is a *canary* deployment strategy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Running database migrations only after deleting backups"
+      },
+      {
+        "id": "b",
+        "text": "Taking the entire application offline during a maintenance window"
+      },
+      {
+        "id": "c",
+        "text": "Routing a small percentage of live traffic to the new version while monitoring error rates and latency before full rollout"
+      },
+      {
+        "id": "d",
+        "text": "Deploying identical code twice to the same single server"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Canary releases limit blast radius by exposing new builds to a small cohort first, allowing automated rollback if SLO metrics degrade.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "699b089d3b2ae1258032cfd333abdbf37475d2274feb6fc6edb33476d4c707e5",
+    "is_active": true
+  },
+  {
+    "id": "ci-cd-releases-medium-003",
+    "version": 1,
+    "skill": "CI/CD",
+    "skill_normalized": "ci/cd",
+    "secondary_skills": [],
+    "topic": "Releases",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do *feature flags* (feature toggles) decouple deployment from release?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They automatically rewrite SQL schemas at compile time"
+      },
+      {
+        "id": "b",
+        "text": "They prevent CI pipelines from running tests"
+      },
+      {
+        "id": "c",
+        "text": "They allow new code to be merged and deployed to production while hidden behind runtime flags until explicitly enabled"
+      },
+      {
+        "id": "d",
+        "text": "They remove the need for version control"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Feature flags let teams ship small dark-launched increments and turn features on or off per user segment without redeploying.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "12de54710a42b0f977dfe1983bccebd6fa7c121b8bc68a1ee4aa649b6b02ba22",
+    "is_active": true
+  },
+  {
+    "id": "ci-cd-performance-medium-004",
+    "version": 1,
+    "skill": "CI/CD",
+    "skill_normalized": "ci/cd",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which technique most effectively reduces CI pipeline duration when dependencies rarely change?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rebuilding the base OS image from scratch on every commit"
+      },
+      {
+        "id": "b",
+        "text": "Disabling all linting and type checks"
+      },
+      {
+        "id": "c",
+        "text": "Running every job sequentially on a single thread"
+      },
+      {
+        "id": "d",
+        "text": "Caching package manager directories (e.g., npm, pip, Maven) keyed by lockfile hash"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Lockfile-keyed dependency caching avoids re-downloading unchanged libraries while automatically invalidating when dependencies update.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0727e0da113e9b3159c94dc48174f3d7d105ca91d32d9313789f557c63d0757e",
+    "is_active": true
+  },
+  {
+    "id": "ci-cd-versioning-medium-005",
+    "version": 1,
+    "skill": "CI/CD",
+    "skill_normalized": "ci/cd",
+    "secondary_skills": [],
+    "topic": "Versioning",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is tagging container images with immutable identifiers like Git commit SHAs or digests preferred over `:latest` in CD?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immutable tags guarantee deterministic deployments and reliable rollbacks to an exact known version"
+      },
+      {
+        "id": "b",
+        "text": "`:latest` prevents Docker from using layers"
+      },
+      {
+        "id": "c",
+        "text": "Registries reject images named `:latest` over HTTPS"
+      },
+      {
+        "id": "d",
+        "text": "Commit SHAs reduce the compressed size of the container image"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Mutable tags like `:latest` can silently change between nodes or restarts, making rollbacks and incident triage unreliable.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4d33bc56653badbdfdb4e22e5d1ccd6cb577c2cbae6e9d910295f66b23df9e09",
+    "is_active": true
+  },
+  {
+    "id": "ci-cd-security-hard-002",
+    "version": 1,
+    "skill": "CI/CD",
+    "skill_normalized": "ci/cd",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is the primary security benefit of generating an SBOM (Software Bill of Materials) and cryptographic provenance attestation in a CI/CD pipeline?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It eliminates all runtime memory bugs automatically"
+      },
+      {
+        "id": "b",
+        "text": "It provides verifiable visibility into dependencies and build origin to detect tampering and speed up vulnerability triage"
+      },
+      {
+        "id": "c",
+        "text": "It allows developers to bypass code review"
+      },
+      {
+        "id": "d",
+        "text": "It encrypts outgoing HTTP responses from the deployed app"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "SBOMs inventory transitive packages while provenance attestations prove an artifact was built by an authorized pipeline without post-build alteration.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a64b3db87e3b209378d722a2cf45c6b50a48eda9774760d4c126fb309bf6e62f",
+    "is_active": true
+  },
+  {
+    "id": "ci-cd-databases-hard-003",
+    "version": 1,
+    "skill": "CI/CD",
+    "skill_normalized": "ci/cd",
+    "secondary_skills": [],
+    "topic": "Databases",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "When deploying a breaking schema change with zero downtime in a CI/CD pipeline, which pattern should be used?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lock the entire database table during peak traffic"
+      },
+      {
+        "id": "b",
+        "text": "Expand-and-contract: add the new schema compatibly, dual-write/migrate data, switch readers, then remove the legacy column in a later release"
+      },
+      {
+        "id": "c",
+        "text": "Run `TRUNCATE` inside the container entrypoint"
+      },
+      {
+        "id": "d",
+        "text": "Drop the old column before deploying new application code"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Expand-and-contract ensures both old and new application replicas remain compatible during rolling updates and rollbacks.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b8ac19a82b0988864ba056440c45c0473fc34924ac5c7281bcc5c817a80e1d0c",
+    "is_active": true
+  },
+  {
+    "id": "ci-cd-auth-hard-004",
+    "version": 1,
+    "skill": "CI/CD",
+    "skill_normalized": "ci/cd",
+    "secondary_skills": [],
+    "topic": "Auth",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why is OIDC (OpenID Connect) federation preferred over long-lived cloud access keys stored as CI/CD secrets?",
+    "options": [
+      {
+        "id": "a",
+        "text": "OIDC allows any public fork to assume administrator roles"
+      },
+      {
+        "id": "b",
+        "text": "OIDC embeds secrets permanently in the Git repository"
+      },
+      {
+        "id": "c",
+        "text": "The CI runner exchanges a short-lived signed identity token for temporary scoped cloud credentials, removing static keys that can leak"
+      },
+      {
+        "id": "d",
+        "text": "Cloud providers require no IAM policy when using OIDC"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Short-lived federated tokens scoped to specific repo/branch claims eliminate secret rotation burdens and reduce credential exposure.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "248babeb44a54df2a45e38dd6b7ad83a910d73c0722f03c005615215cd6810fb",
+    "is_active": true
+  },
+  {
+    "id": "ci-cd-architecture-hard-005",
+    "version": 1,
+    "skill": "CI/CD",
+    "skill_normalized": "ci/cd",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does GitOps differ from traditional push-based CI/CD deployments?",
+    "options": [
+      {
+        "id": "a",
+        "text": "GitOps stores runtime database rows inside Git commits"
+      },
+      {
+        "id": "b",
+        "text": "GitOps deploys changes manually via SSH from developer laptops"
+      },
+      {
+        "id": "c",
+        "text": "GitOps runs only on bare-metal servers without containers"
+      },
+      {
+        "id": "d",
+        "text": "An in-cluster controller continuously reconciles live environment state against a declarative Git repository, auto-correcting drift"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Pull-based reconciliation keeps deployment credentials inside the cluster and continuously aligns live state with the desired state committed to Git.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "64eebe127cdd00dc0fb052c755ff4aa9cfc9295dcb88bb8a2587789473e5b942",
+    "is_active": true
+  }
+]

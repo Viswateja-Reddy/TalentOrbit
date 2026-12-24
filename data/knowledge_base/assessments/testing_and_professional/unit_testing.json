@@ -1,0 +1,677 @@
+[
+  {
+    "id": "unit-testing-design-easy-001",
+    "version": 1,
+    "skill": "Unit Testing",
+    "skill_normalized": "unit testing",
+    "secondary_skills": [],
+    "topic": "Design",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the Arrange–Act–Assert (AAA) pattern in unit testing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A SQL join type"
+      },
+      {
+        "id": "b",
+        "text": "Setup inputs/state, execute the unit under test, then verify the expected outcome"
+      },
+      {
+        "id": "c",
+        "text": "A CSS layout grid"
+      },
+      {
+        "id": "d",
+        "text": "A Git branching rule"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "AAA keeps tests readable and focused on a single behavior.",
+    "career_roles": [
+      "Frontend Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "3aa5814978aea70675081e695ace1e330369989b49e8a428f3e1355c2063bdb0",
+    "is_active": true
+  },
+  {
+    "id": "unit-testing-mocks-medium-001",
+    "version": 1,
+    "skill": "Unit Testing",
+    "skill_normalized": "unit testing",
+    "secondary_skills": [],
+    "topic": "Mocks",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When is mocking an external dependency appropriate in a unit test?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When calling real paid/slow/non-deterministic external services (e.g., LLM APIs, payment gateways)"
+      },
+      {
+        "id": "b",
+        "text": "Always mock the very function you are testing"
+      },
+      {
+        "id": "c",
+        "text": "Never mock anything"
+      },
+      {
+        "id": "d",
+        "text": "To hide failing assertions"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Isolating external I/O keeps unit tests fast and reliable while integration tests cover boundaries.",
+    "career_roles": [
+      "Frontend Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "fab4562dbc82534548094f5fd98583591f0b575a8799b5c7554e9839034a8c4a",
+    "is_active": true
+  },
+  {
+    "id": "unit-testing-quality-hard-001",
+    "version": 1,
+    "skill": "Unit Testing",
+    "skill_normalized": "unit testing",
+    "secondary_skills": [],
+    "topic": "Quality",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is 100% line coverage alone insufficient to guarantee defect-free code?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Coverage breaks pytest"
+      },
+      {
+        "id": "b",
+        "text": "Coverage ignores functions"
+      },
+      {
+        "id": "c",
+        "text": "It only works in JS"
+      },
+      {
+        "id": "d",
+        "text": "Lines can execute without meaningful assertions or miss edge cases like boundary values, concurrency, and error paths"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Assertion quality and edge-case coverage matter more than raw percentage.",
+    "career_roles": [
+      "Frontend Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "6ce0144c4d5e543ad22a1ed2ec1df5b22e3384c20a2599c48b48ad6299481a3e",
+    "is_active": true
+  },
+  {
+    "id": "unit-testing-test-names-easy-002",
+    "version": 1,
+    "skill": "Unit Testing",
+    "skill_normalized": "unit testing",
+    "secondary_skills": [],
+    "topic": "Test Names",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What makes a unit test name like `test_apply_discount_returns_zero_when_coupon_expired` better than `test_discount_2`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It documents the exact scenario and expected behavior so failures diagnose themselves immediately in CI"
+      },
+      {
+        "id": "b",
+        "text": "It executes faster"
+      },
+      {
+        "id": "c",
+        "text": "It uses less RAM"
+      },
+      {
+        "id": "d",
+        "text": "It skips assertions"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Clear behavior-oriented names turn test suites into living specifications.",
+    "career_roles": [
+      "Frontend Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ff0187c3d3e982ad8c4f8170cbfe9e2f1becafe0714246518321641421454e11",
+    "is_active": true
+  },
+  {
+    "id": "unit-testing-determinism-easy-002",
+    "version": 1,
+    "skill": "Unit Testing",
+    "skill_normalized": "unit testing",
+    "secondary_skills": [],
+    "topic": "Determinism",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should unit tests avoid depending on the current real wall-clock date (`datetime.now()`) or random numbers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Date functions crash CI"
+      },
+      {
+        "id": "b",
+        "text": "Time- or randomness-dependent tests become flaky and may suddenly fail on weekends, month-ends, or leap days"
+      },
+      {
+        "id": "c",
+        "text": "Assertions cannot compare dates"
+      },
+      {
+        "id": "d",
+        "text": "Random numbers leak memory"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Inject fixed clocks or deterministic seeds so tests produce identical results every run.",
+    "career_roles": [
+      "Frontend Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e8547a90759c85835d2742fddc9214769848c10df734a40093cd74e9a90473df",
+    "is_active": true
+  },
+  {
+    "id": "unit-testing-isolation-easy-002",
+    "version": 1,
+    "skill": "Unit Testing",
+    "skill_normalized": "unit testing",
+    "secondary_skills": [],
+    "topic": "Isolation",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens when Unit Test B relies on a global variable mutated earlier by Unit Test A?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Code coverage increases"
+      },
+      {
+        "id": "b",
+        "text": "CI runs faster"
+      },
+      {
+        "id": "c",
+        "text": "Running Test B alone or in a different order fails unpredictably"
+      },
+      {
+        "id": "d",
+        "text": "Memory safety improves"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Every unit test must set up and own its state independently.",
+    "career_roles": [
+      "Frontend Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1dfaa79f7baad1f14d7d50bd760e9c1b87ec4e74afb6072ac0e0d88f7760c435",
+    "is_active": true
+  },
+  {
+    "id": "unit-testing-one-behavior-easy-002",
+    "version": 1,
+    "skill": "Unit Testing",
+    "skill_normalized": "unit testing",
+    "secondary_skills": [],
+    "topic": "One Behavior",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is focusing each unit test on a single logical behavior or requirement recommended?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Frameworks allow only one line of code per test"
+      },
+      {
+        "id": "b",
+        "text": "To triple total file count"
+      },
+      {
+        "id": "c",
+        "text": "To prevent mocking"
+      },
+      {
+        "id": "d",
+        "text": "When a test fails, you know immediately which exact contract broke without deciphering 20 unrelated assertions"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Clear failure localization speeds up debugging dramatically.",
+    "career_roles": [
+      "Frontend Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6a67218ace43f47d1710c69d40dcb53d90ac34f1881810c2bea7257597923167",
+    "is_active": true
+  },
+  {
+    "id": "unit-testing-boundary-testing-medium-002",
+    "version": 1,
+    "skill": "Unit Testing",
+    "skill_normalized": "unit testing",
+    "secondary_skills": [],
+    "topic": "Boundary Testing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "If a function validates `age` must be between 18 and 65 inclusive, which values provide the highest-value boundary tests?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`17`, `18`, `65`, `66` (just inside and just outside each boundary)"
+      },
+      {
+        "id": "b",
+        "text": "`25`, `30`, `35`, `40`"
+      },
+      {
+        "id": "c",
+        "text": "`1000` only"
+      },
+      {
+        "id": "d",
+        "text": "`30` repeated four times"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Off-by-one bugs (`<` vs `<=`) cluster right at exact inclusive/exclusive thresholds.",
+    "career_roles": [
+      "Frontend Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0c6650b08a7bde7e441a229b17a2c097ebe1754b99b2f4550be51e26b3b053be",
+    "is_active": true
+  },
+  {
+    "id": "unit-testing-parametrized-tests-medium-002",
+    "version": 1,
+    "skill": "Unit Testing",
+    "skill_normalized": "unit testing",
+    "secondary_skills": [],
+    "topic": "Parametrized Tests",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When should you use parametrized tests (e.g., `@pytest.mark.parametrize` or JUnit `@ParameterizedTest`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When testing completely unrelated modules"
+      },
+      {
+        "id": "b",
+        "text": "When running the exact same assertion logic across many distinct input/expected-output cases cleanly without copy-pasting functions"
+      },
+      {
+        "id": "c",
+        "text": "To disable CI reporting"
+      },
+      {
+        "id": "d",
+        "text": "To share mutable database rows"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Parametrization keeps edge-case matrices concise, readable, and easy to extend.",
+    "career_roles": [
+      "Frontend Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c50c43e463bc38a1c6c52ec23dbe3f0eef798b8752971db747936507821239fc",
+    "is_active": true
+  },
+  {
+    "id": "unit-testing-behavior-vs-impl-medium-002",
+    "version": 1,
+    "skill": "Unit Testing",
+    "skill_normalized": "unit testing",
+    "secondary_skills": [],
+    "topic": "Behavior vs Impl",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should unit tests assert *observable behavior* (inputs -> outputs/side effects) rather than private helper call order?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Private methods cannot return values"
+      },
+      {
+        "id": "b",
+        "text": "Public APIs run slower"
+      },
+      {
+        "id": "c",
+        "text": "Testing internal implementation details makes tests break on harmless refactors even when behavior stays completely correct"
+      },
+      {
+        "id": "d",
+        "text": "Coverage tools ignore public functions"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Brittle over-specified tests punish refactoring and slow team velocity.",
+    "career_roles": [
+      "Frontend Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4770be869dee015374c4292fe2b104cc49df03913b4b8d094e122df3b6e59865",
+    "is_active": true
+  },
+  {
+    "id": "unit-testing-stub-vs-mock-medium-002",
+    "version": 1,
+    "skill": "Unit Testing",
+    "skill_normalized": "unit testing",
+    "secondary_skills": [],
+    "topic": "Stub vs Mock",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a test *stub* differ from a *mock* in unit testing terminology?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They are impossible to use in Python"
+      },
+      {
+        "id": "b",
+        "text": "Stubs crash on every call"
+      },
+      {
+        "id": "c",
+        "text": "Mocks replace databases automatically"
+      },
+      {
+        "id": "d",
+        "text": "A stub supplies canned return data to drive the code under test, while a mock also verifies interactions (e.g., expected calls/arguments)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Prefer stubs/fakes for state verification and reserve strict mock assertions for meaningful external contracts.",
+    "career_roles": [
+      "Frontend Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c59ac8db812cf34003fbcc664c015834cc296dd9137cfb6cfb38620c5a0f2bb2",
+    "is_active": true
+  },
+  {
+    "id": "unit-testing-mutation-testing-hard-002",
+    "version": 1,
+    "skill": "Unit Testing",
+    "skill_normalized": "unit testing",
+    "secondary_skills": [],
+    "topic": "Mutation Testing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does *mutation testing* measure that traditional line or branch coverage misses?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It injects tiny deliberate faults (mutants, e.g., flipping `>` to `>=`) to check whether the test suite actually *fails* — exposing weak assertions"
+      },
+      {
+        "id": "b",
+        "text": "How fast tests mutate database rows"
+      },
+      {
+        "id": "c",
+        "text": "How many lines of comments exist"
+      },
+      {
+        "id": "d",
+        "text": "Memory fragmentation during pytest"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A test that executes a line without meaningful assertions scores high line coverage yet kills zero mutants.",
+    "career_roles": [
+      "Frontend Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e66e47e862871f87d781e1222a92e03b484575450e3646d18b085f004851a132",
+    "is_active": true
+  },
+  {
+    "id": "unit-testing-property-based-hard-002",
+    "version": 1,
+    "skill": "Unit Testing",
+    "skill_normalized": "unit testing",
+    "secondary_skills": [],
+    "topic": "Property-Based",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What advantage does property-based testing (e.g., Hypothesis, QuickCheck) add over hand-picked example tests?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It skips writing assertions completely"
+      },
+      {
+        "id": "b",
+        "text": "It automatically generates hundreds of diverse inputs (including weird Unicode, empty lists, extremes) to verify universal invariants and shrinks failing cases to minimal reproducers"
+      },
+      {
+        "id": "c",
+        "text": "It replaces unit tests with manual QA"
+      },
+      {
+        "id": "d",
+        "text": "It only tests sorted integers"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Properties like 'encode then decode equals original' uncover subtle edge cases humans never think to type.",
+    "career_roles": [
+      "Frontend Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e9b92c684fe502d06a06f714216f852863da8653ab06fb3ea20f3cf498932f17",
+    "is_active": true
+  },
+  {
+    "id": "unit-testing-over-mocking-hard-002",
+    "version": 1,
+    "skill": "Unit Testing",
+    "skill_normalized": "unit testing",
+    "secondary_skills": [],
+    "topic": "Over-Mocking",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What failure mode happens when a unit test mocks out every collaborator (including internal pure classes) instead of testing real interactions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CI passes too slowly"
+      },
+      {
+        "id": "b",
+        "text": "Disk space runs out"
+      },
+      {
+        "id": "c",
+        "text": "The test only proves your mocks agree with your assumptions, letting real interface mismatches and integration bugs slip straight into production"
+      },
+      {
+        "id": "d",
+        "text": "Line coverage drops to 0%"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Mock strictly at true slow/non-deterministic boundaries (HTTP, clock, payment gateway) while keeping pure logic real.",
+    "career_roles": [
+      "Frontend Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "049637f0dba751481b9d101f79e006f06150115eb1094def7863c09a55f4297c",
+    "is_active": true
+  },
+  {
+    "id": "unit-testing-testing-errors-hard-002",
+    "version": 1,
+    "skill": "Unit Testing",
+    "skill_normalized": "unit testing",
+    "secondary_skills": [],
+    "topic": "Testing Errors",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should unit tests explicitly assert error paths (raised exceptions, specific error codes, rollback behavior) alongside happy paths?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Happy paths never execute in production"
+      },
+      {
+        "id": "b",
+        "text": "Exceptions cannot be caught in test frameworks"
+      },
+      {
+        "id": "c",
+        "text": "Error assertions double CPU speed"
+      },
+      {
+        "id": "d",
+        "text": "Silent bugs often hide in exception handlers, partial state mutations, and error formatting that never run during normal inputs"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Testing failure modes ensures predictable recovery and crisp diagnostics when things go wrong.",
+    "career_roles": [
+      "Frontend Developer",
+      "Java Developer",
+      "Python Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "76e6265730034e3ec849ce017dfad42e7b1ce70dca6f9f2a29216c6ba4999311",
+    "is_active": true
+  }
+]

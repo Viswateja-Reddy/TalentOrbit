@@ -1,0 +1,632 @@
+[
+  {
+    "id": "power-bi-modeling-easy-001",
+    "version": 1,
+    "skill": "Power BI",
+    "skill_normalized": "power bi",
+    "secondary_skills": [],
+    "topic": "Modeling",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which schema design is strongly recommended for Power BI analytical models?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Star schema (central fact tables surrounded by dimension tables)"
+      },
+      {
+        "id": "b",
+        "text": "Circular many-to-many web"
+      },
+      {
+        "id": "c",
+        "text": "Unrelated CSVs"
+      },
+      {
+        "id": "d",
+        "text": "Single giant flat table"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Star schemas simplify DAX filter propagation and optimize VertiPaq compression.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "559d3c4596ff7cf4426c4a2b75c17a9c3211e7ce5cb9fd66d8d1fedeaec4ad9f",
+    "is_active": true
+  },
+  {
+    "id": "power-bi-dax-medium-001",
+    "version": 1,
+    "skill": "Power BI",
+    "skill_normalized": "power bi",
+    "secondary_skills": [],
+    "topic": "DAX",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In DAX, how does a *measure* differ from a *calculated column*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Measures consume more RAM per row"
+      },
+      {
+        "id": "b",
+        "text": "They are identical"
+      },
+      {
+        "id": "c",
+        "text": "Measures evaluate dynamically at query time under current filter context; calculated columns compute row-by-row at refresh time"
+      },
+      {
+        "id": "d",
+        "text": "Calculated columns cannot sum"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Measures respond to slicers and save model memory.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "087ac61eec0a45ef33883f67b1c5e6a9818f10778db5d54fa7624574aab35ba4",
+    "is_active": true
+  },
+  {
+    "id": "power-bi-security-hard-001",
+    "version": 1,
+    "skill": "Power BI",
+    "skill_normalized": "power bi",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What Power BI feature restricts rows a user sees based on their signed-in identity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Conditional formatting"
+      },
+      {
+        "id": "b",
+        "text": "Row-Level Security (RLS)"
+      },
+      {
+        "id": "c",
+        "text": "Page bookmarks"
+      },
+      {
+        "id": "d",
+        "text": "Dark theme"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "RLS applies DAX filter predicates per security role automatically.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "79266995edab1361ec033c37c3ec5f63dc098b05efa5a8050dcca53fc5222fb7",
+    "is_active": true
+  },
+  {
+    "id": "power-bi-relationships-easy-002",
+    "version": 1,
+    "skill": "Power BI",
+    "skill_normalized": "power bi",
+    "secondary_skills": [],
+    "topic": "Relationships",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a Power BI star schema, what is the typical cardinality between a Dimension table (e.g., `DimCustomer`) and a Fact table (e.g., `FactSales`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One-to-many (`1:*`) from Dimension to Fact"
+      },
+      {
+        "id": "b",
+        "text": "Many-to-many (`*:*`) always"
+      },
+      {
+        "id": "c",
+        "text": "One-to-one (`1:1`) always"
+      },
+      {
+        "id": "d",
+        "text": "No relationship is needed"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Unique keys in Dimension tables filter multiple transaction rows in Fact tables cleanly.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "02fd59e20521d1bbd32607eb10469ad3867a466b6d922791cb3e3a31ac9c3a3c",
+    "is_active": true
+  },
+  {
+    "id": "power-bi-power-query-easy-002",
+    "version": 1,
+    "skill": "Power BI",
+    "skill_normalized": "power bi",
+    "secondary_skills": [],
+    "topic": "Power Query",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Power BI component is used to clean, reshape, and merge raw source data *before* it loads into the semantic model?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DAX Studio"
+      },
+      {
+        "id": "b",
+        "text": "Power Query Editor (M language)"
+      },
+      {
+        "id": "c",
+        "text": "Report Canvas"
+      },
+      {
+        "id": "d",
+        "text": "Bookmarks"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Shaping data early in Power Query keeps the VertiPaq data model lean and clean.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fb85b4ed4f21009e56263794006659cc465e06d2ed6a8a44cf6144ccc93dddb1",
+    "is_active": true
+  },
+  {
+    "id": "power-bi-slicers-easy-002",
+    "version": 1,
+    "skill": "Power BI",
+    "skill_normalized": "power bi",
+    "secondary_skills": [],
+    "topic": "Slicers",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary purpose of a Slicer visual on a Power BI report page?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To encrypt the dataset"
+      },
+      {
+        "id": "b",
+        "text": "To schedule daily refreshes"
+      },
+      {
+        "id": "c",
+        "text": "To let end users interactively filter visuals on the page by selected values"
+      },
+      {
+        "id": "d",
+        "text": "To write SQL stored procedures"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Slicers provide intuitive self-service slicing across connected visuals.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b30f3b114dcf76ccb2b9c4148c62c90d5416089f7362291ee1b72f6c73a47b55",
+    "is_active": true
+  },
+  {
+    "id": "power-bi-import-vs-directquery-easy-002",
+    "version": 1,
+    "skill": "Power BI",
+    "skill_normalized": "power bi",
+    "secondary_skills": [],
+    "topic": "Import vs DirectQuery",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does **Import** mode generally render Power BI visuals much faster than **DirectQuery**?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DirectQuery disables DAX"
+      },
+      {
+        "id": "b",
+        "text": "Import skips charts"
+      },
+      {
+        "id": "c",
+        "text": "DirectQuery deletes old rows"
+      },
+      {
+        "id": "d",
+        "text": "Import stores data compressed in-memory in VertiPaq instead of querying the source database live on every click"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Choose DirectQuery only when near-real-time freshness or extreme dataset size makes Import impractical.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "85654b04a4e993895fa853b3f971df049a02c8fb37d682ea54349728f68532e5",
+    "is_active": true
+  },
+  {
+    "id": "power-bi-calculate-medium-002",
+    "version": 1,
+    "skill": "Power BI",
+    "skill_normalized": "power bi",
+    "secondary_skills": [],
+    "topic": "CALCULATE",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What fundamental capability makes `CALCULATE()` the most important function in DAX?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It evaluates an expression in a modified *filter context* (adding, overriding, or removing filters)"
+      },
+      {
+        "id": "b",
+        "text": "It imports CSV files"
+      },
+      {
+        "id": "c",
+        "text": "It formats currency strings"
+      },
+      {
+        "id": "d",
+        "text": "It creates visual themes"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Measures like YTD revenue, % of total, and prior-year comparisons all rely on `CALCULATE()`.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "50b72548be52864583d931ed6c0e897db29f63289bab202063752f09ced90332",
+    "is_active": true
+  },
+  {
+    "id": "power-bi-bidirectional-filter-medium-002",
+    "version": 1,
+    "skill": "Power BI",
+    "skill_normalized": "power bi",
+    "secondary_skills": [],
+    "topic": "Bidirectional Filter",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do Power BI modeling experts caution against enabling bidirectional cross-filtering (`Both`) across many tables?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables colors on bar charts"
+      },
+      {
+        "id": "b",
+        "text": "It can introduce ambiguous filter paths, unexpected circular relationships, and degraded query performance"
+      },
+      {
+        "id": "c",
+        "text": "It blocks scheduled refresh"
+      },
+      {
+        "id": "d",
+        "text": "It converts measures to text"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Prefer single-direction filtering from Dimensions down to Facts and use `CROSSFILTER` selectively inside specific measures.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bc96bd4fc88e6d3f0f735728d5ee17ce7ac57cc0968a626fc6643ca07fd26b7c",
+    "is_active": true
+  },
+  {
+    "id": "power-bi-divide-medium-002",
+    "version": 1,
+    "skill": "Power BI",
+    "skill_normalized": "power bi",
+    "secondary_skills": [],
+    "topic": "DIVIDE",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `DIVIDE(numerator, denominator, 0)` preferred over `numerator / denominator` in DAX?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It runs 10x faster on GPUs"
+      },
+      {
+        "id": "b",
+        "text": "It ignores filter context"
+      },
+      {
+        "id": "c",
+        "text": "It handles division-by-zero cleanly without raising runtime errors on sparse slices"
+      },
+      {
+        "id": "d",
+        "text": "It automatically creates a date table"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Safe division keeps matrix and KPI visuals clean when segments have zero denominator.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1f0a7c8eea5f7cf3e624dffdc8427393b63df6599d4f8807de6b40957d288b3d",
+    "is_active": true
+  },
+  {
+    "id": "power-bi-date-table-medium-002",
+    "version": 1,
+    "skill": "Power BI",
+    "skill_normalized": "power bi",
+    "secondary_skills": [],
+    "topic": "Date Table",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should every Power BI model include a dedicated continuous `DimDate` table marked as the Date Table?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Excel files lack dates"
+      },
+      {
+        "id": "b",
+        "text": "Power BI forbids date columns inside Fact tables"
+      },
+      {
+        "id": "c",
+        "text": "DirectQuery requires alphabetical dates"
+      },
+      {
+        "id": "d",
+        "text": "Time-intelligence functions (`TOTALYTD`, `SAMEPERIODLASTYEAR`) require an unbroken contiguous calendar table"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Relying on implicit auto date/time inflates model size and breaks clean multi-fact calendar filtering.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bf800c5f8e9d185d4c1761a1a48323285e77eacebff4b59d1a9004ecf4e53ec6",
+    "is_active": true
+  },
+  {
+    "id": "power-bi-context-transition-hard-002",
+    "version": 1,
+    "skill": "Power BI",
+    "skill_normalized": "power bi",
+    "secondary_skills": [],
+    "topic": "Context Transition",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does *context transition* mean when a measure (or `CALCULATE`) is evaluated inside a row iterator like `SUMX`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The current row context is converted into an equivalent filter context applied to the model"
+      },
+      {
+        "id": "b",
+        "text": "Import mode automatically switches to DirectQuery"
+      },
+      {
+        "id": "c",
+        "text": "Visual colors invert in dark mode"
+      },
+      {
+        "id": "d",
+        "text": "Filter slicers clear themselves"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Understanding row context vs filter context prevents subtle wrong totals in calculated columns and iterators.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4b7e01f6b0fb3ad763b91125acbe6fc32ef7544683b4902fe8efdc18ce36e84f",
+    "is_active": true
+  },
+  {
+    "id": "power-bi-vertipaq-cardinality-hard-002",
+    "version": 1,
+    "skill": "Power BI",
+    "skill_normalized": "power bi",
+    "secondary_skills": [],
+    "topic": "VertiPaq Cardinality",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which column property hurts VertiPaq in-memory compression and refresh size the most in Power BI?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Low-cardinality boolean flags"
+      },
+      {
+        "id": "b",
+        "text": "High-cardinality unused columns like millisecond timestamps, GUIDs, or free-text logs"
+      },
+      {
+        "id": "c",
+        "text": "Integer surrogate keys"
+      },
+      {
+        "id": "d",
+        "text": "Short category codes"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Splitting date and time (or dropping unused unique keys) dramatically reduces dictionary size and memory footprint.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8e5a496c29544c35a95df762db900c53ef7518d6b7c1ce47db5702b9de2c1bcc",
+    "is_active": true
+  },
+  {
+    "id": "power-bi-query-folding-hard-002",
+    "version": 1,
+    "skill": "Power BI",
+    "skill_normalized": "power bi",
+    "secondary_skills": [],
+    "topic": "Query Folding",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is preserving *query folding* in Power Query important when loading large SQL Server/Postgres tables?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It encrypts DAX measures"
+      },
+      {
+        "id": "b",
+        "text": "It removes the need for primary keys"
+      },
+      {
+        "id": "c",
+        "text": "Power Query pushes filtering, grouping, and column selection back to the source SQL engine instead of downloading raw millions of rows first"
+      },
+      {
+        "id": "d",
+        "text": "It disables incremental refresh"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "An early non-foldable step forces full raw extracts and slows scheduled refreshes severely.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c6141072e2e8583bc5d0b39ca46aa75a9b56c836de8025c7e178aeae1fa4c965",
+    "is_active": true
+  },
+  {
+    "id": "power-bi-all-vs-removefilters-hard-002",
+    "version": 1,
+    "skill": "Power BI",
+    "skill_normalized": "power bi",
+    "secondary_skills": [],
+    "topic": "ALL vs REMOVEFILTERS",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When computing `% of Grand Total` inside a DAX measure, what is the role of `REMOVEFILTERS()` / `ALL()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It deletes rows permanently from the table"
+      },
+      {
+        "id": "b",
+        "text": "It blocks Row-Level Security"
+      },
+      {
+        "id": "c",
+        "text": "It refreshes cached tiles"
+      },
+      {
+        "id": "d",
+        "text": "It clears specified visual/slicer filters inside `CALCULATE()` so the denominator reflects the full total rather than the single row"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "For example, `DIVIDE([Sales], CALCULATE([Sales], ALL(DimProduct[Category])))` computes category share accurately.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e8a7762f6241cfd71619534ef7c9e3c4dfde00638ab67e253820f4b9c6ec6467",
+    "is_active": true
+  }
+]

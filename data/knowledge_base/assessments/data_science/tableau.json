@@ -1,0 +1,632 @@
+[
+  {
+    "id": "tableau-concepts-easy-001",
+    "version": 1,
+    "skill": "Tableau",
+    "skill_normalized": "tableau",
+    "secondary_skills": [],
+    "topic": "Concepts",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Tableau, what distinguishes a *Dimension* from a *Measure*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Measures cannot be charted"
+      },
+      {
+        "id": "b",
+        "text": "Dimensions are always dates"
+      },
+      {
+        "id": "c",
+        "text": "They are identical"
+      },
+      {
+        "id": "d",
+        "text": "Dimensions are categorical/qualitative fields that slice data; Measures are numeric values that get aggregated"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Dimensions group rows; Measures compute aggregations like SUM/AVG.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "66538adf6155debe35a1b571159d99ca6f8ef7953508fb8cab31e36c68a8189a",
+    "is_active": true
+  },
+  {
+    "id": "tableau-lod-medium-001",
+    "version": 1,
+    "skill": "Tableau",
+    "skill_normalized": "tableau",
+    "secondary_skills": [],
+    "topic": "LOD",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Level of Detail (LOD) expression computes an aggregation independent of the dimensions shown in the view?",
+    "options": [
+      {
+        "id": "a",
+        "text": "EXCLUDE"
+      },
+      {
+        "id": "b",
+        "text": "FILTER"
+      },
+      {
+        "id": "c",
+        "text": "FIXED"
+      },
+      {
+        "id": "d",
+        "text": "INCLUDE"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "{FIXED [Customer]: MIN([Order Date])} evaluates strictly at the listed dimensions.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "9e4ca77f8e37dfd2684ff4e0bc02c59d12551d4118d09618eb60fbc963b401aa",
+    "is_active": true
+  },
+  {
+    "id": "tableau-performance-hard-001",
+    "version": 1,
+    "skill": "Tableau",
+    "skill_normalized": "tableau",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which filter executes earliest in Tableau's Order of Operations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reference lines"
+      },
+      {
+        "id": "b",
+        "text": "Context filters execute after Extract/Data Source filters but before regular dimension filters and FIXED LODs"
+      },
+      {
+        "id": "c",
+        "text": "Table calculation filters"
+      },
+      {
+        "id": "d",
+        "text": "Tooltip filters"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Data Source -> Extract -> Context -> FIXED LOD -> Dimension -> Measure -> Table Calc.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "71ed0c23a51a32e7e1f1a3aed49d32ff3bb89baa9d5f51b85a3646bdbf3af1b0",
+    "is_active": true
+  },
+  {
+    "id": "tableau-discrete-vs-continuous-easy-002",
+    "version": 1,
+    "skill": "Tableau",
+    "skill_normalized": "tableau",
+    "secondary_skills": [],
+    "topic": "Discrete vs Continuous",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Tableau, what visual distinction do **blue** pills versus **green** pills represent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blue = Discrete (distinct headers/categories); Green = Continuous (unbroken numeric/date axis)"
+      },
+      {
+        "id": "b",
+        "text": "Blue = Error; Green = Valid"
+      },
+      {
+        "id": "c",
+        "text": "Blue = Calculated; Green = Raw"
+      },
+      {
+        "id": "d",
+        "text": "Blue = Dimension only; Green = Parameter only"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Any Dimension or Measure can be toggled between discrete and continuous depending on the chart you want.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "745690b6f2540d4991b2dfdb4a24c436e04048b82c930a05245e3da2c81e5e61",
+    "is_active": true
+  },
+  {
+    "id": "tableau-marks-card-easy-002",
+    "version": 1,
+    "skill": "Tableau",
+    "skill_normalized": "tableau",
+    "secondary_skills": [],
+    "topic": "Marks Card",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Where do you drag a field in Tableau to encode data points by hue, circle size, or hover tooltip without adding rows/columns?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Filters shelf"
+      },
+      {
+        "id": "b",
+        "text": "Marks card (`Color`, `Size`, `Tooltip`, `Detail`)"
+      },
+      {
+        "id": "c",
+        "text": "Data pane"
+      },
+      {
+        "id": "d",
+        "text": "Format menu"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "The Marks card controls visual encoding and granularity inside a view.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c3d02d16924852b689d2c3c18b01818058ebc33e17542558075a364b839c1e76",
+    "is_active": true
+  },
+  {
+    "id": "tableau-extract-vs-live-easy-002",
+    "version": 1,
+    "skill": "Tableau",
+    "skill_normalized": "tableau",
+    "secondary_skills": [],
+    "topic": "Extract vs Live",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do teams often switch a slow Tableau workbook from a Live database connection to a **Hyper Extract**?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Live connections disable dashboards"
+      },
+      {
+        "id": "b",
+        "text": "Extracts remove all calculations"
+      },
+      {
+        "id": "c",
+        "text": "Hyper extracts store columnar compressed snapshots locally/on Server for dramatically faster interactive rendering and reduced DB load"
+      },
+      {
+        "id": "d",
+        "text": "Extracts encrypt passwords automatically"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Scheduled extract refreshes balance dashboard speed with acceptable data freshness.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ba21408c0a469c4e7268ebeec061ea0cc12d64f8013f6e74a3c04b829900b520",
+    "is_active": true
+  },
+  {
+    "id": "tableau-dual-axis-easy-002",
+    "version": 1,
+    "skill": "Tableau",
+    "skill_normalized": "tableau",
+    "secondary_skills": [],
+    "topic": "Dual Axis",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "After creating a Dual Axis chart in Tableau (e.g., bars + line), what step ensures both metrics share the exact same numeric scale when comparing same units?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deleting the legend"
+      },
+      {
+        "id": "b",
+        "text": "Hiding the x-axis"
+      },
+      {
+        "id": "c",
+        "text": "Converting marks to text"
+      },
+      {
+        "id": "d",
+        "text": "Right-clicking the secondary axis and choosing 'Synchronize Axis'"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Unsynchronized axes mislead viewers into thinking two series match when their scales differ.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "16e4560882d2176fe88546c3be667737fbd51be7805d3e29f1410d12c08bdea9",
+    "is_active": true
+  },
+  {
+    "id": "tableau-include-exclude-medium-002",
+    "version": 1,
+    "skill": "Tableau",
+    "skill_normalized": "tableau",
+    "secondary_skills": [],
+    "topic": "INCLUDE / EXCLUDE",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a `FIXED` LOD expression behave differently from `INCLUDE` or `EXCLUDE` with respect to regular dimension filters?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`FIXED` executes *before* regular dimension filters (so only Context filters or above affect it), while `INCLUDE`/`EXCLUDE` respond to dimension filters"
+      },
+      {
+        "id": "b",
+        "text": "`FIXED` ignores Context filters too"
+      },
+      {
+        "id": "c",
+        "text": "`EXCLUDE` runs before Extract filters"
+      },
+      {
+        "id": "d",
+        "text": "They execute identically"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Forgetting to promote a filter to Context is the #1 reason `FIXED` LOD totals look unexpectedly unfiltered.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "59a5f8226417a55df366aba5a53d225bdd8cc0333495afd749ed1c17bcb7abc8",
+    "is_active": true
+  },
+  {
+    "id": "tableau-table-calcs-medium-002",
+    "version": 1,
+    "skill": "Tableau",
+    "skill_normalized": "tableau",
+    "secondary_skills": [],
+    "topic": "Table Calcs",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the key characteristic of Tableau **Table Calculations** (like Running Total or Percent Difference)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They rewrite the underlying database table"
+      },
+      {
+        "id": "b",
+        "text": "They are computed purely on the aggregated query results currently displayed in the view, depending on `Compute Using` direction/partitioning"
+      },
+      {
+        "id": "c",
+        "text": "They run before Extract filters"
+      },
+      {
+        "id": "d",
+        "text": "They never depend on sort order"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Changing dimensions on the view or misconfiguring addressing/partitioning immediately changes table calc output.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6658234e7a8200bdd7ad39d6e827e9a3a063dbc9e5ad5ea51fa2f6d66baf731b",
+    "is_active": true
+  },
+  {
+    "id": "tableau-parameters-medium-002",
+    "version": 1,
+    "skill": "Tableau",
+    "skill_normalized": "tableau",
+    "secondary_skills": [],
+    "topic": "Parameters",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do **Parameters** differ from regular Filters in Tableau?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Parameters can only select dates"
+      },
+      {
+        "id": "b",
+        "text": "Filters allow dynamic formula inputs"
+      },
+      {
+        "id": "c",
+        "text": "Parameters are single-value workbook variables users can adjust to drive calculated fields, Top-N limits, reference lines, or metric switching"
+      },
+      {
+        "id": "d",
+        "text": "Parameters automatically filter SQL rows"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Pairing a Parameter with a `CASE` calculated field lets one chart dynamically switch between Revenue, Profit, and Units.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9d860c7235922d2260dfda26dde414c2dad07135f23c8f86d362d09e65e5e25f",
+    "is_active": true
+  },
+  {
+    "id": "tableau-relationships-vs-joins-medium-002",
+    "version": 1,
+    "skill": "Tableau",
+    "skill_normalized": "tableau",
+    "secondary_skills": [],
+    "topic": "Relationships vs Joins",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Tableau's logical-layer **Relationships** ('noodles') improve over physical-layer Joins for multi-fact analysis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Relationships delete unmatched rows silently"
+      },
+      {
+        "id": "b",
+        "text": "Physical joins forbid Star schemas"
+      },
+      {
+        "id": "c",
+        "text": "Relationships run without SQL"
+      },
+      {
+        "id": "d",
+        "text": "Relationships preserve each table's native granularity and generate context-appropriate joins only when fields are used, avoiding duplicate row inflation"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Physical joins between tables of different granularity often double-count sums unless carefully deduplicated.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "720d78ef61077186aa7397a2b4b75e6e6e05df6cb4aa5af22cf767afe8fdea47",
+    "is_active": true
+  },
+  {
+    "id": "tableau-data-blending-hard-002",
+    "version": 1,
+    "skill": "Tableau",
+    "skill_normalized": "tableau",
+    "secondary_skills": [],
+    "topic": "Data Blending",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What major limitation occurs when using legacy Tableau **Data Blending** (secondary data source) instead of Relationships or cross-database joins?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Secondary source measures must be aggregated and cannot provide row-level dimensions below the linking field granularity, limiting certain LODs and distinct counts"
+      },
+      {
+        "id": "b",
+        "text": "Blending runs faster than Hyper extracts always"
+      },
+      {
+        "id": "c",
+        "text": "Blending supports unlimited non-equi joins"
+      },
+      {
+        "id": "d",
+        "text": "Blending requires custom Python scripts"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Prefer Relationships or ETL integration in the warehouse over legacy blending whenever feasible.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3feb3656183f0bc5d8949d634a7fec8872437d92ecf72678e3869316c5685c99",
+    "is_active": true
+  },
+  {
+    "id": "tableau-performance-recorder-hard-002",
+    "version": 1,
+    "skill": "Tableau",
+    "skill_normalized": "tableau",
+    "secondary_skills": [],
+    "topic": "Performance Recorder",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When diagnosing a sluggish Tableau dashboard, which built-in tool breaks down time spent executing SQL queries, computing layouts, and geocoding?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Show Me panel"
+      },
+      {
+        "id": "b",
+        "text": "Performance Recorder (`Help -> Settings and Performance -> Start Performance Recording`)"
+      },
+      {
+        "id": "c",
+        "text": "Story Points"
+      },
+      {
+        "id": "d",
+        "text": "Data Interpreter"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "It pinpoints whether latency comes from slow DB queries, bloated marks counts, or complex client-side calcs.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e63c1493684031ce9c1f48e8ac6e8cbf5008fdcd33807f40a4319e7bb1f8f326",
+    "is_active": true
+  },
+  {
+    "id": "tableau-action-filters-hard-002",
+    "version": 1,
+    "skill": "Tableau",
+    "skill_normalized": "tableau",
+    "secondary_skills": [],
+    "topic": "Action Filters",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should dashboard designers use Context or Action Filters cleanly instead of piling up dozens of 'Only Relevant Values' quick filters?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quick filters remove legends"
+      },
+      {
+        "id": "b",
+        "text": "Action filters disable tooltips"
+      },
+      {
+        "id": "c",
+        "text": "'Only Relevant Values' triggers cascading extra metadata queries against the data source on every click, hurting responsiveness"
+      },
+      {
+        "id": "d",
+        "text": "Tableau forbids more than 2 filters"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Keeping filter panels lean and leveraging visual click-to-filter actions speeds up dashboards dramatically.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a158df5172f3942f92e7aebec5bf9b94642ec9f9cfbb0aee5f346b30f27aa3c7",
+    "is_active": true
+  },
+  {
+    "id": "tableau-aggregate-ratio-hard-002",
+    "version": 1,
+    "skill": "Tableau",
+    "skill_normalized": "tableau",
+    "secondary_skills": [],
+    "topic": "Aggregate Ratio",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does `SUM([Profit]) / SUM([Sales])` give a different and usually more accurate profit margin than `AVG([Profit] / [Sales])`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`AVG` ignores negative profit"
+      },
+      {
+        "id": "b",
+        "text": "`SUM` excludes discounts"
+      },
+      {
+        "id": "c",
+        "text": "Tableau forbids `/` without `SUM`"
+      },
+      {
+        "id": "d",
+        "text": "Average of row-level ratios weights tiny and huge orders equally, whereas ratio of sums weights each transaction by sales volume"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Always compute aggregate business ratios at the numerator/denominator sum level rather than averaging pre-computed percentages.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a227b7cb43d6027efe4a35c864429ee87e83502cc1e4b5d7840dd02fe4bdbee5",
+    "is_active": true
+  }
+]

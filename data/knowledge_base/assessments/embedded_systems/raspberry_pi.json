@@ -1,0 +1,632 @@
+[
+  {
+    "id": "raspberry-pi-platform-easy-001",
+    "version": 1,
+    "skill": "Raspberry Pi",
+    "skill_normalized": "raspberry pi",
+    "secondary_skills": [],
+    "topic": "Platform",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a Raspberry Pi primarily classified as?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Single-board computer (SBC) capable of running full Linux"
+      },
+      {
+        "id": "b",
+        "text": "Passive resistor"
+      },
+      {
+        "id": "c",
+        "text": "Switch-mode PSU"
+      },
+      {
+        "id": "d",
+        "text": "Analog sensor"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Raspberry Pi integrates MPU, RAM, storage interface, and GPIO headers.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "6c2ca03d75a0e0260dcc62588bc56360119deb667b61d38c51f5bf07e922edd0",
+    "is_active": true
+  },
+  {
+    "id": "raspberry-pi-gpio-medium-001",
+    "version": 1,
+    "skill": "Raspberry Pi",
+    "skill_normalized": "raspberry pi",
+    "secondary_skills": [],
+    "topic": "GPIO",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What logic voltage level do Raspberry Pi GPIO pins operate at (and are they 5V-tolerant)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "5V tolerant everywhere"
+      },
+      {
+        "id": "b",
+        "text": "1.0V only"
+      },
+      {
+        "id": "c",
+        "text": "3.3V logic and NOT 5V-tolerant"
+      },
+      {
+        "id": "d",
+        "text": "12V logic"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Connecting 5V directly to Pi GPIO risks permanent damage; use level shifting.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "620c6d1e01a710055647c743e0a36ff48727a43f6a16be3fde9a658ae07386b7",
+    "is_active": true
+  },
+  {
+    "id": "raspberry-pi-storage-hard-001",
+    "version": 1,
+    "skill": "Raspberry Pi",
+    "skill_normalized": "raspberry pi",
+    "secondary_skills": [],
+    "topic": "Storage",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can continuous heavy logging wear out Raspberry Pi microSD cards rapidly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wi-Fi corrupts blocks"
+      },
+      {
+        "id": "b",
+        "text": "Flash memory cells have finite program/erase write cycles; RAM disks or external SSDs mitigate wear"
+      },
+      {
+        "id": "c",
+        "text": "SD cards hate reading"
+      },
+      {
+        "id": "d",
+        "text": "Linux deletes ext4"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Reducing write amplification prolongs embedded storage life.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "875d9a707a3a45fb67a2bcd9254e938f13a8108f5ddbde966c1d18e41e576e14",
+    "is_active": true
+  },
+  {
+    "id": "raspberry-pi-os-easy-002",
+    "version": 1,
+    "skill": "Raspberry Pi",
+    "skill_normalized": "raspberry pi",
+    "secondary_skills": [],
+    "topic": "OS",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the official Debian-based operating system maintained for Raspberry Pi boards?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Arduino IDE OS"
+      },
+      {
+        "id": "b",
+        "text": "Windows Embedded CE"
+      },
+      {
+        "id": "c",
+        "text": "FreeRTOS Classic"
+      },
+      {
+        "id": "d",
+        "text": "Raspberry Pi OS"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Raspberry Pi OS ships optimized kernels, firmware utilities (`raspi-config`), and hardware interface support.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4384d4c1d4f0261edf8a7ec01e72e2947879b00508cf04c3806d8abf2c6a96a5",
+    "is_active": true
+  },
+  {
+    "id": "raspberry-pi-hardware-easy-003",
+    "version": 1,
+    "skill": "Raspberry Pi",
+    "skill_normalized": "raspberry pi",
+    "secondary_skills": [],
+    "topic": "Hardware",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How many pins are on the standard modern Raspberry Pi GPIO expansion header?",
+    "options": [
+      {
+        "id": "a",
+        "text": "8 pins"
+      },
+      {
+        "id": "b",
+        "text": "16 pins"
+      },
+      {
+        "id": "c",
+        "text": "64 pins"
+      },
+      {
+        "id": "d",
+        "text": "40 pins"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Modern Raspberry Pi models use a 40-pin header containing power, ground, GPIO, I2C, SPI, and UART pins.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "455a5dbf3d0b597f301ed72dafe1cbbc495c7d2238b4c8c0657751857d424bb2",
+    "is_active": true
+  },
+  {
+    "id": "raspberry-pi-peripherals-easy-004",
+    "version": 1,
+    "skill": "Raspberry Pi",
+    "skill_normalized": "raspberry pi",
+    "secondary_skills": [],
+    "topic": "Peripherals",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Does a standard Raspberry Pi include a built-in analog-to-digital converter (ADC) on its GPIO header?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes — all 40 pins are 16-bit differential ADCs"
+      },
+      {
+        "id": "b",
+        "text": "Yes — pins 1–10 measure up to 12V analog directly"
+      },
+      {
+        "id": "c",
+        "text": "No — reading analog voltages requires an external ADC IC (such as MCP3008 over SPI or ADS1115 over I2C)"
+      },
+      {
+        "id": "d",
+        "text": "Only when running headless over SSH"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Raspberry Pi GPIOs are strictly digital 3.3V logic pins.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b98830ea61b465ccb1012ebc0d90b6de89c6eb6d1f5ee904ab2b498d7195e818",
+    "is_active": true
+  },
+  {
+    "id": "raspberry-pi-operations-easy-005",
+    "version": 1,
+    "skill": "Raspberry Pi",
+    "skill_normalized": "raspberry pi",
+    "secondary_skills": [],
+    "topic": "Operations",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *headless setup* on a Raspberry Pi?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disabling Linux networking permanently"
+      },
+      {
+        "id": "b",
+        "text": "Configuring and operating the Pi remotely over SSH/network without attaching a monitor, keyboard, or mouse"
+      },
+      {
+        "id": "c",
+        "text": "Running the Pi without a microSD card or storage"
+      },
+      {
+        "id": "d",
+        "text": "Removing the CPU heatsink"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Headless provisioning is standard for deployed IoT gateways and edge nodes.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cc2d749b49c91bfc4b71c8017116471a2a3c93973b0315068706c1453632ecc9",
+    "is_active": true
+  },
+  {
+    "id": "raspberry-pi-configuration-medium-002",
+    "version": 1,
+    "skill": "Raspberry Pi",
+    "skill_normalized": "raspberry pi",
+    "secondary_skills": [],
+    "topic": "Configuration",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which built-in command-line tool enables I2C, SPI, UART, SSH, and camera interfaces cleanly on Raspberry Pi OS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "raspi-config"
+      },
+      {
+        "id": "b",
+        "text": "ifconfig eth0"
+      },
+      {
+        "id": "c",
+        "text": "dd"
+      },
+      {
+        "id": "d",
+        "text": "apt-get clean"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`raspi-config` updates boot configuration overlays (`/boot/firmware/config.txt`) and system services safely.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "da3acc137d4f6a138ebab68dcfbf2f4b65b7d30679f960d3687978cfd75068d9",
+    "is_active": true
+  },
+  {
+    "id": "raspberry-pi-power-medium-003",
+    "version": 1,
+    "skill": "Raspberry Pi",
+    "skill_normalized": "raspberry pi",
+    "secondary_skills": [],
+    "topic": "Power",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What causes the classic Raspberry Pi *under-voltage* warning (lightning bolt / throttling logs) under load?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using Python 3 instead of C"
+      },
+      {
+        "id": "b",
+        "text": "Enabling I2C pull-ups"
+      },
+      {
+        "id": "c",
+        "text": "An inadequate power supply or thin USB cable causing voltage sag below ~4.63V under CPU/USB peripheral current spikes"
+      },
+      {
+        "id": "d",
+        "text": "A disconnected HDMI cable"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Properly rated official power supplies prevent CPU throttling, USB disconnects, and SD corruption.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e9ed98a1556977a38fdd0da9129b44c8d0b526ae6c2ff37abfc2c3eb163b30d9",
+    "is_active": true
+  },
+  {
+    "id": "raspberry-pi-linux-gpio-medium-004",
+    "version": 1,
+    "skill": "Raspberry Pi",
+    "skill_normalized": "raspberry pi",
+    "secondary_skills": [],
+    "topic": "Linux GPIO",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `libgpiod` (character device `/dev/gpiochip*`) preferred over legacy `/sys/class/gpio` in modern Raspberry Pi Linux development?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`libgpiod` turns digital pins into analog outputs"
+      },
+      {
+        "id": "b",
+        "text": "The legacy sysfs interface is deprecated; `libgpiod` provides clean ownership tracking, atomic multi-pin operations, and event monitoring"
+      },
+      {
+        "id": "c",
+        "text": "sysfs requires a 5V GPIO level"
+      },
+      {
+        "id": "d",
+        "text": "`libgpiod` bypasses the Linux kernel entirely"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Modern kernels (including Raspberry Pi 5 RP1 controller) standardize on the GPIO character device API.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "068801309974a6a0bfe48aa85b2e9c9a20b36a83f4d6e898a2d7a7aa0cb61e9b",
+    "is_active": true
+  },
+  {
+    "id": "raspberry-pi-reliability-medium-005",
+    "version": 1,
+    "skill": "Raspberry Pi",
+    "skill_normalized": "raspberry pi",
+    "secondary_skills": [],
+    "topic": "Reliability",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should a Raspberry Pi be powered down cleanly with `sudo shutdown -h now` rather than yanking power abruptly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Clean shutdown increases CPU clock speed"
+      },
+      {
+        "id": "b",
+        "text": "It deletes the Wi-Fi hardware MAC address"
+      },
+      {
+        "id": "c",
+        "text": "Yanking power permanently erases the ARM CPU silicon"
+      },
+      {
+        "id": "d",
+        "text": "Abrupt power loss during cached writes can corrupt the ext4 root filesystem on the microSD card"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Read-only overlays or UPS/supercap hats further harden field-deployed Pis against unexpected outages.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3ad0b2ffe4bb89d22e920fde10e815c30c2f040145dd08389a007decac660a9d",
+    "is_active": true
+  },
+  {
+    "id": "raspberry-pi-timing-hard-002",
+    "version": 1,
+    "skill": "Raspberry Pi",
+    "skill_normalized": "raspberry pi",
+    "secondary_skills": [],
+    "topic": "Timing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is a standard Raspberry Pi running Linux unsuitable for *hard* real-time microsecond motor control or bit-banged protocols?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Linux is a general-purpose preemptive OS whose scheduler, kernel interrupts, and caches introduce unpredictable millisecond-scale jitter"
+      },
+      {
+        "id": "b",
+        "text": "The ARM CPU cannot toggle GPIOs faster than 1 Hz"
+      },
+      {
+        "id": "c",
+        "text": "Python cannot run on Raspberry Pi"
+      },
+      {
+        "id": "d",
+        "text": "Linux forbids reading timestamps"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Production designs often pair a Raspberry Pi (high-level compute/UI/networking) with a dedicated MCU for deterministic real-time I/O.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c82de36bef0547d82b1979ce36af96e522e1ee85d0b79fd66208ab91177b7aee",
+    "is_active": true
+  },
+  {
+    "id": "raspberry-pi-boot-storage-hard-003",
+    "version": 1,
+    "skill": "Raspberry Pi",
+    "skill_normalized": "raspberry pi",
+    "secondary_skills": [],
+    "topic": "Boot/Storage",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "For 24/7 industrial or edge deployments on Raspberry Pi, what storage strategy dramatically improves reliability over consumer microSD cards?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Formatting the SD card as FAT12"
+      },
+      {
+        "id": "b",
+        "text": "Disabling journaling on all writable partitions"
+      },
+      {
+        "id": "c",
+        "text": "Writing debug logs at `TRACE` level continuously to `/home`"
+      },
+      {
+        "id": "d",
+        "text": "USB SSD / NVMe boot (on supported models), read-only rootfs with overlayfs, or industrial high-endurance cards plus RAM-backed logging"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Reducing sustained write amplification and switching to wear-leveled SSD/NVMe greatly extends uptime.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f0071348cfc3392f04be0433db457f0fc22db033311e7c49ed1666e626fb6b41",
+    "is_active": true
+  },
+  {
+    "id": "raspberry-pi-thermal-hard-004",
+    "version": 1,
+    "skill": "Raspberry Pi",
+    "skill_normalized": "raspberry pi",
+    "secondary_skills": [],
+    "topic": "Thermal",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What happens when a Raspberry Pi SoC approaches its thermal limit (e.g., ~80–85°C) without sufficient cooling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It switches off RAM refresh permanently"
+      },
+      {
+        "id": "b",
+        "text": "The Pi immediately increases clock speed to clear work faster"
+      },
+      {
+        "id": "c",
+        "text": "Firmware thermal throttling reduces CPU clock frequency and voltage to protect silicon, lowering throughput until temperatures drop"
+      },
+      {
+        "id": "d",
+        "text": "It drops GPIO voltage from 3.3V to 1.8V"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Active/passive cooling and proper enclosure airflow prevent performance degradation in continuous edge workloads.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6fcb50f5224579ab68a159c9eda8a1e509af6a91e17de0e3f36c4c01f9a324c7",
+    "is_active": true
+  },
+  {
+    "id": "raspberry-pi-interfaces-hard-005",
+    "version": 1,
+    "skill": "Raspberry Pi",
+    "skill_normalized": "raspberry pi",
+    "secondary_skills": [],
+    "topic": "Interfaces",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "On Raspberry Pi, why do Device Tree *overlays* (`dtoverlay=...` in `config.txt`) simplify attaching HATs and external sensors?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They declaratively describe pin muxing, SPI/I2C/PWM bindings, and kernel drivers loaded automatically at boot without recompiling the kernel"
+      },
+      {
+        "id": "b",
+        "text": "They grant userspace direct root SSH access"
+      },
+      {
+        "id": "c",
+        "text": "They convert 5V sensors to 3.3V automatically"
+      },
+      {
+        "id": "d",
+        "text": "They replace external pull-up resistors in software"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Overlays keep hardware descriptions modular and cleanly maintainable across kernel updates.",
+    "career_roles": [
+      "IoT Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2b61dc6248fa7d15e79c9da8c7d19a5bc57137becf6bf4091879323fd2602e72",
+    "is_active": true
+  }
+]

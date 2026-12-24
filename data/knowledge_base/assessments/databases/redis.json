@@ -1,0 +1,632 @@
+[
+  {
+    "id": "redis-data-types-easy-001",
+    "version": 1,
+    "skill": "Redis",
+    "skill_normalized": "redis",
+    "secondary_skills": [],
+    "topic": "Data Types",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Redis command sets a key's value with an expiration time (TTL) in seconds?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SETEX (or SET ... EX)"
+      },
+      {
+        "id": "b",
+        "text": "KEEPALIVE"
+      },
+      {
+        "id": "c",
+        "text": "PIN"
+      },
+      {
+        "id": "d",
+        "text": "GETEX"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "SET key value EX seconds stores data with automatic expiration.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "abbeff4eb0ee1675246c6fd8295fa643c1e0ce893d08de564b8ac602485cd448",
+    "is_active": true
+  },
+  {
+    "id": "redis-patterns-medium-001",
+    "version": 1,
+    "skill": "Redis",
+    "skill_normalized": "redis",
+    "secondary_skills": [],
+    "topic": "Patterns",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In the Cache-Aside pattern, what happens on a cache miss?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Delete the database table"
+      },
+      {
+        "id": "b",
+        "text": "Wait for a cron job"
+      },
+      {
+        "id": "c",
+        "text": "Return 500 immediately"
+      },
+      {
+        "id": "d",
+        "text": "Fetch from the primary database, write the result into Redis with TTL, and return it"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Lazy-loading cache-aside populates Redis on misses while letting the DB remain authoritative.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "019c3a86f30c153c5164f14f7ff664ebe3b274233aa9c42c0a310b72f6575e5c",
+    "is_active": true
+  },
+  {
+    "id": "redis-reliability-hard-001",
+    "version": 1,
+    "skill": "Redis",
+    "skill_normalized": "redis",
+    "secondary_skills": [],
+    "topic": "Reliability",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a *cache stampede* (thundering herd) when a popular Redis key expires?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keys sorting alphabetically"
+      },
+      {
+        "id": "b",
+        "text": "Too many replicas syncing"
+      },
+      {
+        "id": "c",
+        "text": "Many concurrent requests miss simultaneously and overwhelm the primary database rebuilding the same key"
+      },
+      {
+        "id": "d",
+        "text": "Redis running out of TCP ports"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Request coalescing, mutex locking, or staggered TTL jitter mitigates stampedes.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "5268b2640ed1e23b6af24e8aa5134dbc5a69b0e82efa8824ec95977879616bc0",
+    "is_active": true
+  },
+  {
+    "id": "redis-data-types-easy-002",
+    "version": 1,
+    "skill": "Redis",
+    "skill_normalized": "redis",
+    "secondary_skills": [],
+    "topic": "Data Types",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Redis data structure stores an unordered collection of unique string elements with fast membership checks (`SISMEMBER`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "String"
+      },
+      {
+        "id": "b",
+        "text": "Stream"
+      },
+      {
+        "id": "c",
+        "text": "Set"
+      },
+      {
+        "id": "d",
+        "text": "List"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Redis Sets prevent duplicate members and support O(1) `SADD`, `SREM`, and `SISMEMBER` as well as union/intersection/difference.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cf24134f820e7b7d04ad9084bbb581e688aad0ba69fc58e527b29bac05e2ffb1",
+    "is_active": true
+  },
+  {
+    "id": "redis-data-types-easy-003",
+    "version": 1,
+    "skill": "Redis",
+    "skill_normalized": "redis",
+    "secondary_skills": [],
+    "topic": "Data Types",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Redis data structure assigns a numeric floating-point score to each unique member, making it ideal for real-time leaderboards?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hash"
+      },
+      {
+        "id": "b",
+        "text": "Sorted Set (`ZSET`)"
+      },
+      {
+        "id": "c",
+        "text": "HyperLogLog"
+      },
+      {
+        "id": "d",
+        "text": "List"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Sorted Sets keep members ordered by score, supporting O(log N) inserts and fast range queries (`ZRANGE`, `ZREVRANGE`).",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7e1c8ef10508a99e7b52bf72cddfb3497ae62d50e5b8b28cbee3959f257f39b8",
+    "is_active": true
+  },
+  {
+    "id": "redis-commands-easy-001",
+    "version": 1,
+    "skill": "Redis",
+    "skill_normalized": "redis",
+    "secondary_skills": [],
+    "topic": "Commands",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Redis command atomically increments a numeric counter stored at a key by 1 (initializing it to 0 if missing)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`INCR`"
+      },
+      {
+        "id": "b",
+        "text": "`SUM`"
+      },
+      {
+        "id": "c",
+        "text": "`ADD`"
+      },
+      {
+        "id": "d",
+        "text": "`APPEND`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`INCR` is atomic in Redis's single-threaded command execution, making it popular for rate limiters and counters.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "65107d1149cc6c1a8a867e542422669a52d005a83a054c787c3b8dee771e3697",
+    "is_active": true
+  },
+  {
+    "id": "redis-data-types-easy-004",
+    "version": 1,
+    "skill": "Redis",
+    "skill_normalized": "redis",
+    "secondary_skills": [],
+    "topic": "Data Types",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Redis data structure maps field–value pairs under a single key, resembling a compact object or dictionary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pub/Sub channel"
+      },
+      {
+        "id": "b",
+        "text": "Bitmap"
+      },
+      {
+        "id": "c",
+        "text": "Hash (`HSET`/`HGET`)"
+      },
+      {
+        "id": "d",
+        "text": "Set"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Hashes efficiently store structured attributes (like `user:1001`) and allow reading or updating individual fields without reserializing the whole object.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4e28ffd0b8513d97e91d79dbf759f6c41aa3b7a77b0311cc8010b68637cbd40b",
+    "is_active": true
+  },
+  {
+    "id": "redis-eviction-medium-001",
+    "version": 1,
+    "skill": "Redis",
+    "skill_normalized": "redis",
+    "secondary_skills": [],
+    "topic": "Eviction",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the `allkeys-lru` eviction policy do when Redis reaches `maxmemory`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Evicts only keys expiring within 10 seconds"
+      },
+      {
+        "id": "b",
+        "text": "Evicts the least recently used keys across the entire keyspace, regardless of whether they have a TTL"
+      },
+      {
+        "id": "c",
+        "text": "Rejects all new write commands with an OOM error"
+      },
+      {
+        "id": "d",
+        "text": "Flushes all keys to disk and restarts Redis"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`allkeys-lru` is commonly recommended when Redis acts primarily as a cache where any key can be recomputed from the database.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "54ccb3cbed578594fb28e2f96ac162e50c1a26bdfe4101b6255bd742daa67c6b",
+    "is_active": true
+  },
+  {
+    "id": "redis-persistence-medium-001",
+    "version": 1,
+    "skill": "Redis",
+    "skill_normalized": "redis",
+    "secondary_skills": [],
+    "topic": "Persistence",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do Redis RDB snapshots and AOF (Append-Only File) persistence differ?",
+    "options": [
+      {
+        "id": "a",
+        "text": "RDB writes periodic point-in-time snapshots; AOF logs every write command for stronger durability (at the cost of larger files/fsync overhead)"
+      },
+      {
+        "id": "b",
+        "text": "RDB requires synchronous replication across 5 nodes"
+      },
+      {
+        "id": "c",
+        "text": "RDB encrypts data while AOF stores plain passwords"
+      },
+      {
+        "id": "d",
+        "text": "AOF only works for Sorted Sets"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Many production deployments enable both AOF (e.g., `appendfsync everysec`) and RDB snapshots for fast restarts with minimal data loss.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8d544b35c8fcccb4b6ade186d90c24ceb105bf7d7db59ff43798789ccd53646f",
+    "is_active": true
+  },
+  {
+    "id": "redis-operations-medium-001",
+    "version": 1,
+    "skill": "Redis",
+    "skill_normalized": "redis",
+    "secondary_skills": [],
+    "topic": "Operations",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why should you avoid running `KEYS *` on a large production Redis instance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`KEYS *` disables AOF persistence"
+      },
+      {
+        "id": "b",
+        "text": "`KEYS *` only returns Hash keys"
+      },
+      {
+        "id": "c",
+        "text": "`KEYS *` is O(N) and blocks the single-threaded Redis event loop until the entire keyspace is scanned, stalling all clients"
+      },
+      {
+        "id": "d",
+        "text": "`KEYS *` permanently deletes expired keys"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Use cursor-based `SCAN` in production so iteration happens in small non-blocking batches.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0bdfabe7296e12b6a829f31e523e91dccba5788ae393e642556344a4fde64cae",
+    "is_active": true
+  },
+  {
+    "id": "redis-atomicity-medium-001",
+    "version": 1,
+    "skill": "Redis",
+    "skill_normalized": "redis",
+    "secondary_skills": [],
+    "topic": "Atomicity",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "How can you execute a short sequence of conditional read-modify-write steps *atomically* on the Redis server without race conditions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Setting `maxmemory 0`"
+      },
+      {
+        "id": "b",
+        "text": "Enabling `KEYS` logging"
+      },
+      {
+        "id": "c",
+        "text": "Running two separate `GET` and `SET` calls over HTTP"
+      },
+      {
+        "id": "d",
+        "text": "Using a Lua script (`EVAL` / `EVALSHA`) or Redis Functions"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Redis executes a Lua script atomically as a single unit with no other commands interleaved, avoiding round-trip races.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "51cef73d23137a9aed6671c16626d990cd6b8a1e3fffeb59b9dd5c406d1bc110",
+    "is_active": true
+  },
+  {
+    "id": "redis-distributed-locks-hard-001",
+    "version": 1,
+    "skill": "Redis",
+    "skill_normalized": "redis",
+    "secondary_skills": [],
+    "topic": "Distributed Locks",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why must releasing a distributed Redis lock (`SET lock_key token NX PX 10000`) check that the stored value matches the caller's unique `token` inside a Lua script before deleting?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Otherwise a slow client whose lock expired could accidentally delete another client's newly acquired lock"
+      },
+      {
+        "id": "b",
+        "text": "Tokens compress the lock key to 1 byte"
+      },
+      {
+        "id": "c",
+        "text": "Without Lua, `DEL` only deletes keys from replicas"
+      },
+      {
+        "id": "d",
+        "text": "Redis refuses to run `DEL` on keys with TTL"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Verifying ownership atomically before `DEL` prevents clobbering another worker's lock after GC pauses or slow operations.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f8b94c85f0486c79a0bc5c3cb6edd8d4ce9bda3f82f815fa35a40b994120855a",
+    "is_active": true
+  },
+  {
+    "id": "redis-probabilistic-hard-001",
+    "version": 1,
+    "skill": "Redis",
+    "skill_normalized": "redis",
+    "secondary_skills": [],
+    "topic": "Probabilistic",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "Which Redis data structure estimates the cardinality (unique count) of millions of items using only ~12 KB of fixed memory with a small standard error?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sorted Set"
+      },
+      {
+        "id": "b",
+        "text": "HyperLogLog (`PFADD` / `PFCOUNT`)"
+      },
+      {
+        "id": "c",
+        "text": "Stream"
+      },
+      {
+        "id": "d",
+        "text": "List"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "HyperLogLog trades exactness (~0.81% standard error) for dramatic memory savings when counting unique visitors or events.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e4f9117db9f0064bf7d7e1f108d2c69110b2e5106c0ee21590bfa878f3517e8f",
+    "is_active": true
+  },
+  {
+    "id": "redis-performance-hard-001",
+    "version": 1,
+    "skill": "Redis",
+    "skill_normalized": "redis",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "How does Redis *pipelining* dramatically boost throughput for batches of independent commands?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It automatically converts commands into SQL"
+      },
+      {
+        "id": "b",
+        "text": "It runs every command on a separate GPU core"
+      },
+      {
+        "id": "c",
+        "text": "It skips all memory allocation"
+      },
+      {
+        "id": "d",
+        "text": "It sends multiple commands without waiting for each individual reply, amortizing network round-trip latency (RTT) across the batch"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Pipelining keeps the TCP pipe full instead of stalling one RTT per command (unlike `MULTI/EXEC`, it is for throughput, not atomicity).",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8ff3048f41ba798b21d393e493fd11c3933dca2baa95e2de39f0f20749af172f",
+    "is_active": true
+  },
+  {
+    "id": "redis-streams-hard-001",
+    "version": 1,
+    "skill": "Redis",
+    "skill_normalized": "redis",
+    "secondary_skills": [],
+    "topic": "Streams",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "What advantage do Redis *Streams* (with consumer groups) have over Redis *Pub/Sub* for reliable background job processing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pub/Sub writes every message to PostgreSQL"
+      },
+      {
+        "id": "b",
+        "text": "Pub/Sub guarantees exactly-once delivery across crashes"
+      },
+      {
+        "id": "c",
+        "text": "Streams never consume RAM"
+      },
+      {
+        "id": "d",
+        "text": "Streams persist messages in an append-only log, track pending deliveries, and support consumer acknowledgements (`XACK`)—whereas Pub/Sub is fire-and-forget"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Pub/Sub drops messages for disconnected subscribers; Streams support replay, fan-out consumer groups, and crash recovery.",
+    "career_roles": [
+      "Backend Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "103c14cb1df0a59609d415ecd721da96fef816dd72f2603173c029d2e701f029",
+    "is_active": true
+  }
+]

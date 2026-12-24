@@ -1,0 +1,647 @@
+[
+  {
+    "id": "scikit-learn-pipelines-easy-001",
+    "version": 1,
+    "skill": "Scikit-learn",
+    "skill_normalized": "scikit-learn",
+    "secondary_skills": [],
+    "topic": "Pipelines",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the main benefit of wrapping preprocessing and an estimator inside `sklearn.pipeline.Pipeline`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It replaces Pandas"
+      },
+      {
+        "id": "b",
+        "text": "It prevents data leakage during cross-validation and keeps train/inference steps identical"
+      },
+      {
+        "id": "c",
+        "text": "It trains on GPUs only"
+      },
+      {
+        "id": "d",
+        "text": "It disables hyperparameters"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Pipelines fit transformers strictly inside each training fold.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "c149ac525c2e085aaf7109f2f4c55af2ecc7895013c0caf272dab6ef3978e543",
+    "is_active": true
+  },
+  {
+    "id": "scikit-learn-tuning-medium-001",
+    "version": 1,
+    "skill": "Scikit-learn",
+    "skill_normalized": "scikit-learn",
+    "secondary_skills": [],
+    "topic": "Tuning",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `RandomizedSearchCV` often preferred over exhaustive `GridSearchCV` in high-dimensional hyperparameter spaces?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It explores a wider range of continuous values within a fixed compute budget"
+      },
+      {
+        "id": "b",
+        "text": "It guarantees global optimum"
+      },
+      {
+        "id": "c",
+        "text": "It skips cross-validation"
+      },
+      {
+        "id": "d",
+        "text": "It works only on trees"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Random sampling allocates budget better when only a few hyperparameters matter most.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "964b8c858e94446b3b4a30606dbf6072b8f5c3856a1cbee9fb3e95fdf4a415d5",
+    "is_active": true
+  },
+  {
+    "id": "scikit-learn-transformers-hard-001",
+    "version": 1,
+    "skill": "Scikit-learn",
+    "skill_normalized": "scikit-learn",
+    "secondary_skills": [],
+    "topic": "Transformers",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When building a custom transformer, what happens if `fit()` stores state derived from `y` incorrectly inside `transform()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatic GPU acceleration"
+      },
+      {
+        "id": "b",
+        "text": "Faster serialization"
+      },
+      {
+        "id": "c",
+        "text": "Nothing"
+      },
+      {
+        "id": "d",
+        "text": "Data leakage and broken inference when labels `y` are unavailable at predict time"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Transformers should learn parameters strictly inside fit() and apply them cleanly in transform().",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "7ebab9cb3afca84661338b49b93dafc3eee19b97581e22d819846f255f971a9a",
+    "is_active": true
+  },
+  {
+    "id": "scikit-learn-api-pattern-easy-002",
+    "version": 1,
+    "skill": "Scikit-learn",
+    "skill_normalized": "scikit-learn",
+    "secondary_skills": [],
+    "topic": "API Pattern",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In scikit-learn, what is the difference between `.fit()`, `.transform()`, and `.fit_transform()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`fit` learns parameters from data, `transform` applies them, and `fit_transform` does both in one step on training data"
+      },
+      {
+        "id": "b",
+        "text": "They are exact aliases"
+      },
+      {
+        "id": "c",
+        "text": "`transform` trains the classifier"
+      },
+      {
+        "id": "d",
+        "text": "`fit` evaluates accuracy on the test set"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Use `fit_transform` on train data and only `transform` on validation/test data to prevent leakage.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "37f0e350ff4df2d2eeb4f7986e98c8d07a442488dd312caf93344c1b76a4fa38",
+    "is_active": true
+  },
+  {
+    "id": "scikit-learn-train-test-split-easy-002",
+    "version": 1,
+    "skill": "Scikit-learn",
+    "skill_normalized": "scikit-learn",
+    "secondary_skills": [],
+    "topic": "Train Test Split",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does passing `stratify=y` to `train_test_split()` guarantee?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rows are sorted alphabetically"
+      },
+      {
+        "id": "b",
+        "text": "Class proportions in train and test splits match the original dataset's distribution"
+      },
+      {
+        "id": "c",
+        "text": "All outliers are removed"
+      },
+      {
+        "id": "d",
+        "text": "Features are scaled to [0, 1]"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Stratified splitting is essential for imbalanced classification so rare classes are represented in both splits.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5571bb73dd95ec0fe484037ddb481e21a1f877fbb43ee9a208961507e8975bf7",
+    "is_active": true
+  },
+  {
+    "id": "scikit-learn-cross-validation-easy-002",
+    "version": 1,
+    "skill": "Scikit-learn",
+    "skill_normalized": "scikit-learn",
+    "secondary_skills": [],
+    "topic": "Cross-Validation",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `cross_val_score(model, X, y, cv=5)` return?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A single trained model object"
+      },
+      {
+        "id": "b",
+        "text": "Feature importance weights"
+      },
+      {
+        "id": "c",
+        "text": "An array of 5 validation scores computed across 5 train/validation folds"
+      },
+      {
+        "id": "d",
+        "text": "The confusion matrix for fold 1"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "K-fold cross-validation averages performance across multiple splits to produce a lower-variance estimate.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "643dd2b868e14051980c4313919e36772587e3fc9bd1bc398e5ee4d04ee25961",
+    "is_active": true
+  },
+  {
+    "id": "scikit-learn-reproducibility-easy-002",
+    "version": 1,
+    "skill": "Scikit-learn",
+    "skill_normalized": "scikit-learn",
+    "secondary_skills": [],
+    "topic": "Reproducibility",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do estimators like `RandomForestClassifier` accept a `random_state` parameter?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To encrypt predictions"
+      },
+      {
+        "id": "b",
+        "text": "To disable parallel CPU cores"
+      },
+      {
+        "id": "c",
+        "text": "To change the loss function"
+      },
+      {
+        "id": "d",
+        "text": "To seed pseudo-randomness so splits, bootstrapping, and results are reproducible across runs"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Fixed seeds make experiments comparable and debugging deterministic.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9918809f1cc0cd3145f2f98de8c8e8e09b808b688e6ca04a444106ff268ce695",
+    "is_active": true
+  },
+  {
+    "id": "scikit-learn-columntransformer-medium-002",
+    "version": 1,
+    "skill": "Scikit-learn",
+    "skill_normalized": "scikit-learn",
+    "secondary_skills": [],
+    "topic": "ColumnTransformer",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `ColumnTransformer` used in scikit-learn tabular pipelines?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To apply distinct preprocessing (e.g., scaling numerics, one-hot encoding categoricals) to specific column subsets cleanly"
+      },
+      {
+        "id": "b",
+        "text": "To run models on GPUs automatically"
+      },
+      {
+        "id": "c",
+        "text": "To drop duplicate rows silently"
+      },
+      {
+        "id": "d",
+        "text": "To visualize ROC curves"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Combining `ColumnTransformer` with `Pipeline` prevents mismatched transforms between train and inference.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e032f9375ace73c2717d48d51edccb5bdf9fbc59f61bf1a93f947bdbb2e0968c",
+    "is_active": true
+  },
+  {
+    "id": "scikit-learn-scoring-parameter-medium-002",
+    "version": 1,
+    "skill": "Scikit-learn",
+    "skill_normalized": "scikit-learn",
+    "secondary_skills": [],
+    "topic": "Scoring Parameter",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When calling `GridSearchCV(..., scoring='f1')`, what does scikit-learn optimize instead of the estimator's default `.score()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Training runtime"
+      },
+      {
+        "id": "b",
+        "text": "The specified F1 metric rather than default classification accuracy"
+      },
+      {
+        "id": "c",
+        "text": "Model disk size"
+      },
+      {
+        "id": "d",
+        "text": "Number of tree nodes"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Explicit `scoring` aligns hyperparameter tuning with the metric that matters for imbalanced or cost-sensitive problems.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b5d21d0019b3fee66a7a9bacf3d1daafe718b73840b4f2925c14439efc96faec",
+    "is_active": true
+  },
+  {
+    "id": "scikit-learn-sparse-matrices-medium-002",
+    "version": 1,
+    "skill": "Scikit-learn",
+    "skill_normalized": "scikit-learn",
+    "secondary_skills": [],
+    "topic": "Sparse Matrices",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does `OneHotEncoder()` default to returning a sparse matrix?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dense arrays cannot hold 0 and 1"
+      },
+      {
+        "id": "b",
+        "text": "Linear models forbid dense inputs"
+      },
+      {
+        "id": "c",
+        "text": "High-cardinality categorical features are mostly zeros, so sparse storage slashes RAM usage drastically"
+      },
+      {
+        "id": "d",
+        "text": "Sparse matrices train neural nets faster on GPU"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Avoid setting `sparse_output=False` blindly on wide categorical tables or memory usage can explode.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "58719b9c3f0bc50366f895736a8ca0fe64ce028c4481c108b07b4a8cdfdc96db",
+    "is_active": true
+  },
+  {
+    "id": "scikit-learn-unknown-categories-medium-002",
+    "version": 1,
+    "skill": "Scikit-learn",
+    "skill_normalized": "scikit-learn",
+    "secondary_skills": [],
+    "topic": "Unknown Categories",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens at inference if `OneHotEncoder(handle_unknown='ignore')` encounters a new category unseen during training?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It raises a ValueError immediately"
+      },
+      {
+        "id": "b",
+        "text": "It deletes the entire row"
+      },
+      {
+        "id": "c",
+        "text": "It refits the encoder on test data"
+      },
+      {
+        "id": "d",
+        "text": "It encodes that feature column as all zeros without crashing"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Graceful unknown handling prevents production inference pipelines from failing on rare new categories.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "abbb3a48aa79b9332fedabaef791965d876f9a4a2050daae65b2ec76001d085c",
+    "is_active": true
+  },
+  {
+    "id": "scikit-learn-groupkfold-hard-002",
+    "version": 1,
+    "skill": "Scikit-learn",
+    "skill_normalized": "scikit-learn",
+    "secondary_skills": [],
+    "topic": "GroupKFold",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When multiple rows belong to the same patient or user ID, why must you use `GroupKFold` / `StratifiedGroupKFold` instead of standard `KFold`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Standard KFold leaks the same entity across train and validation folds, inflating scores via memorization of entity-specific patterns"
+      },
+      {
+        "id": "b",
+        "text": "GroupKFold increases training data size by 2x"
+      },
+      {
+        "id": "c",
+        "text": "KFold cannot accept numeric arrays"
+      },
+      {
+        "id": "d",
+        "text": "GroupKFold disables scaling inside Pipelines"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Keeping all observations of an entity inside the same fold mirrors real unseen-entity generalization.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6544745500be160b6765f8e9e63b3dbca9f0d5cecebea599411ab999ef840c0d",
+    "is_active": true
+  },
+  {
+    "id": "scikit-learn-timeseriessplit-hard-002",
+    "version": 1,
+    "skill": "Scikit-learn",
+    "skill_normalized": "scikit-learn",
+    "secondary_skills": [],
+    "topic": "TimeSeriesSplit",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is standard shuffled k-fold cross-validation invalid for time-series forecasting in scikit-learn?",
+    "options": [
+      {
+        "id": "a",
+        "text": "TimeSeriesSplit removes seasonality automatically"
+      },
+      {
+        "id": "b",
+        "text": "Shuffling mixes future observations into training folds to predict past outcomes; `TimeSeriesSplit` preserves chronological expanding windows"
+      },
+      {
+        "id": "c",
+        "text": "KFold fails on floats"
+      },
+      {
+        "id": "d",
+        "text": "TimeSeriesSplit uses L1 regularization"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Respecting temporal ordering prevents severe look-ahead leakage during validation.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7468b683d255de4a03d677b9eabac7e7f967a5c6b844a39c1ad66f3653075dcb",
+    "is_active": true
+  },
+  {
+    "id": "scikit-learn-calibratedclassifiercv-hard-002",
+    "version": 1,
+    "skill": "Scikit-learn",
+    "skill_normalized": "scikit-learn",
+    "secondary_skills": [],
+    "topic": "CalibratedClassifierCV",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why might you wrap a fitted `LinearSVC` or `RandomForestClassifier` with `CalibratedClassifierCV`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To lower inference memory by 90%"
+      },
+      {
+        "id": "b",
+        "text": "To convert regression targets into classes"
+      },
+      {
+        "id": "c",
+        "text": "To map raw decision scores or under-confident ensemble votes into well-calibrated probabilities (Platt/isotonic)"
+      },
+      {
+        "id": "d",
+        "text": "To prune deep trees automatically"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Tree ensembles and margin classifiers often produce poorly calibrated probabilities unsuitable for thresholding or expected-value calculations.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "428d8ad31191358e0fff076b438266a2ed1a5385fcdf943a2e0ce2ddbc3ee2ff",
+    "is_active": true
+  },
+  {
+    "id": "scikit-learn-class-weight-hard-002",
+    "version": 1,
+    "skill": "Scikit-learn",
+    "skill_normalized": "scikit-learn",
+    "secondary_skills": [],
+    "topic": "Class Weight",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `class_weight='balanced'` affect estimators like `LogisticRegression` or `RandomForestClassifier`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It duplicates minority rows directly in RAM"
+      },
+      {
+        "id": "b",
+        "text": "It deletes majority class rows before fitting"
+      },
+      {
+        "id": "c",
+        "text": "It sets the prediction threshold to 0.9"
+      },
+      {
+        "id": "d",
+        "text": "It inversely weights each class's loss contribution by frequency so minority-class errors carry proportionally stronger penalty"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Cost-sensitive weighting improves minority recall without distorting original feature storage via oversampling.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "24f161231c2c46106d2bc3ba14014b018bc3329585709e674bd782dc6c0b0695",
+    "is_active": true
+  }
+]

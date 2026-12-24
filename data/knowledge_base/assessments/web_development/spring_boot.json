@@ -1,0 +1,632 @@
+[
+  {
+    "id": "spring-boot-core-easy-001",
+    "version": 1,
+    "skill": "Spring Boot",
+    "skill_normalized": "spring boot",
+    "secondary_skills": [],
+    "topic": "Core",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What annotation commonly marks a class as a REST API controller returning serialized bodies in Spring Boot?",
+    "options": [
+      {
+        "id": "a",
+        "text": "@Configuration"
+      },
+      {
+        "id": "b",
+        "text": "@Scheduled"
+      },
+      {
+        "id": "c",
+        "text": "@Entity"
+      },
+      {
+        "id": "d",
+        "text": "@RestController"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "@RestController combines @Controller and @ResponseBody.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "c0dbdd1bf15b038b5ac4e19e07b1553aaa861485f3c0f8d17083a2408fab6607",
+    "is_active": true
+  },
+  {
+    "id": "spring-boot-configuration-medium-001",
+    "version": 1,
+    "skill": "Spring Boot",
+    "skill_normalized": "spring boot",
+    "secondary_skills": [],
+    "topic": "Configuration",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does Spring Boot auto-configuration rely on to decide which beans to register?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HTML meta tags"
+      },
+      {
+        "id": "b",
+        "text": "Random sampling"
+      },
+      {
+        "id": "c",
+        "text": "Classpath presence and conditional annotations such as @ConditionalOnClass"
+      },
+      {
+        "id": "d",
+        "text": "Manual XML only"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Auto-configuration activates sensible defaults based on libraries present on the classpath.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "c4b70b59cb72201fe51719c199d9ed64826bcb0b33fb6afcf62aa0c2fded067c",
+    "is_active": true
+  },
+  {
+    "id": "spring-boot-transactions-hard-001",
+    "version": 1,
+    "skill": "Spring Boot",
+    "skill_normalized": "spring boot",
+    "secondary_skills": [],
+    "topic": "Transactions",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why does calling a `@Transactional` method from *another method inside the same class* (`this.foo()`) bypass the transaction proxy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Spring forbids internal calls"
+      },
+      {
+        "id": "b",
+        "text": "Spring AOP proxies intercept only external calls entering through the proxy wrapper"
+      },
+      {
+        "id": "c",
+        "text": "@Transactional only works on static methods"
+      },
+      {
+        "id": "d",
+        "text": "It triggers infinite recursion"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Self-invocation skips the proxy, so the transaction interceptor never executes.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "aa9dc443b5de2f8dbf45c9bc629174f368395d0f2b6ce812e0458a888600054c",
+    "is_active": true
+  },
+  {
+    "id": "spring-boot-core-easy-002",
+    "version": 1,
+    "skill": "Spring Boot",
+    "skill_normalized": "spring boot",
+    "secondary_skills": [],
+    "topic": "Core",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the `@SpringBootApplication` annotation combine?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`@Async`, `@Scheduled`, and `@Cacheable`"
+      },
+      {
+        "id": "b",
+        "text": "`@RestController`, `@Service`, and `@Repository`"
+      },
+      {
+        "id": "c",
+        "text": "`@Entity`, `@Table`, and `@Id`"
+      },
+      {
+        "id": "d",
+        "text": "`@Configuration`, `@EnableAutoConfiguration`, and `@ComponentScan`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "It bootstraps Java-based configuration, classpath auto-configuration, and component scanning from the annotated package downward.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0fe508f8776dc72401cca6e806f6d2a0ce3c6708452ac1cdebdad41c4ad595e5",
+    "is_active": true
+  },
+  {
+    "id": "spring-boot-dependency-injection-easy-001",
+    "version": 1,
+    "skill": "Spring Boot",
+    "skill_normalized": "spring boot",
+    "secondary_skills": [],
+    "topic": "Dependency Injection",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which form of dependency injection is generally recommended as best practice in Spring Boot classes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Field injection using `@Autowired` on private fields"
+      },
+      {
+        "id": "b",
+        "text": "Constructor injection (with `final` fields)"
+      },
+      {
+        "id": "c",
+        "text": "Static mutable singleton getters"
+      },
+      {
+        "id": "d",
+        "text": "Manual `new` calls inside controllers"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Constructor injection makes dependencies explicit, allows immutable `final` fields, and simplifies unit testing without a Spring container.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "aa7f2d8928219bb3ef803a1307a38ab3796b9c99edef9e028cbc0efdee99115b",
+    "is_active": true
+  },
+  {
+    "id": "spring-boot-configuration-easy-001",
+    "version": 1,
+    "skill": "Spring Boot",
+    "skill_normalized": "spring boot",
+    "secondary_skills": [],
+    "topic": "Configuration",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which file format(s) does Spring Boot support out of the box for externalized application properties?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`config.html`"
+      },
+      {
+        "id": "b",
+        "text": "`application.properties` and `application.yml`"
+      },
+      {
+        "id": "c",
+        "text": "`boot.csv`"
+      },
+      {
+        "id": "d",
+        "text": "`spring.toml` only"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Spring Boot also layers environment variables, command-line arguments, and profile-specific files (`application-prod.yml`).",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "19ef007c9f83e8338eefff61a6ea981a4b01ce80b8c12a3ba2cd70093ac7920c",
+    "is_active": true
+  },
+  {
+    "id": "spring-boot-observability-easy-001",
+    "version": 1,
+    "skill": "Spring Boot",
+    "skill_normalized": "spring boot",
+    "secondary_skills": [],
+    "topic": "Observability",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Spring Boot starter exposes production-ready operational endpoints such as `/actuator/health` and `/actuator/metrics`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`spring-boot-starter-mail`"
+      },
+      {
+        "id": "b",
+        "text": "`spring-boot-starter-actuator`"
+      },
+      {
+        "id": "c",
+        "text": "`spring-boot-starter-batch`"
+      },
+      {
+        "id": "d",
+        "text": "`spring-boot-starter-thymeleaf`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Actuator integrates seamlessly with Kubernetes liveness/readiness probes and Micrometer/Prometheus metrics.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bea92b9bdc5c55b10210fbace28b0f9ebb9d7c5d46fa6df4c477e27d7eaad068",
+    "is_active": true
+  },
+  {
+    "id": "spring-boot-validation-medium-001",
+    "version": 1,
+    "skill": "Spring Boot",
+    "skill_normalized": "spring boot",
+    "secondary_skills": [],
+    "topic": "Validation",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "Which annotation triggers Jakarta Bean Validation on a `@RequestBody` DTO parameter in a Spring MVC controller?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`@Valid` (returning `400 Bad Request` on constraint violations)"
+      },
+      {
+        "id": "b",
+        "text": "`@Scope`"
+      },
+      {
+        "id": "c",
+        "text": "`@Transactional`"
+      },
+      {
+        "id": "d",
+        "text": "`@Primary`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Pairing `@Valid` with constraints like `@NotBlank` or `@Email` validates payloads cleanly before controller logic runs.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "455ecfb68c8a12127d85d3fd4760b44e1452e78f05a74ac5ab719d3f19649017",
+    "is_active": true
+  },
+  {
+    "id": "spring-boot-error-handling-medium-001",
+    "version": 1,
+    "skill": "Spring Boot",
+    "skill_normalized": "spring boot",
+    "secondary_skills": [],
+    "topic": "Error Handling",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "Which annotation lets you centralize REST exception-to-HTTP-response mapping across all controllers in Spring Boot?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`@Scheduled`"
+      },
+      {
+        "id": "b",
+        "text": "`@Profile`"
+      },
+      {
+        "id": "c",
+        "text": "`@Value`"
+      },
+      {
+        "id": "d",
+        "text": "`@RestControllerAdvice` with `@ExceptionHandler` methods"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Centralized advice keeps controllers clean and enforces a consistent error response format (including RFC 9457 `ProblemDetail`).",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bd84e709a7c8a4c92b1cedc447da17925f1077e3bf7486eddc62793fb9db8b15",
+    "is_active": true
+  },
+  {
+    "id": "spring-boot-jpa-medium-001",
+    "version": 1,
+    "skill": "Spring Boot",
+    "skill_normalized": "spring boot",
+    "secondary_skills": [],
+    "topic": "JPA",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "Why does Spring Data JPA's `spring.jpa.open-in-view` (`OSIV`, enabled by default) sometimes cause performance bottlenecks in production APIs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables all SQL indexes"
+      },
+      {
+        "id": "b",
+        "text": "It drops database tables after each request"
+      },
+      {
+        "id": "c",
+        "text": "It keeps a database connection checked out from the pool during the entire HTTP request/JSON serialization phase, risking pool exhaustion and hidden lazy-loading N+1 queries"
+      },
+      {
+        "id": "d",
+        "text": "It converts REST responses into SOAP XML"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Disabling OSIV and loading required data eagerly inside `@Transactional` service boundaries keeps DB connections short-lived.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "27e7d7f5b793598faf2884c24bf1d56aae22683179c6315ea64bb4dfeb509d45",
+    "is_active": true
+  },
+  {
+    "id": "spring-boot-profiles-medium-001",
+    "version": 1,
+    "skill": "Spring Boot",
+    "skill_normalized": "spring boot",
+    "secondary_skills": [],
+    "topic": "Profiles",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do Spring *Profiles* (e.g., `@Profile(\"prod\")` or `application-staging.yml`) help manage environment-specific behavior?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They conditionally activate beans and load configuration overrides depending on the active environment (`spring.profiles.active`)"
+      },
+      {
+        "id": "b",
+        "text": "They disable Maven/Gradle dependency checks"
+      },
+      {
+        "id": "c",
+        "text": "They encrypt Java `.class` files on disk"
+      },
+      {
+        "id": "d",
+        "text": "They profile CPU flamegraphs automatically"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Profiles keep a single immutable artifact deployable across dev, staging, and production.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6b728a58644e40d4179a432b084782c325430604dee3b7b193217ffec28232dc",
+    "is_active": true
+  },
+  {
+    "id": "spring-boot-transactions-hard-002",
+    "version": 1,
+    "skill": "Spring Boot",
+    "skill_normalized": "spring boot",
+    "secondary_skills": [],
+    "topic": "Transactions",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "By default in Spring's `@Transactional`, which exception type does *not* automatically trigger a database rollback unless you explicitly configure `rollbackFor`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Checked exceptions (subclasses of `Exception` that are not `RuntimeException` or `Error`)"
+      },
+      {
+        "id": "b",
+        "text": "`Error` subclasses"
+      },
+      {
+        "id": "c",
+        "text": "`RuntimeException` subclasses"
+      },
+      {
+        "id": "d",
+        "text": "`NullPointerException`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Spring rolls back on unchecked (`RuntimeException`/`Error`) exceptions by default; set `rollbackFor = Exception.class` if checked exceptions should roll back too.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ae142821933bbd95fa6da46272f9d8f21a189d4810e2b5800e511948a3729054",
+    "is_active": true
+  },
+  {
+    "id": "spring-boot-beans-hard-001",
+    "version": 1,
+    "skill": "Spring Boot",
+    "skill_normalized": "spring boot",
+    "secondary_skills": [],
+    "topic": "Beans",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens when you inject a `prototype`-scoped Spring bean directly into a default `singleton`-scoped `@Service`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The singleton is downgraded to request scope automatically"
+      },
+      {
+        "id": "b",
+        "text": "A brand new instance is created before every garbage collection"
+      },
+      {
+        "id": "c",
+        "text": "The prototype bean is instantiated only *once* when the singleton is created—effectively behaving like a singleton unless resolved via `ObjectProvider<T>`, `@Lookup`, or scoped proxy"
+      },
+      {
+        "id": "d",
+        "text": "Spring throws a JVM `OutOfMemoryError` at startup"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Using `ObjectProvider<T>` lets a singleton request a fresh prototype instance on demand.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fda601833b8a8a76a74beef36968866d40adfa13f37375e05cbc5e888e616f48",
+    "is_active": true
+  },
+  {
+    "id": "spring-boot-security-hard-001",
+    "version": 1,
+    "skill": "Spring Boot",
+    "skill_normalized": "spring boot",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "In Spring Security 6, when configuring a stateless REST API authenticated solely with `Authorization: Bearer <JWT>` headers, what is typically configured on the `SecurityFilterChain`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Granting `permitAll()` to `/admin/**`"
+      },
+      {
+        "id": "b",
+        "text": "Disabling TLS on port 443"
+      },
+      {
+        "id": "c",
+        "text": "`SessionCreationPolicy.STATELESS` and configuring OAuth2 Resource Server JWT support (plus explicit route authorization rules)"
+      },
+      {
+        "id": "d",
+        "text": "Enabling HTTP Basic with hardcoded passwords in `application.properties`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Stateless JWT APIs avoid creating server-side `HttpSession` objects and validate bearer tokens per request inside the filter chain.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "80d9b3f16e323cbdcc4c9f73a8f7d99cb567e639a97bb28db6944ef42c09a373",
+    "is_active": true
+  },
+  {
+    "id": "spring-boot-testing-hard-001",
+    "version": 1,
+    "skill": "Spring Boot",
+    "skill_normalized": "spring boot",
+    "secondary_skills": [],
+    "topic": "Testing",
+    "difficulty": "hard",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "How does `@WebMvcTest(OrderController.class)` differ from `@SpringBootTest` when writing automated tests?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`@SpringBootTest` only tests CSS files"
+      },
+      {
+        "id": "b",
+        "text": "`@WebMvcTest` launches a real Docker PostgreSQL container"
+      },
+      {
+        "id": "c",
+        "text": "Both always load the exact same beans"
+      },
+      {
+        "id": "d",
+        "text": "`@WebMvcTest` slices and loads only the web MVC layer (requiring mocked services via `@MockitoBean`), making tests much faster than loading the full context with `@SpringBootTest`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Test slices (`@WebMvcTest`, `@DataJpaTest`) keep feedback fast while reserving `@SpringBootTest` for full integration tests.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "eda079e60b496d493e9e236700a7875db77a8a7e46ba1cd5e87193f4cce7d1b5",
+    "is_active": true
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "data-visualization-charts-easy-001",
+    "version": 1,
+    "skill": "Data Visualization",
+    "skill_normalized": "data visualization",
+    "secondary_skills": [],
+    "topic": "Charts",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which chart type is most effective for showing a continuous metric changing over time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Line chart"
+      },
+      {
+        "id": "b",
+        "text": "Word cloud"
+      },
+      {
+        "id": "c",
+        "text": "Treemap"
+      },
+      {
+        "id": "d",
+        "text": "Pie chart"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Line charts highlight slope, trend, and temporal continuity.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a94868c1f1a2919138ccb3068ea9326ce1945bafe642ce283be8066aa94da786",
+    "is_active": true
+  },
+  {
+    "id": "data-visualization-integrity-medium-001",
+    "version": 1,
+    "skill": "Data Visualization",
+    "skill_normalized": "data visualization",
+    "secondary_skills": [],
+    "topic": "Integrity",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can truncating a bar chart's y-axis above zero mislead viewers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Colors turn gray"
+      },
+      {
+        "id": "b",
+        "text": "Tooltips break"
+      },
+      {
+        "id": "c",
+        "text": "Bars encode value via length, so non-zero baselines visually exaggerate small relative differences"
+      },
+      {
+        "id": "d",
+        "text": "Browsers reject non-zero axes"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Bar charts should start at zero to preserve proportional length encoding.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "e41883d466190e5600a69dbe00d230fb23aa28102d253444776e5a6692eaf62a",
+    "is_active": true
+  },
+  {
+    "id": "data-visualization-design-hard-001",
+    "version": 1,
+    "skill": "Data Visualization",
+    "skill_normalized": "data visualization",
+    "secondary_skills": [],
+    "topic": "Design",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should accessible dashboards avoid relying solely on red-vs-green color differences?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Printing fails"
+      },
+      {
+        "id": "b",
+        "text": "Red and green use more bandwidth"
+      },
+      {
+        "id": "c",
+        "text": "Color-vision deficiencies make red/green indistinguishable without paired icons, shapes, or text labels"
+      },
+      {
+        "id": "d",
+        "text": "Dark mode deletes green"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Dual encoding (color + icon/label) ensures clarity for all viewers.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "2065dc8c13fd2c40e9844e8f57f18dd06c184e92aaffd14c8df4abb93d0aa773",
+    "is_active": true
+  },
+  {
+    "id": "data-visualization-distributions-easy-002",
+    "version": 1,
+    "skill": "Data Visualization",
+    "skill_normalized": "data visualization",
+    "secondary_skills": [],
+    "topic": "Distributions",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which chart is best suited for inspecting the shape, skew, and modality of a single continuous numeric variable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Histogram (or density/box plot)"
+      },
+      {
+        "id": "b",
+        "text": "Pie chart"
+      },
+      {
+        "id": "c",
+        "text": "Stacked bar chart over time"
+      },
+      {
+        "id": "d",
+        "text": "Donut chart"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Histograms bin continuous ranges to reveal symmetry, skew, peaks, and gaps clearly.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "75012e430159feb3bd21f65c6ae2034092ec93b28464f8cd0a20e4f587e241de",
+    "is_active": true
+  },
+  {
+    "id": "data-visualization-relationships-easy-002",
+    "version": 1,
+    "skill": "Data Visualization",
+    "skill_normalized": "data visualization",
+    "secondary_skills": [],
+    "topic": "Relationships",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which visualization is most effective for examining the relationship between two continuous variables (e.g., ad spend vs revenue)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pie chart"
+      },
+      {
+        "id": "b",
+        "text": "Scatter plot"
+      },
+      {
+        "id": "c",
+        "text": "Single KPI card"
+      },
+      {
+        "id": "d",
+        "text": "Radar chart"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Scatter plots immediately show correlation direction, linearity, clusters, and outliers.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c903ec158348e14db3633cda482b10de5c44e80c8f1e32ee992677bfae2e5d9c",
+    "is_active": true
+  },
+  {
+    "id": "data-visualization-pie-chart-limits-easy-002",
+    "version": 1,
+    "skill": "Data Visualization",
+    "skill_normalized": "data visualization",
+    "secondary_skills": [],
+    "topic": "Pie Chart Limits",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are pie charts generally discouraged when comparing more than 4–5 categories with similar values?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pie charts cannot render percentages"
+      },
+      {
+        "id": "b",
+        "text": "They only work on negative values"
+      },
+      {
+        "id": "c",
+        "text": "Humans judge angles and areas poorly compared to aligned bar lengths on a common baseline"
+      },
+      {
+        "id": "d",
+        "text": "Pie charts forbid legends"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "A sorted horizontal bar chart makes small differences between categories far easier to read accurately.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4a62bcbee277c57d583dc96e8ed60cab24a27d227890598aa321883221bc6c18",
+    "is_active": true
+  },
+  {
+    "id": "data-visualization-chart-titles-easy-002",
+    "version": 1,
+    "skill": "Data Visualization",
+    "skill_normalized": "data visualization",
+    "secondary_skills": [],
+    "topic": "Chart Titles",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What makes an executive dashboard chart title much more effective?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using the raw SQL table name"
+      },
+      {
+        "id": "b",
+        "text": "Writing only 'Chart 1'"
+      },
+      {
+        "id": "c",
+        "text": "Omitting units and time periods"
+      },
+      {
+        "id": "d",
+        "text": "Stating the key takeaway clearly along with metric definition, units, and time window"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Actionable titles reduce cognitive load and prevent misinterpretation of scope.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9c4515d82fbcf15a565d855ac47d063b70b582ec16a36998e066d7f25fd49ed4",
+    "is_active": true
+  },
+  {
+    "id": "data-visualization-dual-axis-medium-002",
+    "version": 1,
+    "skill": "Data Visualization",
+    "skill_normalized": "data visualization",
+    "secondary_skills": [],
+    "topic": "Dual Axis",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should dual y-axis charts (two unrelated scales overlaid on one plot) be used with extreme caution?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Arbitrarily rescaling either axis can visually fabricate correlations or crossovers that do not exist in the underlying data"
+      },
+      {
+        "id": "b",
+        "text": "They cannot display line series"
+      },
+      {
+        "id": "c",
+        "text": "Browsers reject two y-axes in SVG"
+      },
+      {
+        "id": "d",
+        "text": "They automatically delete legends"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Two stacked small-multiple charts sharing an x-axis are usually clearer and harder to manipulate.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "786bfa4967ccac5e319eb5bc0254108304901b9e6dd9729aec8353ee245ee66b",
+    "is_active": true
+  },
+  {
+    "id": "data-visualization-log-scale-medium-002",
+    "version": 1,
+    "skill": "Data Visualization",
+    "skill_normalized": "data visualization",
+    "secondary_skills": [],
+    "topic": "Log Scale",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When is a logarithmic y-axis appropriate on a time-series chart?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When values contain many zeros and negatives"
+      },
+      {
+        "id": "b",
+        "text": "When comparing exponential growth rates or values spanning several orders of magnitude"
+      },
+      {
+        "id": "c",
+        "text": "Whenever you want to hide a decline"
+      },
+      {
+        "id": "d",
+        "text": "Only for pie charts"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "On a log scale, equal vertical steps represent equal percentage multipliers (and must be clearly labeled!).",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ca1a3e7f086ea4c1f8fef71378c0aa3d1b39c94fa1a4eedb4df1847b6eddfa40",
+    "is_active": true
+  },
+  {
+    "id": "data-visualization-color-encoding-medium-002",
+    "version": 1,
+    "skill": "Data Visualization",
+    "skill_normalized": "data visualization",
+    "secondary_skills": [],
+    "topic": "Color Encoding",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which color palette type is best for encoding a continuous positive magnitude like population density on a map?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Random rainbow hues"
+      },
+      {
+        "id": "b",
+        "text": "Neon red and green alternating"
+      },
+      {
+        "id": "c",
+        "text": "A perceptually uniform sequential palette (light to dark single hue)"
+      },
+      {
+        "id": "d",
+        "text": "Distinct categorical colors with no order"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Sequential palettes map luminance monotonically to magnitude; rainbow palettes create false visual boundaries.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0906ed86b0fac5669c54243eb5d3dc32ad4d87ee2a3957be6e99b7b58b73f9ae",
+    "is_active": true
+  },
+  {
+    "id": "data-visualization-small-multiples-medium-002",
+    "version": 1,
+    "skill": "Data Visualization",
+    "skill_normalized": "data visualization",
+    "secondary_skills": [],
+    "topic": "Small Multiples",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When comparing monthly trends across 12 product regions, why are small multiples (faceted panels) often superior to putting 12 lines on one chart?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They remove the need for numbers"
+      },
+      {
+        "id": "b",
+        "text": "They reduce total screen width to 10 pixels"
+      },
+      {
+        "id": "c",
+        "text": "They hide regional dips"
+      },
+      {
+        "id": "d",
+        "text": "They eliminate 'spaghetti chart' overlap so each region's trend is readable on a shared scale"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Consistent axes across faceted subplots make pattern comparison effortless.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "21567ea46b23c2a058ce7279791c19ac0a91103dc56e04b5c5039e6044056eae",
+    "is_active": true
+  },
+  {
+    "id": "data-visualization-data-ink-ratio-hard-002",
+    "version": 1,
+    "skill": "Data Visualization",
+    "skill_normalized": "data visualization",
+    "secondary_skills": [],
+    "topic": "Data-Ink Ratio",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does Edward Tufte's concept of high *data-ink ratio* advocate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Removing chartjunk (heavy borders, 3D effects, redundant gridlines) so visual ink emphasizes the actual data"
+      },
+      {
+        "id": "b",
+        "text": "Using 3D shadows on every bar for emphasis"
+      },
+      {
+        "id": "c",
+        "text": "Filling blank canvas space with stock photos"
+      },
+      {
+        "id": "d",
+        "text": "Removing axis labels completely"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Minimalist, purposeful styling focuses attention on patterns and comparisons rather than decoration.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e4563e32ce967d8c1fd22f75fc6984666e9b0e3807f288d465553c2614d8a22f",
+    "is_active": true
+  },
+  {
+    "id": "data-visualization-uncertainty-hard-002",
+    "version": 1,
+    "skill": "Data Visualization",
+    "skill_normalized": "data visualization",
+    "secondary_skills": [],
+    "topic": "Uncertainty",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When plotting estimated A/B test conversion lifts across segments, why should error bars or confidence intervals be displayed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To make charts look more colorful"
+      },
+      {
+        "id": "b",
+        "text": "To distinguish statistically reliable differences from small-sample noise before stakeholders act"
+      },
+      {
+        "id": "c",
+        "text": "To hide negative results"
+      },
+      {
+        "id": "d",
+        "text": "To replace the x-axis"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Point estimates alone create false precision when sample sizes differ across segments.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b2414207ab3bd7882b6ec17093e6c1671498c2e143a41dcdb7e5063591812e7e",
+    "is_active": true
+  },
+  {
+    "id": "data-visualization-aggregation-trap-hard-002",
+    "version": 1,
+    "skill": "Data Visualization",
+    "skill_normalized": "data visualization",
+    "secondary_skills": [],
+    "topic": "Aggregation Trap",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How can plotting an overall average line hide an actionable operational problem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Averages cannot be plotted on line charts"
+      },
+      {
+        "id": "b",
+        "text": "Line charts drop weekend rows"
+      },
+      {
+        "id": "c",
+        "text": "A flat average can conceal a bimodal distribution where half of users are fast and half experience severe timeouts"
+      },
+      {
+        "id": "d",
+        "text": "Lines require integer y-values"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Pairing means with percentiles (p50/p95/p99), box plots, or distributions exposes hidden tails and subgroups.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "787f2737910fa8c2564ccad9398dff7ccb5290b76a8994a58dc5ce2ae6fd4243",
+    "is_active": true
+  },
+  {
+    "id": "data-visualization-aspect-ratio-hard-002",
+    "version": 1,
+    "skill": "Data Visualization",
+    "skill_normalized": "data visualization",
+    "secondary_skills": [],
+    "topic": "Aspect Ratio",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does the aspect ratio of a time-series line chart affect perception of volatility?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wider charts delete outliers"
+      },
+      {
+        "id": "b",
+        "text": "Tall narrow charts reduce precision"
+      },
+      {
+        "id": "c",
+        "text": "Aspect ratio changes the underlying CSV numbers"
+      },
+      {
+        "id": "d",
+        "text": "Steep compressed widths exaggerate apparent spikes while wide flat ratios mute slopes; 'banking to 45°' guides balanced perception"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Thoughtful framing avoids exaggerating or trivializing trend changes.",
+    "career_roles": [
+      "Data Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "35d0787d2407dcbc09fd6d98ba1bbc8e1bd9153c381b04eb19d1a49fcf874d7f",
+    "is_active": true
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "monitoring-and-logging-observability-easy-001",
+    "version": 1,
+    "skill": "Monitoring and Logging",
+    "skill_normalized": "monitoring and logging",
+    "secondary_skills": [],
+    "topic": "Observability",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What are the classic three pillars of system observability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Logs, Metrics, and Distributed Traces"
+      },
+      {
+        "id": "b",
+        "text": "Git, Docker, SQL"
+      },
+      {
+        "id": "c",
+        "text": "CPU, GPU, SSD"
+      },
+      {
+        "id": "d",
+        "text": "HTML, CSS, JS"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Combining metrics (alerts), logs (context), and traces (latency paths) accelerates debugging.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "2dfc34088ca8c7951f4c51c3b1dc8380fbe90e928f5914da1f7e80ce9017cfc9",
+    "is_active": true
+  },
+  {
+    "id": "monitoring-and-logging-logging-medium-001",
+    "version": 1,
+    "skill": "Monitoring and Logging",
+    "skill_normalized": "monitoring and logging",
+    "secondary_skills": [],
+    "topic": "Logging",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should production applications emit structured JSON logs instead of arbitrary free-form print lines?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Print lines crash Linux"
+      },
+      {
+        "id": "b",
+        "text": "Free-form logs encrypt secrets"
+      },
+      {
+        "id": "c",
+        "text": "Structured logs are reliably searchable, filterable, and aggregatable by log platforms without fragile regexes"
+      },
+      {
+        "id": "d",
+        "text": "JSON disables timestamps"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Consistent keys like level, request_id, and latency streamline incident response.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "bae31119cfb0f1e1dbf17813898697925e9f938e2b53471e3d0d063d9f56037d",
+    "is_active": true
+  },
+  {
+    "id": "monitoring-and-logging-metrics-hard-001",
+    "version": 1,
+    "skill": "Monitoring and Logging",
+    "skill_normalized": "monitoring and logging",
+    "secondary_skills": [],
+    "topic": "Metrics",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is tracking P95/P99 latency often more informative than average latency?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Percentiles ignore errors"
+      },
+      {
+        "id": "b",
+        "text": "Averages hide severe tail-latency spikes experienced by the slowest requests and users"
+      },
+      {
+        "id": "c",
+        "text": "P99 is always smaller than average"
+      },
+      {
+        "id": "d",
+        "text": "Averages require tracing"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Tail latency directly affects user experience and downstream timeouts.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f668d12c8a8eb5c8393e8cf6e3c374492e1b0475a9e9d4ca15564c6be9c75456",
+    "is_active": true
+  },
+  {
+    "id": "monitoring-and-logging-metrics-easy-002",
+    "version": 1,
+    "skill": "Monitoring and Logging",
+    "skill_normalized": "monitoring and logging",
+    "secondary_skills": [],
+    "topic": "Metrics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What are the 'Four Golden Signals' popularized by Google SRE for monitoring user-facing services?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Branches, Commits, PRs, and Releases"
+      },
+      {
+        "id": "b",
+        "text": "RAM, Disk, Uptime, and Hostname"
+      },
+      {
+        "id": "c",
+        "text": "Firewalls, Passwords, Tokens, and Backups"
+      },
+      {
+        "id": "d",
+        "text": "Latency, Traffic, Errors, and Saturation"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The Four Golden Signals capture user experience and capacity health across any distributed system.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ea39c8306365ef0b5526d5e06dd600896e90a5d3f6460c8e2c217eccc2de96bc",
+    "is_active": true
+  },
+  {
+    "id": "monitoring-and-logging-alerting-easy-003",
+    "version": 1,
+    "skill": "Monitoring and Logging",
+    "skill_normalized": "monitoring and logging",
+    "secondary_skills": [],
+    "topic": "Alerting",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should monitoring alerts generally target *symptoms* (e.g., elevated 5xx error rate or high latency) rather than minor internal *causes* (e.g., brief CPU spike)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Symptom-based alerts directly reflect user impact and reduce noisy false-positive paging"
+      },
+      {
+        "id": "b",
+        "text": "CPU metrics cannot be graphed"
+      },
+      {
+        "id": "c",
+        "text": "Error rates never change during outages"
+      },
+      {
+        "id": "d",
+        "text": "Cause-based metrics require disabling logs"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Paging on user-visible symptoms minimizes alert fatigue while cause metrics remain on dashboards for debugging.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f66e6fa94cfb246b3b70706b7978626f67ac4ef1320fc377a9a803cb3d0645b1",
+    "is_active": true
+  },
+  {
+    "id": "monitoring-and-logging-reliability-easy-004",
+    "version": 1,
+    "skill": "Monitoring and Logging",
+    "skill_normalized": "monitoring and logging",
+    "secondary_skills": [],
+    "topic": "Reliability",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is an *SLI* (Service Level Indicator) in SRE observability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A financial penalty written in a vendor contract"
+      },
+      {
+        "id": "b",
+        "text": "A manual incident postmortem document"
+      },
+      {
+        "id": "c",
+        "text": "A container CPU request value"
+      },
+      {
+        "id": "d",
+        "text": "A quantitative measurement of service behavior, such as the ratio of successful HTTP requests under 300 ms"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "SLIs are raw metrics; SLOs set target thresholds on SLIs, and SLAs attach contractual consequences to SLO misses.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f5008887274dcc1e5f1d8d646a094caca764bba887c2ad29463c9106b92aa8c1",
+    "is_active": true
+  },
+  {
+    "id": "monitoring-and-logging-tracing-easy-005",
+    "version": 1,
+    "skill": "Monitoring and Logging",
+    "skill_normalized": "monitoring and logging",
+    "secondary_skills": [],
+    "topic": "Tracing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In distributed tracing, what links related log entries and spans from a single user request across multiple microservices?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A random UUID regenerated independently inside each function"
+      },
+      {
+        "id": "b",
+        "text": "The client's browser bookmark URL"
+      },
+      {
+        "id": "c",
+        "text": "A shared Trace ID (propagated via headers like W3C `traceparent`)"
+      },
+      {
+        "id": "d",
+        "text": "The container's MAC address"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Trace context propagation lets operators visualize end-to-end request flow and pinpoint which downstream hop introduced latency.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "34269c8415ff911f47bc164d7543ef10cb2ea4231207d582478b1294bde00d3f",
+    "is_active": true
+  },
+  {
+    "id": "monitoring-and-logging-metrics-medium-002",
+    "version": 1,
+    "skill": "Monitoring and Logging",
+    "skill_normalized": "monitoring and logging",
+    "secondary_skills": [],
+    "topic": "Metrics",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Prometheus, how does a *Counter* differ from a *Gauge* metric?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A Counter stores raw stack traces"
+      },
+      {
+        "id": "b",
+        "text": "A Counter only increases monotonically (or resets on restart); a Gauge can go up and down arbitrarily"
+      },
+      {
+        "id": "c",
+        "text": "They are identical metric types"
+      },
+      {
+        "id": "d",
+        "text": "A Gauge can only count HTTP errors"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Use Counters for cumulative totals (requests served) and Gauges for point-in-time values (queue depth, memory in use).",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f1a40bdf94e3a73333ef409102988b9b52724345f093c6b08ef70b20d01d2ad8",
+    "is_active": true
+  },
+  {
+    "id": "monitoring-and-logging-architecture-medium-003",
+    "version": 1,
+    "skill": "Monitoring and Logging",
+    "skill_normalized": "monitoring and logging",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do production systems aggregate logs into a centralized platform (e.g., ELK/OpenSearch, Loki) instead of reading local log files via SSH?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Containers and autoscaled VMs are ephemeral; centralized aggregation preserves logs after termination and supports cross-service querying"
+      },
+      {
+        "id": "b",
+        "text": "Local log files cannot be compressed"
+      },
+      {
+        "id": "c",
+        "text": "Centralized logging eliminates the need for application error handling"
+      },
+      {
+        "id": "d",
+        "text": "SSH disables stdout inside Linux processes"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Centralizing logs ensures durability, correlation across replicas, and fast incident search.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8f3f00aedc25754e3f9994c4d4e727b547764084a7ed1c82e3d55f0b5b8ba9f5",
+    "is_active": true
+  },
+  {
+    "id": "monitoring-and-logging-reliability-medium-004",
+    "version": 1,
+    "skill": "Monitoring and Logging",
+    "skill_normalized": "monitoring and logging",
+    "secondary_skills": [],
+    "topic": "Reliability",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is an *error budget* in Site Reliability Engineering?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The maximum number of Git commits per sprint"
+      },
+      {
+        "id": "b",
+        "text": "The time limit for a developer pull request review"
+      },
+      {
+        "id": "c",
+        "text": "The annual cloud spending cap for monitoring tools"
+      },
+      {
+        "id": "d",
+        "text": "The allowable amount of unreliability (100% − SLO target) a service can consume before freezing risky feature releases"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Error budgets align product velocity and reliability by turning SLO targets into an objective release guardrail.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1f1f59208913c9e54a95e7e4ea02b5983d2be2f21aab167ea281d5516a6bc703",
+    "is_active": true
+  },
+  {
+    "id": "monitoring-and-logging-logging-medium-005",
+    "version": 1,
+    "skill": "Monitoring and Logging",
+    "skill_normalized": "monitoring and logging",
+    "secondary_skills": [],
+    "topic": "Logging",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which practice is critical when logging request payloads in production systems?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disabling timestamps to save storage"
+      },
+      {
+        "id": "b",
+        "text": "Writing all exceptions to stdout without severity levels"
+      },
+      {
+        "id": "c",
+        "text": "Redacting or omitting PII, passwords, session cookies, and authorization tokens before emitting logs"
+      },
+      {
+        "id": "d",
+        "text": "Logging full raw credit card numbers in `INFO` level logs"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Sensitive data in logs expands breach scope and violates privacy/compliance obligations.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5b89fd538d92a11d563d3c1ab804236fe7c970d1ee3e9640cd0c0315554c9e20",
+    "is_active": true
+  },
+  {
+    "id": "monitoring-and-logging-metrics-hard-002",
+    "version": 1,
+    "skill": "Monitoring and Logging",
+    "skill_normalized": "monitoring and logging",
+    "secondary_skills": [],
+    "topic": "Metrics",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why is putting unbounded high-cardinality values (such as `user_id`, `request_id`, or raw email) into metric *labels* dangerous in time-series databases like Prometheus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Time-series databases drop all metrics longer than 5 characters"
+      },
+      {
+        "id": "b",
+        "text": "Every unique label combination creates a new time series, causing memory exhaustion and severe query slowdown"
+      },
+      {
+        "id": "c",
+        "text": "Metric labels cannot contain numeric characters"
+      },
+      {
+        "id": "d",
+        "text": "High cardinality encrypts the entire database"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Store high-cardinality identifiers in structured logs or distributed traces, keeping metric labels low-cardinality (e.g., status class, route template).",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dbdbe4a1debcbb7bc7bedf6806f2ef63365c86bad9f8e98d1b3e24aa447baa4f",
+    "is_active": true
+  },
+  {
+    "id": "monitoring-and-logging-tracing-hard-003",
+    "version": 1,
+    "skill": "Monitoring and Logging",
+    "skill_normalized": "monitoring and logging",
+    "secondary_skills": [],
+    "topic": "Tracing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does *tail-based sampling* differ from *head-based sampling* in distributed tracing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tail-based sampling requires zero memory on collectors"
+      },
+      {
+        "id": "b",
+        "text": "Head-based decides whether to sample at request entry; tail-based waits until the trace completes so 100% of errors or slow traces can be retained"
+      },
+      {
+        "id": "c",
+        "text": "Head-based sampling stores traces inside browser cookies"
+      },
+      {
+        "id": "d",
+        "text": "Tail-based sampling drops all error traces automatically"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Tail-based sampling captures rare anomalies and errors reliably while controlling trace storage volume.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8037234c723b3d604a853cf507dd5eda48522c4ff637c199be127d3cce527cf5",
+    "is_active": true
+  },
+  {
+    "id": "monitoring-and-logging-alerting-hard-004",
+    "version": 1,
+    "skill": "Monitoring and Logging",
+    "skill_normalized": "monitoring and logging",
+    "secondary_skills": [],
+    "topic": "Alerting",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is a *multi-window, multi-burn-rate* alert used for in SLO monitoring?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aggregating billing reports across AWS accounts"
+      },
+      {
+        "id": "b",
+        "text": "Sampling 1% of application logs during peak load"
+      },
+      {
+        "id": "c",
+        "text": "Restarting crashed Kubernetes nodes automatically"
+      },
+      {
+        "id": "d",
+        "text": "Detecting both fast severe outages and slow sustained SLO degradation quickly with minimal false positives"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Combining short and long evaluation windows catches rapid burn spikes promptly without paging on brief transient blips.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9b514e3485654693d83861b5d82cc3608e47a9cc085fa513c769199b93402ad1",
+    "is_active": true
+  },
+  {
+    "id": "monitoring-and-logging-standards-hard-005",
+    "version": 1,
+    "skill": "Monitoring and Logging",
+    "skill_normalized": "monitoring and logging",
+    "secondary_skills": [],
+    "topic": "Standards",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What problem does OpenTelemetry (OTel) solve for modern observability stacks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It replaces Kubernetes container runtimes"
+      },
+      {
+        "id": "b",
+        "text": "It acts as an automated CI/CD unit testing framework"
+      },
+      {
+        "id": "c",
+        "text": "It provides a vendor-neutral standard API, SDK, and collector protocol (OTLP) for metrics, logs, and traces without vendor lock-in"
+      },
+      {
+        "id": "d",
+        "text": "It provides managed DNS routing"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "OpenTelemetry standardizes instrumentation so teams can switch or fan out telemetry to different backends without rewriting app code.",
+    "career_roles": [
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "705fdd9ea315699b3613e9b3f4aa1773fdf514aaf0d93967e96ff6bc5b7139c4",
+    "is_active": true
+  }
+]

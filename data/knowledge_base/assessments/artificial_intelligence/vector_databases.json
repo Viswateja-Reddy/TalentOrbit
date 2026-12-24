@@ -1,0 +1,632 @@
+[
+  {
+    "id": "vector-databases-indexing-easy-001",
+    "version": 1,
+    "skill": "Vector Databases",
+    "skill_normalized": "vector databases",
+    "secondary_skills": [],
+    "topic": "Indexing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What do Approximate Nearest Neighbor (ANN) algorithms like HNSW trade off against exact brute-force search?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Color accuracy"
+      },
+      {
+        "id": "b",
+        "text": "A tiny recall reduction in exchange for dramatically faster sub-linear query latency"
+      },
+      {
+        "id": "c",
+        "text": "Disk encryption"
+      },
+      {
+        "id": "d",
+        "text": "Schema enforcement"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "HNSW navigates layered proximity graphs to find near-exact neighbors rapidly.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "532f2d809474acba76ec93ec6711ddad1668cd00ec9487c52c3c363cc9423995",
+    "is_active": true
+  },
+  {
+    "id": "vector-databases-filtering-medium-001",
+    "version": 1,
+    "skill": "Vector Databases",
+    "skill_normalized": "vector databases",
+    "secondary_skills": [],
+    "topic": "Filtering",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is metadata payload filtering valuable alongside vector similarity search?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To constrain semantic search to authorized/relevant subsets (e.g., category, role, tenant)"
+      },
+      {
+        "id": "b",
+        "text": "To disable backups"
+      },
+      {
+        "id": "c",
+        "text": "To generate JSON schemas"
+      },
+      {
+        "id": "d",
+        "text": "To shrink embedding dimensions"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Filtered vector search ensures results satisfy structured business and access constraints.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "3bb1f5482eb4248d14d9e336c2b3952240490ed2591763e92ebfe6d365404d63",
+    "is_active": true
+  },
+  {
+    "id": "vector-databases-operations-hard-001",
+    "version": 1,
+    "skill": "Vector Databases",
+    "skill_normalized": "vector databases",
+    "secondary_skills": [],
+    "topic": "Operations",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should a vector collection store an explicit embedding model/fingerprint identifier?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To speed up TCP"
+      },
+      {
+        "id": "b",
+        "text": "To bypass Pydantic"
+      },
+      {
+        "id": "c",
+        "text": "For CSS styling"
+      },
+      {
+        "id": "d",
+        "text": "To detect silent embedding-model drift and prevent mixing incompatible vector spaces"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Fingerprinting ensures ingestion and retrieval fail loudly on model mismatch.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "4230e35f24b4008329f55853c0e983b54eb23ae64f11a710f33c1e211f044e42",
+    "is_active": true
+  },
+  {
+    "id": "vector-databases-distance-metrics-easy-002",
+    "version": 1,
+    "skill": "Vector Databases",
+    "skill_normalized": "vector databases",
+    "secondary_skills": [],
+    "topic": "Distance Metrics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which three distance/similarity metrics are most commonly supported by vector databases?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cosine similarity, Euclidean (L2) distance, and Dot Product (inner product)"
+      },
+      {
+        "id": "b",
+        "text": "Edit distance, Hamming parity, and CRC32"
+      },
+      {
+        "id": "c",
+        "text": "SHA-256, MD5, and Argon2"
+      },
+      {
+        "id": "d",
+        "text": "BLEU, ROUGE, and Perplexity"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Choosing the metric that matches the embedding model's training objective is essential for accurate retrieval.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1f87efd1960e877655ce8677b32cfb813d2f76cb7aa6401e153f9a36d444fc2a",
+    "is_active": true
+  },
+  {
+    "id": "vector-databases-upsert-easy-002",
+    "version": 1,
+    "skill": "Vector Databases",
+    "skill_normalized": "vector databases",
+    "secondary_skills": [],
+    "topic": "Upsert",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does an `upsert` operation do in a vector database?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Drops the entire collection safely"
+      },
+      {
+        "id": "b",
+        "text": "Inserts a new vector point or overwrites an existing point if the same ID already exists"
+      },
+      {
+        "id": "c",
+        "text": "Converts vectors to CSV"
+      },
+      {
+        "id": "d",
+        "text": "Rebuilds the HNSW graph from scratch"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Idempotent upserts simplify incremental re-indexing when documents are edited.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c8fd08ed70e097bf4f6c4738a8931a8d3cea96000a77231d2a93edb4cdcd03e9",
+    "is_active": true
+  },
+  {
+    "id": "vector-databases-payload-easy-002",
+    "version": 1,
+    "skill": "Vector Databases",
+    "skill_normalized": "vector databases",
+    "secondary_skills": [],
+    "topic": "Payload",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is stored in a vector record's metadata/payload alongside its numeric embedding?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only the GPU driver version"
+      },
+      {
+        "id": "b",
+        "text": "The compiled neural network weights"
+      },
+      {
+        "id": "c",
+        "text": "Structured fields like `document_id`, `tenant_id`, source URL, timestamps, and chunk text"
+      },
+      {
+        "id": "d",
+        "text": "Raw TCP socket buffers"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Payloads enable hybrid filtering, ACL enforcement, and returning grounded source text with search hits.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "365c477e5bf33c6e5fb808819eb615113b9b45d0bfd067a90892a7a94ce12b28",
+    "is_active": true
+  },
+  {
+    "id": "vector-databases-collection-easy-002",
+    "version": 1,
+    "skill": "Vector Databases",
+    "skill_normalized": "vector databases",
+    "secondary_skills": [],
+    "topic": "Collection",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What fixed schema property must generally match for every vector inserted into a single vector collection/index?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Original PDF file size"
+      },
+      {
+        "id": "b",
+        "text": "Author name"
+      },
+      {
+        "id": "c",
+        "text": "Creation timestamp"
+      },
+      {
+        "id": "d",
+        "text": "Vector dimensionality (e.g., all 1536-dim floats)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Distance calculations require all vectors in an index space to share the same dimension and compatible embedding model.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "231da744acdd9b6cfe9c6f1e1e87d159ae0c6a60eeb07659ac1c66f416925eb4",
+    "is_active": true
+  },
+  {
+    "id": "vector-databases-hnsw-params-medium-002",
+    "version": 1,
+    "skill": "Vector Databases",
+    "skill_normalized": "vector databases",
+    "secondary_skills": [],
+    "topic": "HNSW Params",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In an HNSW index, what happens when you increase `ef_search` at query time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Search explores more candidate neighbors, improving recall at the cost of higher query latency"
+      },
+      {
+        "id": "b",
+        "text": "Index RAM usage doubles immediately"
+      },
+      {
+        "id": "c",
+        "text": "Dimensionality shrinks by half"
+      },
+      {
+        "id": "d",
+        "text": "Vectors are deleted after reading"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Tuning `ef_search` lets teams balance speed vs recall dynamically without rebuilding the index.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c513ba6e0ad51010ce498f487b882a4c0d27015e558410aa56690a9bcab166c2",
+    "is_active": true
+  },
+  {
+    "id": "vector-databases-pre-vs-post-filtering-medium-002",
+    "version": 1,
+    "skill": "Vector Databases",
+    "skill_normalized": "vector databases",
+    "secondary_skills": [],
+    "topic": "Pre vs Post Filtering",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does naive *post-filtering* (finding top-k globally, then discarding unauthorized/unmatched rows) fail badly under selective metadata filters?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vector math ignores metadata strings"
+      },
+      {
+        "id": "b",
+        "text": "If only 0.1% of vectors match the filter, the global top-k may return zero valid results after filtering"
+      },
+      {
+        "id": "c",
+        "text": "Post-filtering encrypts payloads"
+      },
+      {
+        "id": "d",
+        "text": "It always increases recall to 100%"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Filter-aware traversal or pre-filtering guarantees you still retrieve the best matching vectors within the allowed subset.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2c0191918a52d03cd9d6455565f7e2f7ece8437e53032148ea782be3f5f5b764",
+    "is_active": true
+  },
+  {
+    "id": "vector-databases-payload-indexes-medium-002",
+    "version": 1,
+    "skill": "Vector Databases",
+    "skill_normalized": "vector databases",
+    "secondary_skills": [],
+    "topic": "Payload Indexes",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should you create secondary payload indexes on fields frequently used in filters (like `tenant_id` or `created_at`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They increase embedding dimension automatically"
+      },
+      {
+        "id": "b",
+        "text": "They replace HNSW graphs completely"
+      },
+      {
+        "id": "c",
+        "text": "They speed up filter evaluation dramatically and guide query planning instead of scanning every payload"
+      },
+      {
+        "id": "d",
+        "text": "They compress raw chunk text by 90%"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Without payload indexes, selective filtered queries can degrade into expensive full collection scans.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3873fe470e015e8afe9b0843fbc0a2d7c4f566545c721423f24157082b3d117a",
+    "is_active": true
+  },
+  {
+    "id": "vector-databases-chunk-deletion-medium-002",
+    "version": 1,
+    "skill": "Vector Databases",
+    "skill_normalized": "vector databases",
+    "secondary_skills": [],
+    "topic": "Chunk Deletion",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should vector records store a canonical `document_id` payload field in addition to each chunk's unique point ID?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cosine similarity requires strings"
+      },
+      {
+        "id": "b",
+        "text": "Embeddings cannot be updated otherwise"
+      },
+      {
+        "id": "c",
+        "text": "GPU memory requires sorted strings"
+      },
+      {
+        "id": "d",
+        "text": "So all old chunks belonging to a deleted or revised document can be purged reliably in one filtered delete"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Tracking parent document IDs prevents orphaned stale chunks from lingering after updates.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4d5a44256880948856e5147d24f9d25792baa7a60d60dcfd5b1ceaccf4c491f7",
+    "is_active": true
+  },
+  {
+    "id": "vector-databases-ivf-vs-hnsw-hard-002",
+    "version": 1,
+    "skill": "Vector Databases",
+    "skill_normalized": "vector databases",
+    "secondary_skills": [],
+    "topic": "IVF vs HNSW",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does an Inverted File (IVF) index differ structurally from HNSW?",
+    "options": [
+      {
+        "id": "a",
+        "text": "IVF partitions vectors into coarse k-means cluster cells and searches only `nprobe` nearest clusters, whereas HNSW navigates a multi-layer proximity graph"
+      },
+      {
+        "id": "b",
+        "text": "IVF uses exact brute-force scans over every vector"
+      },
+      {
+        "id": "c",
+        "text": "HNSW requires disk-only storage"
+      },
+      {
+        "id": "d",
+        "text": "IVF only supports binary strings"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "IVF typically uses less RAM and builds faster on huge datasets, while HNSW often achieves higher recall at low latency in memory.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7280373bdd5afc6b883659fef5671c6827ecfabbc5ebbcfe17c51f9e39aca831",
+    "is_active": true
+  },
+  {
+    "id": "vector-databases-recall-measurement-hard-002",
+    "version": 1,
+    "skill": "Vector Databases",
+    "skill_normalized": "vector databases",
+    "secondary_skills": [],
+    "topic": "Recall Measurement",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do engineers accurately measure whether an ANN index's tuning (`M`, `ef_construction`, `ef_search`) is losing too many true matches?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By checking HTTP 200 status codes only"
+      },
+      {
+        "id": "b",
+        "text": "By computing `Recall@k` comparing ANN results against exact brute-force nearest-neighbor search on a representative query set"
+      },
+      {
+        "id": "c",
+        "text": "By measuring total disk size"
+      },
+      {
+        "id": "d",
+        "text": "By counting total number of collections"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Exact search serves as the ground truth baseline for quantifying the speed-vs-accuracy trade-off of approximate graphs.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "92659148c4ea0ac5c0effe3ff9fdc8c39a24cfe7cdc9170a5e06edf2afc452ca",
+    "is_active": true
+  },
+  {
+    "id": "vector-databases-reindexing-strategy-hard-002",
+    "version": 1,
+    "skill": "Vector Databases",
+    "skill_normalized": "vector databases",
+    "secondary_skills": [],
+    "topic": "Reindexing Strategy",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the safest zero-downtime strategy when migrating a production vector DB from Embedding Model A to Model B (different dims or space)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Overwrite vectors in place gradually inside the same collection"
+      },
+      {
+        "id": "b",
+        "text": "Average vectors from Model A and Model B together"
+      },
+      {
+        "id": "c",
+        "text": "Build a new versioned collection for Model B, backfill/dual-write, validate retrieval quality, then atomically swap the read alias"
+      },
+      {
+        "id": "d",
+        "text": "Restart the database with `--force-dim`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Mixing two incompatible embedding spaces corrupts similarity scores; alias-swapped blue/green collections allow instant rollback.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e567eb190a5f24100b1c285bd2f551fd74a4d0f5a283efcb8a93dbf816f74e88",
+    "is_active": true
+  },
+  {
+    "id": "vector-databases-sharding-replication-hard-002",
+    "version": 1,
+    "skill": "Vector Databases",
+    "skill_normalized": "vector databases",
+    "secondary_skills": [],
+    "topic": "Sharding & Replication",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a distributed vector database, what distinct problems do *sharding* and *replication* solve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both only compress embeddings"
+      },
+      {
+        "id": "b",
+        "text": "Sharding speeds up cosine math without adding nodes; replication shrinks dimension"
+      },
+      {
+        "id": "c",
+        "text": "Sharding deletes stale vectors; replication builds HNSW"
+      },
+      {
+        "id": "d",
+        "text": "Sharding partitions data horizontally across nodes to scale capacity/write throughput, while replication copies shards for high availability and read QPS"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Understanding horizontal partitioning vs replica redundancy guides cost-effective cluster sizing and failover design.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "35ace0c0c48816c5ab1308a4cd40a7f37f2c3f90f399e8bbaf3bad441531fa45",
+    "is_active": true
+  }
+]

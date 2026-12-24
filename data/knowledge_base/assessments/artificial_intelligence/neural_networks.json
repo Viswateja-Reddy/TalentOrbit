@@ -1,0 +1,632 @@
+[
+  {
+    "id": "neural-networks-training-easy-001",
+    "version": 1,
+    "skill": "Neural Networks",
+    "skill_normalized": "neural networks",
+    "secondary_skills": [],
+    "topic": "Training",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What algorithm computes gradients of the loss function with respect to network weights?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Binary search"
+      },
+      {
+        "id": "b",
+        "text": "K-Means"
+      },
+      {
+        "id": "c",
+        "text": "Backpropagation"
+      },
+      {
+        "id": "d",
+        "text": "PCA"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Backpropagation applies the chain rule backward from the loss to update parameters.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "2b5735becc00b99ccb155d50f5047253704a62a8fd2d64ff5e691934bf5b8ab1",
+    "is_active": true
+  },
+  {
+    "id": "neural-networks-loss-medium-001",
+    "version": 1,
+    "skill": "Neural Networks",
+    "skill_normalized": "neural networks",
+    "secondary_skills": [],
+    "topic": "Loss",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which loss function is standard for multi-class single-label classification with softmax outputs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mean Squared Error"
+      },
+      {
+        "id": "b",
+        "text": "Categorical Cross-Entropy"
+      },
+      {
+        "id": "c",
+        "text": "Hinge Loss only"
+      },
+      {
+        "id": "d",
+        "text": "Huber Loss"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Cross-entropy penalizes low predicted probability assigned to the true class label.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "187a1f6ec65779447a64398488ecfaebf4a002b66ab885cf440ebb94cdb19a24",
+    "is_active": true
+  },
+  {
+    "id": "neural-networks-normalization-hard-001",
+    "version": 1,
+    "skill": "Neural Networks",
+    "skill_normalized": "neural networks",
+    "secondary_skills": [],
+    "topic": "Normalization",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is Layer Normalization preferred over Batch Normalization in Transformer architectures?",
+    "options": [
+      {
+        "id": "a",
+        "text": "BatchNorm only works on audio"
+      },
+      {
+        "id": "b",
+        "text": "LayerNorm removes weights"
+      },
+      {
+        "id": "c",
+        "text": "BatchNorm forbids GPUs"
+      },
+      {
+        "id": "d",
+        "text": "LayerNorm works independently of batch size and handles variable sequence lengths cleanly"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "LayerNorm normalizes across features within each token/example rather than across the batch.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ed6150ff54d270852e6c656a114dd378c9579fbc1b1281fb6506ed8c54cdca4d",
+    "is_active": true
+  },
+  {
+    "id": "neural-networks-perceptron-easy-002",
+    "version": 1,
+    "skill": "Neural Networks",
+    "skill_normalized": "neural networks",
+    "secondary_skills": [],
+    "topic": "Perceptron",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens in a single linear neuron when computing `y = f(w·x + b)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It multiplies inputs by learned weights, adds a bias term, and applies an activation function"
+      },
+      {
+        "id": "b",
+        "text": "It sorts inputs in descending order"
+      },
+      {
+        "id": "c",
+        "text": "It clusters points using k-means"
+      },
+      {
+        "id": "d",
+        "text": "It computes the median of the weights"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "The weighted sum plus bias defines a linear hyperplane before the activation introduces non-linearity.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f046b38b922b8341bacbfb444a171e601a188d79b98e49543ec8738e9c9a3021",
+    "is_active": true
+  },
+  {
+    "id": "neural-networks-bias-term-easy-002",
+    "version": 1,
+    "skill": "Neural Networks",
+    "skill_normalized": "neural networks",
+    "secondary_skills": [],
+    "topic": "Bias Term",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does a dense neuron include a bias parameter `b` in addition to weights `w`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To double the learning rate automatically"
+      },
+      {
+        "id": "b",
+        "text": "To allow the activation threshold/hyperplane to shift away from the origin"
+      },
+      {
+        "id": "c",
+        "text": "To convert outputs to integers"
+      },
+      {
+        "id": "d",
+        "text": "To enforce L2 regularization"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Without a bias, the decision boundary would always be constrained to pass through zero.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8810c9efcf61f0607852daf5779874fcccfbce62f4d60f90055fde6a506ffc85",
+    "is_active": true
+  },
+  {
+    "id": "neural-networks-softmax-easy-002",
+    "version": 1,
+    "skill": "Neural Networks",
+    "skill_normalized": "neural networks",
+    "secondary_skills": [],
+    "topic": "Softmax",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the softmax function produce on the output logits of a multi-class classifier?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Binary 0/1 flags for every class"
+      },
+      {
+        "id": "b",
+        "text": "Negative log-likelihoods only"
+      },
+      {
+        "id": "c",
+        "text": "A vector of non-negative probabilities that sum to 1"
+      },
+      {
+        "id": "d",
+        "text": "Orthogonal embedding vectors"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Exponentiating and normalizing logits converts arbitrary real scores into a valid categorical probability distribution.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b7ca1848d0eeeb8bcbafed26c23e94e9452bda32a470a452a2a4681b1143b94b",
+    "is_active": true
+  },
+  {
+    "id": "neural-networks-backpropagation-easy-002",
+    "version": 1,
+    "skill": "Neural Networks",
+    "skill_normalized": "neural networks",
+    "secondary_skills": [],
+    "topic": "Backpropagation",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which calculus rule allows backpropagation to compute gradients through composed neural network layers efficiently?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Integration by parts"
+      },
+      {
+        "id": "b",
+        "text": "L'Hopital's rule"
+      },
+      {
+        "id": "c",
+        "text": "Bayes' theorem"
+      },
+      {
+        "id": "d",
+        "text": "The chain rule"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The chain rule propagates partial derivatives backward from the loss to each parameter without redundant recomputation.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c8f682296c49b171ba5057359edfef0a22c661ee3d38cc2365d4f8da04a3278f",
+    "is_active": true
+  },
+  {
+    "id": "neural-networks-weight-initialization-medium-002",
+    "version": 1,
+    "skill": "Neural Networks",
+    "skill_normalized": "neural networks",
+    "secondary_skills": [],
+    "topic": "Weight Initialization",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is initializing all weights in a neural network to zero a critical mistake?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All hidden neurons compute identical activations and gradients, preventing symmetry breaking so they learn the same feature"
+      },
+      {
+        "id": "b",
+        "text": "Zero weights cause immediate integer overflow"
+      },
+      {
+        "id": "c",
+        "text": "Loss functions cannot evaluate at zero"
+      },
+      {
+        "id": "d",
+        "text": "Bias terms automatically become NaN"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Random scaled initialization (e.g., Xavier/He) breaks symmetry so neurons specialize.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "470fd8d44232d8767c927e76a1a89f7767ef17610d0ccd1c80383cf37448fa48",
+    "is_active": true
+  },
+  {
+    "id": "neural-networks-dying-relu-medium-002",
+    "version": 1,
+    "skill": "Neural Networks",
+    "skill_normalized": "neural networks",
+    "secondary_skills": [],
+    "topic": "Dying ReLU",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What causes the 'dying ReLU' problem during training?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Batch sizes larger than 64"
+      },
+      {
+        "id": "b",
+        "text": "Large negative pre-activations push neurons into the flat zero region where the gradient is 0, halting updates"
+      },
+      {
+        "id": "c",
+        "text": "Softmax saturating at 0.5"
+      },
+      {
+        "id": "d",
+        "text": "Dropout dropping output logits"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Variants like Leaky ReLU, GELU, or SiLU retain non-zero gradients for negative inputs to reduce dead neurons.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2cdd35c106eb89fd0c9d2b79fdd468eeecf16b4639f94b8153837b3860cda18f",
+    "is_active": true
+  },
+  {
+    "id": "neural-networks-early-stopping-medium-002",
+    "version": 1,
+    "skill": "Neural Networks",
+    "skill_normalized": "neural networks",
+    "secondary_skills": [],
+    "topic": "Early Stopping",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does early stopping act as a regularizer when training neural networks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It freezes input embeddings on epoch 1"
+      },
+      {
+        "id": "b",
+        "text": "It removes hidden layers after validation improves"
+      },
+      {
+        "id": "c",
+        "text": "It halts training and restores the checkpoint when validation loss stops improving, preventing memorization of noise"
+      },
+      {
+        "id": "d",
+        "text": "It multiplies weights by zero every 10 epochs"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Stopping near the validation loss minimum limits effective model complexity without adding explicit penalty terms.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "50071be6fa75ea4a3f058d3d9eb4cb14b41ea77e60d984250d0f913383a4d242",
+    "is_active": true
+  },
+  {
+    "id": "neural-networks-residual-scaling-medium-002",
+    "version": 1,
+    "skill": "Neural Networks",
+    "skill_normalized": "neural networks",
+    "secondary_skills": [],
+    "topic": "Residual Scaling",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do He (Kaiming) and Xavier (Glorot) initializations scale initial weight variance by layer fan-in/fan-out?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To minimize disk checkpoint size"
+      },
+      {
+        "id": "b",
+        "text": "To guarantee 100% accuracy in epoch 1"
+      },
+      {
+        "id": "c",
+        "text": "To eliminate the need for mini-batches"
+      },
+      {
+        "id": "d",
+        "text": "To keep activation and gradient variances stable across layers rather than exploding or vanishing"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Variance-preserving initialization prevents signal collapse in deep stacks of matrix multiplications.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6080425d1df28328998e3d41887c00c2d7f1d16f6466151f39f396bca24c25d3",
+    "is_active": true
+  },
+  {
+    "id": "neural-networks-deadlocking-loss-hard-002",
+    "version": 1,
+    "skill": "Neural Networks",
+    "skill_normalized": "neural networks",
+    "secondary_skills": [],
+    "topic": "Deadlocking Loss",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should you pass raw logits into `CrossEntropyLoss` / `from_logits=True` rather than applying softmax first and then computing `log` manually?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fused log-sum-exp implementations prevent numerical overflow/underflow and keep gradients stable"
+      },
+      {
+        "id": "b",
+        "text": "Softmax removes gradient flow completely"
+      },
+      {
+        "id": "c",
+        "text": "Manual log turns multi-class into binary classification"
+      },
+      {
+        "id": "d",
+        "text": "Cross-entropy forbids probabilities summing to 1"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Separating softmax and log risks `log(0) = -inf` and loss of floating-point precision for extreme logits.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a21204cb89bf7da7e9f49cc8d9f3cf279f3fcc74dd28972ba34cfca2b954bb70",
+    "is_active": true
+  },
+  {
+    "id": "neural-networks-weight-tying-hard-002",
+    "version": 1,
+    "skill": "Neural Networks",
+    "skill_normalized": "neural networks",
+    "secondary_skills": [],
+    "topic": "Weight Tying",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What benefit does weight tying between the input token embedding matrix and the output language-modeling projection head provide?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It doubles vocabulary capacity"
+      },
+      {
+        "id": "b",
+        "text": "It cuts parameter count substantially and regularizes representations by sharing geometry between input and output token spaces"
+      },
+      {
+        "id": "c",
+        "text": "It disables attention masks"
+      },
+      {
+        "id": "d",
+        "text": "It eliminates positional encodings"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Sharing the `(vocab_size, d_model)` matrix saves millions of parameters in Transformers and often improves perplexity.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "63aa82c80daba41bb4c07aa9627370b53cc66e1c4dd89f1bdd430a4b86b0270a",
+    "is_active": true
+  },
+  {
+    "id": "neural-networks-loss-landscape-hard-002",
+    "version": 1,
+    "skill": "Neural Networks",
+    "skill_normalized": "neural networks",
+    "secondary_skills": [],
+    "topic": "Loss Landscape",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In high-dimensional neural network loss landscapes, why are saddle points typically more common than strict poor local minima?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gradient descent ignores negative eigenvalues"
+      },
+      {
+        "id": "b",
+        "text": "All hidden layers are strictly convex"
+      },
+      {
+        "id": "c",
+        "text": "For a critical point to be a true local minimum, all Hessian eigenvalues must be positive simultaneously, which becomes exponentially unlikely in high dimensions"
+      },
+      {
+        "id": "d",
+        "text": "Learning rates always vanish at local maxima"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Most zero-gradient points have both positive and negative curvature directions, so noisy SGD escapes them over time.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4178730a59b565269e10461027dd8362fd8b0cf186a918462f829ef1c1a4ebd7",
+    "is_active": true
+  },
+  {
+    "id": "neural-networks-label-smoothing-hard-002",
+    "version": 1,
+    "skill": "Neural Networks",
+    "skill_normalized": "neural networks",
+    "secondary_skills": [],
+    "topic": "Label Smoothing",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does label smoothing (replacing hard 0/1 targets with 0.05/0.95 distributions) improve generalization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It increases the training dataset size by 5%"
+      },
+      {
+        "id": "b",
+        "text": "It removes the softmax layer"
+      },
+      {
+        "id": "c",
+        "text": "It forces weights to exact zeros"
+      },
+      {
+        "id": "d",
+        "text": "It discourages overconfident extreme logits, improving calibration and robustness on noisy labels"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Soft targets keep logit margins bounded and penalize excessive certainty during cross-entropy training.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4e598fe68ce59a91d13df60bc433c3078e43fbace34bbc04ade3508d59dbbba6",
+    "is_active": true
+  }
+]

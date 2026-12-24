@@ -1,0 +1,647 @@
+[
+  {
+    "id": "infrastructure-as-code-principles-easy-001",
+    "version": 1,
+    "skill": "Infrastructure as Code",
+    "skill_normalized": "infrastructure as code",
+    "secondary_skills": [],
+    "topic": "Principles",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the main advantage of managing infrastructure declaratively via code?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reproducible, version-controlled, reviewable environments instead of error-prone manual console clicks"
+      },
+      {
+        "id": "b",
+        "text": "It removes all cloud bills"
+      },
+      {
+        "id": "c",
+        "text": "It disables monitoring"
+      },
+      {
+        "id": "d",
+        "text": "It prevents Git history"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "IaC eliminates configuration drift and enables repeatable provisioning.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "75ad27a1a2f3a6cb219959e277dda04b16cb024322545c387dff6b727745ef36",
+    "is_active": true
+  },
+  {
+    "id": "infrastructure-as-code-state-medium-001",
+    "version": 1,
+    "skill": "Infrastructure as Code",
+    "skill_normalized": "infrastructure as code",
+    "secondary_skills": [],
+    "topic": "State",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *infrastructure drift*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When live cloud resources diverge from the declared IaC templates due to manual out-of-band changes"
+      },
+      {
+        "id": "b",
+        "text": "Clock skew only"
+      },
+      {
+        "id": "c",
+        "text": "DNS caching"
+      },
+      {
+        "id": "d",
+        "text": "Slow network latency"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Plan/diff runs detect drift before changes cause outages.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "4f12af6705d9fdff16c97a132578ff8783044e408abcd97628b2f49ac7786ea6",
+    "is_active": true
+  },
+  {
+    "id": "infrastructure-as-code-safety-hard-001",
+    "version": 1,
+    "skill": "Infrastructure as Code",
+    "skill_normalized": "infrastructure as code",
+    "secondary_skills": [],
+    "topic": "Safety",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is *idempotency* essential for IaC tools and configuration automation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It forces deletion every run"
+      },
+      {
+        "id": "b",
+        "text": "It skips authentication"
+      },
+      {
+        "id": "c",
+        "text": "Applying the same template repeatedly should converge to the desired state without duplicating or breaking resources"
+      },
+      {
+        "id": "d",
+        "text": "It disables backups"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Safe re-application is fundamental to automated recovery.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f18888fc2db28596ac1df30f0b5f03082ce6db6b8b5f213d26f749fd3ae72eb0",
+    "is_active": true
+  },
+  {
+    "id": "infrastructure-as-code-paradigms-easy-002",
+    "version": 1,
+    "skill": "Infrastructure as Code",
+    "skill_normalized": "infrastructure as code",
+    "secondary_skills": [],
+    "topic": "Paradigms",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does *declarative* IaC differ from *imperative* IaC?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Imperative automatically prevents configuration drift"
+      },
+      {
+        "id": "b",
+        "text": "Declarative cannot manage cloud networks"
+      },
+      {
+        "id": "c",
+        "text": "Imperative requires YAML; declarative requires Bash"
+      },
+      {
+        "id": "d",
+        "text": "Declarative specifies the desired end state; imperative lists the exact ordered steps to reach it"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Declarative tools (like Terraform/CloudFormation) compute the delta needed to reach the desired state, whereas imperative scripts run step-by-step instructions.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5f3dfafc434f37a4137ae8c08c723b9dde16632056e7e5633fe31b0542ff4934",
+    "is_active": true
+  },
+  {
+    "id": "infrastructure-as-code-reliability-easy-003",
+    "version": 1,
+    "skill": "Infrastructure as Code",
+    "skill_normalized": "infrastructure as code",
+    "secondary_skills": [],
+    "topic": "Reliability",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *immutable infrastructure*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Locking IAM accounts permanently"
+      },
+      {
+        "id": "b",
+        "text": "Replacing servers/containers with newly built images on every change instead of patching running instances in place"
+      },
+      {
+        "id": "c",
+        "text": "Storing database tables on read-only CD-ROMs"
+      },
+      {
+        "id": "d",
+        "text": "Disabling logging after deployment"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Immutable infrastructure eliminates configuration drift and 'snowflake' servers by rebuilding and swapping clean artifacts.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cd1e65598722d381ca734fde7be18c13d30881d23fb29bacfc5b5219b0241920",
+    "is_active": true
+  },
+  {
+    "id": "infrastructure-as-code-practices-easy-004",
+    "version": 1,
+    "skill": "Infrastructure as Code",
+    "skill_normalized": "infrastructure as code",
+    "secondary_skills": [],
+    "topic": "Practices",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should Infrastructure as Code definitions be stored in a version control system like Git?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To bypass cloud provider billing"
+      },
+      {
+        "id": "b",
+        "text": "To enable peer review, change history, branching, and traceable rollbacks"
+      },
+      {
+        "id": "c",
+        "text": "To avoid writing automated tests"
+      },
+      {
+        "id": "d",
+        "text": "To execute virtual machines directly inside Git"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Treating infrastructure definitions like application source code brings auditability, PR reviews, and CI validation.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "81d92f9af819fc5a4f9fb83153131eca63d977af8c759ddb9965a8dcd70993bb",
+    "is_active": true
+  },
+  {
+    "id": "infrastructure-as-code-tools-easy-005",
+    "version": 1,
+    "skill": "Infrastructure as Code",
+    "skill_normalized": "infrastructure as code",
+    "secondary_skills": [],
+    "topic": "Tools",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which category of IaC tool focuses primarily on configuring OS packages, files, and services on existing servers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Load balancers"
+      },
+      {
+        "id": "b",
+        "text": "DNS registrars"
+      },
+      {
+        "id": "c",
+        "text": "Configuration management tools (e.g., Ansible, Chef, Puppet)"
+      },
+      {
+        "id": "d",
+        "text": "Container registries"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Configuration management tools specialize in in-place OS/software configuration, complementing provisioning tools like Terraform.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b9c0a308c827feb25af96e3a4e3e4c72b4000a7c5b0ce213c26e2cfacead1f92",
+    "is_active": true
+  },
+  {
+    "id": "infrastructure-as-code-design-medium-002",
+    "version": 1,
+    "skill": "Infrastructure as Code",
+    "skill_normalized": "infrastructure as code",
+    "secondary_skills": [],
+    "topic": "Design",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is parameterizing IaC templates with variables and reusable modules a best practice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It removes cloud provider API rate limits"
+      },
+      {
+        "id": "b",
+        "text": "It allows hardcoding production passwords in every module"
+      },
+      {
+        "id": "c",
+        "text": "It eliminates the need for remote state"
+      },
+      {
+        "id": "d",
+        "text": "It keeps environments (dev/staging/prod) consistent while varying only environment-specific inputs like instance size or CIDR"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Reusable modules reduce duplication and let teams promote tested infrastructure patterns consistently across environments.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "65977cdc2233720193a318d83289950a7ef3911dcf8a5c4fad83cb026ff58e0d",
+    "is_active": true
+  },
+  {
+    "id": "infrastructure-as-code-drift-medium-003",
+    "version": 1,
+    "skill": "Infrastructure as Code",
+    "skill_normalized": "infrastructure as code",
+    "secondary_skills": [],
+    "topic": "Drift",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "How do mature DevOps teams reduce *configuration drift* caused by manual console edits ('ClickOps')?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Enforcing read-only human console access in production, deploying changes via CI/CD, and running scheduled drift-detection plans"
+      },
+      {
+        "id": "b",
+        "text": "Disabling audit logging"
+      },
+      {
+        "id": "c",
+        "text": "Allowing every developer Administrator access in production"
+      },
+      {
+        "id": "d",
+        "text": "Deleting state files after every deployment"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Least-privilege console policies plus automated drift detection ensure Git remains the single source of truth.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "27a268d9cd358391310ab1e9b2d890b18062f083bd8d8f7a677e47ad41444ed8",
+    "is_active": true
+  },
+  {
+    "id": "infrastructure-as-code-testing-medium-004",
+    "version": 1,
+    "skill": "Infrastructure as Code",
+    "skill_normalized": "infrastructure as code",
+    "secondary_skills": [],
+    "topic": "Testing",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is the role of static analysis tools (such as `tflint`, Checkov, or `cfn-lint`) in an IaC CI pipeline?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rebuilding Kubernetes worker nodes"
+      },
+      {
+        "id": "b",
+        "text": "Rotating TLS certificates inside running pods"
+      },
+      {
+        "id": "c",
+        "text": "Catching syntax issues, deprecated attributes, and security misconfigurations (like public storage buckets) before provisioning"
+      },
+      {
+        "id": "d",
+        "text": "Benchmarking CPU speed on live VMs"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Shift-left static linting and policy-as-code checks catch insecure configurations prior to cloud API execution.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d89e06d6bedc48834cf665c261b03f634ac6c1a52b002ac19451ecc0ec13488d",
+    "is_active": true
+  },
+  {
+    "id": "infrastructure-as-code-lifecycle-medium-005",
+    "version": 1,
+    "skill": "Infrastructure as Code",
+    "skill_normalized": "infrastructure as code",
+    "secondary_skills": [],
+    "topic": "Lifecycle",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of a *golden image* (e.g., built with Packer) in infrastructure automation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replacing load balancer health checks"
+      },
+      {
+        "id": "b",
+        "text": "Storing database backups inside source control"
+      },
+      {
+        "id": "c",
+        "text": "Encrypting network packets at Layer 2"
+      },
+      {
+        "id": "d",
+        "text": "Pre-baking OS patches, security hardening, and runtime agents into a versioned VM image to speed up and standardize provisioning"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Golden images reduce boot-time provisioning failures and accelerate autoscaling events.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c8993ad5fef5eeab154601a6f6d0386f2d4788d3bb6aa934de7216bd200e3d80",
+    "is_active": true
+  },
+  {
+    "id": "infrastructure-as-code-governance-hard-002",
+    "version": 1,
+    "skill": "Infrastructure as Code",
+    "skill_normalized": "infrastructure as code",
+    "secondary_skills": [],
+    "topic": "Governance",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *Policy as Code* (e.g., OPA/Rego, Sentinel) in an IaC delivery workflow?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Granting developers temporary root passwords via chat"
+      },
+      {
+        "id": "b",
+        "text": "Automated, versioned rules evaluated against IaC plans to block non-compliant infrastructure before deployment"
+      },
+      {
+        "id": "c",
+        "text": "Running database queries inside Makefiles"
+      },
+      {
+        "id": "d",
+        "text": "Replacing IAM policies with README documentation"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Policy as Code enforces security, cost, and compliance guardrails automatically during PR checks and pipeline runs.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "17c1854865dc7363e11fb4847c340b6fa34b501e3338b503c9eb1fdfc5e3a0c0",
+    "is_active": true
+  },
+  {
+    "id": "infrastructure-as-code-safety-hard-003",
+    "version": 1,
+    "skill": "Infrastructure as Code",
+    "skill_normalized": "infrastructure as code",
+    "secondary_skills": [],
+    "topic": "Safety",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why should teams avoid putting tightly coupled resources with very different change cadences (e.g., core VPC networking and frequently deployed app services) into a single monolithic IaC stack?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A monolithic stack increases blast radius, slows plan/apply cycles, and creates locking contention across teams"
+      },
+      {
+        "id": "b",
+        "text": "Cloud providers forbid more than 10 resources per stack"
+      },
+      {
+        "id": "c",
+        "text": "Networking resources cannot be expressed declaratively"
+      },
+      {
+        "id": "d",
+        "text": "IAM roles cannot reference resources across stacks"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Layering stacks by lifecycle and ownership minimizes blast radius and lets teams iterate independently.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "149ed08958b43cfcbae3461611b8d4a43ba9fa68df4121df91414eca1c4876c0",
+    "is_active": true
+  },
+  {
+    "id": "infrastructure-as-code-security-hard-004",
+    "version": 1,
+    "skill": "Infrastructure as Code",
+    "skill_normalized": "infrastructure as code",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "How should secrets required by provisioned resources (such as database passwords) be handled in IaC pipelines?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Printed to CI logs for auditing"
+      },
+      {
+        "id": "b",
+        "text": "Encoded in Base64 inside resource tags"
+      },
+      {
+        "id": "c",
+        "text": "Generated or fetched dynamically from a dedicated secrets manager at apply/runtime rather than committed in plaintext"
+      },
+      {
+        "id": "d",
+        "text": "Stored inside `.tfvars` committed to the main branch"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Keeping secrets out of Git and state outputs prevents credential leakage across developer machines and CI artifacts.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ea56a84d0535f749a332dad273e89faa9e80685c0fc6e5bfb6c24282da9a945a",
+    "is_active": true
+  },
+  {
+    "id": "infrastructure-as-code-testing-hard-005",
+    "version": 1,
+    "skill": "Infrastructure as Code",
+    "skill_normalized": "infrastructure as code",
+    "secondary_skills": [],
+    "topic": "Testing",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "What is the key challenge of integration testing IaC (e.g., with Terratest) compared to application unit testing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "IaC cannot be tested automatically"
+      },
+      {
+        "id": "b",
+        "text": "IaC templates compile to native machine code"
+      },
+      {
+        "id": "c",
+        "text": "Cloud APIs return identical responses without network calls"
+      },
+      {
+        "id": "d",
+        "text": "IaC tests often provision real cloud resources, incurring cost, latency, and cleanup risks if tests abort early"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Automated IaC integration tests require isolated sandbox accounts, unique naming, strict teardown (`defer destroy`), and fast static checks first.",
+    "career_roles": [
+      "Cloud Engineer",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b54dc2a2b66804cc51000d0be60c0f4478468f209d31cc926a70753331a52a0a",
+    "is_active": true
+  }
+]

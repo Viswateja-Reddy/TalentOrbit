@@ -1,0 +1,722 @@
+[
+  {
+    "id": "rest-apis-design-easy-001",
+    "version": 1,
+    "skill": "REST APIs",
+    "skill_normalized": "rest apis",
+    "secondary_skills": [],
+    "topic": "Design",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which HTTP status code is most appropriate when an authenticated user lacks permission for a resource?",
+    "options": [
+      {
+        "id": "a",
+        "text": "500 Internal Server Error"
+      },
+      {
+        "id": "b",
+        "text": "401 Unauthorized"
+      },
+      {
+        "id": "c",
+        "text": "403 Forbidden"
+      },
+      {
+        "id": "d",
+        "text": "404 Not Found"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "401 signals missing/invalid authentication; 403 signals valid identity without authorization.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "IoT Developer",
+      "Java Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ad6dae76b3f5ac49582c1821fa5509abf2adf53c68ec5b414fb0cb0dddf5308a",
+    "is_active": true
+  },
+  {
+    "id": "rest-apis-versioning-medium-001",
+    "version": 1,
+    "skill": "REST APIs",
+    "skill_normalized": "rest apis",
+    "secondary_skills": [],
+    "topic": "Versioning",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should APIs avoid breaking existing response field types without versioning?",
+    "options": [
+      {
+        "id": "a",
+        "text": "JSON forbids renaming keys"
+      },
+      {
+        "id": "b",
+        "text": "Existing clients may crash or misparse data when their contract changes unexpectedly"
+      },
+      {
+        "id": "c",
+        "text": "HTTP blocks updates"
+      },
+      {
+        "id": "d",
+        "text": "Browsers auto-delete caches"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Additive backward-compatible changes or explicit versions protect consumers.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "IoT Developer",
+      "Java Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a76fdd3be05de7946fe5a6fb0c68307c93d1dd2e92587d9067d3cd48598a5f7e",
+    "is_active": true
+  },
+  {
+    "id": "rest-apis-reliability-hard-001",
+    "version": 1,
+    "skill": "REST APIs",
+    "skill_normalized": "rest apis",
+    "secondary_skills": [],
+    "topic": "Reliability",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of an `Idempotency-Key` header on a payment `POST` endpoint?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To allow safe client retries without executing duplicate side effects (e.g., double charging)"
+      },
+      {
+        "id": "b",
+        "text": "To bypass CORS"
+      },
+      {
+        "id": "c",
+        "text": "To encrypt the URL"
+      },
+      {
+        "id": "d",
+        "text": "To compress JSON"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "The server deduplicates repeated requests carrying the same idempotency key and replays the original outcome.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "IoT Developer",
+      "Java Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "509417f1fd45c0ab16f7c6eef8a849789df9863b026c4f03c31244b655e02817",
+    "is_active": true
+  },
+  {
+    "id": "rest-apis-methods-easy-001",
+    "version": 1,
+    "skill": "REST APIs",
+    "skill_normalized": "rest apis",
+    "secondary_skills": [],
+    "topic": "Methods",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In RESTful API design, what is the standard distinction between `PUT` and `PATCH` on `/users/42`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`PATCH` deletes the resource; `PUT` reads it"
+      },
+      {
+        "id": "b",
+        "text": "Both are strictly read-only"
+      },
+      {
+        "id": "c",
+        "text": "`PUT` replaces the target resource representation completely; `PATCH` applies a partial modification"
+      },
+      {
+        "id": "d",
+        "text": "`PUT` is only for authentication; `PATCH` is only for pagination"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`PUT` is idempotent full replacement; `PATCH` updates only specified fields.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "IoT Developer",
+      "Java Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4bb4551d3f17e6c084e508d1c6be1c7802c174bb6470cdd91556ea575448e8a4",
+    "is_active": true
+  },
+  {
+    "id": "rest-apis-naming-easy-001",
+    "version": 1,
+    "skill": "REST APIs",
+    "skill_normalized": "rest apis",
+    "secondary_skills": [],
+    "topic": "Naming",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which URI structure best follows RESTful resource-naming conventions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`GET /orders/123/items`"
+      },
+      {
+        "id": "b",
+        "text": "`GET /getOrderItemsById?id=123`"
+      },
+      {
+        "id": "c",
+        "text": "`POST /doFetchAllOrders`"
+      },
+      {
+        "id": "d",
+        "text": "`GET /orders_fetch_now/123`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "REST endpoints model resources as plural nouns and let HTTP verbs (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`) express actions.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "IoT Developer",
+      "Java Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4694573fdce2626ad45268eea964ecf26632fe91701e6f0ee425d52d41c81154",
+    "is_active": true
+  },
+  {
+    "id": "rest-apis-status-codes-easy-001",
+    "version": 1,
+    "skill": "REST APIs",
+    "skill_normalized": "rest apis",
+    "secondary_skills": [],
+    "topic": "Status Codes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which HTTP status code is appropriate when a client submits invalid JSON fields that fail business/schema validation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`200 OK`"
+      },
+      {
+        "id": "b",
+        "text": "`503 Service Unavailable`"
+      },
+      {
+        "id": "c",
+        "text": "`301 Moved Permanently`"
+      },
+      {
+        "id": "d",
+        "text": "`400 Bad Request` or `422 Unprocessable Content`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Returning clear 4xx client error codes with structured error messages helps consumers fix invalid requests.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "IoT Developer",
+      "Java Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bcf985b7f6eb63cf84f2fbae31680ccfef48d5823c9a510d78ddc39bba69507d",
+    "is_active": true
+  },
+  {
+    "id": "rest-apis-status-codes-easy-002",
+    "version": 1,
+    "skill": "REST APIs",
+    "skill_normalized": "rest apis",
+    "secondary_skills": [],
+    "topic": "Status Codes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which HTTP status code should an API return when a client successfully deletes a resource and there is no response body to send back?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`201 Created`"
+      },
+      {
+        "id": "b",
+        "text": "`204 No Content`"
+      },
+      {
+        "id": "c",
+        "text": "`404 Not Found`"
+      },
+      {
+        "id": "d",
+        "text": "`500 Internal Server Error`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`204 No Content` indicates success with an empty body.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "IoT Developer",
+      "Java Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b25bd8e4c4957ac7b3ce68c27f6a3c8d9a2813709aee9c9aa87aac2ceb0b62d8",
+    "is_active": true
+  },
+  {
+    "id": "rest-apis-rate-limiting-medium-001",
+    "version": 1,
+    "skill": "REST APIs",
+    "skill_normalized": "rest apis",
+    "secondary_skills": [],
+    "topic": "Rate Limiting",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "Which HTTP status code signals that a client has exceeded the API's rate limit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`429 Too Many Requests` (optionally with a `Retry-After` header)"
+      },
+      {
+        "id": "b",
+        "text": "`409 Conflict`"
+      },
+      {
+        "id": "c",
+        "text": "`502 Bad Gateway`"
+      },
+      {
+        "id": "d",
+        "text": "`401 Unauthorized`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Pairing `429` with `Retry-After` helps well-behaved clients back off gracefully.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "IoT Developer",
+      "Java Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ac8227c9f1c985751fe2b3cb1a3c7ef22fabaa1000f584373c3bb3699a7b6686",
+    "is_active": true
+  },
+  {
+    "id": "rest-apis-concurrency-medium-001",
+    "version": 1,
+    "skill": "REST APIs",
+    "skill_normalized": "rest apis",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "How can a REST API implement *optimistic concurrency control* to prevent two clients from silently overwriting each other's updates?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Return HTTP `200` and keep only the oldest request"
+      },
+      {
+        "id": "b",
+        "text": "Disable all `PUT` and `PATCH` endpoints"
+      },
+      {
+        "id": "c",
+        "text": "Return an `ETag` (or version) on `GET` and require `If-Match` on `PUT`/`PATCH`, responding `412 Precondition Failed` if the resource changed"
+      },
+      {
+        "id": "d",
+        "text": "Force every user to share one global database lock across requests"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Conditional requests prevent lost updates without holding long-lived server locks.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "IoT Developer",
+      "Java Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "23933ff36536bb38244fd68b1e804028bb132037c04e063ae9c0bff61ae1c10d",
+    "is_active": true
+  },
+  {
+    "id": "rest-apis-errors-medium-001",
+    "version": 1,
+    "skill": "REST APIs",
+    "skill_normalized": "rest apis",
+    "secondary_skills": [],
+    "topic": "Errors",
+    "difficulty": "medium",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "What is the benefit of adopting a standardized error payload format such as RFC 9457 (*Problem Details for HTTP APIs*)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It eliminates the need for HTTP status codes"
+      },
+      {
+        "id": "b",
+        "text": "It hides server crashes by always returning 200 OK"
+      },
+      {
+        "id": "c",
+        "text": "It compresses JSON payloads by 90%"
+      },
+      {
+        "id": "d",
+        "text": "Consistent machine-readable fields (`type`, `title`, `status`, `detail`, `instance`) simplify client error handling and debugging across services"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Standardized error contracts reduce custom parsing logic across frontend and partner clients.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "IoT Developer",
+      "Java Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dc6bf0bc35ac88e7350edb039616b301fd4e37481b613ee406a1c140f63dd2b5",
+    "is_active": true
+  },
+  {
+    "id": "rest-apis-pagination-medium-001",
+    "version": 1,
+    "skill": "REST APIs",
+    "skill_normalized": "rest apis",
+    "secondary_skills": [],
+    "topic": "Pagination",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "When designing a REST endpoint for a rapidly growing activity feed, why is cursor pagination (`?cursor=...&limit=20`) often preferred over offset pagination (`?page=500&limit=20`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cursor pagination disables sorting"
+      },
+      {
+        "id": "b",
+        "text": "Offset pagination cannot return JSON arrays"
+      },
+      {
+        "id": "c",
+        "text": "Cursor pagination stays fast on deep pages and prevents skipped or duplicated items when new records are inserted concurrently"
+      },
+      {
+        "id": "d",
+        "text": "Offset pagination requires GraphQL"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Cursors encode the last seen sort key(s) rather than skipping thousands of rows.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "IoT Developer",
+      "Java Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7d12b4325220ae59ffb48ffa5fb7ebe6697f869cd096f2e85a1f7b404492244c",
+    "is_active": true
+  },
+  {
+    "id": "rest-apis-contracts-hard-001",
+    "version": 1,
+    "skill": "REST APIs",
+    "skill_normalized": "rest apis",
+    "secondary_skills": [],
+    "topic": "Contracts",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "What is the *Postel's / Tolerant Reader* benefit of designing REST API schemas to allow additive optional fields without breaking older clients?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Servers can evolve responses with new optional fields while clients ignore unknown fields, avoiding disruptive major-version bumps for every enhancement"
+      },
+      {
+        "id": "b",
+        "text": "Servers no longer need input validation"
+      },
+      {
+        "id": "c",
+        "text": "Clients can send completely random types for existing fields"
+      },
+      {
+        "id": "d",
+        "text": "Older API versions can be deleted instantly with zero notice"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Backward-compatible evolution (additive fields, deprecation headers like `Sunset`) reduces coordination overhead across consumers.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "IoT Developer",
+      "Java Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1e337082a773c376b8975fd200cb2d279b44ba1b27151126d76fe5daf07e15f5",
+    "is_active": true
+  },
+  {
+    "id": "rest-apis-long-running-ops-hard-001",
+    "version": 1,
+    "skill": "REST APIs",
+    "skill_normalized": "rest apis",
+    "secondary_skills": [],
+    "topic": "Long-Running Ops",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "When a REST `POST /reports` request triggers a heavy export taking 2 minutes, what is the idiomatic asynchronous REST response pattern?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hold the HTTP socket open for 10 minutes until the load balancer times out"
+      },
+      {
+        "id": "b",
+        "text": "Return `202 Accepted` with a status URL (`Location: /jobs/abc123`) that clients poll (or subscribe via webhook) until complete"
+      },
+      {
+        "id": "c",
+        "text": "Return `201 Created` with an empty corrupted PDF"
+      },
+      {
+        "id": "d",
+        "text": "Force the client to run SQL directly"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`202 Accepted` decouples request acceptance from long-running background execution.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "IoT Developer",
+      "Java Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d124e91da3ac6a5f5010db7938b463932c1264efb973faaf21ee079806fd338d",
+    "is_active": true
+  },
+  {
+    "id": "rest-apis-hateoas-hard-001",
+    "version": 1,
+    "skill": "REST APIs",
+    "skill_normalized": "rest apis",
+    "secondary_skills": [],
+    "topic": "HATEOAS",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the *Statelessness* constraint of REST require from backend servers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The server cannot use a persistent database"
+      },
+      {
+        "id": "b",
+        "text": "Each HTTP request must contain all context needed to understand and authorize it; the server must not rely on stored client session affinity between requests"
+      },
+      {
+        "id": "c",
+        "text": "Every API response must be identical for all users"
+      },
+      {
+        "id": "d",
+        "text": "Clients cannot send HTTP headers"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Statelessness lets any load-balanced server instance handle any request, enabling effortless horizontal scaling.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "IoT Developer",
+      "Java Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dc287a83cde729cb757f0252428da925f5499432c29bfe3c6f5c771839cef9e8",
+    "is_active": true
+  },
+  {
+    "id": "rest-apis-api-evolution-hard-001",
+    "version": 1,
+    "skill": "REST APIs",
+    "skill_normalized": "rest apis",
+    "secondary_skills": [],
+    "topic": "API Evolution",
+    "difficulty": "hard",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "What is *Mass Assignment* (BOLA/BOPLA property-level authorization) in a REST API `PATCH /users/me` handler, and how do you prevent it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Returning too many rows in a `GET` response"
+      },
+      {
+        "id": "b",
+        "text": "Sending passwords over HTTPS"
+      },
+      {
+        "id": "c",
+        "text": "Using UUIDs instead of integers"
+      },
+      {
+        "id": "d",
+        "text": "Blindly binding raw request JSON onto an ORM model lets attackers set privileged fields like `role: 'admin'` or `isVerified: true`; prevent it using explicit allowlisted DTO/request schemas"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Explicit input schemas ensure callers can only mutate fields they are authorized to modify.",
+    "career_roles": [
+      "AI Engineer",
+      "Backend Developer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "IoT Developer",
+      "Java Developer",
+      "Python Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "737eeaf24b4029600b53958ef91d4c26641a45dbde540c31c8835d983cd56581",
+    "is_active": true
+  }
+]

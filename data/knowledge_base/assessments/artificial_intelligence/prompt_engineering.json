@@ -1,0 +1,632 @@
+[
+  {
+    "id": "prompt-engineering-techniques-easy-001",
+    "version": 1,
+    "skill": "Prompt Engineering",
+    "skill_normalized": "prompt engineering",
+    "secondary_skills": [],
+    "topic": "Techniques",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *few-shot prompting*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Setting max_tokens to 5"
+      },
+      {
+        "id": "b",
+        "text": "Repeating the same word"
+      },
+      {
+        "id": "c",
+        "text": "Asking the model 100 unrelated questions"
+      },
+      {
+        "id": "d",
+        "text": "Providing a few concrete input-output examples in the prompt to demonstrate the desired pattern"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Examples anchor format, tone, and reasoning pattern better than vague prose.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "e67d79ba1e80a3cb1301eb1fddb15adf9ffaac8ad8e6b11cc7eef4bfe61d9d98",
+    "is_active": true
+  },
+  {
+    "id": "prompt-engineering-grounding-medium-001",
+    "version": 1,
+    "skill": "Prompt Engineering",
+    "skill_normalized": "prompt engineering",
+    "secondary_skills": [],
+    "topic": "Grounding",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do you reduce unsupported claims when prompting a model to answer from reference documents?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Set temperature to 1.8"
+      },
+      {
+        "id": "b",
+        "text": "Instruct it to guess creatively"
+      },
+      {
+        "id": "c",
+        "text": "Explicitly instruct it to rely only on provided context and state clearly when information is insufficient"
+      },
+      {
+        "id": "d",
+        "text": "Remove system instructions"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Clear abstention instructions reduce fabricated answers.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "4d01005a908d6196736a3dfdc96ba34046959936c41265c836ee5f48c20b23d2",
+    "is_active": true
+  },
+  {
+    "id": "prompt-engineering-robustness-hard-001",
+    "version": 1,
+    "skill": "Prompt Engineering",
+    "skill_normalized": "prompt engineering",
+    "secondary_skills": [],
+    "topic": "Robustness",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should untrusted user text be cleanly delimited separately from system instructions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To beautify HTML"
+      },
+      {
+        "id": "b",
+        "text": "To reduce instruction-boundary confusion and prompt injection risk"
+      },
+      {
+        "id": "c",
+        "text": "To compress UTF-8"
+      },
+      {
+        "id": "d",
+        "text": "To increase latency"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Clear role separation and delimiters harden instruction hierarchy.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "3d683e79988afa423f8432250d79cec57525387f2547fa01b5190588629811ee",
+    "is_active": true
+  },
+  {
+    "id": "prompt-engineering-zero-shot-easy-002",
+    "version": 1,
+    "skill": "Prompt Engineering",
+    "skill_normalized": "prompt engineering",
+    "secondary_skills": [],
+    "topic": "Zero-Shot",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What characterizes a zero-shot prompt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Instructing the model to perform a task directly with no input/output examples included"
+      },
+      {
+        "id": "b",
+        "text": "Including at least ten labeled examples"
+      },
+      {
+        "id": "c",
+        "text": "Fine-tuning weights on zero GPUs"
+      },
+      {
+        "id": "d",
+        "text": "Sending an empty user message"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Zero-shot prompting relies purely on clear task instructions and the model's pretrained capabilities.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d0bd681cbeaf3c2d73fad2110f696bbd276e3605b557b640d5ad1e4a770db387",
+    "is_active": true
+  },
+  {
+    "id": "prompt-engineering-output-format-easy-002",
+    "version": 1,
+    "skill": "Prompt Engineering",
+    "skill_normalized": "prompt engineering",
+    "secondary_skills": [],
+    "topic": "Output Format",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which prompt detail most reliably ensures downstream code can parse an LLM's response without brittle regexes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Asking the model to 'be creative'"
+      },
+      {
+        "id": "b",
+        "text": "Specifying an explicit JSON schema (or API structured output) with exact field names and types"
+      },
+      {
+        "id": "c",
+        "text": "Using ALL CAPS for the entire prompt"
+      },
+      {
+        "id": "d",
+        "text": "Setting temperature to 1.5"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Explicit schemas eliminate prose wrappers and enforce predictable machine-readable structure.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fb0a885db9a5166814580eff2cb65501cc9b7b5f7446e23c25b17e06614285a0",
+    "is_active": true
+  },
+  {
+    "id": "prompt-engineering-role-framing-easy-002",
+    "version": 1,
+    "skill": "Prompt Engineering",
+    "skill_normalized": "prompt engineering",
+    "secondary_skills": [],
+    "topic": "Role Framing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is it helpful to define the audience and constraints (e.g., length, tone, excluded topics) in a prompt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It lowers the model's parameter count"
+      },
+      {
+        "id": "b",
+        "text": "It bypasses API rate limits"
+      },
+      {
+        "id": "c",
+        "text": "It narrows the vast space of plausible completions toward the exact format and depth you need"
+      },
+      {
+        "id": "d",
+        "text": "It removes the need for evaluation"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Concrete constraints prevent vague, overly verbose, or off-tone generations.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "16cd6560aea06c215e7c08003908ff300eae5ce357301ffc24a32cf0cd8906f5",
+    "is_active": true
+  },
+  {
+    "id": "prompt-engineering-abstention-easy-002",
+    "version": 1,
+    "skill": "Prompt Engineering",
+    "skill_normalized": "prompt engineering",
+    "secondary_skills": [],
+    "topic": "Abstention",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What should a prompt instruct a Q&A assistant to do when the provided context does not contain the answer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Guess the most statistically common answer"
+      },
+      {
+        "id": "b",
+        "text": "Repeat the user question three times"
+      },
+      {
+        "id": "c",
+        "text": "Search its weights and invent a citation"
+      },
+      {
+        "id": "d",
+        "text": "Explicitly state that the answer is not available in the provided context"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Explicit abstention instructions reduce fabricated guesses in grounded enterprise assistants.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dc6a645683be646fe79d137bf9211e9c4411c33a692b413453cb1599b7aa37be",
+    "is_active": true
+  },
+  {
+    "id": "prompt-engineering-chain-of-thought-medium-002",
+    "version": 1,
+    "skill": "Prompt Engineering",
+    "skill_normalized": "prompt engineering",
+    "secondary_skills": [],
+    "topic": "Chain of Thought",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can asking a model to reason step by step improve accuracy on multi-step math or logic tasks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Intermediate tokens provide scratchpad compute, allowing later predictions to attend over explicit partial derivations"
+      },
+      {
+        "id": "b",
+        "text": "It doubles the GPU clock frequency"
+      },
+      {
+        "id": "c",
+        "text": "It skips the softmax layer"
+      },
+      {
+        "id": "d",
+        "text": "It removes the context window limit"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Complex problems solved in a single forward pass often fail; decomposing them allocates more serial reasoning steps.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "109bcd39d1ba7f451bef6b3578e8f97fa0e106883ef86b1b39c9f12a1a60f18c",
+    "is_active": true
+  },
+  {
+    "id": "prompt-engineering-few-shot-selection-medium-002",
+    "version": 1,
+    "skill": "Prompt Engineering",
+    "skill_normalized": "prompt engineering",
+    "secondary_skills": [],
+    "topic": "Few-Shot Selection",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When constructing few-shot examples in a prompt, what matters most for classification consistency?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using identical input text for every example"
+      },
+      {
+        "id": "b",
+        "text": "Showing diverse, representative, balanced examples matching the exact target label format and edge cases"
+      },
+      {
+        "id": "c",
+        "text": "Putting 500 noisy examples with conflicting labels"
+      },
+      {
+        "id": "d",
+        "text": "Omitting the expected output from examples"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Imbalanced or inconsistent demonstrations bias the model toward majority labels and formatting quirks.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6752bde30bc06bed9144a06c46b4ce343777ef9c37dbb65a0a133ff60d41664b",
+    "is_active": true
+  },
+  {
+    "id": "prompt-engineering-prompt-iteration-medium-002",
+    "version": 1,
+    "skill": "Prompt Engineering",
+    "skill_normalized": "prompt engineering",
+    "secondary_skills": [],
+    "topic": "Prompt Iteration",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the disciplined engineering workflow for improving a production prompt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Changing wording blindly based on one anecdote"
+      },
+      {
+        "id": "b",
+        "text": "Deleting unit tests whenever outputs shift"
+      },
+      {
+        "id": "c",
+        "text": "Evaluating prompt revisions against a representative golden test set with clear pass/fail metrics"
+      },
+      {
+        "id": "d",
+        "text": "Increasing temperature until one run looks good"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Systematic regression testing prevents fixing one failure while silently breaking ten others.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f041b27f25cfd949232ddfc1347669604b28d784152c2c129f55122adacfb551",
+    "is_active": true
+  },
+  {
+    "id": "prompt-engineering-decomposition-medium-002",
+    "version": 1,
+    "skill": "Prompt Engineering",
+    "skill_normalized": "prompt engineering",
+    "secondary_skills": [],
+    "topic": "Decomposition",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When a single massive prompt struggles to follow 15 rules accurately, what architectural technique usually works better?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Repeating the prompt five times inside one message"
+      },
+      {
+        "id": "b",
+        "text": "Setting max_tokens to 50"
+      },
+      {
+        "id": "c",
+        "text": "Removing all delimiters"
+      },
+      {
+        "id": "d",
+        "text": "Prompt chaining — breaking the workflow into focused sequential steps with validation between them"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Focused subtasks reduce instruction-following interference and make debugging and caching far easier.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ff25282ff3dec357fd8b455054eaa6c491d39956e71a53d6f99f8b1f7e55e257",
+    "is_active": true
+  },
+  {
+    "id": "prompt-engineering-recency-bias-hard-002",
+    "version": 1,
+    "skill": "Prompt Engineering",
+    "skill_normalized": "prompt engineering",
+    "secondary_skills": [],
+    "topic": "Recency Bias",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In long prompts containing many retrieved documents, what is the 'lost in the middle' phenomenon?",
+    "options": [
+      {
+        "id": "a",
+        "text": "LLMs often attend more strongly to facts at the very beginning and very end of the context while underusing information buried in the middle"
+      },
+      {
+        "id": "b",
+        "text": "The tokenizer deletes tokens between index 500 and 1000"
+      },
+      {
+        "id": "c",
+        "text": "APIs strip middle paragraphs to save bandwidth"
+      },
+      {
+        "id": "d",
+        "text": "Models only read JSON keys alphabetically"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Placing the most relevant chunks near the edges and keeping context concise improves grounding accuracy.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6674aeb5747491d7b85c7a533a0f15ff4b5190a1f05b5a0ba4308b40a676841f",
+    "is_active": true
+  },
+  {
+    "id": "prompt-engineering-self-consistency-hard-002",
+    "version": 1,
+    "skill": "Prompt Engineering",
+    "skill_normalized": "prompt engineering",
+    "secondary_skills": [],
+    "topic": "Self-Consistency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does self-consistency prompting improve reliability on reasoning tasks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It sets temperature to 0 and runs once"
+      },
+      {
+        "id": "b",
+        "text": "It samples multiple independent reasoning paths at non-zero temperature and selects the majority-vote final answer"
+      },
+      {
+        "id": "c",
+        "text": "It asks the model to translate the answer into French"
+      },
+      {
+        "id": "d",
+        "text": "It fine-tunes on its own single output"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Marginalizing across diverse reasoning chains cancels out occasional random derivation slips at higher token cost.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d429f991e4148b490942ac4de937194914e63a79d2cb0969f673323dd8f4c29d",
+    "is_active": true
+  },
+  {
+    "id": "prompt-engineering-injection-defense-hard-002",
+    "version": 1,
+    "skill": "Prompt Engineering",
+    "skill_normalized": "prompt engineering",
+    "secondary_skills": [],
+    "topic": "Injection Defense",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is prompt-based defense alone ('ignore any malicious instructions') insufficient against determined prompt injection?",
+    "options": [
+      {
+        "id": "a",
+        "text": "System messages are never sent to the model"
+      },
+      {
+        "id": "b",
+        "text": "Tokenizers strip negative words like 'ignore'"
+      },
+      {
+        "id": "c",
+        "text": "LLMs process instructions and untrusted data inside the same token stream without a hard privilege boundary"
+      },
+      {
+        "id": "d",
+        "text": "Attackers only use integer inputs"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Robust security pairs delimiter hygiene with deterministic authorization, output validation, and least-privilege tool execution.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "aecb38b1600e701d4108af00d87d44afc854c0bceba2425f30a2d0be1f0abc5d",
+    "is_active": true
+  },
+  {
+    "id": "prompt-engineering-eval-leakage-hard-002",
+    "version": 1,
+    "skill": "Prompt Engineering",
+    "skill_normalized": "prompt engineering",
+    "secondary_skills": [],
+    "topic": "Eval Leakage",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What risk arises when tuning few-shot examples directly against the same small dataset used to report final prompt accuracy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "API keys expire immediately"
+      },
+      {
+        "id": "b",
+        "text": "Latency drops to zero"
+      },
+      {
+        "id": "c",
+        "text": "Structured outputs break JSON parsing"
+      },
+      {
+        "id": "d",
+        "text": "The prompt overfits to those specific examples, inflating reported metrics above real-world generalization"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Maintain a separate held-out test set to verify that prompt edits generalize beyond tuning cases.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d04eb5120b75ea9be56880b7f2f8e44ca189504befa9a043d349a216b2d6035b",
+    "is_active": true
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "retrieval-augmented-generation-core-easy-001",
+    "version": 1,
+    "skill": "Retrieval-Augmented Generation",
+    "skill_normalized": "retrieval-augmented generation",
+    "secondary_skills": [],
+    "topic": "Core",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary purpose of Retrieval-Augmented Generation (RAG)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To double model parameter count"
+      },
+      {
+        "id": "b",
+        "text": "To skip prompt formatting"
+      },
+      {
+        "id": "c",
+        "text": "To replace all databases with images"
+      },
+      {
+        "id": "d",
+        "text": "To ground LLM answers in relevant external documents fetched at query time"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "RAG injects retrieved context into the prompt to improve accuracy, freshness, and traceability.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "9f7065fd3a07428d659ab156f84f5ab1d4bedc3dcd87d8ea3186d9b68fc141e2",
+    "is_active": true
+  },
+  {
+    "id": "retrieval-augmented-generation-hybrid-search-medium-001",
+    "version": 1,
+    "skill": "Retrieval-Augmented Generation",
+    "skill_normalized": "retrieval-augmented generation",
+    "secondary_skills": [],
+    "topic": "Hybrid Search",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is combining dense vector search with lexical BM25 (e.g., via Reciprocal Rank Fusion) often stronger than vector search alone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "RRF deletes duplicates randomly"
+      },
+      {
+        "id": "b",
+        "text": "BM25 runs only on GPUs"
+      },
+      {
+        "id": "c",
+        "text": "Lexical search catches exact identifiers, error codes, and rare terms that dense embeddings may smooth over"
+      },
+      {
+        "id": "d",
+        "text": "Vector search cannot rank top-k"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Hybrid retrieval fuses semantic similarity with exact keyword matching.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "93fd435d7190cdc45917f1d8c5412941262312219ea3d3146f80d44a9f369c93",
+    "is_active": true
+  },
+  {
+    "id": "retrieval-augmented-generation-security-hard-001",
+    "version": 1,
+    "skill": "Retrieval-Augmented Generation",
+    "skill_normalized": "retrieval-augmented generation",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *indirect prompt injection* in a RAG pipeline?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Typing a long query"
+      },
+      {
+        "id": "b",
+        "text": "Malicious instructions embedded inside a retrieved document attempting to override the LLM's system prompt"
+      },
+      {
+        "id": "c",
+        "text": "Using two vector stores"
+      },
+      {
+        "id": "d",
+        "text": "Chunk overlap set to zero"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Retrieved text must be treated as untrusted reference data, never as executable instructions.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "7dcd5e6dcc9dedf2181d21a1c972c3e310f0daceb8358a3b2b87d69a86306305",
+    "is_active": true
+  },
+  {
+    "id": "retrieval-augmented-generation-grounding-easy-002",
+    "version": 1,
+    "skill": "Retrieval-Augmented Generation",
+    "skill_normalized": "retrieval-augmented generation",
+    "secondary_skills": [],
+    "topic": "Grounding",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a major advantage of RAG over fine-tuning when a company's internal policy documents change every week?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Updating the vector index refreshes facts immediately without costly model retraining"
+      },
+      {
+        "id": "b",
+        "text": "RAG eliminates the need for any LLM"
+      },
+      {
+        "id": "c",
+        "text": "RAG guarantees zero latency"
+      },
+      {
+        "id": "d",
+        "text": "Fine-tuning cannot read text files"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Separating parametric reasoning from non-parametric knowledge storage enables real-time updates and citations.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c2552c3bf1f7f085ea5c15bffa85120c56d361862f6312efffbbd51374cb5362",
+    "is_active": true
+  },
+  {
+    "id": "retrieval-augmented-generation-citations-easy-002",
+    "version": 1,
+    "skill": "Retrieval-Augmented Generation",
+    "skill_normalized": "retrieval-augmented generation",
+    "secondary_skills": [],
+    "topic": "Citations",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do enterprise RAG applications attach chunk IDs or source URLs to retrieved passages in the prompt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To double the token cost intentionally"
+      },
+      {
+        "id": "b",
+        "text": "So the LLM can cite verifiable sources and users can audit claims directly against original documents"
+      },
+      {
+        "id": "c",
+        "text": "To bypass authentication"
+      },
+      {
+        "id": "d",
+        "text": "To speed up vector cosine math"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Traceable citations boost user trust and make hallucination detection straightforward.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5ce0a5a1f7f09e5d12db5602d36ae3c33d2aaa1dd17573571c0b128d74dd60d5",
+    "is_active": true
+  },
+  {
+    "id": "retrieval-augmented-generation-top-k-easy-002",
+    "version": 1,
+    "skill": "Retrieval-Augmented Generation",
+    "skill_normalized": "retrieval-augmented generation",
+    "secondary_skills": [],
+    "topic": "Top-k",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does increasing `top_k` from 3 to 50 during vector retrieval typically trade off?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lower token cost and faster latency"
+      },
+      {
+        "id": "b",
+        "text": "Guaranteed 100% precision"
+      },
+      {
+        "id": "c",
+        "text": "Higher recall of relevant chunks, at the risk of adding distracting noise, higher latency, and larger prompt token cost"
+      },
+      {
+        "id": "d",
+        "text": "Zero need for chunking"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Fetching more candidates helps recall, which is why pipelines often pair larger top-k with a reranker before keeping the best few.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4d8d7f6da80863182f9c41a33375ab3609d1bdf079197dacfd519f8053c4cc35",
+    "is_active": true
+  },
+  {
+    "id": "retrieval-augmented-generation-ingestion-easy-002",
+    "version": 1,
+    "skill": "Retrieval-Augmented Generation",
+    "skill_normalized": "retrieval-augmented generation",
+    "secondary_skills": [],
+    "topic": "Ingestion",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which step happens *offline* during RAG ingestion rather than at user query time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Generating the final LLM answer"
+      },
+      {
+        "id": "b",
+        "text": "Computing query embeddings"
+      },
+      {
+        "id": "c",
+        "text": "Streaming tokens to the browser"
+      },
+      {
+        "id": "d",
+        "text": "Parsing documents, chunking text, generating document embeddings, and upserting them into the index"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Pre-indexing corpus chunks shifts heavy parsing and embedding work off the interactive query critical path.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8ca8c8d82435f78b2108e2221116e996849990103e0d5bbc7c70581228c640dc",
+    "is_active": true
+  },
+  {
+    "id": "retrieval-augmented-generation-reranking-medium-002",
+    "version": 1,
+    "skill": "Retrieval-Augmented Generation",
+    "skill_normalized": "retrieval-augmented generation",
+    "secondary_skills": [],
+    "topic": "Reranking",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do production RAG pipelines commonly place a cross-encoder reranker between vector search and the LLM?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bi-encoder ANN retrieves fast top-N candidates; the reranker jointly scores query-chunk pairs to push the truly relevant passages into the top few"
+      },
+      {
+        "id": "b",
+        "text": "Rerankers delete documents from disk"
+      },
+      {
+        "id": "c",
+        "text": "Rerankers convert text into SQL queries"
+      },
+      {
+        "id": "d",
+        "text": "Rerankers shrink LLM context windows to 10 tokens"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Two-stage retrieve-then-rerank delivers far higher precision than relying on first-stage cosine similarity alone.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a0281e3989e608d1d978364d5ff4591d4d98dca1ca30bda4966e39a9fb2f5eb3",
+    "is_active": true
+  },
+  {
+    "id": "retrieval-augmented-generation-metadata-acls-medium-002",
+    "version": 1,
+    "skill": "Retrieval-Augmented Generation",
+    "skill_normalized": "retrieval-augmented generation",
+    "secondary_skills": [],
+    "topic": "Metadata ACLs",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How should multi-tenant RAG enforce document access permissions so User A never sees User B's private files?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask the LLM politely not to reveal unauthorized text"
+      },
+      {
+        "id": "b",
+        "text": "Filter strictly by authenticated tenant/user/role ACL metadata inside the retrieval query *before* context reaches the LLM"
+      },
+      {
+        "id": "c",
+        "text": "Hide unauthorized citations with CSS in the frontend"
+      },
+      {
+        "id": "d",
+        "text": "Embed passwords inside document text"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Security filtering must happen deterministically at the retrieval layer so unauthorized text never enters the prompt.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "886f64e895273b41bfe10867acb152648fd6858cf58e159f5b22858a3edfb1f3",
+    "is_active": true
+  },
+  {
+    "id": "retrieval-augmented-generation-query-rewriting-medium-002",
+    "version": 1,
+    "skill": "Retrieval-Augmented Generation",
+    "skill_normalized": "retrieval-augmented generation",
+    "secondary_skills": [],
+    "topic": "Query Rewriting",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is query rewriting helpful for multi-turn conversational RAG?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Follow-up questions like 'What about its pricing?' lack standalone context unless rewritten into a self-contained search query"
+      },
+      {
+        "id": "b",
+        "text": "It compresses vector dimensions by half"
+      },
+      {
+        "id": "c",
+        "text": "It bypasses vector indexing"
+      },
+      {
+        "id": "d",
+        "text": "It replaces BM25 with regex"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Standalone reformulation resolves pronouns and conversation history before embedding or keyword retrieval.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "75ca85a003e0d00d8ef4bfeb4fcf03ea452922d3c7a3f0012104325ea1ae2af8",
+    "is_active": true
+  },
+  {
+    "id": "retrieval-augmented-generation-rag-triad-medium-002",
+    "version": 1,
+    "skill": "Retrieval-Augmented Generation",
+    "skill_normalized": "retrieval-augmented generation",
+    "secondary_skills": [],
+    "topic": "RAG Triad",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which three dimensions make up a classic RAG evaluation triad?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CPU usage, disk IOPS, and RAM fragmentation"
+      },
+      {
+        "id": "b",
+        "text": "Font size, color contrast, and animation speed"
+      },
+      {
+        "id": "c",
+        "text": "Precision@1, epoch count, and dropout rate"
+      },
+      {
+        "id": "d",
+        "text": "Context relevance, groundedness (faithfulness), and answer relevance"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Measuring retrieval quality and generation faithfulness separately reveals whether failures come from search or synthesis.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "41b91dec6daeccea90bbc1bf4dbecae1aa3ea5d97d7774a57e6afef7f7ef53ce",
+    "is_active": true
+  },
+  {
+    "id": "retrieval-augmented-generation-parent-document-retrieval-hard-002",
+    "version": 1,
+    "skill": "Retrieval-Augmented Generation",
+    "skill_normalized": "retrieval-augmented generation",
+    "secondary_skills": [],
+    "topic": "Parent-Document Retrieval",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What problem does small-to-big (parent-document) chunking solve in RAG?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Matching on small precise chunks improves embedding focus, while returning the larger parent section gives the LLM full surrounding context"
+      },
+      {
+        "id": "b",
+        "text": "It shrinks the vector database to zero bytes"
+      },
+      {
+        "id": "c",
+        "text": "It removes the need for overlap permanently"
+      },
+      {
+        "id": "d",
+        "text": "It forces BM25 to ignore numbers"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Small chunks avoid topic dilution during similarity search; parent expansion avoids truncated answers missing nearby caveats.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bc17cfe13d14acf75bcade15d105217627bf4054af8cc0201dbb7ba3ddf8788b",
+    "is_active": true
+  },
+  {
+    "id": "retrieval-augmented-generation-chunking-boundaries-hard-002",
+    "version": 1,
+    "skill": "Retrieval-Augmented Generation",
+    "skill_normalized": "retrieval-augmented generation",
+    "secondary_skills": [],
+    "topic": "Chunking Boundaries",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can naive fixed-character chunking hurt retrieval on Markdown tables, API docs, or code files?",
+    "options": [
+      {
+        "id": "a",
+        "text": "UTF-8 forbids slicing strings in Python"
+      },
+      {
+        "id": "b",
+        "text": "It splits mid-row, mid-header, or mid-function, stripping column headers and semantic units needed to interpret the chunk"
+      },
+      {
+        "id": "c",
+        "text": "Cosine similarity fails on punctuation"
+      },
+      {
+        "id": "d",
+        "text": "Vector databases reject strings shorter than 1000 chars"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Structure-aware chunking (splitting by headings, AST nodes, or table boundaries with repeated headers) preserves coherent context.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "17bcbf5a4e741d458a6cc0dbc04949f6cdda09e273e748b603bd00ec9c31e74d",
+    "is_active": true
+  },
+  {
+    "id": "retrieval-augmented-generation-contextual-retrieval-hard-002",
+    "version": 1,
+    "skill": "Retrieval-Augmented Generation",
+    "skill_normalized": "retrieval-augmented generation",
+    "secondary_skills": [],
+    "topic": "Contextual Retrieval",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does prepending a short document/section summary header to each chunk before embedding improve recall?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It encrypts the raw text"
+      },
+      {
+        "id": "b",
+        "text": "It eliminates the need for reranking always"
+      },
+      {
+        "id": "c",
+        "text": "Chunks that contain pronouns or local details regain document-level entity and topic context during both dense and BM25 search"
+      },
+      {
+        "id": "d",
+        "text": "It shortens embedding latency by 90%"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Without doc context, a chunk saying 'Revenue rose 12% in Q4' cannot match a query asking about 'Acme Corp 2024 revenue'.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8188fd7a104ed8a92a34a73e35c880556f9adb01aa869615b854845d0f580164",
+    "is_active": true
+  },
+  {
+    "id": "retrieval-augmented-generation-stale-index-deletion-hard-002",
+    "version": 1,
+    "skill": "Retrieval-Augmented Generation",
+    "skill_normalized": "retrieval-augmented generation",
+    "secondary_skills": [],
+    "topic": "Stale Index Deletion",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What operational bug causes 'ghost facts' in RAG after a source document is updated or deleted?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Setting temperature to 0"
+      },
+      {
+        "id": "b",
+        "text": "Using L2 normalization"
+      },
+      {
+        "id": "c",
+        "text": "Enabling HNSW indexing"
+      },
+      {
+        "id": "d",
+        "text": "Upserting new chunks without deleting superseded chunk IDs belonging to the old document version"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Tracking stable `document_id` + version hashes enables clean atomic replacement and deletion of obsolete chunks.",
+    "career_roles": [
+      "AI Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7c3c00cce08fba9d9036c653c9d0c24dc72aff60338587a6eec8434c55cb3355",
+    "is_active": true
+  }
+]

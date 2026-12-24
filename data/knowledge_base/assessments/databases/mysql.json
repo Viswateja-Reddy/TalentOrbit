@@ -1,0 +1,632 @@
+[
+  {
+    "id": "mysql-engines-easy-001",
+    "version": 1,
+    "skill": "MySQL",
+    "skill_normalized": "mysql",
+    "secondary_skills": [],
+    "topic": "Engines",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which MySQL storage engine is the default and supports ACID transactions and foreign keys?",
+    "options": [
+      {
+        "id": "a",
+        "text": "MEMORY"
+      },
+      {
+        "id": "b",
+        "text": "CSV"
+      },
+      {
+        "id": "c",
+        "text": "MyISAM"
+      },
+      {
+        "id": "d",
+        "text": "InnoDB"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "InnoDB provides transactions, row-level locking, crash recovery, and foreign keys.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "958bd5bf5a13c5562d506b16f841c014f92be59da6492260410637584bc59f33",
+    "is_active": true
+  },
+  {
+    "id": "mysql-collation-medium-001",
+    "version": 1,
+    "skill": "MySQL",
+    "skill_normalized": "mysql",
+    "secondary_skills": [],
+    "topic": "Collation",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `utf8mb4` strongly recommended over legacy `utf8` (utf8mb3) in MySQL?",
+    "options": [
+      {
+        "id": "a",
+        "text": "utf8mb4 only stores ASCII"
+      },
+      {
+        "id": "b",
+        "text": "utf8mb4 supports full 4-byte Unicode characters including emojis and rare scripts"
+      },
+      {
+        "id": "c",
+        "text": "utf8mb4 disables indexes"
+      },
+      {
+        "id": "d",
+        "text": "utf8mb3 encrypts text"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "MySQL's legacy utf8 alias supports only 3-byte BMP characters; utf8mb4 is true UTF-8.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "380a559752659121ae17495c65bfde73a411ddaf440c34ecc5ec0704a26cec49",
+    "is_active": true
+  },
+  {
+    "id": "mysql-indexes-hard-001",
+    "version": 1,
+    "skill": "MySQL",
+    "skill_normalized": "mysql",
+    "secondary_skills": [],
+    "topic": "Indexes",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In InnoDB, how are secondary index entries linked back to the full row?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Via physical disk sector offset"
+      },
+      {
+        "id": "b",
+        "text": "Each secondary index leaf stores the row's clustered primary key value"
+      },
+      {
+        "id": "c",
+        "text": "Via a hash of the column name"
+      },
+      {
+        "id": "d",
+        "text": "Via MyISAM .MYD files"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "InnoDB stores the primary key inside secondary indexes, making wide primary keys inflate all secondary indexes.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ee9eed199ea91cf782d42489abca62e5a166d6db66b7d20065a33365256ac0c7",
+    "is_active": true
+  },
+  {
+    "id": "mysql-sql-syntax-easy-001",
+    "version": 1,
+    "skill": "MySQL",
+    "skill_normalized": "mysql",
+    "secondary_skills": [],
+    "topic": "SQL Syntax",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which MySQL statement creates a new row or updates the existing row if a `PRIMARY KEY` or `UNIQUE` key conflicts?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`SELECT ... FOR INSERT`"
+      },
+      {
+        "id": "b",
+        "text": "`MERGE ... IF EXISTS`"
+      },
+      {
+        "id": "c",
+        "text": "`INSERT ... ON DUPLICATE KEY UPDATE`"
+      },
+      {
+        "id": "d",
+        "text": "`UPDATE ... OR CREATE`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`INSERT ... ON DUPLICATE KEY UPDATE` performs an atomic upsert on duplicate key conflict in MySQL.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "42030cabe36c0fe3716722589a9234266d6be470d847e1ad611d65d317d06025",
+    "is_active": true
+  },
+  {
+    "id": "mysql-indexes-easy-001",
+    "version": 1,
+    "skill": "MySQL",
+    "skill_normalized": "mysql",
+    "secondary_skills": [],
+    "topic": "Indexes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which command displays the query execution plan MySQL's optimizer chooses for a `SELECT` statement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`EXPLAIN`"
+      },
+      {
+        "id": "b",
+        "text": "`DESCRIBE TABLE`"
+      },
+      {
+        "id": "c",
+        "text": "`SHOW PLUGINS`"
+      },
+      {
+        "id": "d",
+        "text": "`ANALYZE LOG`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`EXPLAIN` (and `EXPLAIN ANALYZE` in MySQL 8.0.18+) inspects join order, index usage, and estimated/actual row counts.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3f69e9624ba3530dd9048b2b3ff94bc8cfa3ade0f9e808adff27f6b0dc617871",
+    "is_active": true
+  },
+  {
+    "id": "mysql-types-easy-001",
+    "version": 1,
+    "skill": "MySQL",
+    "skill_normalized": "mysql",
+    "secondary_skills": [],
+    "topic": "Types",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the main storage difference between `CHAR(10)` and `VARCHAR(10)` in MySQL?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`VARCHAR(10)` can only store digits"
+      },
+      {
+        "id": "b",
+        "text": "`CHAR(10)` is stored on a separate disk partition"
+      },
+      {
+        "id": "c",
+        "text": "`CHAR(10)` is fixed-length, whereas `VARCHAR(10)` stores only the actual string length plus a 1–2 byte length prefix"
+      },
+      {
+        "id": "d",
+        "text": "They are identical internally"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`CHAR` suits fixed-width values (like ISO country codes), while `VARCHAR` saves space for variable-length strings.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3ac9ac3f828cb48421eb9384a4a65642d377e648667415534d47ffa48b14912b",
+    "is_active": true
+  },
+  {
+    "id": "mysql-replication-easy-001",
+    "version": 1,
+    "skill": "MySQL",
+    "skill_normalized": "mysql",
+    "secondary_skills": [],
+    "topic": "Replication",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which MySQL log records data-changing events so replicas can replay changes and administrators can perform point-in-time recovery?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Slow query log"
+      },
+      {
+        "id": "b",
+        "text": "Error log"
+      },
+      {
+        "id": "c",
+        "text": "Binary log (binlog)"
+      },
+      {
+        "id": "d",
+        "text": "General console log"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "The binary log captures committed mutations for replication and point-in-time restore after a backup.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b7c3f10cc774b6cdcf6627a4b376dab93189654a8b17a1281bb766807f9dece6",
+    "is_active": true
+  },
+  {
+    "id": "mysql-transactions-medium-001",
+    "version": 1,
+    "skill": "MySQL",
+    "skill_normalized": "mysql",
+    "secondary_skills": [],
+    "topic": "Transactions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the *default* transaction isolation level in InnoDB (MySQL)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`READ UNCOMMITTED`"
+      },
+      {
+        "id": "b",
+        "text": "`REPEATABLE READ`"
+      },
+      {
+        "id": "c",
+        "text": "`SERIALIZABLE`"
+      },
+      {
+        "id": "d",
+        "text": "`READ COMMITTED`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "InnoDB defaults to `REPEATABLE READ`, using MVCC consistent reads for plain `SELECT`s and gap/next-key locking for locking reads.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "22e7ae8a7ed5f4c3ec26f0c3c45836e11ea60a55b0fa4b1f6d9000cfe2f01f66",
+    "is_active": true
+  },
+  {
+    "id": "mysql-indexes-medium-001",
+    "version": 1,
+    "skill": "MySQL",
+    "skill_normalized": "mysql",
+    "secondary_skills": [],
+    "topic": "Indexes",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "Given a composite B-tree index `(country, city, zip)` in MySQL, which `WHERE` clause cannot effectively use the index under the leftmost-prefix rule?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`WHERE city = 'NYC' AND zip = '10001'`"
+      },
+      {
+        "id": "b",
+        "text": "`WHERE country = 'US' AND city = 'NYC'`"
+      },
+      {
+        "id": "c",
+        "text": "`WHERE country = 'US'`"
+      },
+      {
+        "id": "d",
+        "text": "`WHERE country = 'US' AND city = 'NYC' AND zip = '10001'`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Without the leftmost column `country`, a standard B-tree index cannot seek directly to `city` (unless an index skip scan applies in specific low-cardinality cases).",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bf1cfbe4f2a3738b2e128b28fa4d107c7f39738cc9f02c702a1e9c2ec16fc2ee",
+    "is_active": true
+  },
+  {
+    "id": "mysql-queries-medium-001",
+    "version": 1,
+    "skill": "MySQL",
+    "skill_normalized": "mysql",
+    "secondary_skills": [],
+    "topic": "Queries",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why can wrapping an indexed column in a function like `WHERE YEAR(created_at) = 2026` prevent MySQL from using the index on `created_at`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Because the predicate is non-sargable; MySQL must evaluate `YEAR()` on every row instead of seeking a range"
+      },
+      {
+        "id": "b",
+        "text": "Because `YEAR()` disables ACID transactions"
+      },
+      {
+        "id": "c",
+        "text": "Because `DATETIME` columns cannot be indexed in InnoDB"
+      },
+      {
+        "id": "d",
+        "text": "Because `WHERE` clauses cannot contain integer literals"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Rewrite it as a half-open range: `created_at >= '2026-01-01' AND created_at < '2027-01-01'` so InnoDB can perform an index range scan.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "df6a356add20a2f064b53ff445b63909b309db5708d166a6350f44dfdf7a9fdc",
+    "is_active": true
+  },
+  {
+    "id": "mysql-sql-modes-medium-001",
+    "version": 1,
+    "skill": "MySQL",
+    "skill_normalized": "mysql",
+    "secondary_skills": [],
+    "topic": "SQL Modes",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does enabling `ONLY_FULL_GROUP_BY` in MySQL enforce?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`COUNT(*)` returns zero when NULLs exist"
+      },
+      {
+        "id": "b",
+        "text": "Joins are prohibited inside grouped queries"
+      },
+      {
+        "id": "c",
+        "text": "Every table must have a `GROUP BY` clause"
+      },
+      {
+        "id": "d",
+        "text": "Non-aggregated columns in the `SELECT` list must be functionally dependent on the `GROUP BY` columns, avoiding arbitrary row values"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`ONLY_FULL_GROUP_BY` matches standard SQL semantics and prevents non-deterministic results from ungrouped columns.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "01445652b68a2aaf9f5d37dd3842d4056945ae5a33c97eca03de458056493962",
+    "is_active": true
+  },
+  {
+    "id": "mysql-locking-hard-001",
+    "version": 1,
+    "skill": "MySQL",
+    "skill_normalized": "mysql",
+    "secondary_skills": [],
+    "topic": "Locking",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does InnoDB use *next-key locks* (record lock + gap lock) under `REPEATABLE READ`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To compress redo logs in memory"
+      },
+      {
+        "id": "b",
+        "text": "To disable foreign key cascades"
+      },
+      {
+        "id": "c",
+        "text": "To allow dirty reads across transactions"
+      },
+      {
+        "id": "d",
+        "text": "To prevent phantom rows from appearing during locking reads (`SELECT ... FOR UPDATE`) and maintain safe statement-based replication"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Gap locks block inserts into the range between index records, preventing phantom inserts for concurrent range locking reads.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "43442386e15d4880fdf0613c1a7db185f68ee16ce40d178ba6ebed3b38799b67",
+    "is_active": true
+  },
+  {
+    "id": "mysql-performance-hard-001",
+    "version": 1,
+    "skill": "MySQL",
+    "skill_normalized": "mysql",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "In InnoDB, what role does the *Buffer Pool* play in database performance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It queues HTTP requests before MySQL parses SQL"
+      },
+      {
+        "id": "b",
+        "text": "It stores client TLS certificates"
+      },
+      {
+        "id": "c",
+        "text": "It caches table and index data pages in RAM (along with a change buffer and adaptive hash index) to minimize disk I/O"
+      },
+      {
+        "id": "d",
+        "text": "It holds only `TEMPORARY` tables created by stored procedures"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Sizing `innodb_buffer_pool_size` appropriately (often 60–80% of RAM on dedicated DB servers) is the single biggest lever for InnoDB read/write speed.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "95b9f8e5a017579e38e007f9a1ace21dce9b478fcea014a57e09355b6834f04f",
+    "is_active": true
+  },
+  {
+    "id": "mysql-architecture-hard-001",
+    "version": 1,
+    "skill": "MySQL",
+    "skill_normalized": "mysql",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do MySQL's InnoDB *redo log* and *undo log* differ in purpose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Undo log is for replication; redo log is for slow queries"
+      },
+      {
+        "id": "b",
+        "text": "Redo log ensures durability/crash recovery (rolling forward committed pages); undo log supports transaction rollback and MVCC snapshots"
+      },
+      {
+        "id": "c",
+        "text": "Redo log stores user passwords; undo log stores SQL syntax trees"
+      },
+      {
+        "id": "d",
+        "text": "Both logs are deleted after every `SELECT` statement"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Redo implements write-ahead logging (WAL) for durability, while undo preserves prior row versions for rollbacks and concurrent MVCC readers.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "19ce77cf83940d01a11c98e9148c5da1c39e7e740783700de5a6700bae0ab7b5",
+    "is_active": true
+  },
+  {
+    "id": "mysql-operations-hard-001",
+    "version": 1,
+    "skill": "MySQL",
+    "skill_normalized": "mysql",
+    "secondary_skills": [],
+    "topic": "Operations",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why can adding a column with `ALTER TABLE` using `ALGORITHM=COPY` cause outages on a multi-hundred-gigabyte MySQL table?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It rebuilds the entire table while blocking concurrent writes (unlike `ALGORITHM=INSTANT` or online DDL tools like gh-ost / pt-online-schema-change)"
+      },
+      {
+        "id": "b",
+        "text": "It corrupts UTF-8 collation sequences"
+      },
+      {
+        "id": "c",
+        "text": "It deletes all existing indexes permanently"
+      },
+      {
+        "id": "d",
+        "text": "It switches the storage engine from InnoDB to MEMORY"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Online/instant DDL in MySQL 8.0 or shadow-table tools avoid long write locks on large production tables.",
+    "career_roles": [
+      "Java Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0b3632c7c77a6e078b3043b5069930474816d544d7f3dd5ae3cd0cba50e44c21",
+    "is_active": true
+  }
+]

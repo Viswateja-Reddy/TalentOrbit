@@ -1,0 +1,1937 @@
+[
+  {
+    "id": "object-oriented-programming-pillars-easy-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Pillars",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which OOP principle bundles data and the methods operating on it while hiding internal details?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Recursion"
+      },
+      {
+        "id": "b",
+        "text": "Inheritance"
+      },
+      {
+        "id": "c",
+        "text": "Encapsulation"
+      },
+      {
+        "id": "d",
+        "text": "Polymorphism"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Encapsulation restricts direct access to internal state behind a controlled interface.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "241192aa9c2c113ac70393d245ed8221ffffe0e332dfc2f784f7d91fd66caf61",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-polymorphism-medium-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Polymorphism",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What distinguishes method overriding from method overloading?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Overriding redefines an inherited method signature in a subclass; overloading defines multiple methods with the same name and different parameter lists"
+      },
+      {
+        "id": "b",
+        "text": "Overloading requires inheritance"
+      },
+      {
+        "id": "c",
+        "text": "Overriding is only compile-time"
+      },
+      {
+        "id": "d",
+        "text": "They are identical"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Overriding enables runtime dispatch across inheritance hierarchies.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "fa005d609b93f21794499edcfc5a7a116778ab6cc71f45743d59e7ca70793912",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-solid-hard-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "SOLID",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the Liskov Substitution Principle (LSP) require?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Subtypes must be substitutable for their base types without altering program correctness"
+      },
+      {
+        "id": "b",
+        "text": "Avoid all interfaces"
+      },
+      {
+        "id": "c",
+        "text": "Use static methods exclusively"
+      },
+      {
+        "id": "d",
+        "text": "Every class must have a single method"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Subclasses must honor base-class contracts (preconditions/postconditions/invariants).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "b0f84c43df3cbc89a5d102b593aa80c26e5e28c85c52f5149d0f1bd2420e53d4",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-pillars-easy-002",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Pillars",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the relationship between a class and an object in OOP?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An object is a blueprint used to compile classes"
+      },
+      {
+        "id": "b",
+        "text": "A class is a blueprint/template defining state and behavior; an object is a concrete runtime instance created from that class"
+      },
+      {
+        "id": "c",
+        "text": "A class can only ever exist as a single instance"
+      },
+      {
+        "id": "d",
+        "text": "Objects cannot hold methods or state"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Multiple independent objects can be instantiated from the same class definition.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7d92d6432dea7c282f435ddaef2cb7bcb957f5bc6bcbf966211fc5bbf02acab9",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-pillars-easy-003",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Pillars",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which OOP principle focuses on exposing only essential behavior while hiding complex implementation details?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multiple inheritance"
+      },
+      {
+        "id": "b",
+        "text": "Serialization"
+      },
+      {
+        "id": "c",
+        "text": "Encapsulation"
+      },
+      {
+        "id": "d",
+        "text": "Abstraction"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Abstraction simplifies usage by presenting a clean contract without leaking internal mechanics.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "251cfd391220967ffb4c19e14ea98d5395a9249c9480708d709eab4416bf93e4",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-pillars-easy-004",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Pillars",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which OOP principle allows a subclass to reuse and extend fields and methods defined in a parent class?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dependency injection"
+      },
+      {
+        "id": "b",
+        "text": "Abstraction"
+      },
+      {
+        "id": "c",
+        "text": "Overloading"
+      },
+      {
+        "id": "d",
+        "text": "Inheritance"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Inheritance models an 'is-a' relationship between derived and base classes.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "da31779ce3b330990e2f93a560b2687db81f7cdd73f77e3f219d33c8983783fc",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-pillars-easy-005",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Pillars",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which OOP concept allows different subclasses to respond differently to the same method call through a common base type?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Encapsulation"
+      },
+      {
+        "id": "b",
+        "text": "Immutability"
+      },
+      {
+        "id": "c",
+        "text": "Polymorphism"
+      },
+      {
+        "id": "d",
+        "text": "Compilation"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Calling `shape.draw()` invokes Circle's or Square's implementation depending on the runtime object.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3ca412f9a29a997b9e83e3792100fe6871bca59bfb16d8eaa4613c89d6137c21",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-access-control-easy-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Access Control",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does marking a field `private` inside a class typically restrict?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The field is shared across all instances like a static variable"
+      },
+      {
+        "id": "b",
+        "text": "Direct access to that field is restricted to code within the declaring class itself"
+      },
+      {
+        "id": "c",
+        "text": "The field cannot be used inside constructors"
+      },
+      {
+        "id": "d",
+        "text": "The field becomes read-only globally"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Private visibility enforces encapsulation behind getters, setters, or domain methods.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e8cffd8afc0edc90ce8a6f4f5d3d3ef4025f8f541410a18cb021472c1e9bb058",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-access-control-easy-002",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Access Control",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the `protected` access modifier allow in most classical OOP languages (e.g., Java/C++)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No access even from the class itself"
+      },
+      {
+        "id": "b",
+        "text": "Access within the declaring class and its subclasses (and same package in Java)"
+      },
+      {
+        "id": "c",
+        "text": "Access exclusively from static main methods"
+      },
+      {
+        "id": "d",
+        "text": "Public unrestricted access from any module"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Protected exposes extension points to subclasses while hiding them from unrelated external callers.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b17866b3e0729aeec71c8eb3ab3832aace6f4063519140958e65e5d948349b65",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-constructors-easy-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Constructors",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary purpose of a constructor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Initializing a newly created object's state and establishing valid invariants"
+      },
+      {
+        "id": "b",
+        "text": "Deallocating heap memory when the program exits"
+      },
+      {
+        "id": "c",
+        "text": "Converting an object into JSON automatically"
+      },
+      {
+        "id": "d",
+        "text": "Overriding static utility methods"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Constructors run upon instantiation so objects start in a consistent, usable state.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "831df158318ee5fcfc0607bf4d7715dc6f1816fd8c1049217c4008f4c84aaa71",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-static-members-easy-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Static Members",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a `static` method or field differ from an instance member?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It cannot be called from another class"
+      },
+      {
+        "id": "b",
+        "text": "Each object receives an independent copy of a static field"
+      },
+      {
+        "id": "c",
+        "text": "It is automatically thread-safe under all writes"
+      },
+      {
+        "id": "d",
+        "text": "It belongs to the class itself rather than to any specific object instance"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Static members exist even if zero instances of the class have been created.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "df8684a3c9da5e4813fe30429f49d0ce820c7dc0a2affda0acbb6e6b2e713f5c",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-interfaces-easy-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Interfaces",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the main purpose of an interface in OOP?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Preventing garbage collection of objects"
+      },
+      {
+        "id": "b",
+        "text": "Storing mutable instance state shared by all subclasses"
+      },
+      {
+        "id": "c",
+        "text": "Defining a behavioral contract (method signatures) that implementing classes agree to fulfill"
+      },
+      {
+        "id": "d",
+        "text": "Replacing constructors in every class"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Interfaces decouple callers from concrete implementations and support polymorphism across unrelated hierarchies.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7e409e6cb84045da7c3b7edb85b08584f31498ea51b8b3505858cc402b1553dd",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-relationships-easy-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Relationships",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between an 'is-a' and a 'has-a' relationship?",
+    "options": [
+      {
+        "id": "a",
+        "text": "'Has-a' always implies private static methods"
+      },
+      {
+        "id": "b",
+        "text": "'Is-a' represents inheritance (e.g., Dog extends Animal); 'has-a' represents composition or aggregation (e.g., Car has an Engine)"
+      },
+      {
+        "id": "c",
+        "text": "'Is-a' can only be used with interfaces"
+      },
+      {
+        "id": "d",
+        "text": "Both terms strictly describe recursion"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Distinguishing specialization from ownership prevents brittle class hierarchies.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "20e5c8108fedaba85f5eb42f264b3bc210cb67cae53f4f95618f0ab2ea283679",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-equality-easy-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Equality",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between reference equality and value equality?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reference equality compares JSON strings"
+      },
+      {
+        "id": "b",
+        "text": "They always return identical results for strings"
+      },
+      {
+        "id": "c",
+        "text": "Reference equality checks whether two variables point to the exact same object in memory; value equality checks whether their contents are logically equal"
+      },
+      {
+        "id": "d",
+        "text": "Value equality always runs in O(1) while reference equality is O(n)"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Two distinct String or DTO instances may hold identical content (value equal) at different addresses (not reference equal).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9b8da63782cc90f322ef647d7ea55ea8640a5af0b83f10786cff6c4f7e1ccbc9",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-immutability-easy-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Immutability",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What characterizes an immutable object?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It cannot contain any fields"
+      },
+      {
+        "id": "b",
+        "text": "It can never be passed as a method argument"
+      },
+      {
+        "id": "c",
+        "text": "It is stored permanently on disk"
+      },
+      {
+        "id": "d",
+        "text": "Its state cannot be modified after construction"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Immutability simplifies reasoning, caching, and thread safety because shared instances never mutate.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f0fdf9400713ed45f69a3cba9343017cb151b6ef044891cb908ab4455a6b08a5",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-abstraction-easy-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Abstraction",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Can an abstract class typically be instantiated directly with `new`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No; it must be subclassed by a concrete class that implements its abstract methods"
+      },
+      {
+        "id": "b",
+        "text": "Yes, provided it has at least one static field"
+      },
+      {
+        "id": "c",
+        "text": "Yes, whenever memory is under 50%"
+      },
+      {
+        "id": "d",
+        "text": "Only inside a try/catch block"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Abstract classes represent incomplete concepts meant to be extended.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a2bd72368b30960e7a13a6c3335ff6729a1adeef10946f1a7fe85bcb9209d22e",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-code-quality-easy-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Code Quality",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is cohesion in object-oriented design?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The number of external libraries imported"
+      },
+      {
+        "id": "b",
+        "text": "The degree to which a class's methods and fields work together toward a single, well-defined responsibility"
+      },
+      {
+        "id": "c",
+        "text": "The average runtime speed of constructors"
+      },
+      {
+        "id": "d",
+        "text": "The total number of subclasses inheriting from a base class"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "High cohesion keeps classes focused, readable, and easy to maintain.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e344af49cc44715cfaf0822055cda18ca1ba52149039a289104ec7e4edb21222",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-relationships-medium-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Relationships",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does composition differ from aggregation in UML/OOP?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aggregation requires both classes to be static"
+      },
+      {
+        "id": "b",
+        "text": "Aggregation allows inheritance while composition forbids interfaces"
+      },
+      {
+        "id": "c",
+        "text": "Composition is weaker than aggregation"
+      },
+      {
+        "id": "d",
+        "text": "In composition the part's lifecycle is strictly owned by the whole (destroyed with it); in aggregation the part can exist independently of the whole"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Example: House -> Room (composition) versus Department -> Professor (aggregation).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b4b10aebce4050d8c9352ca5ad583b5ea224aef478aaf70e8750629c2cc2a1bc",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-design-principles-medium-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Design Principles",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is 'favor composition over inheritance' widely recommended in OOP?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inheritance is forbidden in modern compiled languages"
+      },
+      {
+        "id": "b",
+        "text": "Composition automatically eliminates all memory allocations"
+      },
+      {
+        "id": "c",
+        "text": "Composition avoids rigid deep hierarchies, fragile base-class coupling, and allows swapping behavior dynamically at runtime"
+      },
+      {
+        "id": "d",
+        "text": "Inheritance cannot reuse code"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Delegating to injected collaborators yields smaller, more flexible, and easier-to-test components.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "02fa2a952ce253c7e6aa56fad53ec987db90057c17906dc558e8be339f3b1eb5",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-polymorphism-medium-002",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Polymorphism",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between compile-time (static) polymorphism and runtime (dynamic) polymorphism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compile-time polymorphism resolves calls statically (e.g., overloading/generics/templates); runtime polymorphism dispatches overridden methods based on the actual object type"
+      },
+      {
+        "id": "b",
+        "text": "Compile-time polymorphism requires virtual tables"
+      },
+      {
+        "id": "c",
+        "text": "Static polymorphism is slower than dynamic dispatch"
+      },
+      {
+        "id": "d",
+        "text": "Runtime polymorphism works only on primitive integers"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Dynamic dispatch enables open/closed extensibility where callers depend only on a base type or interface.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "03b27bf1b46c3855e254641515c3ce06b31616a00fd94ee20e234add91e5ab0c",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-solid-medium-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "SOLID",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the Single Responsibility Principle (SRP) advise?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A class may never reference another class"
+      },
+      {
+        "id": "b",
+        "text": "A class or module should have only one cohesive reason to change"
+      },
+      {
+        "id": "c",
+        "text": "Every class must contain exactly one method"
+      },
+      {
+        "id": "d",
+        "text": "Every project must compile into a single file"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Grouping unrelated concerns (e.g., billing logic + PDF formatting + SQL persistence) creates brittle change coupling.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "042742b4dd30f7be0b2403da028350895d9bc08fd1d4c75ae61ae6422e2df6cc",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-solid-medium-002",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "SOLID",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the Open/Closed Principle (OCP) state?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Software entities should be open for extension but closed for modification"
+      },
+      {
+        "id": "b",
+        "text": "Classes must never be subclassed or extended"
+      },
+      {
+        "id": "c",
+        "text": "Source code should be kept closed-source"
+      },
+      {
+        "id": "d",
+        "text": "Existing unit tests should never be executed"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "New behavior can often be added by introducing a new implementation behind an interface rather than editing tested conditionals.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "41f6b2fad0a96f97fc230d19fb53270b0bb31c7a1cc6b91ced70c272046d814c",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-solid-medium-003",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "SOLID",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the Interface Segregation Principle (ISP) encourage?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replacing all interfaces with abstract base classes"
+      },
+      {
+        "id": "b",
+        "text": "Avoiding polymorphism in public APIs"
+      },
+      {
+        "id": "c",
+        "text": "Merging all interfaces into a single global GodInterface"
+      },
+      {
+        "id": "d",
+        "text": "Splitting large, fat interfaces into smaller, client-specific ones so implementers are not forced to depend on methods they do not use"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Focused interfaces prevent empty dummy implementations and reduce unnecessary recompilation/coupling.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b860b13420a8b3148d88251e2fe48d9c689ef6cd488cf17aada8e8ca6b8172c3",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-solid-medium-004",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "SOLID",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the Dependency Inversion Principle (DIP) recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replace all interfaces with static globals"
+      },
+      {
+        "id": "b",
+        "text": "Low-level database drivers should be hardcoded inside UI widgets"
+      },
+      {
+        "id": "c",
+        "text": "High-level policy modules and low-level details should both depend on abstractions, not directly on concrete low-level implementations"
+      },
+      {
+        "id": "d",
+        "text": "All classes must inherit from a single base class"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "DIP decouples business rules from infrastructure details like specific databases or HTTP clients.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "af476c6d395fe93302e630c9640ee3ff088b56e672ac7adab49a360651f02c9e",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-design-patterns-medium-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Design Patterns",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which design pattern encapsulates interchangeable algorithms behind a common interface so they can be swapped at runtime?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Singleton"
+      },
+      {
+        "id": "b",
+        "text": "Strategy"
+      },
+      {
+        "id": "c",
+        "text": "Prototype"
+      },
+      {
+        "id": "d",
+        "text": "Facade"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Strategy replaces sprawling if/else or switch blocks with composable algorithm objects.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "32b8e6f0d8dfa5bb0a2112ecaa9280ece771100a329dabfc76ea9d8c963727d0",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-design-patterns-medium-002",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Design Patterns",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What problem does the Adapter pattern solve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Broadcasting state changes to subscribed listeners"
+      },
+      {
+        "id": "b",
+        "text": "Cloning deeply nested object graphs"
+      },
+      {
+        "id": "c",
+        "text": "Converting an existing class's incompatible interface into the interface a client expects without modifying the original class"
+      },
+      {
+        "id": "d",
+        "text": "Ensuring only one instance of a class exists globally"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Adapters wrap legacy or third-party APIs to match your domain contracts.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b33fa0fadc68b1d375f4798f8183b2199af3348e90cad58fa4141a5148d74c1a",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-design-patterns-medium-003",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Design Patterns",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary goal of the Observer (Publish-Subscribe) pattern?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adding responsibilities via recursive inheritance"
+      },
+      {
+        "id": "b",
+        "text": "Hiding complex subsystem steps behind one simplified entry point"
+      },
+      {
+        "id": "c",
+        "text": "Restricting class instantiation to a single object"
+      },
+      {
+        "id": "d",
+        "text": "Allowing one subject to notify multiple dependent observers automatically when its state changes, without tight coupling"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Observers register and unsubscribe dynamically, keeping the subject decoupled from concrete listeners.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e03dd0f39507c5e2247b187b036774af39451f7d368fefaff5983bf43e99f246",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-design-patterns-medium-004",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Design Patterns",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which design pattern provides a simplified unified interface to a complex subsystem of classes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Facade"
+      },
+      {
+        "id": "b",
+        "text": "Decorator"
+      },
+      {
+        "id": "c",
+        "text": "Flyweight"
+      },
+      {
+        "id": "d",
+        "text": "Composite"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A Facade reduces cognitive load and coupling for callers without hiding the subsystem when advanced access is needed.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "81896c26e153c6f92def44af7f0aa6f6aba7e36e8793db5c95fe068471239928",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-design-patterns-medium-005",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Design Patterns",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does the Decorator pattern extend object behavior?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By using deep multiple inheritance for every combination"
+      },
+      {
+        "id": "b",
+        "text": "By wrapping an object dynamically inside another object sharing the same interface to layer extra behavior before/after delegation"
+      },
+      {
+        "id": "c",
+        "text": "By copying fields into a global hash map"
+      },
+      {
+        "id": "d",
+        "text": "By modifying the original class bytecode at build time"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Decorators prevent subclass explosion when features can be mixed and matched.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "88c0bac048b578d7c7b97de7d0ab7969c6a049978e0c73e765a8ede3da575233",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-coupling-medium-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Coupling",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the Law of Demeter (Principle of Least Knowledge)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Methods must never return objects"
+      },
+      {
+        "id": "b",
+        "text": "Every class must have zero dependencies"
+      },
+      {
+        "id": "c",
+        "text": "All fields must be declared public for easy access"
+      },
+      {
+        "id": "d",
+        "text": "A method should talk only to its immediate collaborators (self, parameters, fields, locally created objects) rather than chaining deep internal navigations like `a.getB().getC().doX()`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Respecting Demeter hides structural internals and reduces cascading breakage during refactors.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a61f0f3a7b0934363db66d84c96e8088a55fe8252586f3400079c65070ba2c61",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-constructors-medium-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Constructors",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a copy constructor (deep vs shallow copy issue)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A constructor that only copies primitive static constants"
+      },
+      {
+        "id": "b",
+        "text": "A method that deletes the original object after reading"
+      },
+      {
+        "id": "c",
+        "text": "A constructor creating a new object initialized from an existing one; shallow copy duplicates references to mutable sub-objects while deep copy clones them independently"
+      },
+      {
+        "id": "d",
+        "text": "A pattern that merges two unrelated classes"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Shallow copies can cause unintended aliasing bugs when mutable nested fields are modified.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6ed0d259d8ebf06c1e1405a4a0f1686da4650077b129c67a462b9f808d8fb7c6",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-polymorphism-hard-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Polymorphism",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do languages like C++ and Java typically implement single-inheritance dynamic method dispatch under the hood?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using a per-class virtual method table (vtable) containing function pointers, with each object holding a pointer to its runtime class's table"
+      },
+      {
+        "id": "b",
+        "text": "Recompiling the subclass binary on each invocation"
+      },
+      {
+        "id": "c",
+        "text": "Hashing the method's return value at runtime"
+      },
+      {
+        "id": "d",
+        "text": "Linearly scanning the entire source file on every method call"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A vtable lookup performs an O(1) indirect jump to the overridden implementation for the object's dynamic type.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3245a134156fe815ff9a0fb12b0c5dfe74675bd87c539619b3ae132e13f8c723",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-inheritance-hard-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Inheritance",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the 'Diamond Problem' in multiple inheritance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A constructor throwing an unchecked exception"
+      },
+      {
+        "id": "b",
+        "text": "A class inherits from two parents that share a common ancestor, creating ambiguity over which ancestor copy or overridden method should be used"
+      },
+      {
+        "id": "c",
+        "text": "A stack overflow caused by deep single inheritance"
+      },
+      {
+        "id": "d",
+        "text": "An interface having more than four methods"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Languages solve it via virtual inheritance (C++), C3 linearization/MRO (Python), or disallowing multiple class inheritance (Java).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "81d07e7d496b514f51f513163041d918a132b8ac916b2ad6aad57962d37eabd5",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-inheritance-hard-002",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Inheritance",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the 'Fragile Base Class' problem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Seemingly safe internal changes in a base class (like reordering or calling an overridable helper method) unexpectedly break subclasses that depend on implementation details"
+      },
+      {
+        "id": "b",
+        "text": "A subclass failing to compile when memory is low"
+      },
+      {
+        "id": "c",
+        "text": "Abstract classes consuming twice as much RAM"
+      },
+      {
+        "id": "d",
+        "text": "Using interfaces instead of concrete classes"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Effective Java advises designing and documenting specifically for inheritance or otherwise prohibiting it.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "538a51c213f3931be0389cf8a8fe59ac5543e7f84f706b765fd9d09a73c1861c",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-solid-hard-002",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "SOLID",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is the classic `Square extends Rectangle` hierarchy a textbook violation of the Liskov Substitution Principle (LSP)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rectangles cannot have constructors"
+      },
+      {
+        "id": "b",
+        "text": "Subclasses are forbidden from overriding getters"
+      },
+      {
+        "id": "c",
+        "text": "Squares cannot have numeric areas"
+      },
+      {
+        "id": "d",
+        "text": "Setting width independently of height violates Rectangle's postcondition/invariant when a Square instance is substituted for a mutable Rectangle"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Immutability or modeling both as separate implementations of a `Shape` interface avoids the contract mismatch.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9791f9e1794d9db5ac3700f9475bd2bb88147bd19a24157aed4091331223f886",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-solid-hard-003",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "SOLID",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In LSP, how must overridden method preconditions and postconditions behave in a subtype compared to the base type?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Subtypes may throw arbitrary unrelated checked errors"
+      },
+      {
+        "id": "b",
+        "text": "Preconditions must be stricter and postconditions looser"
+      },
+      {
+        "id": "c",
+        "text": "Preconditions cannot be strengthened (accept at least as much) and postconditions cannot be weakened (guarantee at least as much)"
+      },
+      {
+        "id": "d",
+        "text": "Both preconditions and postconditions must be deleted"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Contravariant inputs and covariant outputs/guarantees preserve caller assumptions.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "84224ae8f447ab886a2a39598f015887083b75be6817b21079b8bf0e75c770e7",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-type-systems-hard-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Type Systems",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between covariance and contravariance in generic/type hierarchies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Covariance applies only to integers while contravariance applies only to strings"
+      },
+      {
+        "id": "b",
+        "text": "Covariance preserves subtyping order (safe for producers/read-only returns); contravariance reverses it (safe for consumers/write-only inputs)"
+      },
+      {
+        "id": "c",
+        "text": "Both mean types are strictly invariant"
+      },
+      {
+        "id": "d",
+        "text": "Contravariance allows reading any subtype safely without casts"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Often summarized by PECS: Producer Extends (covariant), Consumer Super (contravariant).",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fb6d81abd125772f464d2b8e303487a1bea208b0f3d6e4cd7a13b4139b106578",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-type-systems-hard-002",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Type Systems",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is 'object slicing' in C++?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Garbage collecting unused heap arrays"
+      },
+      {
+        "id": "b",
+        "text": "Calling a private method through reflection"
+      },
+      {
+        "id": "c",
+        "text": "Assigning or passing a derived-class object by *value* to a base-class variable copies only the base sub-object, discarding derived members and dynamic type behavior"
+      },
+      {
+        "id": "d",
+        "text": "Splitting a large JSON object into multiple HTTP chunks"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Passing polymorphic objects by pointer or reference prevents slicing.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6f926c75ec4d856df38845499bde1b3c72e9ca0cb0d0ee94fe7fe1c12d4e3914",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-design-patterns-hard-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Design Patterns",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What subtle flaw makes a naive non-synchronized lazy Singleton unsafe in multithreaded code?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Static references break polymorphic overriding"
+      },
+      {
+        "id": "b",
+        "text": "Singletons cannot call constructors in Java"
+      },
+      {
+        "id": "c",
+        "text": "Garbage collection deletes static fields every second"
+      },
+      {
+        "id": "d",
+        "text": "Two threads can both observe `instance == null` concurrently and construct two separate instances"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Proper initialization uses language-safe idioms like initialization-on-demand holder, enum singletons, or properly memory-fenced double-checked locking.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8f4b2463974799b4fef38533d9cdce1f172d87a221c05ab70f09e7f1ebff0a73",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-design-patterns-hard-002",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Design Patterns",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the core difference between Dependency Injection (DI) and the Service Locator pattern?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DI explicitly pushes required dependencies into a component (e.g., via constructor), making dependencies visible and testable; Service Locator lets the component pull dependencies from a global registry, hiding coupling"
+      },
+      {
+        "id": "b",
+        "text": "Service Locator cannot return interfaces"
+      },
+      {
+        "id": "c",
+        "text": "DI requires global mutable singletons everywhere"
+      },
+      {
+        "id": "d",
+        "text": "They are identical names for static factory methods"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Explicit constructor injection surfaces missing dependencies at compile/wiring time and simplifies mocking.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c444abdcb6b2a1247877cf8d4af10b37e330206a8108b014cc6a20dd66d3caf5",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-design-patterns-hard-003",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Design Patterns",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does the Visitor pattern enable double dispatch in single-dispatch OOP languages?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It stores all methods in a single static switch statement"
+      },
+      {
+        "id": "b",
+        "text": "An element's `accept(visitor)` calls back `visitor.visitConcreteElement(this)`, resolving behavior based on both the runtime type of the element and the runtime type of the visitor"
+      },
+      {
+        "id": "c",
+        "text": "It replaces interfaces with C macros"
+      },
+      {
+        "id": "d",
+        "text": "It compiles two separate executables for every class"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Double dispatch makes adding new operations easy, at the trade-off of harder addition of new element subclasses.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "eb683b0e7ff302bf442c4d313031e6672b0d8b3868ab7c54c9e721504854fd0e",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-memory-lifecycle-hard-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Memory & Lifecycle",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is RAII (Resource Acquisition Is Initialization)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Allocating objects only inside static blocks"
+      },
+      {
+        "id": "b",
+        "text": "Lazy loading every dependency on first read"
+      },
+      {
+        "id": "c",
+        "text": "Keeping all open files alive until process termination"
+      },
+      {
+        "id": "d",
+        "text": "Binding the lifetime of a resource (memory, file handle, lock) to an object's scope so its constructor acquires it and its destructor deterministically releases it"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "RAII provides exception-safe deterministic cleanup without relying on non-deterministic GC timing.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f87ad4cbe28e0e5163488d1294a588f52ae51d3652cfb1be05645baba177d3fb",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-concurrency-hard-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is leaking the `this` reference from a constructor considered dangerous in concurrent OOP code?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The compiler refuses to link any class mentioning `this`"
+      },
+      {
+        "id": "b",
+        "text": "It doubles the heap size of the object"
+      },
+      {
+        "id": "c",
+        "text": "Another thread may observe the object before the constructor finishes initializing its fields, violating invariants and safe publication"
+      },
+      {
+        "id": "d",
+        "text": "It prevents garbage collection permanently"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Safe publication requires letting construction finish completely before publishing the reference externally.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "22d8dbd0d5c5eb72fb092632271f6b94a4c83f469a6b201661dadfbadefa28dd",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-architecture-hard-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What characterizes an 'anemic domain model' anti-pattern?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Domain objects contain little more than getters/setters while all business rules and invariants live separately in procedural service classes"
+      },
+      {
+        "id": "b",
+        "text": "Using immutable value objects for money or dates"
+      },
+      {
+        "id": "c",
+        "text": "Overusing composition instead of inheritance"
+      },
+      {
+        "id": "d",
+        "text": "Classes having too many private helper methods"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Anemic models weaken encapsulation because any caller can mutate entity state into an invalid combination.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0e7e623d0042ca6236bcf93ebdd1d4b872138119b5fd49fe5675d55a89fcb52a",
+    "is_active": true
+  },
+  {
+    "id": "object-oriented-programming-equality-hard-001",
+    "version": 1,
+    "skill": "Object-Oriented Programming",
+    "skill_normalized": "object-oriented programming",
+    "secondary_skills": [],
+    "topic": "Equality",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why must overriding `equals()` in languages like Java/C# always be paired with overriding `hashCode()` / `GetHashCode()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "equals() runs in O(n^2) without hashCode()"
+      },
+      {
+        "id": "b",
+        "text": "Hash-based collections require equal objects to produce identical hash codes; violating this contract causes lookups, sets, and maps to lose equal keys"
+      },
+      {
+        "id": "c",
+        "text": "Otherwise the compiler disables garbage collection"
+      },
+      {
+        "id": "d",
+        "text": "hashCode() is used to sort objects alphabetically in trees"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Two objects equal under `equals()` must land in the same hash bucket to be found correctly in O(1) expected time.",
+    "career_roles": [
+      "Java Developer",
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e60d6893931b2551cacd967008eb541da82668c8636cba0501922504f6b0363d",
+    "is_active": true
+  }
+]

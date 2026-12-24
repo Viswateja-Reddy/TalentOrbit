@@ -1,0 +1,632 @@
+[
+  {
+    "id": "linear-algebra-vectors-easy-001",
+    "version": 1,
+    "skill": "Linear Algebra",
+    "skill_normalized": "linear algebra",
+    "secondary_skills": [],
+    "topic": "Vectors",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the dot product of two orthogonal (perpendicular) non-zero vectors?",
+    "options": [
+      {
+        "id": "a",
+        "text": "0"
+      },
+      {
+        "id": "b",
+        "text": "-1"
+      },
+      {
+        "id": "c",
+        "text": "Infinity"
+      },
+      {
+        "id": "d",
+        "text": "1"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "u · v = ||u|| ||v|| cos(90°) = 0.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "a8066cd19cc00d848cda7008c955e19d3305bdd84637d60d60501365aa3207db",
+    "is_active": true
+  },
+  {
+    "id": "linear-algebra-matrices-medium-001",
+    "version": 1,
+    "skill": "Linear Algebra",
+    "skill_normalized": "linear algebra",
+    "secondary_skills": [],
+    "topic": "Matrices",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "If matrix A has shape (3, 4) and matrix B has shape (4, 2), what is the shape of A × B?",
+    "options": [
+      {
+        "id": "a",
+        "text": "(2, 3)"
+      },
+      {
+        "id": "b",
+        "text": "Undefined"
+      },
+      {
+        "id": "c",
+        "text": "(4, 4)"
+      },
+      {
+        "id": "d",
+        "text": "(3, 2)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Inner dimensions (4) match; output takes outer dimensions (3, 2).",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "3f49d256752173c23fc904623eb4bafc70b3d8a4656749462c08bfddc5620097",
+    "is_active": true
+  },
+  {
+    "id": "linear-algebra-decompositions-hard-001",
+    "version": 1,
+    "skill": "Linear Algebra",
+    "skill_normalized": "linear algebra",
+    "secondary_skills": [],
+    "topic": "Decompositions",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which property makes Singular Value Decomposition (SVD) applicable to *any* rectangular matrix?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It preserves determinant 0"
+      },
+      {
+        "id": "b",
+        "text": "It only works on square symmetric matrices"
+      },
+      {
+        "id": "c",
+        "text": "Every real matrix A factors into U Σ V^T regardless of shape or invertibility"
+      },
+      {
+        "id": "d",
+        "text": "It requires integer entries"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Unlike eigendecomposition, SVD exists for arbitrary m × n matrices.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "6d22b5857213486c0943f2196109f017a099f7040afa66901823008f1f53414b",
+    "is_active": true
+  },
+  {
+    "id": "linear-algebra-vector-norm-easy-002",
+    "version": 1,
+    "skill": "Linear Algebra",
+    "skill_normalized": "linear algebra",
+    "secondary_skills": [],
+    "topic": "Vector Norm",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the Euclidean (L2) norm of the vector `[3, 4]`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "5"
+      },
+      {
+        "id": "b",
+        "text": "7"
+      },
+      {
+        "id": "c",
+        "text": "12"
+      },
+      {
+        "id": "d",
+        "text": "25"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "√(3² + 4²) = √(9 + 16) = √25 = 5.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3710d528c73185680e7924e12f17970ba9eb5befb03e6e6df103e50726e70569",
+    "is_active": true
+  },
+  {
+    "id": "linear-algebra-transpose-easy-002",
+    "version": 1,
+    "skill": "Linear Algebra",
+    "skill_normalized": "linear algebra",
+    "secondary_skills": [],
+    "topic": "Transpose",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "If matrix A has shape `(4, 7)`, what is the shape of its transpose `Aᵀ`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`(4, 7)`"
+      },
+      {
+        "id": "b",
+        "text": "`(7, 4)`"
+      },
+      {
+        "id": "c",
+        "text": "`(4, 4)`"
+      },
+      {
+        "id": "d",
+        "text": "`(7, 7)`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Transposing swaps rows and columns.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e273fec81703e0d966d0ef37b21227d3e29c825a45ffb15d154cea0ea34c46cb",
+    "is_active": true
+  },
+  {
+    "id": "linear-algebra-identity-matrix-easy-002",
+    "version": 1,
+    "skill": "Linear Algebra",
+    "skill_normalized": "linear algebra",
+    "secondary_skills": [],
+    "topic": "Identity Matrix",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens when you multiply a square matrix `A` by the identity matrix `I` of the same size?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All elements become zero"
+      },
+      {
+        "id": "b",
+        "text": "The matrix is inverted"
+      },
+      {
+        "id": "c",
+        "text": "It returns `A` unchanged (`A·I = I·A = A`)"
+      },
+      {
+        "id": "d",
+        "text": "The determinant becomes zero"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "The identity matrix is the multiplicative identity for matrix multiplication.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0c19d3fac473c7639eb9684fbad6515642541e7699fb8490dcfdbd30be2b7cee",
+    "is_active": true
+  },
+  {
+    "id": "linear-algebra-rank-easy-002",
+    "version": 1,
+    "skill": "Linear Algebra",
+    "skill_normalized": "linear algebra",
+    "secondary_skills": [],
+    "topic": "Rank",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the rank of a matrix represent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The total number of elements"
+      },
+      {
+        "id": "b",
+        "text": "The sum of diagonal entries"
+      },
+      {
+        "id": "c",
+        "text": "The largest singular value"
+      },
+      {
+        "id": "d",
+        "text": "The number of linearly independent rows (or columns)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Rank measures the true dimensionality of the column space and row space.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "17788cc6474c40f89a69d6890ab33bd389a30af2e216eac2ff15d21c873fba3f",
+    "is_active": true
+  },
+  {
+    "id": "linear-algebra-determinant-medium-002",
+    "version": 1,
+    "skill": "Linear Algebra",
+    "skill_normalized": "linear algebra",
+    "secondary_skills": [],
+    "topic": "Determinant",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "If a square matrix has determinant equal to 0, what does that imply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The matrix is singular (non-invertible) and its columns are linearly dependent"
+      },
+      {
+        "id": "b",
+        "text": "The matrix is orthogonal"
+      },
+      {
+        "id": "c",
+        "text": "All eigenvalues are strictly positive"
+      },
+      {
+        "id": "d",
+        "text": "Its transpose equals its inverse"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Zero determinant means the linear transformation collapses at least one dimension of volume to zero.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cee00311f4373ec553bf42ed555b3a8741e50e5ce4e1ebbce03d4ac99d80df06",
+    "is_active": true
+  },
+  {
+    "id": "linear-algebra-eigenvalues-medium-002",
+    "version": 1,
+    "skill": "Linear Algebra",
+    "skill_normalized": "linear algebra",
+    "secondary_skills": [],
+    "topic": "Eigenvalues",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "For a non-zero eigenvector `v` of matrix `A` with eigenvalue `λ`, what equation holds?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`A + v = λv`"
+      },
+      {
+        "id": "b",
+        "text": "`Av = λv`"
+      },
+      {
+        "id": "c",
+        "text": "`vᵀA = v`"
+      },
+      {
+        "id": "d",
+        "text": "`A⁻¹ = λI`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Applying `A` to an eigenvector only scales it by `λ` without changing its line of direction.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9ed44444c641230a31974cefa31cd9e44daa4e12a1ee3e6a6b3f11a346133049",
+    "is_active": true
+  },
+  {
+    "id": "linear-algebra-orthogonal-matrix-medium-002",
+    "version": 1,
+    "skill": "Linear Algebra",
+    "skill_normalized": "linear algebra",
+    "secondary_skills": [],
+    "topic": "Orthogonal Matrix",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What convenient property defines a square orthogonal matrix `Q`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All entries equal 0 or 1"
+      },
+      {
+        "id": "b",
+        "text": "Its determinant is always 0"
+      },
+      {
+        "id": "c",
+        "text": "Its inverse equals its transpose (`Q⁻¹ = Qᵀ`), preserving vector lengths and angles"
+      },
+      {
+        "id": "d",
+        "text": "It is always diagonal"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Orthogonal transformations represent pure rotations/reflections and are numerically very stable.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4c07a2156c34bcdfa06a1ad26368df3cd48dd2654abd000da377b85766d9f445",
+    "is_active": true
+  },
+  {
+    "id": "linear-algebra-transpose-product-medium-002",
+    "version": 1,
+    "skill": "Linear Algebra",
+    "skill_normalized": "linear algebra",
+    "secondary_skills": [],
+    "topic": "Transpose Product",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "For compatible matrices `A` and `B`, what equals `(AB)ᵀ`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`AᵀBᵀ`"
+      },
+      {
+        "id": "b",
+        "text": "`A + Bᵀ`"
+      },
+      {
+        "id": "c",
+        "text": "`(BA)⁻¹`"
+      },
+      {
+        "id": "d",
+        "text": "`BᵀAᵀ`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Transposing a matrix product reverses the multiplication order.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "334f34e9164eecb944d0fd660990b815a847ebe1d1764a17024ecf5ffddeb5a3",
+    "is_active": true
+  },
+  {
+    "id": "linear-algebra-pca-connection-hard-002",
+    "version": 1,
+    "skill": "Linear Algebra",
+    "skill_normalized": "linear algebra",
+    "secondary_skills": [],
+    "topic": "PCA Connection",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Principal Component Analysis (PCA) relate to the covariance matrix of centered data `X`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The principal component directions are eigenvectors of the covariance matrix, and their eigenvalues equal the variance explained along each direction"
+      },
+      {
+        "id": "b",
+        "text": "PCA inverts the mean vector"
+      },
+      {
+        "id": "c",
+        "text": "PCA sets all off-diagonal entries to 1"
+      },
+      {
+        "id": "d",
+        "text": "Principal components are always parallel to the original axes"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Sorting eigenvectors by descending eigenvalue identifies orthogonal axes capturing maximum variance.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8dfd74ad5fb9e4b939e42d517a2c9697849025ffb75e9c7b6dcec0871935850b",
+    "is_active": true
+  },
+  {
+    "id": "linear-algebra-condition-number-hard-002",
+    "version": 1,
+    "skill": "Linear Algebra",
+    "skill_normalized": "linear algebra",
+    "secondary_skills": [],
+    "topic": "Condition Number",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does a very large condition number `κ(A) = σ_max / σ_min` tell you about solving `Ax = b`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The solution takes zero iterations"
+      },
+      {
+        "id": "b",
+        "text": "The matrix is nearly singular/ill-conditioned, so tiny floating-point or data perturbations cause huge errors in `x`"
+      },
+      {
+        "id": "c",
+        "text": "All columns are strictly orthogonal"
+      },
+      {
+        "id": "d",
+        "text": "The matrix is sparse"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Regularization (like Ridge adding `λI`) boosts small singular values and dramatically lowers the condition number.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a4b95f3b59f6df1a9bb563a2981f1a738565edb971786b2b0d13d937da006b29",
+    "is_active": true
+  },
+  {
+    "id": "linear-algebra-positive-semi-definite-hard-002",
+    "version": 1,
+    "skill": "Linear Algebra",
+    "skill_normalized": "linear algebra",
+    "secondary_skills": [],
+    "topic": "Positive Semi-Definite",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is every sample covariance matrix `Σ = (1/n) XᵀX` guaranteed to be symmetric positive semi-definite (PSD)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Because it contains only positive integers"
+      },
+      {
+        "id": "b",
+        "text": "Because its determinant equals 1"
+      },
+      {
+        "id": "c",
+        "text": "Because for any vector `v`, `vᵀΣv = (1/n)||Xv||² ≥ 0`, meaning all eigenvalues are real and non-negative"
+      },
+      {
+        "id": "d",
+        "text": "Because its trace is always zero"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Non-negative variance along every projection direction ensures valid PSD geometry for optimization and Gaussian modeling.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "732da626185c312a8ae8d7672e03b2a37bdb5697b3ec2ce5de52844120d132ac",
+    "is_active": true
+  },
+  {
+    "id": "linear-algebra-low-rank-approx-hard-002",
+    "version": 1,
+    "skill": "Linear Algebra",
+    "skill_normalized": "linear algebra",
+    "secondary_skills": [],
+    "topic": "Low-Rank Approx",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "According to the Eckart–Young–Mirsky theorem, what gives the optimal rank-`k` approximation of a matrix `A` under the Frobenius norm?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dropping the last `k` columns randomly"
+      },
+      {
+        "id": "b",
+        "text": "Rounding all entries to integers"
+      },
+      {
+        "id": "c",
+        "text": "Taking the first `k` diagonal entries only"
+      },
+      {
+        "id": "d",
+        "text": "Truncating the SVD of `A` to its top `k` largest singular values and corresponding singular vectors"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Truncated SVD underlies LSA, recommender matrix factorization, LoRA low-rank updates, and compression.",
+    "career_roles": [
+      "Data Scientist"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a1bc23b37810271f45ad2454dcc333c3bbc899423dbf74a9245809c2e37b7a66",
+    "is_active": true
+  }
+]

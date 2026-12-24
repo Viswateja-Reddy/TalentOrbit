@@ -1,0 +1,602 @@
+[
+  {
+    "id": "computer-architecture-caches-easy-001",
+    "version": 1,
+    "skill": "Computer Architecture",
+    "skill_normalized": "computer architecture",
+    "secondary_skills": [],
+    "topic": "Caches",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which memory sits closest to the CPU execution units and has the lowest access latency?",
+    "options": [
+      {
+        "id": "a",
+        "text": "L1 Cache (SRAM)"
+      },
+      {
+        "id": "b",
+        "text": "Optical disk"
+      },
+      {
+        "id": "c",
+        "text": "SSD"
+      },
+      {
+        "id": "d",
+        "text": "RAM (DRAM)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "CPU registers and L1 SRAM cache sit on-die for single-digit cycle access.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "38b85685bb1c776dbef55df0e39e3e37fd72cabbde279f06d0c37cc09fba6c63",
+    "is_active": true
+  },
+  {
+    "id": "computer-architecture-locality-medium-001",
+    "version": 1,
+    "skill": "Computer Architecture",
+    "skill_normalized": "computer architecture",
+    "secondary_skills": [],
+    "topic": "Locality",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does iterating over a C 2D array in row-major order outperform column-major order?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Row-major skips ALU operations"
+      },
+      {
+        "id": "b",
+        "text": "It uses fewer instructions per loop"
+      },
+      {
+        "id": "c",
+        "text": "Sequential elements occupy the same cache line, improving spatial locality"
+      },
+      {
+        "id": "d",
+        "text": "Column-major disables branch prediction"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Contiguous row accesses minimize cache misses by exploiting spatial locality.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "9234579701f3fd55670154603474c1e66ba918202b2ca6d6fe8350cba8c3c065",
+    "is_active": true
+  },
+  {
+    "id": "computer-architecture-pipelining-hard-001",
+    "version": 1,
+    "skill": "Computer Architecture",
+    "skill_normalized": "computer architecture",
+    "secondary_skills": [],
+    "topic": "Pipelining",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What causes a control hazard in a pipelined CPU?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Two ALU instructions adding zero"
+      },
+      {
+        "id": "b",
+        "text": "A branch instruction whose target/outcome is unknown when the next instruction must be fetched"
+      },
+      {
+        "id": "c",
+        "text": "Reading from a constant register"
+      },
+      {
+        "id": "d",
+        "text": "Missing disk sectors"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Branch prediction and speculative execution mitigate control hazards in deep pipelines.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "d4b6a6729ea729965ffca69884fe62b1994cf417cbb8cf9d2858ab4b5a260e7c",
+    "is_active": true
+  },
+  {
+    "id": "computer-architecture-cpu-components-easy-001",
+    "version": 1,
+    "skill": "Computer Architecture",
+    "skill_normalized": "computer architecture",
+    "secondary_skills": [],
+    "topic": "CPU Components",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which unit inside the CPU performs arithmetic operations (like addition) and bitwise logical operations (like AND/OR)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Control Unit (CU)"
+      },
+      {
+        "id": "b",
+        "text": "Memory Management Unit (MMU)"
+      },
+      {
+        "id": "c",
+        "text": "Branch Target Buffer (BTB)"
+      },
+      {
+        "id": "d",
+        "text": "Arithmetic Logic Unit (ALU)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The ALU executes integer arithmetic and bitwise logical instructions fed from registers.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "30661e0e161cbcbc3233004f7e939bac01efd4655a4a0e998e58726a7e20b967",
+    "is_active": true
+  },
+  {
+    "id": "computer-architecture-memory-hierarchy-easy-001",
+    "version": 1,
+    "skill": "Computer Architecture",
+    "skill_normalized": "computer architecture",
+    "secondary_skills": [],
+    "topic": "Memory Hierarchy",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the principle of *temporal locality* state about memory accesses?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Programs execute instructions strictly in reverse address order"
+      },
+      {
+        "id": "b",
+        "text": "If a memory address is accessed now, it is likely to be accessed again soon"
+      },
+      {
+        "id": "c",
+        "text": "Data on disk is always faster to read sequentially than from RAM"
+      },
+      {
+        "id": "d",
+        "text": "All threads share a single physical cache line"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Temporal locality motivates caching recently used instructions and data so repeat accesses hit faster cache levels.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2ad55ebc454a910120a038e3e94580d97b15ea5cae159cd46680a647d8dcbae6",
+    "is_active": true
+  },
+  {
+    "id": "computer-architecture-registers-easy-001",
+    "version": 1,
+    "skill": "Computer Architecture",
+    "skill_normalized": "computer architecture",
+    "secondary_skills": [],
+    "topic": "Registers",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the role of the Program Counter (PC) / Instruction Pointer (IP) register?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Counting how many processes are currently running"
+      },
+      {
+        "id": "b",
+        "text": "Tracking total CPU clock cycles since boot"
+      },
+      {
+        "id": "c",
+        "text": "Storing the result of the last floating-point division"
+      },
+      {
+        "id": "d",
+        "text": "Holding the memory address of the next instruction to fetch"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The PC/IP directs instruction fetch and is incremented normally or updated on branches, calls, and returns.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "85d4b2de831364f20edbcf5c2b69d168f56a3187d6b240e9680004065ec0154e",
+    "is_active": true
+  },
+  {
+    "id": "computer-architecture-endianness-easy-001",
+    "version": 1,
+    "skill": "Computer Architecture",
+    "skill_normalized": "computer architecture",
+    "secondary_skills": [],
+    "topic": "Endianness",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a *little-endian* architecture (like x86-64), where is the least significant byte of a multi-byte integer stored?",
+    "options": [
+      {
+        "id": "a",
+        "text": "At the lowest memory address"
+      },
+      {
+        "id": "b",
+        "text": "In a separate parity register"
+      },
+      {
+        "id": "c",
+        "text": "At the highest memory address"
+      },
+      {
+        "id": "d",
+        "text": "Always in L2 cache"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Little-endian systems place the least significant byte at the base (lowest) memory address of the value.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9db2aa27df6c35ed2d177a996149b1879a3e51f108ffab0c94e819dc1501004c",
+    "is_active": true
+  },
+  {
+    "id": "computer-architecture-virtual-memory-medium-001",
+    "version": 1,
+    "skill": "Computer Architecture",
+    "skill_normalized": "computer architecture",
+    "secondary_skills": [],
+    "topic": "Virtual Memory",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the purpose of the Translation Lookaside Buffer (TLB)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accelerating virtual-to-physical address translation by caching recent page-table entries"
+      },
+      {
+        "id": "b",
+        "text": "Encrypting RAM contents during DMA transfers"
+      },
+      {
+        "id": "c",
+        "text": "Storing decoded micro-ops for the instruction decoder"
+      },
+      {
+        "id": "d",
+        "text": "Buffering outbound network packets inside the NIC"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Without a TLB, every memory access would require extra page-table walks in RAM; caching translations makes virtual memory fast.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a00f402a9ee11b85f385fce5cd5fb7757dc62734f662979df4be41126328ed67",
+    "is_active": true
+  },
+  {
+    "id": "computer-architecture-caches-medium-001",
+    "version": 1,
+    "skill": "Computer Architecture",
+    "skill_normalized": "computer architecture",
+    "secondary_skills": [],
+    "topic": "Caches",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "Why does a write-back cache generally achieve higher performance than a write-through cache?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Write-back stores data permanently across power loss"
+      },
+      {
+        "id": "b",
+        "text": "Write-back eliminates the need for cache coherence protocols"
+      },
+      {
+        "id": "c",
+        "text": "Write-back absorbs repeated writes to the same cache line and writes to lower memory only on eviction, reducing memory bandwidth"
+      },
+      {
+        "id": "d",
+        "text": "Write-back caches never experience cache misses"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Write-back marks modified lines dirty and defers updating lower levels until eviction, coalescing frequent writes to hot lines.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "28433e5465eebeba1be3464b6dac74114091f229d1bbfbd48e47d393bcf71fb0",
+    "is_active": true
+  },
+  {
+    "id": "computer-architecture-pipelining-medium-001",
+    "version": 1,
+    "skill": "Computer Architecture",
+    "skill_normalized": "computer architecture",
+    "secondary_skills": [],
+    "topic": "Pipelining",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does *forwarding* (bypassing) mitigate data hazards in a pipelined CPU?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It stalls the entire pipeline for 10 cycles after every ALU instruction"
+      },
+      {
+        "id": "b",
+        "text": "It routes a computed result directly from a later pipeline stage to the input of an earlier stage before register writeback completes"
+      },
+      {
+        "id": "c",
+        "text": "It moves instructions into the GPU automatically"
+      },
+      {
+        "id": "d",
+        "text": "It removes the register file from the CPU"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Bypassing paths send ALU outputs directly to dependent instructions in the next cycle, eliminating unnecessary stalls for read-after-write hazards.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8223ed5864adaf6a4696ba1543fed33779cc898987f500dcbce6767ed063e6ca",
+    "is_active": true
+  },
+  {
+    "id": "computer-architecture-isa-medium-001",
+    "version": 1,
+    "skill": "Computer Architecture",
+    "skill_normalized": "computer architecture",
+    "secondary_skills": [],
+    "topic": "ISA",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which characteristic typically distinguishes RISC architectures (e.g., ARM, RISC-V) from CISC architectures (e.g., x86)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CISC processors do not have registers"
+      },
+      {
+        "id": "b",
+        "text": "RISC processors can only run interpreted languages"
+      },
+      {
+        "id": "c",
+        "text": "RISC cannot support virtual memory"
+      },
+      {
+        "id": "d",
+        "text": "RISC uses load/store instructions separated from ALU operations and generally simpler, fixed-length encodings"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "RISC favors uniform instruction lengths and explicit load/store memory access, simplifying decoding and pipelining.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1350d623d35e2aa32d869f26defbb64dcca64864a1d32011f897ddfbdc6ab856",
+    "is_active": true
+  },
+  {
+    "id": "computer-architecture-multicore-hard-001",
+    "version": 1,
+    "skill": "Computer Architecture",
+    "skill_normalized": "computer architecture",
+    "secondary_skills": [],
+    "topic": "Multicore",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "What is *false sharing* in a multicore CPU with coherent L1 caches?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The OS scheduler pins two unrelated processes to different NUMA nodes"
+      },
+      {
+        "id": "b",
+        "text": "A thread executes a speculative branch that writes to read-only memory"
+      },
+      {
+        "id": "c",
+        "text": "Two threads read the exact same immutable constant"
+      },
+      {
+        "id": "d",
+        "text": "Two threads update different independent variables that happen to reside on the same cache line, causing excessive cache-line invalidations"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Cache coherence tracks ownership at cache-line granularity (commonly 64 bytes), so unrelated variables sharing a line ping-pong between cores.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e3ddae4ac401ddf0aab408ffd951a5ec1f47219263f0f54521e28173dd2dbee7",
+    "is_active": true
+  },
+  {
+    "id": "computer-architecture-branch-prediction-hard-001",
+    "version": 1,
+    "skill": "Computer Architecture",
+    "skill_normalized": "computer architecture",
+    "secondary_skills": [],
+    "topic": "Branch Prediction",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "Why does sorting a large integer array before running a conditional loop like `if (a[i] >= 128) sum += a[i];` dramatically speed up execution on modern CPUs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sorting reduces the array size by half"
+      },
+      {
+        "id": "b",
+        "text": "Sorted data turns random branch outcomes into long predictable runs, eliminating frequent branch misprediction pipeline flushes"
+      },
+      {
+        "id": "c",
+        "text": "Modern CPUs skip ALU operations on sorted arrays"
+      },
+      {
+        "id": "d",
+        "text": "Sorting moves the array directly into the TLB"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "On unsorted data, a 50/50 branch causes frequent mispredictions and costly pipeline flushes; sorted data yields nearly 100% branch prediction accuracy.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5ec34980ed52b679a3f3a5102f8ee1e381554ba403625bf9fe32e6fb171bb3e7",
+    "is_active": true
+  },
+  {
+    "id": "computer-architecture-memory-ordering-hard-001",
+    "version": 1,
+    "skill": "Computer Architecture",
+    "skill_normalized": "computer architecture",
+    "secondary_skills": [],
+    "topic": "Memory Ordering",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "On weakly ordered memory architectures (such as ARM), what do memory barrier (fence) instructions guarantee?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They disable hardware interrupts permanently"
+      },
+      {
+        "id": "b",
+        "text": "They flush the entire L3 cache to disk"
+      },
+      {
+        "id": "c",
+        "text": "They constrain hardware/compiler reordering of memory loads and stores across the fence so other cores observe updates in the intended order"
+      },
+      {
+        "id": "d",
+        "text": "They force every thread in the system to pause for a fixed timer interval"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Without fences or acquire/release atomics, CPUs may reorder memory operations for performance, breaking lock-free synchronization protocols.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b35dce099c88c66050baaa4fe794a467e1871792d4a0e91706c1967974f6aab3",
+    "is_active": true
+  },
+  {
+    "id": "computer-architecture-caches-hard-001",
+    "version": 1,
+    "skill": "Computer Architecture",
+    "skill_normalized": "computer architecture",
+    "secondary_skills": [],
+    "topic": "Caches",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a 64-byte cache line, 8-way set-associative 32 KiB L1 cache, what happens to the total number of sets compared to a direct-mapped 32 KiB cache with the same line size?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It drops to 1 set (fully associative)"
+      },
+      {
+        "id": "b",
+        "text": "It is multiplied by 8"
+      },
+      {
+        "id": "c",
+        "text": "It is divided by 8 (64 sets instead of 512)"
+      },
+      {
+        "id": "d",
+        "text": "It stays identical"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Total lines = 32768 / 64 = 512. Direct-mapped has 512 sets of 1 line; 8-way set-associative has 512 / 8 = 64 sets of 8 lines.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0d7c25cb107a7b8af72aae7d73c124116a33897b9d1130b2b9b5789d1d0b79cd",
+    "is_active": true
+  }
+]

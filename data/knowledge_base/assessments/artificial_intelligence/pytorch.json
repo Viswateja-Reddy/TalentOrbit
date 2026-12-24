@@ -1,0 +1,632 @@
+[
+  {
+    "id": "pytorch-autograd-easy-001",
+    "version": 1,
+    "skill": "PyTorch",
+    "skill_normalized": "pytorch",
+    "secondary_skills": [],
+    "topic": "Autograd",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Before calling `loss.backward()` in each training step, why do you call `optimizer.zero_grad()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "PyTorch accumulates gradients by default instead of overwriting `.grad` buffers"
+      },
+      {
+        "id": "b",
+        "text": "To reset model weights"
+      },
+      {
+        "id": "c",
+        "text": "To shuffle the DataLoader"
+      },
+      {
+        "id": "d",
+        "text": "To clear GPU cache"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Clearing gradients prevents leftover gradients from prior mini-batches polluting the step.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "55bff7d35cad55eea6ea468da275f0c21da8c48bf22c72a52b79013b1b28b0c9",
+    "is_active": true
+  },
+  {
+    "id": "pytorch-modes-medium-001",
+    "version": 1,
+    "skill": "PyTorch",
+    "skill_normalized": "pytorch",
+    "secondary_skills": [],
+    "topic": "Modes",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What changes when you call `model.eval()` in PyTorch?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It deletes gradients"
+      },
+      {
+        "id": "b",
+        "text": "It freezes weights permanently"
+      },
+      {
+        "id": "c",
+        "text": "It moves tensors to CPU"
+      },
+      {
+        "id": "d",
+        "text": "It sets layers like Dropout and BatchNorm to inference behavior (does NOT disable autograd by itself)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Pair model.eval() with torch.no_grad() for evaluation.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "58b89d3fd7c2b34bfffa62591b78ff0ae9b04ea65e3f45630a1af90f3b6dcb5f",
+    "is_active": true
+  },
+  {
+    "id": "pytorch-data-hard-001",
+    "version": 1,
+    "skill": "PyTorch",
+    "skill_normalized": "pytorch",
+    "secondary_skills": [],
+    "topic": "Data",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What advantage does `pin_memory=True` in a PyTorch `DataLoader` provide during GPU training?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It skips shuffling"
+      },
+      {
+        "id": "b",
+        "text": "It reduces model size"
+      },
+      {
+        "id": "c",
+        "text": "It places CPU batches in page-locked memory to enable faster asynchronous host-to-GPU transfers"
+      },
+      {
+        "id": "d",
+        "text": "It compresses images to JPEG"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Pinned memory avoids an extra staging copy during CUDA DMA transfers.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "24d41026435a9ec2a618a38ba8a31b242c5e96d82f03f1eae8979be73cfbc13e",
+    "is_active": true
+  },
+  {
+    "id": "pytorch-tensors-easy-002",
+    "version": 1,
+    "skill": "PyTorch",
+    "skill_normalized": "pytorch",
+    "secondary_skills": [],
+    "topic": "Tensors",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do you move a PyTorch tensor `x` to a CUDA GPU if available?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`x = x.to(device)` where `device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')`"
+      },
+      {
+        "id": "b",
+        "text": "`x.cuda_mode = True`"
+      },
+      {
+        "id": "c",
+        "text": "`torch.gpu(x)`"
+      },
+      {
+        "id": "d",
+        "text": "`x.compile('gpu')`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`.to(device)` returns a tensor on the target device cleanly across CPU, CUDA, and MPS.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5fb384a43e56cd971278a9fc3a3308d0a9027c1706b9b0ce480229be6509c832",
+    "is_active": true
+  },
+  {
+    "id": "pytorch-tensor-shape-easy-002",
+    "version": 1,
+    "skill": "PyTorch",
+    "skill_normalized": "pytorch",
+    "secondary_skills": [],
+    "topic": "Tensor Shape",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `x.shape` return for a batch of 32 RGB images of size 224x224 in standard PyTorch NCHW format?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`(32, 224, 224, 3)`"
+      },
+      {
+        "id": "b",
+        "text": "`torch.Size([32, 3, 224, 224])`"
+      },
+      {
+        "id": "c",
+        "text": "`(224, 224, 3, 32)`"
+      },
+      {
+        "id": "d",
+        "text": "`(3, 32, 224, 224)`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "PyTorch vision layers expect channels-first ordering: `(batch, channels, height, width)`.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "79ced677578f47bd96448a3bef2990dbbff503fb735daf787ca0237a3c59e768",
+    "is_active": true
+  },
+  {
+    "id": "pytorch-detach-easy-002",
+    "version": 1,
+    "skill": "PyTorch",
+    "skill_normalized": "pytorch",
+    "secondary_skills": [],
+    "topic": "Detach",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should you call `.item()` or `.detach().cpu().numpy()` when logging scalar training loss inside a loop?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To increase GPU utilization"
+      },
+      {
+        "id": "b",
+        "text": "To trigger backpropagation again"
+      },
+      {
+        "id": "c",
+        "text": "To avoid retaining the entire autograd computation graph in memory across iterations"
+      },
+      {
+        "id": "d",
+        "text": "To convert loss to FP16"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Appending raw tensors with `requires_grad=True` to a Python list leaks VRAM rapidly across epochs.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5d406af7d172f4a95520349451ad0f8ace7f1ea15fb4e70988139534d875bbfa",
+    "is_active": true
+  },
+  {
+    "id": "pytorch-state-dict-easy-002",
+    "version": 1,
+    "skill": "PyTorch",
+    "skill_normalized": "pytorch",
+    "secondary_skills": [],
+    "topic": "State Dict",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is saving `model.state_dict()` generally recommended over pickling the entire `model` object?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It automatically exports to ONNX"
+      },
+      {
+        "id": "b",
+        "text": "It deletes unused layers"
+      },
+      {
+        "id": "c",
+        "text": "It skips storing biases"
+      },
+      {
+        "id": "d",
+        "text": "It stores only learned parameters cleanly, decoupling checkpoints from fragile Python file/class refactoring paths"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Loading a `state_dict` into an instantiated model class is safer and more portable across code changes.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4853e2207c6cd920a3c22b4a505a2af6eda31652b3c3bd72a816d280c34577b0",
+    "is_active": true
+  },
+  {
+    "id": "pytorch-inference-mode-medium-002",
+    "version": 1,
+    "skill": "PyTorch",
+    "skill_normalized": "pytorch",
+    "secondary_skills": [],
+    "topic": "Inference Mode",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `torch.inference_mode()` improve upon `torch.no_grad()` during evaluation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables both autograd tracking and view-tracking/version-counter overhead, making inference faster and slightly leaner"
+      },
+      {
+        "id": "b",
+        "text": "It enables gradient clipping"
+      },
+      {
+        "id": "c",
+        "text": "It activates Dropout for uncertainty"
+      },
+      {
+        "id": "d",
+        "text": "It runs models automatically on CPU"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Use `torch.inference_mode()` when tensors created inside the block will never need gradient tracking later.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "982478eaad53ace66b7587fbe106caec2b810b3abd72db1a84bc359deeac0398",
+    "is_active": true
+  },
+  {
+    "id": "pytorch-view-vs-reshape-medium-002",
+    "version": 1,
+    "skill": "PyTorch",
+    "skill_normalized": "pytorch",
+    "secondary_skills": [],
+    "topic": "View vs Reshape",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When does `tensor.view(...)` raise a runtime error where `tensor.reshape(...)` succeeds?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When the tensor holds float32 values"
+      },
+      {
+        "id": "b",
+        "text": "When the tensor is non-contiguous in memory (e.g., after `.transpose()`), requiring `.contiguous()` or a copy"
+      },
+      {
+        "id": "c",
+        "text": "When the tensor lives on GPU"
+      },
+      {
+        "id": "d",
+        "text": "When the batch dimension is odd"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`view` requires contiguous memory strides without copying; `reshape` returns a view if possible or copies transparently otherwise.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8829b0f509bf823d54e2f764ec0e91a860150a280d4b028705358435afb2b5d9",
+    "is_active": true
+  },
+  {
+    "id": "pytorch-broadcast-bug-medium-002",
+    "version": 1,
+    "skill": "PyTorch",
+    "skill_normalized": "pytorch",
+    "secondary_skills": [],
+    "topic": "Broadcast Bug",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What silent shape bug often occurs in PyTorch when computing MSE loss between predictions of shape `(B, 1)` and targets of shape `(B,)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "PyTorch crashes with a syntax error"
+      },
+      {
+        "id": "b",
+        "text": "Targets are truncated to length 1"
+      },
+      {
+        "id": "c",
+        "text": "Broadcasting expands both to `(B, B)`, computing pairwise differences instead of element-wise errors"
+      },
+      {
+        "id": "d",
+        "text": "Loss becomes negative automatically"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Aligning target/prediction shapes explicitly (e.g., `.squeeze(-1)` or `.unsqueeze(-1)`) prevents silent broadcasting bugs.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f1308ac7eafb11370a61e791362ffa6c75ceecf651431bb4200f15f107037563",
+    "is_active": true
+  },
+  {
+    "id": "pytorch-amp-medium-002",
+    "version": 1,
+    "skill": "PyTorch",
+    "skill_normalized": "pytorch",
+    "secondary_skills": [],
+    "topic": "AMP",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `torch.amp.autocast('cuda', dtype=torch.bfloat16)` do inside a training forward pass?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Converts the entire Python runtime to 16-bit"
+      },
+      {
+        "id": "b",
+        "text": "Disables autograd for linear layers"
+      },
+      {
+        "id": "c",
+        "text": "Compresses DataLoader JPEG files"
+      },
+      {
+        "id": "d",
+        "text": "Automatically runs eligible ops like matmuls in BF16 while keeping numerically sensitive ops (like softmax/norm) in FP32"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Autocast speeds up training on modern tensor cores without manually casting every module.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f9135dcee3a76f631d27cddd7e4f4c963a7525d7c41dda865c058ac98c76757e",
+    "is_active": true
+  },
+  {
+    "id": "pytorch-in-place-autograd-hard-002",
+    "version": 1,
+    "skill": "PyTorch",
+    "skill_normalized": "pytorch",
+    "secondary_skills": [],
+    "topic": "In-Place Autograd",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can an in-place operation like `x += 1` or `relu_(x)` raise a RuntimeError during `loss.backward()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It overwrites tensor values or version counters needed to compute the exact derivative in the backward pass"
+      },
+      {
+        "id": "b",
+        "text": "PyTorch forbids addition on GPU"
+      },
+      {
+        "id": "c",
+        "text": "In-place ops require `torch.no_grad()` always"
+      },
+      {
+        "id": "d",
+        "text": "It changes the tensor dtype from float to int"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Out-of-place operations preserve intermediate tensors required by autograd gradient formulas.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c377c765b8e5478f6f241b5e3865efbe8ab6cf9d97a5d6abc30660852045e692",
+    "is_active": true
+  },
+  {
+    "id": "pytorch-ddp-vs-dataparallel-hard-002",
+    "version": 1,
+    "skill": "PyTorch",
+    "skill_normalized": "pytorch",
+    "secondary_skills": [],
+    "topic": "DDP vs DataParallel",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `DistributedDataParallel` (DDP) strongly preferred over legacy `nn.DataParallel` for multi-GPU training?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DataParallel requires Kubernetes"
+      },
+      {
+        "id": "b",
+        "text": "DDP spawns one process per GPU with overlapped NCCL all-reduce communication, avoiding Python GIL bottlenecks and unbalanced master-GPU memory"
+      },
+      {
+        "id": "c",
+        "text": "DataParallel cannot train CNNs"
+      },
+      {
+        "id": "d",
+        "text": "DDP eliminates gradient synchronization entirely"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "DDP scales near-linearly across GPUs and multi-node clusters whereas DataParallel bottlenecks on a single Python process.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a229e4f792fc7ff07f4d7e1e2d20bd9636a16677d991fc896b1d5b7af71e6b89",
+    "is_active": true
+  },
+  {
+    "id": "pytorch-torch-compile-hard-002",
+    "version": 1,
+    "skill": "PyTorch",
+    "skill_normalized": "pytorch",
+    "secondary_skills": [],
+    "topic": "Torch Compile",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `torch.compile(model)` do under the hood in PyTorch 2.x?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Translates Python code permanently into Java bytecode"
+      },
+      {
+        "id": "b",
+        "text": "Freezes all weights for inference only"
+      },
+      {
+        "id": "c",
+        "text": "Traces the model graph (TorchDynamo) and fuses operations into optimized kernels (TorchInductor/Triton) to cut Python and memory-bandwidth overhead"
+      },
+      {
+        "id": "d",
+        "text": "Deletes unused validation datasets"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Kernel fusion reduces HBM round-trips and speeds up both training and inference after an initial compilation warmup.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e58b7e09618672de93965fc19c9fcf9b4b0fd3e4dd8662a0d0dd053dc69ccd60",
+    "is_active": true
+  },
+  {
+    "id": "pytorch-gradient-accumulation-hard-002",
+    "version": 1,
+    "skill": "PyTorch",
+    "skill_normalized": "pytorch",
+    "secondary_skills": [],
+    "topic": "Gradient Accumulation",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When using gradient accumulation across `N` micro-batches before `optimizer.step()`, why must each micro-batch loss be divided by `N` before `.backward()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To prevent integer overflow in `zero_grad()`"
+      },
+      {
+        "id": "b",
+        "text": "To double the effective learning rate"
+      },
+      {
+        "id": "c",
+        "text": "To reset BatchNorm running stats"
+      },
+      {
+        "id": "d",
+        "text": "Because `.backward()` sums gradients across calls, so dividing keeps the accumulated gradient equal to the true mean gradient of the larger effective batch"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Without scaling by `1/N`, the effective gradient magnitude multiplies by `N`, destabilizing optimization.",
+    "career_roles": [
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "31dc88bcc1985f5a7f566000c1319819c41270eb43d18cb55f6e6edc98e63ff7",
+    "is_active": true
+  }
+]

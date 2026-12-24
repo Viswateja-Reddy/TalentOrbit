@@ -1,0 +1,647 @@
+[
+  {
+    "id": "jwt-structure-easy-001",
+    "version": 1,
+    "skill": "JWT",
+    "skill_normalized": "jwt",
+    "secondary_skills": [],
+    "topic": "Structure",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What are the three dot-separated segments of a standard signed JWT (JWS)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Method, Path, Body"
+      },
+      {
+        "id": "b",
+        "text": "Header, Payload, Signature"
+      },
+      {
+        "id": "c",
+        "text": "Key, Salt, Hash"
+      },
+      {
+        "id": "d",
+        "text": "User, Role, Password"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "A compact JWS consists of Base64URL-encoded Header, Payload (claims), and cryptographic Signature.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ece823df9b8d82102786306aec4c386dd82d8070b97e2cdab48727480e99bafc",
+    "is_active": true
+  },
+  {
+    "id": "jwt-security-medium-001",
+    "version": 1,
+    "skill": "JWT",
+    "skill_normalized": "jwt",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should you never store sensitive plaintext secrets (like passwords) inside a JWT payload?",
+    "options": [
+      {
+        "id": "a",
+        "text": "JWT payloads are Base64URL-encoded, not encrypted, so anyone with the token can decode them"
+      },
+      {
+        "id": "b",
+        "text": "JWT only holds integers"
+      },
+      {
+        "id": "c",
+        "text": "Browsers block decoded strings"
+      },
+      {
+        "id": "d",
+        "text": "JWT payloads expire too fast"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Standard signed JWTs provide integrity, not confidentiality; JWE is required for encryption.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "41c68a50f043e57f5f38455a51f8b0412d88e01bfc7810589aa13037ec8b3304",
+    "is_active": true
+  },
+  {
+    "id": "jwt-rotation-hard-001",
+    "version": 1,
+    "skill": "JWT",
+    "skill_normalized": "jwt",
+    "secondary_skills": [],
+    "topic": "Rotation",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do short-lived access tokens pair with rotated refresh tokens stored server-side?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To avoid HTTPS"
+      },
+      {
+        "id": "b",
+        "text": "To make tokens human-readable"
+      },
+      {
+        "id": "c",
+        "text": "To reduce database size"
+      },
+      {
+        "id": "d",
+        "text": "To limit exposure of stolen access tokens while enabling revocation and reuse detection on refresh tokens"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Short access TTLs bound blast radius, and server-side refresh rotation allows immediate session revocation.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "8c7fc9d6cc512ff06616fa9017fcc3850e8aac0e7723c992dc3a70fdfa621373",
+    "is_active": true
+  },
+  {
+    "id": "jwt-encoding-easy-001",
+    "version": 1,
+    "skill": "JWT",
+    "skill_normalized": "jwt",
+    "secondary_skills": [],
+    "topic": "Encoding",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which encoding is used for the header and payload segments of a standard JWT?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hexadecimal"
+      },
+      {
+        "id": "b",
+        "text": "AES-256"
+      },
+      {
+        "id": "c",
+        "text": "SHA-256"
+      },
+      {
+        "id": "d",
+        "text": "Base64URL"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Base64URL encoding is URL-safe and easily reversible—it provides NO confidentiality.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a1a24a271b6654a198f2af59663cb8fdbbe368478b607b1f54d4a2bac89a2eb1",
+    "is_active": true
+  },
+  {
+    "id": "jwt-claims-easy-001",
+    "version": 1,
+    "skill": "JWT",
+    "skill_normalized": "jwt",
+    "secondary_skills": [],
+    "topic": "Claims",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which standard JWT registered claim specifies the expiration timestamp after which the token must be rejected?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`sub`"
+      },
+      {
+        "id": "b",
+        "text": "`iat`"
+      },
+      {
+        "id": "c",
+        "text": "`exp`"
+      },
+      {
+        "id": "d",
+        "text": "`aud`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`exp` is a NumericDate (Unix epoch seconds); `iat` is issued-at, `sub` is subject, and `aud` is intended audience.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9dfa729044a485f6c88a5f2dd961b94ce0d09eeb45b444b1f3472b6c61f60d15",
+    "is_active": true
+  },
+  {
+    "id": "jwt-claims-easy-002",
+    "version": 1,
+    "skill": "JWT",
+    "skill_normalized": "jwt",
+    "secondary_skills": [],
+    "topic": "Claims",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which standard JWT claim typically identifies the user or principal to whom the token was issued?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`sub` (subject)"
+      },
+      {
+        "id": "b",
+        "text": "`nbf` (not before)"
+      },
+      {
+        "id": "c",
+        "text": "`jti` (JWT ID)"
+      },
+      {
+        "id": "d",
+        "text": "`iss` (issuer)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`sub` identifies the subject (usually a user ID), while `iss` identifies the authorization server that minted the token.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "45e5629d57d8b12541628b7b4bc5cd697f99120a3af4771d5df28926b3b70466",
+    "is_active": true
+  },
+  {
+    "id": "jwt-transport-easy-001",
+    "version": 1,
+    "skill": "JWT",
+    "skill_normalized": "jwt",
+    "secondary_skills": [],
+    "topic": "Transport",
+    "difficulty": "easy",
+    "category": "practical",
+    "question_type": "single_choice",
+    "question": "In which HTTP request header is a JWT access token most commonly sent to a REST API?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`X-JWT-Secret: <token>`"
+      },
+      {
+        "id": "b",
+        "text": "`Host: <token>`"
+      },
+      {
+        "id": "c",
+        "text": "`Authorization: Bearer <token>`"
+      },
+      {
+        "id": "d",
+        "text": "`Content-Type: application/jwt`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "The RFC 6750 Bearer scheme places the token in the `Authorization` header.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e1fe6b1ff4edaeeca17b0bb08bdc723dd5f1fed87e9bc9570207b54f26aa6029",
+    "is_active": true
+  },
+  {
+    "id": "jwt-signing-medium-001",
+    "version": 1,
+    "skill": "JWT",
+    "skill_normalized": "jwt",
+    "secondary_skills": [],
+    "topic": "Signing",
+    "difficulty": "medium",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "How does asymmetric JWT signing (`RS256`/`ES256`) differ from symmetric signing (`HS256`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "With `RS256`/`ES256`, only the auth server holds the private signing key while API services verify using a public key; `HS256` requires sharing the same secret key with every verifier"
+      },
+      {
+        "id": "b",
+        "text": "`HS256` encrypts the payload while `RS256` does not"
+      },
+      {
+        "id": "c",
+        "text": "`RS256` tokens never expire"
+      },
+      {
+        "id": "d",
+        "text": "`HS256` cannot include custom claims"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Asymmetric signing follows least privilege in microservices so a compromised resource server cannot mint valid tokens.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "03806aa8794d5be695d8efa684bc76d50f8a53d52dff1df6e17609ada32da90a",
+    "is_active": true
+  },
+  {
+    "id": "jwt-claims-medium-001",
+    "version": 1,
+    "skill": "JWT",
+    "skill_normalized": "jwt",
+    "secondary_skills": [],
+    "topic": "Claims",
+    "difficulty": "medium",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "Why must a resource server validate the `aud` (audience) and `iss` (issuer) claims—not just the signature and `exp`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To prevent accepting a legitimately signed token issued for a *different* API or tenant (token confusion/replay across services)"
+      },
+      {
+        "id": "b",
+        "text": "To reduce network latency by 50%"
+      },
+      {
+        "id": "c",
+        "text": "Because `exp` is ignored when `aud` is absent"
+      },
+      {
+        "id": "d",
+        "text": "Because signatures only verify the header, not the payload"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Verifying `iss` and `aud` ensures the token was minted by a trusted issuer specifically for your service.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c323eb1381f6dbbd558dff2a91e77bf6e7444a4f893276181fce1c5d11c518e2",
+    "is_active": true
+  },
+  {
+    "id": "jwt-storage-medium-001",
+    "version": 1,
+    "skill": "JWT",
+    "skill_normalized": "jwt",
+    "secondary_skills": [],
+    "topic": "Storage",
+    "difficulty": "medium",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "What is the main security trade-off between storing a JWT in `localStorage` versus an `HttpOnly; Secure; SameSite` cookie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`localStorage` is encrypted automatically by the browser"
+      },
+      {
+        "id": "b",
+        "text": "`localStorage` is readable by any JavaScript (vulnerable to XSS exfiltration); `HttpOnly` cookies block JS access but require CSRF protection (mitigated with `SameSite` and/or CSRF tokens)"
+      },
+      {
+        "id": "c",
+        "text": "Cookies cannot be sent over HTTPS"
+      },
+      {
+        "id": "d",
+        "text": "Both are immune to XSS"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "For browser web apps, `HttpOnly` cookies with `SameSite=Lax`/`Strict` are generally favored over `localStorage` for sensitive tokens.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "329abf546d3888439af73661ed3b26d41180f387abe7f5ac270fec5af90beeb8",
+    "is_active": true
+  },
+  {
+    "id": "jwt-revocation-medium-001",
+    "version": 1,
+    "skill": "JWT",
+    "skill_normalized": "jwt",
+    "secondary_skills": [],
+    "topic": "Revocation",
+    "difficulty": "medium",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "What fundamental challenge do stateless JWT access tokens present when a user logs out or their account is compromised?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stateless JWTs automatically expire whenever the browser tab closes"
+      },
+      {
+        "id": "b",
+        "text": "A valid signed JWT remains accepted until its `exp` passes unless you add short TTLs, a revocation/denylist, or token version checks"
+      },
+      {
+        "id": "c",
+        "text": "Servers can delete a JWT directly from a user's disk remotely"
+      },
+      {
+        "id": "d",
+        "text": "JWTs cannot be used after logout even without server state"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Keeping access tokens short-lived (e.g., 5–15 minutes) minimizes the revocation window.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5cb8d47abc1d9a6f842b289def472a2320c3642247e8532eb0896d90f18127e5",
+    "is_active": true
+  },
+  {
+    "id": "jwt-security-hard-001",
+    "version": 1,
+    "skill": "JWT",
+    "skill_normalized": "jwt",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "What is the classic JWT `'alg': 'none'` vulnerability, and how do modern verification libraries defend against it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is prevented by Base64-encoding the token twice"
+      },
+      {
+        "id": "b",
+        "text": "It occurs only with tokens longer than 4 KB"
+      },
+      {
+        "id": "c",
+        "text": "It happens when the token payload is empty"
+      },
+      {
+        "id": "d",
+        "text": "An attacker strips the signature and sets header `alg` to `none`; libraries must explicitly allowlist expected signing algorithms (e.g., `algorithms=['RS256']`) and never trust the token's own `alg` header blindly"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "The same allowlist rule also blocks `RS256` -> `HS256` key-confusion attacks where an attacker signs with the server's public key as an HMAC secret.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fcf2605a8ff938ca91f53e1f677816c9df5e13310eeddcea5d69ba8a6157d75f",
+    "is_active": true
+  },
+  {
+    "id": "jwt-key-rotation-hard-001",
+    "version": 1,
+    "skill": "JWT",
+    "skill_normalized": "jwt",
+    "secondary_skills": [],
+    "topic": "Key Rotation",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "How do the JWT header `kid` (Key ID) claim and a `JWKS` (`/.well-known/jwks.json`) endpoint enable zero-downtime key rotation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`kid` encrypts the payload with the user's password"
+      },
+      {
+        "id": "b",
+        "text": "`JWKS` stores every user's plaintext refresh token"
+      },
+      {
+        "id": "c",
+        "text": "`kid` forces every client to log out immediately"
+      },
+      {
+        "id": "d",
+        "text": "The auth server publishes both old and new public keys in JWKS; verifiers look up the exact key matching `kid` so tokens signed with the old key remain valid during overlap"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Verifiers cache the JWKS and refresh when encountering an unknown `kid`, rotating signing keys seamlessly.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "153f44eed0316a7ff0f0a4cf1247a3b7c45ea3329500b90b66ba3cebfd82545b",
+    "is_active": true
+  },
+  {
+    "id": "jwt-jws-vs-jwe-hard-001",
+    "version": 1,
+    "skill": "JWT",
+    "skill_normalized": "jwt",
+    "secondary_skills": [],
+    "topic": "JWS vs JWE",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When should you use JWE (JSON Web Encryption) instead of a standard JWS (JSON Web Signature)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Whenever you want smaller URL-safe tokens"
+      },
+      {
+        "id": "b",
+        "text": "When the token payload itself must remain confidential and unreadable by the client or intermediaries"
+      },
+      {
+        "id": "c",
+        "text": "To replace TLS on HTTP connections"
+      },
+      {
+        "id": "d",
+        "text": "When you only need tamper resistance on public claims"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "JWS provides integrity/authenticity only (Base64URL-readable); JWE encrypts the payload for confidentiality.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b8a31b7165d586a57b2c81b081c19eeeddac23ea6ef0a5d9fb0d8fec1fbf77a7",
+    "is_active": true
+  },
+  {
+    "id": "jwt-refresh-security-hard-001",
+    "version": 1,
+    "skill": "JWT",
+    "skill_normalized": "jwt",
+    "secondary_skills": [],
+    "topic": "Refresh Security",
+    "difficulty": "hard",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "In refresh-token rotation, what should the authorization server do if it detects an *already-used (rotated)* refresh token being replayed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Issue a new 10-year access token automatically"
+      },
+      {
+        "id": "b",
+        "text": "Ignore the request and leave all existing sessions active"
+      },
+      {
+        "id": "c",
+        "text": "Assume potential token theft and revoke the entire refresh-token family, forcing re-authentication"
+      },
+      {
+        "id": "d",
+        "text": "Log out every user in the entire database"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Reuse detection limits the blast radius of a stolen refresh token even if the attacker used it first.",
+    "career_roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a726db290fcaa537c8a02a96f1df94f3b247877c9bfa1aa9fffb2768a9d6de35",
+    "is_active": true
+  }
+]

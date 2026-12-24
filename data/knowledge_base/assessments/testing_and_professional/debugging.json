@@ -1,0 +1,632 @@
+[
+  {
+    "id": "debugging-method-easy-001",
+    "version": 1,
+    "skill": "Debugging",
+    "skill_normalized": "debugging",
+    "secondary_skills": [],
+    "topic": "Method",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the most effective first step when investigating a reported software bug?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Delete failing tests"
+      },
+      {
+        "id": "b",
+        "text": "Add random try/except blocks"
+      },
+      {
+        "id": "c",
+        "text": "Rewrite the entire application"
+      },
+      {
+        "id": "d",
+        "text": "Reproduce the issue reliably and observe actual vs expected behavior and error evidence"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Reproducibility turns guesswork into systematic root-cause analysis.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "02c77b3c44f28a843f94411cd1e59f40e5fc4a84b3bd5c7999b92b098934cd43",
+    "is_active": true
+  },
+  {
+    "id": "debugging-isolation-medium-001",
+    "version": 1,
+    "skill": "Debugging",
+    "skill_normalized": "debugging",
+    "secondary_skills": [],
+    "topic": "Isolation",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does *binary search debugging* (e.g., `git bisect`) save time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It skips testing"
+      },
+      {
+        "id": "b",
+        "text": "It halves the commit/search space at each step to pinpoint the exact regression in O(log n) steps"
+      },
+      {
+        "id": "c",
+        "text": "It converts code to binary"
+      },
+      {
+        "id": "d",
+        "text": "It removes logs"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Bisection rapidly isolates regressions across long commit histories.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "c0dc4709b01bc48e1e4a26cfd3ec05090337b97dcc81b37135ed3fc1b7c8b32e",
+    "is_active": true
+  },
+  {
+    "id": "debugging-production-hard-001",
+    "version": 1,
+    "skill": "Debugging",
+    "skill_normalized": "debugging",
+    "secondary_skills": [],
+    "topic": "Production",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is silently swallowing exceptions (`except Exception: pass`) dangerous in debugging and reliability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It hides root causes and lets corrupted state propagate far from the original failure site"
+      },
+      {
+        "id": "b",
+        "text": "Python bans pass"
+      },
+      {
+        "id": "c",
+        "text": "It increases memory"
+      },
+      {
+        "id": "d",
+        "text": "It slows HTTP"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Fail explicitly or handle specific known exceptions with meaningful logging.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "3777417804df59299897a01c73b84d7439dcc4185ece81b9d98aff1a8b6818e0",
+    "is_active": true
+  },
+  {
+    "id": "debugging-minimal-repro-easy-002",
+    "version": 1,
+    "skill": "Debugging",
+    "skill_normalized": "debugging",
+    "secondary_skills": [],
+    "topic": "Minimal Repro",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "After confirming a bug exists, why is creating a *minimal reproducible example* (MRE) so valuable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It strips away unrelated code so the root cause becomes obvious and doubles as a regression test later"
+      },
+      {
+        "id": "b",
+        "text": "It makes the bug slower to reproduce"
+      },
+      {
+        "id": "c",
+        "text": "It deletes git history"
+      },
+      {
+        "id": "d",
+        "text": "It automatically fixes production memory leaks"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Smaller inputs and isolated code paths drastically narrow the search space.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "951d298c4aa006390c7c99a548eeefb4548786f44e4584fe6f1c700d76cee373",
+    "is_active": true
+  },
+  {
+    "id": "debugging-stack-traces-easy-002",
+    "version": 1,
+    "skill": "Debugging",
+    "skill_normalized": "debugging",
+    "secondary_skills": [],
+    "topic": "Stack Traces",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When reading a Python or Java stack trace, where should you usually look first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only at the very first line of the HTTP access log"
+      },
+      {
+        "id": "b",
+        "text": "At the exception type/message and the innermost frame belonging to *your* application code"
+      },
+      {
+        "id": "c",
+        "text": "At the last installed library version"
+      },
+      {
+        "id": "d",
+        "text": "Skip straight to restarting the server"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Innermost app frames show the exact call path and invalid state that triggered the failure.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ca09d5a695deab1a2f05528189b36cb0165b61780da747b2f09e1bb24abbcec9",
+    "is_active": true
+  },
+  {
+    "id": "debugging-rubber-ducking-easy-002",
+    "version": 1,
+    "skill": "Debugging",
+    "skill_normalized": "debugging",
+    "secondary_skills": [],
+    "topic": "Rubber Ducking",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does explaining broken code line-by-line out loud (rubber-duck debugging) frequently reveal the bug?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It speeds up CPU caching"
+      },
+      {
+        "id": "b",
+        "text": "It rewrites compiler optimizations"
+      },
+      {
+        "id": "c",
+        "text": "Articulating what code *should* do forces you to catch mismatches against what it *actually* does"
+      },
+      {
+        "id": "d",
+        "text": "It clears browser cookies"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Verbalizing assumptions breaks mental blind spots quickly.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dc6924f9be3b4cb1a62a1498d48735731408f5ad26d4c08024973727d7fae142",
+    "is_active": true
+  },
+  {
+    "id": "debugging-one-change-at-a-time-easy-002",
+    "version": 1,
+    "skill": "Debugging",
+    "skill_normalized": "debugging",
+    "secondary_skills": [],
+    "topic": "One Change at a Time",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is changing three unrelated lines simultaneously while debugging a bad habit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Git forbids multi-line commits"
+      },
+      {
+        "id": "b",
+        "text": "Compilers ignore the third change"
+      },
+      {
+        "id": "c",
+        "text": "It increases RAM usage"
+      },
+      {
+        "id": "d",
+        "text": "You cannot tell which change fixed (or masked) the bug and risk introducing new defects"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Controlled single-variable experiments isolate causality reliably.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c0e1631f9fd03dd3122aa62ef595d476504a26ed0a6e1b2b8c0dc1e437db76b6",
+    "is_active": true
+  },
+  {
+    "id": "debugging-observability-medium-002",
+    "version": 1,
+    "skill": "Debugging",
+    "skill_normalized": "debugging",
+    "secondary_skills": [],
+    "topic": "Observability",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does attaching a unique `request_id` (correlation ID) across API, service, and database logs solve when debugging distributed requests?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It lets you trace every log line belonging to a single failing user request across services cleanly"
+      },
+      {
+        "id": "b",
+        "text": "It encrypts passwords automatically"
+      },
+      {
+        "id": "c",
+        "text": "It reduces database disk usage by 80%"
+      },
+      {
+        "id": "d",
+        "text": "It eliminates the need for metrics"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Without correlation IDs, high-traffic interleaved logs make tracing one error nearly impossible.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "468a7035d40ca78a03cf2552f1e0d3b094c5ba4762e9014c58c329fc773cd25d",
+    "is_active": true
+  },
+  {
+    "id": "debugging-heisenbugs-medium-002",
+    "version": 1,
+    "skill": "Debugging",
+    "skill_normalized": "debugging",
+    "secondary_skills": [],
+    "topic": "Heisenbugs",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What characterizes a *Heisenbug* (such as a race condition) that vanishes when you attach a debugger or add print statements?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A typo in a CSS color"
+      },
+      {
+        "id": "b",
+        "text": "Timing-sensitive concurrency or uninitialized state bugs whose execution order changes under observation overhead"
+      },
+      {
+        "id": "c",
+        "text": "A syntax error on line 1"
+      },
+      {
+        "id": "d",
+        "text": "A missing semicolon"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Structured trace logging, thread sanitizers, and stress tests reproduce timing bugs without altering execution pacing.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f51885381999119e163151cfe006fc7f87cc2df1b0ef510ca7e94a0c688b70d7",
+    "is_active": true
+  },
+  {
+    "id": "debugging-memory-leaks-medium-002",
+    "version": 1,
+    "skill": "Debugging",
+    "skill_normalized": "debugging",
+    "secondary_skills": [],
+    "topic": "Memory Leaks",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "A backend service's RAM grows steadily over 24 hours until OOM-killed. What debugging tool is most effective?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increasing retry timeouts"
+      },
+      {
+        "id": "b",
+        "text": "Adding `try/except: pass`"
+      },
+      {
+        "id": "c",
+        "text": "Heap snapshots/profiling compared over time to see which object types or caches accumulate without release"
+      },
+      {
+        "id": "d",
+        "text": "Clearing DNS cache"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Diffing heap allocations pinpoints growing references (global dicts, unclosed listeners, unbounded caches).",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ffa136e3e6b96c869cc9de40fbe9650cd2dfc5f1b08b897a244de51d6d3f7cdd",
+    "is_active": true
+  },
+  {
+    "id": "debugging-assert-assumptions-medium-002",
+    "version": 1,
+    "skill": "Debugging",
+    "skill_normalized": "debugging",
+    "secondary_skills": [],
+    "topic": "Assert Assumptions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When you're sure a bug 'cannot happen', what should you verify first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assume the hardware CPU is broken"
+      },
+      {
+        "id": "b",
+        "text": "Rewrite the entire module from scratch"
+      },
+      {
+        "id": "c",
+        "text": "Stop investigating until Friday"
+      },
+      {
+        "id": "d",
+        "text": "Inspect the *actual* runtime values, environment config, deployed commit SHA, and input assumptions directly"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Bugs live in the gap between our mental model and reality — verify basic assumptions with evidence.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d425bfd03d89f656a8b1bd904d124023dcb72dd1f6173915bd497aa2352b7e28",
+    "is_active": true
+  },
+  {
+    "id": "debugging-flaky-tests-hard-002",
+    "version": 1,
+    "skill": "Debugging",
+    "skill_normalized": "debugging",
+    "secondary_skills": [],
+    "topic": "Flaky Tests",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "A test passes locally 100% of the time yet fails intermittently in CI. Which root cause is most common?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hidden shared state, execution-order dependency, wall-clock timing assumptions, unmocked network calls, or timezone differences"
+      },
+      {
+        "id": "b",
+        "text": "CI monitors have lower resolution"
+      },
+      {
+        "id": "c",
+        "text": "Git branches randomly drop assertions"
+      },
+      {
+        "id": "d",
+        "text": "CI uses different font rendering"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Running the test under randomized order, parallel workers, and fixed clocks exposes non-determinism quickly.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6ade96fce9c43d3c029fd42f2945ec5969b0fa9dbf499f0303ff3e4162a85f8f",
+    "is_active": true
+  },
+  {
+    "id": "debugging-core-dumps-crash-hard-002",
+    "version": 1,
+    "skill": "Debugging",
+    "skill_normalized": "debugging",
+    "secondary_skills": [],
+    "topic": "Core Dumps / Crash",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should production services run with graceful shutdown handlers and structured crash reporting rather than killing processes blindly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To increase startup latency"
+      },
+      {
+        "id": "b",
+        "text": "In-flight requests, flushed logs, and exception context capture preserve the exact forensic state needed to diagnose rare crashes"
+      },
+      {
+        "id": "c",
+        "text": "To disable health checks"
+      },
+      {
+        "id": "d",
+        "text": "To prevent version upgrades"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Missing crash context turns one-hour investigations into week-long mysteries.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "24761f460412020eaac22e46d446b5cbdbbf0d322fc54ab4654dffebd7bb163b",
+    "is_active": true
+  },
+  {
+    "id": "debugging-n-1-profiling-hard-002",
+    "version": 1,
+    "skill": "Debugging",
+    "skill_normalized": "debugging",
+    "secondary_skills": [],
+    "topic": "N+1 Profiling",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "An API endpoint is fast in local tests (10 rows) but takes 8 seconds in production (5,000 rows). What should you inspect immediately?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Variable naming conventions"
+      },
+      {
+        "id": "b",
+        "text": "Color theme of the frontend"
+      },
+      {
+        "id": "c",
+        "text": "SQL query count/plans and latency traces for N+1 queries or missing database indexes"
+      },
+      {
+        "id": "d",
+        "text": "Docker image compression ratio"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Small dev fixtures hide quadratic loops, N+1 ORM queries, and full table scans completely.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9fb2b898efcde1d9755ca0ea6200527a9f456d2d8307ca7a90f787d713f04386",
+    "is_active": true
+  },
+  {
+    "id": "debugging-regression-guard-hard-002",
+    "version": 1,
+    "skill": "Debugging",
+    "skill_normalized": "debugging",
+    "secondary_skills": [],
+    "topic": "Regression Guard",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "After finding and fixing a subtle production bug, what final engineering step closes the loop completely?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Close the ticket immediately without tests"
+      },
+      {
+        "id": "b",
+        "text": "Delete the old error logs"
+      },
+      {
+        "id": "c",
+        "text": "Leave a TODO comment for next year"
+      },
+      {
+        "id": "d",
+        "text": "Add an automated regression test reproducing the exact failure condition and verify it fails *before* the fix and passes *after*"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Proving the test catches the original defect guarantees it stays fixed permanently.",
+    "career_roles": [
+      "Software Development Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "082c3ff1e0e00271c4c11242457ee8a6801a36fe729c19388836f3202627550d",
+    "is_active": true
+  }
+]

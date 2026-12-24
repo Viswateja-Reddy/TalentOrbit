@@ -1,0 +1,662 @@
+[
+  {
+    "id": "linux-permissions-easy-001",
+    "version": 1,
+    "skill": "Linux",
+    "skill_normalized": "linux",
+    "secondary_skills": [],
+    "topic": "Permissions",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Linux `chmod 755 script.sh`, what permissions does the owner receive?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Execute only"
+      },
+      {
+        "id": "b",
+        "text": "No permissions"
+      },
+      {
+        "id": "c",
+        "text": "Read only"
+      },
+      {
+        "id": "d",
+        "text": "Read, write, and execute (rwx)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "7 = 4 (read) + 2 (write) + 1 (execute).",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "042ed25322c480dd2557261a8625fc1f65b0104f7281fdda7ed12dc898cb72ee",
+    "is_active": true
+  },
+  {
+    "id": "linux-processes-medium-001",
+    "version": 1,
+    "skill": "Linux",
+    "skill_normalized": "linux",
+    "secondary_skills": [],
+    "topic": "Processes",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between sending `SIGTERM` (15) and `SIGKILL` (9) to a Linux process?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They are identical"
+      },
+      {
+        "id": "b",
+        "text": "SIGTERM lets the process catch the signal and shut down gracefully; SIGKILL terminates immediately without cleanup"
+      },
+      {
+        "id": "c",
+        "text": "SIGKILL is gentler"
+      },
+      {
+        "id": "d",
+        "text": "SIGTERM cannot stop loops"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Always prefer SIGTERM first so files and DB connections flush cleanly.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "d48bb9563f8d68d1fc6b1dcf6ea35a4f5a0b1cb92a97381ea0264739bad69876",
+    "is_active": true
+  },
+  {
+    "id": "linux-filesystem-hard-001",
+    "version": 1,
+    "skill": "Linux",
+    "skill_normalized": "linux",
+    "secondary_skills": [],
+    "topic": "Filesystem",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can a Linux server report 'No space left on device' even when `df -h` shows free gigabytes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Exhausted inodes (too many tiny files) or unlinked files still held open by running processes"
+      },
+      {
+        "id": "b",
+        "text": "Too much RAM"
+      },
+      {
+        "id": "c",
+        "text": "Expired SSH key"
+      },
+      {
+        "id": "d",
+        "text": "CPU throttling"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Check both `df -i` (inodes) and `lsof +L1` (deleted open files).",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "98a237dd58742390ac49395f02071806f9834eff8f25f56848d8d9c79c1a01d9",
+    "is_active": true
+  },
+  {
+    "id": "linux-files-easy-002",
+    "version": 1,
+    "skill": "Linux",
+    "skill_normalized": "linux",
+    "secondary_skills": [],
+    "topic": "Files",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which Linux command searches recursively for a text pattern inside files?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ls -la"
+      },
+      {
+        "id": "b",
+        "text": "df -h"
+      },
+      {
+        "id": "c",
+        "text": "grep -r"
+      },
+      {
+        "id": "d",
+        "text": "chmod -R"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`grep -r` searches directories recursively for lines matching a pattern or regular expression.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a67b7b5f7cbcb5d03ac514cf30434c812aefb7502bca5fc6537b118f45ae5176",
+    "is_active": true
+  },
+  {
+    "id": "linux-processes-easy-003",
+    "version": 1,
+    "skill": "Linux",
+    "skill_normalized": "linux",
+    "secondary_skills": [],
+    "topic": "Processes",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which command displays a real-time dynamic view of running processes, CPU usage, and memory consumption?",
+    "options": [
+      {
+        "id": "a",
+        "text": "uname -r"
+      },
+      {
+        "id": "b",
+        "text": "top (or htop)"
+      },
+      {
+        "id": "c",
+        "text": "tar -tzf"
+      },
+      {
+        "id": "d",
+        "text": "pwd"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`top` (and `htop`) continuously refresh live process and system utilization statistics.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b1670af2c64db709b22cf72e7db1fd310d613aec431938a96262cfcae2f2c567",
+    "is_active": true
+  },
+  {
+    "id": "linux-shell-easy-004",
+    "version": 1,
+    "skill": "Linux",
+    "skill_normalized": "linux",
+    "secondary_skills": [],
+    "topic": "Shell",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "In Bash, what does the pipe operator `|` do between two commands (`cmd1 | cmd2`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Writes stdout of `cmd1` to a hidden file named `cmd2`"
+      },
+      {
+        "id": "b",
+        "text": "Executes both commands simultaneously with no data flow"
+      },
+      {
+        "id": "c",
+        "text": "Runs `cmd2` only if `cmd1` fails"
+      },
+      {
+        "id": "d",
+        "text": "Sends the standard output (stdout) of `cmd1` directly into the standard input (stdin) of `cmd2`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Pipes chain small single-purpose UNIX utilities together by connecting stdout to stdin.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "eb76187f6a8b0e7fc4a6149a0c3133f1ae5e1ebeedbb5e9f7cedd28b0e26c25d",
+    "is_active": true
+  },
+  {
+    "id": "linux-services-easy-005",
+    "version": 1,
+    "skill": "Linux",
+    "skill_normalized": "linux",
+    "secondary_skills": [],
+    "topic": "Services",
+    "difficulty": "easy",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "On modern systemd-based Linux distributions, which command checks the status of the `nginx` service?",
+    "options": [
+      {
+        "id": "a",
+        "text": "crontab -l nginx"
+      },
+      {
+        "id": "b",
+        "text": "mount nginx"
+      },
+      {
+        "id": "c",
+        "text": "systemctl status nginx"
+      },
+      {
+        "id": "d",
+        "text": "ip addr nginx"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`systemctl status <unit>` reports whether a service is active, its PID, and recent journal log lines.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "38122adeeb2609e5fc8c11919dc892458b3aa38b7c7bfda1914a910fc412c9ec",
+    "is_active": true
+  },
+  {
+    "id": "linux-networking-medium-002",
+    "version": 1,
+    "skill": "Linux",
+    "skill_normalized": "linux",
+    "secondary_skills": [],
+    "topic": "Networking",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which modern Linux command replaces deprecated `netstat` to inspect listening TCP/UDP sockets and owning processes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ss -tulpn"
+      },
+      {
+        "id": "b",
+        "text": "fdisk -l"
+      },
+      {
+        "id": "c",
+        "text": "dmesg -T"
+      },
+      {
+        "id": "d",
+        "text": "lsblk -f"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`ss` reads socket statistics directly from kernel netlink interfaces faster and more reliably than `netstat`.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "440794839a17bd7b7c65ce4d7c85b50a9d0e9e30300df704d7373bc9bd5a2358",
+    "is_active": true
+  },
+  {
+    "id": "linux-links-medium-003",
+    "version": 1,
+    "skill": "Linux",
+    "skill_normalized": "linux",
+    "secondary_skills": [],
+    "topic": "Links",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between a *hard link* and a *symbolic (soft) link* in Linux?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A hard link points directly to the same inode; a symlink is a separate file containing the target path and can break if the target moves"
+      },
+      {
+        "id": "b",
+        "text": "Hard links can span across different mounted filesystems"
+      },
+      {
+        "id": "c",
+        "text": "A symlink shares the exact same inode number as its target"
+      },
+      {
+        "id": "d",
+        "text": "Deleting the original filename always deletes data referenced by remaining hard links"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "File data is freed only when the inode's link count and open file descriptors reach zero; symlinks simply reference a path string.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "15398de05bc159579802f89176971d018fe08ffe5ad8ab5a829fde0372cd7c40",
+    "is_active": true
+  },
+  {
+    "id": "linux-users-medium-004",
+    "version": 1,
+    "skill": "Linux",
+    "skill_normalized": "linux",
+    "secondary_skills": [],
+    "topic": "Users",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should administrators use `sudo` instead of logging in directly as `root` for routine server work?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`sudo` bypasses SSH authentication"
+      },
+      {
+        "id": "b",
+        "text": "`root` cannot edit files inside `/etc`"
+      },
+      {
+        "id": "c",
+        "text": "`sudo` disables all file permission checks permanently"
+      },
+      {
+        "id": "d",
+        "text": "`sudo` provides granular least-privilege command access, per-user audit trails, and reduces accidental system-wide mistakes"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`sudo` logs which user executed each privileged command and limits privilege scope.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "24f18bdfdad89c752598479ffae63d2da86842d475550b89b21009fa7d7c812e",
+    "is_active": true
+  },
+  {
+    "id": "linux-logging-medium-005",
+    "version": 1,
+    "skill": "Linux",
+    "skill_normalized": "linux",
+    "secondary_skills": [],
+    "topic": "Logging",
+    "difficulty": "medium",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Which command queries systemd journal logs for the `docker` service since the last boot?",
+    "options": [
+      {
+        "id": "a",
+        "text": "free -m"
+      },
+      {
+        "id": "b",
+        "text": "cat /etc/fstab"
+      },
+      {
+        "id": "c",
+        "text": "journalctl -u docker -b"
+      },
+      {
+        "id": "d",
+        "text": "lscpu"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`journalctl -u <unit> -b` filters structured systemd logs for a specific service during the current boot session.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "28f777ed8e5ab67a41fc0b1051ee1b220ebc5bc6036227d7b02250b70b56ea02",
+    "is_active": true
+  },
+  {
+    "id": "linux-processes-hard-002",
+    "version": 1,
+    "skill": "Linux",
+    "skill_normalized": "linux",
+    "secondary_skills": [],
+    "topic": "Processes",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a *zombie* (`Z` state) process in Linux, and why can't `kill -9` remove it directly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A high-CPU process consuming 100% of kernel memory"
+      },
+      {
+        "id": "b",
+        "text": "An already-terminated process whose exit status has not yet been reaped by its parent via `wait()`; it is no longer running so it ignores signals"
+      },
+      {
+        "id": "c",
+        "text": "A background daemon owned by cron"
+      },
+      {
+        "id": "d",
+        "text": "A process stuck waiting on NFS disk I/O (`D` state)"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Zombie entries hold only a PID table slot until the parent reaps them (or the parent exits and PID 1 adopts/reaps them).",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "88d595ba5b65cb862b998129a850332f34c1ffb14958d9a30c573d8646d77ccd",
+    "is_active": true
+  },
+  {
+    "id": "linux-memory-hard-003",
+    "version": 1,
+    "skill": "Linux",
+    "skill_normalized": "linux",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "On a Linux server, why is `available` memory in `free -h` a much better indicator of memory headroom than `free` memory?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`free` memory includes swap space on disk"
+      },
+      {
+        "id": "b",
+        "text": "`available` memory ignores all running user processes"
+      },
+      {
+        "id": "c",
+        "text": "Linux aggressively uses unused RAM for page cache and buffers that can be immediately reclaimed for applications"
+      },
+      {
+        "id": "d",
+        "text": "Kernel slab caches can never be freed"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Linux keeps recently read files in page cache for speed; `available` estimates RAM usable by new processes without swapping.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "306202a6678d856adcae9d085d853159892437ad9490d723e2e7bda2f85c4dc4",
+    "is_active": true
+  },
+  {
+    "id": "linux-troubleshooting-hard-004",
+    "version": 1,
+    "skill": "Linux",
+    "skill_normalized": "linux",
+    "secondary_skills": [],
+    "topic": "Troubleshooting",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "A running process deleted a 50 GB log file with `rm`, yet `df -h` still shows the disk as 100% full. Why?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The `rm` command only moves files to a hidden recycle bin on servers"
+      },
+      {
+        "id": "b",
+        "text": "DNS caching prevents `df` from refreshing"
+      },
+      {
+        "id": "c",
+        "text": "ext4 journals keep deleted files forever"
+      },
+      {
+        "id": "d",
+        "text": "The process still holds an open file descriptor to the unlinked inode, so the kernel retains the blocks until the descriptor is closed"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Inspecting `lsof +L1` reveals open deleted files; restarting/signaling the process or truncating the file frees the disk blocks.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7dadc2e3dc04e231dd373063d830174f9105760bfd950f589cfd2f62004abf7c",
+    "is_active": true
+  },
+  {
+    "id": "linux-performance-hard-005",
+    "version": 1,
+    "skill": "Linux",
+    "skill_normalized": "linux",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Linux `uptime` / `load average`, why can load average be high (e.g., 12.0 on a 4-core box) while CPU utilization is mostly idle?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Load average includes processes in uninterruptible sleep (`D` state) waiting for disk or network I/O, not only runnable CPU tasks"
+      },
+      {
+        "id": "b",
+        "text": "CPU utilization ignores hyper-threaded cores"
+      },
+      {
+        "id": "c",
+        "text": "Load average measures total megabytes of swap used"
+      },
+      {
+        "id": "d",
+        "text": "Load average resets only once per reboot"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "On Linux, high load with low CPU usage commonly signals severe disk or NFS I/O bottlenecks.",
+    "career_roles": [
+      "Cloud Engineer",
+      "Cybersecurity Analyst",
+      "DevOps Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "54cac28b9dd50afc4cd011acfa6284558b2c8e81d4efea92590282a9e2ed9cb4",
+    "is_active": true
+  }
+]

@@ -1,0 +1,662 @@
+[
+  {
+    "id": "model-evaluation-baselines-easy-001",
+    "version": 1,
+    "skill": "Model Evaluation",
+    "skill_normalized": "model evaluation",
+    "secondary_skills": [],
+    "topic": "Baselines",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should every ML project establish a simple baseline (e.g., majority class or linear model) first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To guarantee 100% accuracy"
+      },
+      {
+        "id": "b",
+        "text": "To prove whether complex models deliver meaningful lift over simple heuristics"
+      },
+      {
+        "id": "c",
+        "text": "Because baselines are required by CSS"
+      },
+      {
+        "id": "d",
+        "text": "To delete test sets"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Baselines prevent wasting effort on complex models that fail to beat trivial rules.",
+    "career_roles": [
+      "AI Engineer",
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "c8337b1906b58535198322c7c906eec14f8fb812cb7575f2c8363957f6a87d61",
+    "is_active": true
+  },
+  {
+    "id": "model-evaluation-calibration-medium-001",
+    "version": 1,
+    "skill": "Model Evaluation",
+    "skill_normalized": "model evaluation",
+    "secondary_skills": [],
+    "topic": "Calibration",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does it mean if a binary classifier is well-calibrated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It always outputs 0.5"
+      },
+      {
+        "id": "b",
+        "text": "Predicted probabilities match empirical frequencies (e.g., ~70% of items scored 0.7 are actually positive)"
+      },
+      {
+        "id": "c",
+        "text": "Its ROC-AUC is 0.5"
+      },
+      {
+        "id": "d",
+        "text": "Training took 1 minute"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Calibration matters whenever confidence scores drive thresholds or risk decisions.",
+    "career_roles": [
+      "AI Engineer",
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "78a34c27f255361b1e47b08e3808c4342e467c5ae9bcf107021878dd1e011246",
+    "is_active": true
+  },
+  {
+    "id": "model-evaluation-robustness-hard-001",
+    "version": 1,
+    "skill": "Model Evaluation",
+    "skill_normalized": "model evaluation",
+    "secondary_skills": [],
+    "topic": "Robustness",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *covariate shift* in production ML monitoring?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Input feature distribution P(X) changes over time while conditional relationship P(Y|X) stays roughly similar"
+      },
+      {
+        "id": "b",
+        "text": "GPU drivers crash"
+      },
+      {
+        "id": "c",
+        "text": "Database runs out of IDs"
+      },
+      {
+        "id": "d",
+        "text": "Labels disappear"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Tracking input drift flags distribution shifts before ground-truth labels even arrive.",
+    "career_roles": [
+      "AI Engineer",
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "b775010a17cdde43ab20403ac39824bad0dd8cfe2e0660e661ad26d4ab327422",
+    "is_active": true
+  },
+  {
+    "id": "model-evaluation-imbalanced-accuracy-easy-002",
+    "version": 1,
+    "skill": "Model Evaluation",
+    "skill_normalized": "model evaluation",
+    "secondary_skills": [],
+    "topic": "Imbalanced Accuracy",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is plain classification accuracy misleading on a dataset where 99% of transactions are legitimate and 1% are fraud?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A trivial model predicting 'not fraud' every time achieves 99% accuracy while catching zero fraud"
+      },
+      {
+        "id": "b",
+        "text": "Accuracy only works for regression"
+      },
+      {
+        "id": "c",
+        "text": "Accuracy cannot exceed 0.5 on imbalanced data"
+      },
+      {
+        "id": "d",
+        "text": "Accuracy ignores true negatives"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Metrics like precision, recall, F1, and PR-AUC better expose performance on rare positive classes.",
+    "career_roles": [
+      "AI Engineer",
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e323e1ca42a10eb0c850626d624f92d81f784a6a35603ca9415d1c87383afa10",
+    "is_active": true
+  },
+  {
+    "id": "model-evaluation-precision-vs-recall-easy-002",
+    "version": 1,
+    "skill": "Model Evaluation",
+    "skill_normalized": "model evaluation",
+    "secondary_skills": [],
+    "topic": "Precision vs Recall",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a medical screening test for a serious disease, why is high recall especially critical?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Recall measures how fast the model runs"
+      },
+      {
+        "id": "b",
+        "text": "Missing a true positive (false negative) can delay life-saving treatment"
+      },
+      {
+        "id": "c",
+        "text": "High recall guarantees zero false positives"
+      },
+      {
+        "id": "d",
+        "text": "Recall ignores the positive class entirely"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Recall = TP / (TP + FN); maximizing it minimizes missed positive cases.",
+    "career_roles": [
+      "AI Engineer",
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "118587726aee6533fe3ad88dcb3a12d0ee973fb21f9d743f92b04cd31e47111c",
+    "is_active": true
+  },
+  {
+    "id": "model-evaluation-confusion-matrix-easy-002",
+    "version": 1,
+    "skill": "Model Evaluation",
+    "skill_normalized": "model evaluation",
+    "secondary_skills": [],
+    "topic": "Confusion Matrix",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is a False Positive (Type I error) in binary classification?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Correctly predicting the positive class"
+      },
+      {
+        "id": "b",
+        "text": "Predicting negative when the true label is positive"
+      },
+      {
+        "id": "c",
+        "text": "Predicting positive when the true label is negative"
+      },
+      {
+        "id": "d",
+        "text": "Correctly predicting the negative class"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "False positives occur when the model raises a positive alarm on an actually negative instance.",
+    "career_roles": [
+      "AI Engineer",
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0ee71197ff2e240cbf420985a12c49860b6fa86507030778fca76e975cb9836b",
+    "is_active": true
+  },
+  {
+    "id": "model-evaluation-holdout-split-easy-002",
+    "version": 1,
+    "skill": "Model Evaluation",
+    "skill_normalized": "model evaluation",
+    "secondary_skills": [],
+    "topic": "Holdout Split",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why must the final test set remain untouched until after hyperparameter tuning and model selection?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Test sets cannot be loaded into Pandas"
+      },
+      {
+        "id": "b",
+        "text": "Tuning on the test set lowers training speed"
+      },
+      {
+        "id": "c",
+        "text": "Test sets only contain categorical features"
+      },
+      {
+        "id": "d",
+        "text": "Using the test set for decisions leaks information into model selection and yields an overly optimistic estimate of unseen performance"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Validation sets guide decisions; the held-out test set provides an unbiased final performance check.",
+    "career_roles": [
+      "AI Engineer",
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d25e8dacdb6de74a01b324d33e87688f89e8ca215b2ea428210cb0af16733d94",
+    "is_active": true
+  },
+  {
+    "id": "model-evaluation-roc-vs-pr-curve-medium-002",
+    "version": 1,
+    "skill": "Model Evaluation",
+    "skill_normalized": "model evaluation",
+    "secondary_skills": [],
+    "topic": "ROC vs PR Curve",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When evaluating severely imbalanced binary classification, why is a Precision-Recall (PR) curve often more informative than ROC-AUC?",
+    "options": [
+      {
+        "id": "a",
+        "text": "PR curves ignore the vast number of true negatives and focus directly on positive-class precision and recall"
+      },
+      {
+        "id": "b",
+        "text": "ROC curves cannot plot probabilities"
+      },
+      {
+        "id": "c",
+        "text": "PR curves always equal 1.0 for random models"
+      },
+      {
+        "id": "d",
+        "text": "ROC-AUC only works on balanced multi-class tasks"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "With abundant negatives, false positive rate stays low even when precision collapses; PR-AUC highlights that failure mode immediately.",
+    "career_roles": [
+      "AI Engineer",
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fe2ebc754051ea0245f2cb4578708c248f05df4c52bd1ea9a8d2961835b743d5",
+    "is_active": true
+  },
+  {
+    "id": "model-evaluation-macro-vs-micro-f1-medium-002",
+    "version": 1,
+    "skill": "Model Evaluation",
+    "skill_normalized": "model evaluation",
+    "secondary_skills": [],
+    "topic": "Macro vs Micro F1",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In multi-class classification with unequal class sizes, what does macro-averaged F1 emphasize?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only the single largest class"
+      },
+      {
+        "id": "b",
+        "text": "Equal weight per class regardless of support, exposing poor performance on minority classes"
+      },
+      {
+        "id": "c",
+        "text": "Execution latency per batch"
+      },
+      {
+        "id": "d",
+        "text": "Only true negative counts"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Macro F1 computes F1 independently per class and averages them equally; micro/weighted F1 are dominated by frequent classes.",
+    "career_roles": [
+      "AI Engineer",
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "78b3bc32221522bfc9c75969c28de6acf799ee845f24e08c1343e47c0134ded2",
+    "is_active": true
+  },
+  {
+    "id": "model-evaluation-regression-metrics-medium-002",
+    "version": 1,
+    "skill": "Model Evaluation",
+    "skill_normalized": "model evaluation",
+    "secondary_skills": [],
+    "topic": "Regression Metrics",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does RMSE behave differently from MAE when a regression dataset contains large outlier errors?",
+    "options": [
+      {
+        "id": "a",
+        "text": "MAE ignores outliers entirely"
+      },
+      {
+        "id": "b",
+        "text": "RMSE always equals zero when MAE > 0"
+      },
+      {
+        "id": "c",
+        "text": "RMSE squares residuals before averaging, penalizing large errors much more heavily than MAE"
+      },
+      {
+        "id": "d",
+        "text": "MAE is only defined for binary labels"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Because errors are squared, a single huge miss disproportionately raises RMSE compared to MAE.",
+    "career_roles": [
+      "AI Engineer",
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fea633bc4fe864bd8c01ac7dbd3acaa04be703d7d9c505da49f594484a22dcc3",
+    "is_active": true
+  },
+  {
+    "id": "model-evaluation-threshold-tuning-medium-002",
+    "version": 1,
+    "skill": "Model Evaluation",
+    "skill_normalized": "model evaluation",
+    "secondary_skills": [],
+    "topic": "Threshold Tuning",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "For a binary classifier outputting calibrated probabilities, when should you move the decision threshold away from 0.5?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Never; 0.5 is mathematically mandatory for all tasks"
+      },
+      {
+        "id": "b",
+        "text": "Only when training accuracy hits 100%"
+      },
+      {
+        "id": "c",
+        "text": "Only when switching from Python to C++"
+      },
+      {
+        "id": "d",
+        "text": "When false positives and false negatives carry asymmetric business costs or class prevalence differs"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Optimal thresholds balance the real-world cost matrix (e.g., manual review cost vs fraud loss) rather than defaulting blindly to 0.5.",
+    "career_roles": [
+      "AI Engineer",
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fcb9d94175bc996e15a3f0fda0daceb5e6a728a5407847ba25d786199a64059f",
+    "is_active": true
+  },
+  {
+    "id": "model-evaluation-concept-drift-hard-002",
+    "version": 1,
+    "skill": "Model Evaluation",
+    "skill_normalized": "model evaluation",
+    "secondary_skills": [],
+    "topic": "Concept Drift",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does *concept drift* differ from *covariate shift* in production ML?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Concept drift means the conditional relationship P(y|X) itself changes, whereas covariate shift means input distribution P(X) changes while P(y|X) stays fixed"
+      },
+      {
+        "id": "b",
+        "text": "Concept drift affects only training speed"
+      },
+      {
+        "id": "c",
+        "text": "Covariate shift means output labels are renamed randomly"
+      },
+      {
+        "id": "d",
+        "text": "They are identical terms for overfitting"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Under concept drift, even well-calibrated predictions on previously seen X values become wrong because underlying behavior shifted.",
+    "career_roles": [
+      "AI Engineer",
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "78cd35bfa3b0a3eebea8cef627300e390c5784dc982e128905f7895a46865859",
+    "is_active": true
+  },
+  {
+    "id": "model-evaluation-slice-evaluation-hard-002",
+    "version": 1,
+    "skill": "Model Evaluation",
+    "skill_normalized": "model evaluation",
+    "secondary_skills": [],
+    "topic": "Slice Evaluation",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why can a model's overall aggregate F1 score improve while causing severe regressions in production?",
+    "options": [
+      {
+        "id": "a",
+        "text": "F1 ignores sample size completely"
+      },
+      {
+        "id": "b",
+        "text": "Aggregate metrics can mask sharp drops on critical subgroups, geographies, rare categories, or new device cohorts (Simpson's paradox)"
+      },
+      {
+        "id": "c",
+        "text": "Higher F1 always increases latency"
+      },
+      {
+        "id": "d",
+        "text": "Validation sets cannot measure accuracy"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Error analysis across key slices catches fairness, reliability, and high-value segment regressions invisible in global averages.",
+    "career_roles": [
+      "AI Engineer",
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4ece61851da96d4171275a751055a5bb45fe2db1def00d734165e1540e585ceb",
+    "is_active": true
+  },
+  {
+    "id": "model-evaluation-brier-score-hard-002",
+    "version": 1,
+    "skill": "Model Evaluation",
+    "skill_normalized": "model evaluation",
+    "secondary_skills": [],
+    "topic": "Brier Score",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the Brier score measure for probabilistic classification forecasts?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The average distance between cluster centroids"
+      },
+      {
+        "id": "b",
+        "text": "The number of support vectors"
+      },
+      {
+        "id": "c",
+        "text": "The mean squared error between predicted probabilities and binary outcomes, simultaneously rewarding calibration and sharpness"
+      },
+      {
+        "id": "d",
+        "text": "The ratio of training epochs to GPU count"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "As a proper scoring rule, Brier score is minimized only when predicted probabilities match true underlying event likelihoods.",
+    "career_roles": [
+      "AI Engineer",
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e1240dc902c05079760134719f300528d208cdcf86606c24e5a365de12069209",
+    "is_active": true
+  },
+  {
+    "id": "model-evaluation-bootstrap-ci-hard-002",
+    "version": 1,
+    "skill": "Model Evaluation",
+    "skill_normalized": "model evaluation",
+    "secondary_skills": [],
+    "topic": "Bootstrap CI",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should teams report confidence intervals (e.g., via bootstrapping) when comparing two models on a modest test set?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bootstrapping removes all label noise permanently"
+      },
+      {
+        "id": "b",
+        "text": "Confidence intervals double the effective dataset size"
+      },
+      {
+        "id": "c",
+        "text": "A fixed test set guarantees zero variance"
+      },
+      {
+        "id": "d",
+        "text": "A small metric gain may fall entirely within sampling noise rather than representing a statistically reliable improvement"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Bootstrap resampling quantifies uncertainty around accuracy/AUC differences before shipping marginal model changes.",
+    "career_roles": [
+      "AI Engineer",
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7e3891c2b57e2223b514efba39729bd6df282e0d10328226ae34c5faf5a32573",
+    "is_active": true
+  }
+]

@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "c-raii-easy-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "RAII",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does RAII (Resource Acquisition Is Initialization) bind a resource's lifetime to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Garbage collector pauses"
+      },
+      {
+        "id": "b",
+        "text": "Global static variables only"
+      },
+      {
+        "id": "c",
+        "text": "An object's lifetime via its constructor and destructor"
+      },
+      {
+        "id": "d",
+        "text": "Manual malloc/free pairs everywhere"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "RAII acquires resources in constructors and releases them deterministically in destructors.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "1902ca035acfa8ff435fc59c17a5a87db581a4eb647ef1cc2e8b447f0249a45b",
+    "is_active": true
+  },
+  {
+    "id": "c-smart-pointers-medium-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Smart Pointers",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which C++ smart pointer expresses exclusive single ownership with zero reference-counting overhead?",
+    "options": [
+      {
+        "id": "a",
+        "text": "std::shared_ptr"
+      },
+      {
+        "id": "b",
+        "text": "std::unique_ptr"
+      },
+      {
+        "id": "c",
+        "text": "std::weak_ptr"
+      },
+      {
+        "id": "d",
+        "text": "raw pointer"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "std::unique_ptr enforces unique ownership and is non-copyable (move-only).",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "68eaa0e58b225192113d28198956a22792eab14ebbef2783df254572cf347dc8",
+    "is_active": true
+  },
+  {
+    "id": "c-move-semantics-hard-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Move Semantics",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do `std::vector` reallocations prefer a `noexcept` move constructor over a non-noexcept one?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To preserve the strong exception guarantee during buffer reallocation"
+      },
+      {
+        "id": "b",
+        "text": "Copy constructors are faster than noexcept moves"
+      },
+      {
+        "id": "c",
+        "text": "std::vector forbids move constructors"
+      },
+      {
+        "id": "d",
+        "text": "Non-noexcept move constructors fail to compile"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "If a throwing move failed mid-reallocation, vector could not easily roll back, so it falls back to copying.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "37ab939e8a9ea96fdce65457d51909cd13c0e6f5ea069734b0d36901e1918717",
+    "is_active": true
+  },
+  {
+    "id": "cpp-references-easy-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "References",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a C++ lvalue reference (`int& r`) differ from a pointer (`int* p`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A reference allocates a separate heap copy of the target variable"
+      },
+      {
+        "id": "b",
+        "text": "A reference supports pointer arithmetic like `r + 1`"
+      },
+      {
+        "id": "c",
+        "text": "A reference can only bind to `const` literals"
+      },
+      {
+        "id": "d",
+        "text": "A reference must be bound on initialization, cannot be null, and cannot be reseated to another object"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "References act as permanent aliases to existing objects, making APIs safer and syntax cleaner than raw pointers.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "13b2131dfa2abdcaf87ce3d9ff2216ce9ea3057d6487dfa9f007dbd1cd70967b",
+    "is_active": true
+  },
+  {
+    "id": "cpp-const-ref-easy-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "References",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is passing a large `std::string` parameter as `const std::string&` preferred over passing by value when the function only reads it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Passing `std::string` by value is a syntax error in C++"
+      },
+      {
+        "id": "b",
+        "text": "It avoids copying the string's characters while guaranteeing the function will not modify the caller's argument"
+      },
+      {
+        "id": "c",
+        "text": "It allows the function to free the caller's string early"
+      },
+      {
+        "id": "d",
+        "text": "It converts the string into a compile-time constant"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`const &` binds to both lvalues and temporaries with zero copy overhead.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b43204abf92f85bf832ba9b7de05afe7c686e133fd5f8958a28a4521eaa6a3b9",
+    "is_active": true
+  },
+  {
+    "id": "cpp-vector-easy-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "STL",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does `std::vector::at(i)` differ from `std::vector::operator[](i)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`at(i)` works only on sorted vectors"
+      },
+      {
+        "id": "b",
+        "text": "`operator[]` throws `std::out_of_range` while `at(i)` silently clamps the index"
+      },
+      {
+        "id": "c",
+        "text": "`at(i)` performs bounds checking and throws `std::out_of_range` if invalid; `operator[]` does not check bounds"
+      },
+      {
+        "id": "d",
+        "text": "`at(i)` returns a copy while `operator[]` returns a pointer"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Use `at()` when you need checked access with an exception, and `[]` in performance-critical loops where the index is already validated.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "951d70d005127fb9cc64109f51b556abd2c3e00759749a811f766452b4bf18a5",
+    "is_active": true
+  },
+  {
+    "id": "cpp-nullptr-easy-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Modern C++",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should modern C++ code use `nullptr` instead of `NULL` or `0` for null pointers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`nullptr` allocates a zero-initialized sentinel object on the heap"
+      },
+      {
+        "id": "b",
+        "text": "`NULL` cannot be assigned to `std::unique_ptr`"
+      },
+      {
+        "id": "c",
+        "text": "`nullptr` automatically prevents dereferencing null pointers at runtime"
+      },
+      {
+        "id": "d",
+        "text": "`nullptr` has its own type (`std::nullptr_t`), avoiding ambiguous overload resolution with integers"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Calling an overloaded function `f(int)` vs `f(int*)` with `NULL` (often `0`) picks `f(int)` unexpectedly; `nullptr` unambiguously picks `f(int*)`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ffe4fbbfaf32c9e3b4bedb367ced8f501ecc4e1b6cdf29a98fc03200105922ee",
+    "is_active": true
+  },
+  {
+    "id": "cpp-auto-easy-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Modern C++",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When is the type of a variable declared with `auto` determined in C++?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Statically at compile time from its initializer expression"
+      },
+      {
+        "id": "b",
+        "text": "On the first assignment after declaration"
+      },
+      {
+        "id": "c",
+        "text": "During linking across translation units"
+      },
+      {
+        "id": "d",
+        "text": "Dynamically at runtime like Python or JavaScript"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`auto` uses template-like compile-time type deduction; C++ remains fully statically typed.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7912470eb43e2f207b5cf58a1f2c9f3ab0a193e56111c4226f42265159e87c4c",
+    "is_active": true
+  },
+  {
+    "id": "cpp-range-for-easy-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "STL",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In `for (const auto& item : items)`, what does adding `&` prevent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It skips empty elements automatically"
+      },
+      {
+        "id": "b",
+        "text": "It prevents making a copy of each element on every loop iteration"
+      },
+      {
+        "id": "c",
+        "text": "It converts `items` into a `std::list`"
+      },
+      {
+        "id": "d",
+        "text": "It prevents the loop from terminating early with `break`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Using `const auto&` for read-only iteration avoids unnecessary copies of non-trivial objects like strings or vectors.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "10b0fc9ab20fdf0e615f9117ddd55cdad0aaf1e123a5dd1fb08b187ab756fd26",
+    "is_active": true
+  },
+  {
+    "id": "cpp-namespace-easy-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Language Basics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `using namespace std;` strongly discouraged inside header files?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It slows down runtime execution of `std::cout`"
+      },
+      {
+        "id": "b",
+        "text": "It prevents `std::vector` from growing dynamically"
+      },
+      {
+        "id": "c",
+        "text": "It pollutes the global namespace of every source file that includes the header, risking name collisions"
+      },
+      {
+        "id": "d",
+        "text": "It disables template instantiation in C++17 and later"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Qualifying standard names with `std::` in headers keeps symbol lookup clean and predictable for downstream callers.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9ae55fbab28d01241722ec31fb5bbdcb1b87b2fc3aeb46f7d2d24c183dff2bbd",
+    "is_active": true
+  },
+  {
+    "id": "cpp-constructor-easy-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Classes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In C++, why is a member initializer list preferred over assigning fields inside the constructor body?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It initializes members directly instead of default-constructing and then reassigning them, and is required for `const` and reference members"
+      },
+      {
+        "id": "b",
+        "text": "Initializer lists allow accessing uninitialized derived class members"
+      },
+      {
+        "id": "c",
+        "text": "Fields assigned in the constructor body are always private"
+      },
+      {
+        "id": "d",
+        "text": "Member initializer lists execute asynchronously on a background thread"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Direct initialization avoids wasted work and is the only way to initialize `const` members, references, or types without default constructors.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "eb2f6bb3acef53c43d2023437ea5915ec18564ebfcd1b50f0cb569d6b3cef694",
+    "is_active": true
+  },
+  {
+    "id": "cpp-new-delete-easy-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "easy",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Which deallocation operator must be paired with an array allocation created by `new T[n]`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`delete`"
+      },
+      {
+        "id": "b",
+        "text": "`release()`"
+      },
+      {
+        "id": "c",
+        "text": "`free()`"
+      },
+      {
+        "id": "d",
+        "text": "`delete[]`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Mismatching `new[]` with `delete` (or `free`) causes undefined behavior and skips destructors for array elements; prefer `std::vector` instead.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bff43b74d9fd5c00868cde420c328cfecdd86a08086a9917611853dd649c00be",
+    "is_active": true
+  },
+  {
+    "id": "cpp-class-struct-easy-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Classes",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the only language-level difference between `struct` and `class` in C++?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Default member and inheritance access is `public` for `struct` and `private` for `class`"
+      },
+      {
+        "id": "b",
+        "text": "`struct` cannot have member functions or constructors"
+      },
+      {
+        "id": "c",
+        "text": "`class` can only be allocated on the heap via `new`"
+      },
+      {
+        "id": "d",
+        "text": "`struct` does not support inheritance or templates"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Both `struct` and `class` have identical capabilities; only their default access specifier and default base-class inheritance differ.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "afcfaf5a455b17b02e2e3d3578d460266b32c2eded2f7854a05eed1c022df06c",
+    "is_active": true
+  },
+  {
+    "id": "cpp-enum-class-easy-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Modern C++",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What advantage does a scoped `enum class` have over an unscoped C-style `enum`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`enum class` allows inheritance from base classes"
+      },
+      {
+        "id": "b",
+        "text": "Enumerators do not leak into the enclosing scope and do not implicitly convert to `int`"
+      },
+      {
+        "id": "c",
+        "text": "`enum class` values can hold arbitrary strings at runtime"
+      },
+      {
+        "id": "d",
+        "text": "`enum class` is evaluated only at runtime"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`enum class` improves type safety and prevents enumerator name clashes across different enums.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d0afce5bdb3a33972c168d45d6adc7f672d5c3eb0f3fa69e9a2c50738e2403b0",
+    "is_active": true
+  },
+  {
+    "id": "cpp-stl-map-easy-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "STL",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the average-case lookup time complexity of `std::unordered_map` vs. worst-case of `std::map`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`std::unordered_map`: O(log n); `std::map`: O(n)"
+      },
+      {
+        "id": "b",
+        "text": "Both are guaranteed O(1) worst-case"
+      },
+      {
+        "id": "c",
+        "text": "`std::unordered_map`: O(1) average; `std::map`: O(log n)"
+      },
+      {
+        "id": "d",
+        "text": "`std::unordered_map`: O(n); `std::map`: O(1)"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`std::unordered_map` uses a hash table while `std::map` is typically a balanced red-black tree maintaining sorted key order.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9f4268c5f29dae6393903615ad03797d973b8f45f116a25b237712223a774c4a",
+    "is_active": true
+  },
+  {
+    "id": "cpp-make-unique-easy-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Smart Pointers",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should you prefer `std::make_unique<T>(args...)` over `std::unique_ptr<T>(new T(args...))`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`make_unique` enables reference counting for shared ownership"
+      },
+      {
+        "id": "b",
+        "text": "`make_unique` allocates the object on the stack instead of the heap"
+      },
+      {
+        "id": "c",
+        "text": "`std::unique_ptr` constructors are deprecated in C++20"
+      },
+      {
+        "id": "d",
+        "text": "It is more concise, avoids raw `new`, and ensures exception safety when multiple arguments are evaluated"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`make_unique` keeps ownership immediately wrapped inside RAII from construction onward.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0000cf7b134eb78de1f688d66175e1f16fbcc418bd2b33cfd4d6f6a7deb1b83f",
+    "is_active": true
+  },
+  {
+    "id": "cpp-override-easy-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "OOP",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What benefit does placing the `override` keyword on a derived class virtual function provide?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables dynamic dispatch for faster calls"
+      },
+      {
+        "id": "b",
+        "text": "It exposes a private base class method as public"
+      },
+      {
+        "id": "c",
+        "text": "It forces the base class method to become pure virtual"
+      },
+      {
+        "id": "d",
+        "text": "The compiler verifies that the signature actually overrides a virtual function in a base class"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "If a parameter type or `const` qualifier mismatches, `override` turns a silent shadowing bug into a compile-time error.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bca8fcbd213e8ed79a0c06f1ca72e8a1c3e1006aca7505f7c0fe70306c3494ef",
+    "is_active": true
+  },
+  {
+    "id": "cpp-oop-medium-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "OOP",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why must a polymorphic base class intended to be deleted through a base pointer declare a `virtual` destructor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Non-virtual destructors prevent allocating derived classes on the stack"
+      },
+      {
+        "id": "b",
+        "text": "Without a `virtual` destructor, deleting a derived object via a base pointer skips the derived destructor and causes undefined behavior"
+      },
+      {
+        "id": "c",
+        "text": "A virtual destructor prevents object slicing during copy assignment"
+      },
+      {
+        "id": "d",
+        "text": "C++ forbids pure virtual functions unless the destructor is inline"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Dynamic dispatch on `delete basePtr` ensures the derived class destructor runs first, followed by the base destructor.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ddd220a3833b915ead6ef70157779f17ef4b88bb5262b380a07fa15b9507a998",
+    "is_active": true
+  },
+  {
+    "id": "cpp-smart-pointers-medium-002",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Smart Pointers",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "How do you break a reference cycle between two objects holding `std::shared_ptr` references to each other?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replace one of the owning edges with `std::weak_ptr`"
+      },
+      {
+        "id": "b",
+        "text": "Change both pointers to `const std::shared_ptr`"
+      },
+      {
+        "id": "c",
+        "text": "Call `std::move()` on both shared pointers inside the destructor"
+      },
+      {
+        "id": "d",
+        "text": "Wrap both pointers inside `std::unique_ptr`"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`std::weak_ptr` observes an object without incrementing the strong reference count, allowing cyclic structures to be freed cleanly.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6c93b4c0de8df4dad26bc0304e9c3addae30abb66c307e5b828f51d5590d7a7a",
+    "is_active": true
+  },
+  {
+    "id": "cpp-smart-pointers-medium-003",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Smart Pointers",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "What performance benefit does `std::make_shared<T>(args...)` offer over `std::shared_ptr<T>(new T(args...))`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It makes reference count increments non-atomic"
+      },
+      {
+        "id": "b",
+        "text": "It frees the object before `weak_ptr` instances expire"
+      },
+      {
+        "id": "c",
+        "text": "It performs a single heap allocation for both the `T` object and the reference-counting control block"
+      },
+      {
+        "id": "d",
+        "text": "It eliminates the control block entirely"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Co-locating the control block and object cuts allocation overhead and improves cache locality.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f6c6cef03f663dde4de8e648b586a60827bc03c8dd460c69b78c4311e51b3faa",
+    "is_active": true
+  },
+  {
+    "id": "cpp-rule-of-five-medium-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "RAII",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the Rule of Zero recommend when designing ordinary C++ classes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Never declare more than zero member variables per class"
+      },
+      {
+        "id": "b",
+        "text": "Write custom empty destructors on every class"
+      },
+      {
+        "id": "c",
+        "text": "Use raw pointers and manually free them in a `close()` method"
+      },
+      {
+        "id": "d",
+        "text": "Manage resources via RAII wrapper types (like `std::vector`, `std::string`, `std::unique_ptr`) so you need no custom destructor, copy, or move operations"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Composing standard RAII members lets the compiler generate correct copy/move/destroy special members automatically.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "32cfdba63339eba64d773546dfb082d11a93551b66e0dfea5af6542432c6f5f3",
+    "is_active": true
+  },
+  {
+    "id": "cpp-move-medium-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Move Semantics",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `std::move(x)` actually do at runtime?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing by itself; it is a compile-time cast turning `x` into an rvalue reference so move overloads can be selected"
+      },
+      {
+        "id": "b",
+        "text": "It transfers `x`'s memory pages in the OS kernel"
+      },
+      {
+        "id": "c",
+        "text": "It zeroes out all bytes of `x` immediately"
+      },
+      {
+        "id": "d",
+        "text": "It calls `delete` on `x` after the current statement"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "`std::move` is purely a `static_cast<T&&>`; actual resource transfer happens only if the receiving constructor/assignment moves from it.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "18e080f96fa7a0d7171eaca352ee6d2afb483beb9f7c5625576b13748abdd233",
+    "is_active": true
+  },
+  {
+    "id": "cpp-stl-medium-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "STL",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What happens to existing pointers and iterators into a `std::vector` when `push_back()` exceeds its current `capacity()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Iterators automatically update themselves to point to the new buffer"
+      },
+      {
+        "id": "b",
+        "text": "Only `end()` is invalidated while earlier iterators remain valid"
+      },
+      {
+        "id": "c",
+        "text": "All existing iterators, pointers, and references to its elements are invalidated due to reallocation"
+      },
+      {
+        "id": "d",
+        "text": "`std::vector` throws `std::length_error` instead of reallocating"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Calling `reserve(n)` ahead of time avoids repeated reallocations and keeps iterators valid while `size() <= capacity()`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "fbd30189296903757c8761a71117e040b689fb142feeed346a1d16924a09e0c6",
+    "is_active": true
+  },
+  {
+    "id": "cpp-stl-emplace-medium-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "STL",
+    "difficulty": "medium",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "How does `vec.emplace_back(a, b)` differ from `vec.push_back(T(a, b))`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`emplace_back` inserts at the front of the vector in O(1) time"
+      },
+      {
+        "id": "b",
+        "text": "`emplace_back` constructs the element directly in-place inside the vector's buffer, avoiding a temporary object"
+      },
+      {
+        "id": "c",
+        "text": "`emplace_back` only works for primitive types like `int`"
+      },
+      {
+        "id": "d",
+        "text": "`emplace_back` never triggers vector reallocation"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Forwarding constructor arguments directly to placement `new` skips constructing and moving/destroying a temporary `T`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "408103ecb399168c2b8ee7cd5f1c1a6b1901ebccbc70f6a76667f028d873086f",
+    "is_active": true
+  },
+  {
+    "id": "cpp-lambda-medium-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Lambdas",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What is the danger of returning a lambda capturing a local variable by reference (`[&]`) from a function?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It leaks the entire enclosing function's stack frame permanently"
+      },
+      {
+        "id": "b",
+        "text": "Lambdas cannot capture local variables by reference in C++"
+      },
+      {
+        "id": "c",
+        "text": "It prevents the lambda from being stored in `std::function`"
+      },
+      {
+        "id": "d",
+        "text": "The lambda holds a dangling reference once the local variable goes out of scope"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "When a lambda outlives the creating scope, capture by value (`[=]`) or explicitly move resources into the capture list.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "027c991e0d2a3428b879e4dc33865a749849dbd0f3397e2e1272f7723374f9a6",
+    "is_active": true
+  },
+  {
+    "id": "cpp-templates-medium-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Templates",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are C++ function and class template definitions normally placed in header files?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The compiler needs the full template definition at the point of instantiation to generate code for each concrete type"
+      },
+      {
+        "id": "b",
+        "text": "Header files are automatically compiled faster with SIMD"
+      },
+      {
+        "id": "c",
+        "text": "The linker refuses to process `.cpp` files that contain `<` or `>`"
+      },
+      {
+        "id": "d",
+        "text": "Templates are interpreted at runtime by the C++ standard library"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Without seeing the definition during compilation of the caller's translation unit, the compiler cannot emit the instantiated symbol.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "da262d5cbaeb7f02cdfeae0f7317876f318a27eca08512285ce2a71c4fd0d6d4",
+    "is_active": true
+  },
+  {
+    "id": "cpp-constexpr-medium-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Modern C++",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does marking a function `constexpr` in C++ allow?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It prevents the function from accepting integer parameters"
+      },
+      {
+        "id": "b",
+        "text": "It can be evaluated at compile time when called with constant expressions, and still runs normally at runtime otherwise"
+      },
+      {
+        "id": "c",
+        "text": "It makes the function immutable so it cannot be overloaded"
+      },
+      {
+        "id": "d",
+        "text": "It forces all callers to allocate the return value on the heap"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`constexpr` enables compile-time computation for array bounds, template arguments, and zero-overhead initialization.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d23be31830f9faa623da2ebd0e73a5a0739ea7073aa55b5b00d8d3eb084ad01a",
+    "is_active": true
+  },
+  {
+    "id": "cpp-slicing-medium-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "OOP",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What is object slicing in C++?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deleting only the first element of a dynamically allocated array"
+      },
+      {
+        "id": "b",
+        "text": "Calling `std::vector::resize` to shrink a container"
+      },
+      {
+        "id": "c",
+        "text": "Copying a derived class object by value into a base class object discards the derived class's extra members and dynamic type"
+      },
+      {
+        "id": "d",
+        "text": "Splitting a large class into two separate header files"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Pass or store polymorphic objects by reference or smart pointer (e.g., `std::unique_ptr<Base>`) to avoid slicing.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1418272e5a7174df78d7e7128e7c96284493b3621fe5d5d05e092f6ff2877235",
+    "is_active": true
+  },
+  {
+    "id": "cpp-optional-medium-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Modern C++",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What problem does `std::optional<T>` (C++17) cleanly solve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Executing a function asynchronously on a worker thread"
+      },
+      {
+        "id": "b",
+        "text": "Managing shared ownership of a dynamically allocated `T`"
+      },
+      {
+        "id": "c",
+        "text": "Serializing `T` to JSON automatically"
+      },
+      {
+        "id": "d",
+        "text": "Representing a value that may or may not be present without sentinel magic values or heap allocation"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`std::optional` stores `T` inline alongside a boolean engaged flag, expressing optional return values explicitly in the type system.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3b4ebfe144a5e67ac8c7415ced1705326d919ef8ce3105062887f07a3b2f4831",
+    "is_active": true
+  },
+  {
+    "id": "cpp-lock-guard-medium-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `std::lock_guard<std::mutex>` (or `std::scoped_lock`) preferred over calling `mtx.lock()` and `mtx.unlock()` directly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It uses RAII to guarantee the mutex is unlocked on every exit path, including early returns and thrown exceptions"
+      },
+      {
+        "id": "b",
+        "text": "It automatically detects and fixes data races across unrelated variables"
+      },
+      {
+        "id": "c",
+        "text": "It makes the mutex lock-free using hardware atomics"
+      },
+      {
+        "id": "d",
+        "text": "It allows locking the same non-recursive mutex infinitely from one thread"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Exception-safe RAII locking eliminates forgotten `unlock()` calls that cause permanent deadlocks.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "464f20dc9874847f0025ae2bb173c1e09288efe7e079dc1079773cbe1c08af7a",
+    "is_active": true
+  },
+  {
+    "id": "cpp-erase-remove-medium-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "STL",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why doesn't calling `std::remove(v.begin(), v.end(), val)` alone shrink a `std::vector`'s `size()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`std::remove` only works on `std::map` and `std::set`"
+      },
+      {
+        "id": "b",
+        "text": "`std::remove` operates lazily and waits until program exit"
+      },
+      {
+        "id": "c",
+        "text": "`std::remove` only shifts kept elements forward and returns the new logical end iterator; you must pass it to `v.erase()` (or use C++20 `std::erase`)"
+      },
+      {
+        "id": "d",
+        "text": "`std::vector` elements can never be deleted after insertion"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "STL algorithms operate on iterator ranges and do not own containers, so they cannot call container member functions to change size.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "058c652db529f7186d9bba981ad67f1523746bdb062f3e254191b3a4a0196283",
+    "is_active": true
+  },
+  {
+    "id": "cpp-forwarding-hard-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Move Semantics",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does a forwarding (universal) reference `T&&` combined with `std::forward<T>(arg)` preserve in a template function?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It forces a deep copy of every rvalue argument"
+      },
+      {
+        "id": "b",
+        "text": "The argument's exact value category (lvalue vs. rvalue) and cv-qualifiers when passed to another function"
+      },
+      {
+        "id": "c",
+        "text": "It guarantees `arg` is heap-allocated inside the callee"
+      },
+      {
+        "id": "d",
+        "text": "It always casts the argument to a `const` lvalue reference"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Perfect forwarding lets wrapper functions like `std::make_unique` forward lvalues as lvalues and rvalues as rvalues.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a19efd298ab32dbafc309dbd26c9238d96de44b8558ce8ce924081404ec7453d",
+    "is_active": true
+  },
+  {
+    "id": "cpp-ref-collapse-hard-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Move Semantics",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Under C++ reference collapsing rules, what type does `int& &&` collapse to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A compile-time error in all templates"
+      },
+      {
+        "id": "b",
+        "text": "`int`"
+      },
+      {
+        "id": "c",
+        "text": "`int&&`"
+      },
+      {
+        "id": "d",
+        "text": "`int&`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Only `T&& &&` collapses to `T&&`; any combination containing an lvalue reference (`&`) collapses to an lvalue reference (`&`).",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "90aaeda7f3c5b21bb76d766b097294f573d8d91acf14ede0fc305c37bd7a249a",
+    "is_active": true
+  },
+  {
+    "id": "cpp-moved-from-hard-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Move Semantics",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "According to the C++ standard, what state is a standard library object (like `std::string` or `std::vector`) guaranteed to be in after being moved from?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Always guaranteed to be completely empty with `capacity() == 0`"
+      },
+      {
+        "id": "b",
+        "text": "A valid but unspecified state (safe to destroy or assign a new value to)"
+      },
+      {
+        "id": "c",
+        "text": "Completely unchanged from before the move"
+      },
+      {
+        "id": "d",
+        "text": "An invalid corrupted state that crashes when its destructor runs"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "You should not assume a moved-from object's exact contents, though calling `.clear()` or reassigning it is well-defined.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "90f8b880998ecfd45e66b3c2dc08f5db4d4f408df95a3076f1c719ffd9e42017",
+    "is_active": true
+  },
+  {
+    "id": "cpp-rvo-hard-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Optimization",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why does writing `return std::move(localObj);` when returning a local variable by value often hurt performance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It fails to compile for `std::unique_ptr`"
+      },
+      {
+        "id": "b",
+        "text": "It triggers a full deep copy even for move-only types"
+      },
+      {
+        "id": "c",
+        "text": "It disables Named Return Value Optimization (NRVO), forcing a move instead of eliding the move/copy entirely"
+      },
+      {
+        "id": "d",
+        "text": "It causes a memory leak on the stack frame"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Simply write `return localObj;`: compilers apply NRVO when possible and automatically treat the local as an rvalue for move fallback if NRVO doesn't apply.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "98cf69e0d460630592159387ed7b598f9555001b081239e73ad2f982d4564258",
+    "is_active": true
+  },
+  {
+    "id": "cpp-crtp-hard-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Templates",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary advantage of the Curiously Recurring Template Pattern (`class Derived : public Base<Derived>`) over virtual functions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It achieves static (compile-time) polymorphism without vtable pointer or indirect call overhead"
+      },
+      {
+        "id": "b",
+        "text": "It supports changing an object's class type at runtime"
+      },
+      {
+        "id": "c",
+        "text": "It allows storing heterogeneous derived types in a single `std::vector<Base*>` without pointers"
+      },
+      {
+        "id": "d",
+        "text": "It removes the need for header files in template libraries"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "CRTP resolves method calls at compile time so the compiler can inline them directly.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "45e9dabd321795ca860489c60edf015ca79d217bb2aa18a0956555b789fc3907",
+    "is_active": true
+  },
+  {
+    "id": "cpp-vtable-hard-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "OOP",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What happens if a base class constructor calls a `virtual` function overridden by a derived class?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The derived class override runs with uninitialized member variables"
+      },
+      {
+        "id": "b",
+        "text": "C++ automatically defers the call until after the derived constructor finishes"
+      },
+      {
+        "id": "c",
+        "text": "The program silently skips the function call"
+      },
+      {
+        "id": "d",
+        "text": "The base class version is called (not the derived override) because the derived subobject is not yet constructed"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "During base construction (and destruction), the object's dynamic type is the base class currently being constructed/destroyed.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "705ca907905ff541138bfc7c385d44342b8161dc1e463197e5c389106fea3616",
+    "is_active": true
+  },
+  {
+    "id": "cpp-lifetime-hard-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Memory",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why can reading an uninitialized `std::string_view` or returning a `std::string_view` built from a temporary `std::string` cause undefined behavior?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`std::string_view` automatically copies the string into a small buffer that overflows"
+      },
+      {
+        "id": "b",
+        "text": "`std::string_view` cannot reference strings longer than 16 characters"
+      },
+      {
+        "id": "c",
+        "text": "`std::string_view` is non-owning; when the temporary string is destroyed at the end of the full expression, the view dangles"
+      },
+      {
+        "id": "d",
+        "text": "`std::string_view` deletes the underlying string when it goes out of scope"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Only return `std::string_view` when the referenced character storage is guaranteed to outlive the caller's usage.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "aea08187981f481f40065ebb6e0bad92174c5e59edc135e3125408155bb099dc",
+    "is_active": true
+  },
+  {
+    "id": "cpp-static-init-hard-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Initialization",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "How do you avoid the 'static initialization order fiasco' across different translation units?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wrap the global in a function returning a reference to a function-local `static` object (Meyers' singleton pattern)"
+      },
+      {
+        "id": "b",
+        "text": "Use `#define` macros instead of C++ objects"
+      },
+      {
+        "id": "c",
+        "text": "Place `#pragma once` at the top of the `.cpp` file"
+      },
+      {
+        "id": "d",
+        "text": "Declare the global `volatile` in every header file"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A function-local `static` is initialized on first use (thread-safely since C++11), guaranteeing it exists when accessed.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "1a7775d211a03f65bdacedd1ab4d19972a620b2568efe1143a3d9e93580edd69",
+    "is_active": true
+  },
+  {
+    "id": "cpp-atomic-hard-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does `std::memory_order_release` paired with `std::memory_order_acquire` guarantee between two threads?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It globally freezes all CPU cores until the atomic variable is destroyed"
+      },
+      {
+        "id": "b",
+        "text": "All memory writes made before the release store become visible to a thread that performs an acquire load seeing that value"
+      },
+      {
+        "id": "c",
+        "text": "It relaxes ordering so previous writes may legally move after the store"
+      },
+      {
+        "id": "d",
+        "text": "It only applies to floating-point atomic operations"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Acquire-release establishes a happens-before synchronization edge without paying the full fence cost of `memory_order_seq_cst`.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b4a9bb9dcdbb66efdeac11c0fa9241de5d52ecd6ade8cb71b721521d4caaf0dd",
+    "is_active": true
+  },
+  {
+    "id": "cpp-exception-safety-hard-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Exceptions",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should C++ destructors generally never allow exceptions to escape?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Destructors cannot execute `if` statements in C++17"
+      },
+      {
+        "id": "b",
+        "text": "Exceptions thrown in destructors are automatically converted to `nullptr`"
+      },
+      {
+        "id": "c",
+        "text": "If a destructor throws during stack unwinding caused by an already active exception, `std::terminate()` is called immediately"
+      },
+      {
+        "id": "d",
+        "text": "The compiler always ignores `throw` statements inside destructors"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Since C++11, destructors are implicitly `noexcept(true)`; handle or log cleanup errors internally instead of letting them propagate.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bc49268e08ca74cd800d6433a34b758b6eafa30698c4272ba27264f582083aa1",
+    "is_active": true
+  },
+  {
+    "id": "cpp-concepts-hard-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Templates",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What key benefit do C++20 Concepts provide over legacy SFINAE (`std::enable_if`)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They allow templates to be compiled only inside `.c` files"
+      },
+      {
+        "id": "b",
+        "text": "They express template type constraints declaratively with far clearer compiler error messages and simpler overload resolution"
+      },
+      {
+        "id": "c",
+        "text": "They replace `virtual` inheritance with garbage collection"
+      },
+      {
+        "id": "d",
+        "text": "They execute template type checks dynamically at runtime"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Concepts specify semantic and syntactic requirements directly in template headers, avoiding deep SFINAE instantiation backtraces.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e9fdf8f0887a0c4c331dfb14575669610dc608938e8ce493029a20fed8c92ce2",
+    "is_active": true
+  },
+  {
+    "id": "cpp-init-list-hard-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Initialization",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "In a class constructor, in what order are non-static data members actually initialized?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Alphabetically by member variable name"
+      },
+      {
+        "id": "b",
+        "text": "In descending order of `sizeof(member)`"
+      },
+      {
+        "id": "c",
+        "text": "Strictly in the order written in the member initializer list"
+      },
+      {
+        "id": "d",
+        "text": "In the order they are declared in the class definition, regardless of the order written in the member initializer list"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Destructors run in reverse declaration order, so C++ always initializes members in declaration order; mismatched lists cause subtle uninitialized-read bugs.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8c3377f3ecfc7f474ea528f21963c9c1dc9c468be3a134fcae2638c63b2ccce6",
+    "is_active": true
+  },
+  {
+    "id": "cpp-shared-ptr-thread-hard-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Concurrency",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What aspect of `std::shared_ptr<T>` is thread-safe by default in C++?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Updating the reference count when different threads copy or destroy separate `shared_ptr` instances pointing to the same object"
+      },
+      {
+        "id": "b",
+        "text": "Calling non-const methods on `T` simultaneously across threads"
+      },
+      {
+        "id": "c",
+        "text": "Mutating the same single `shared_ptr` instance (e.g., resetting it) from two threads without synchronization"
+      },
+      {
+        "id": "d",
+        "text": "Reading and writing members of the pointed-to `T` object concurrently"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Only the control block refcount is atomic; concurrent mutation of either the same `shared_ptr` variable or the underlying `T` still needs synchronization.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ce1230bae8ced88f4ad4ce1f6d3fa3f37b08ab6dbe614cd78b555dd84b25521a",
+    "is_active": true
+  },
+  {
+    "id": "cpp-sfinae-hard-001",
+    "version": 1,
+    "skill": "C++",
+    "skill_normalized": "c++",
+    "secondary_skills": [],
+    "topic": "Templates",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does SFINAE stand for in C++ template metaprogramming?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Safe Finalization In Non-Atomic Environments"
+      },
+      {
+        "id": "b",
+        "text": "Substitution Failure Is Not An Error"
+      },
+      {
+        "id": "c",
+        "text": "Static Function Inlining And Native Allocation Extension"
+      },
+      {
+        "id": "d",
+        "text": "Scoped Forwarding In Nested Argument Expressions"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "When substituting template arguments yields an invalid signature in the immediate context, that overload is silently dropped rather than failing compilation.",
+    "career_roles": [
+      "Embedded Software Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "120df516e22502240551b0b217d718419e13df7446ba6faf7eba2e30301f0365",
+    "is_active": true
+  }
+]

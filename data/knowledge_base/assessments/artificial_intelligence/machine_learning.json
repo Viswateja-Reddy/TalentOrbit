@@ -1,0 +1,2582 @@
+[
+  {
+    "id": "machine-learning-overfitting-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Overfitting",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which symptom most strongly indicates that a supervised ML model is overfitting?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Equal low error on both training and test sets"
+      },
+      {
+        "id": "b",
+        "text": "Training stops in 1 epoch"
+      },
+      {
+        "id": "c",
+        "text": "High training error and high validation error"
+      },
+      {
+        "id": "d",
+        "text": "Very low training error but much higher validation error"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Overfitting memorizes training noise, hurting generalization to unseen validation data.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ca5349999e08541014492d325168ea854ab9152e80087c2eaf5d0022f1a842fc",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-splitting-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Splitting",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should feature scaling (`StandardScaler`) be fit *only* on the training split and not the full dataset?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scikit-learn forbids transforming test data"
+      },
+      {
+        "id": "b",
+        "text": "Test data contains only strings"
+      },
+      {
+        "id": "c",
+        "text": "Fitting on the full dataset leaks test-set mean/variance into training (data leakage)"
+      },
+      {
+        "id": "d",
+        "text": "Scaling fails on small arrays"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Data leakage inflates validation scores artificially and fails to reflect true unseen inference.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "7bdaf74991bcfc6fc1c23c2e64fa327138f6e6dbf34abc25933b63a83fd25c69",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-regularization-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Regularization",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does L1 (Lasso) regularization typically differ from L2 (Ridge) regularization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "L1 drives some feature weights to exactly zero, enabling sparse feature selection"
+      },
+      {
+        "id": "b",
+        "text": "L2 sets all weights to zero"
+      },
+      {
+        "id": "c",
+        "text": "L1 only works for clustering"
+      },
+      {
+        "id": "d",
+        "text": "L2 removes bias terms"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "L1 penalty geometry encourages sparsity by zeroing out weaker coefficients.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "39f9f6978dbb7030ba51793e9bd7033fbc9c00292c4de1d5900ebba6f8a48d3c",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-metrics-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Metrics",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When detecting a rare 1% fraud event, why is raw classification accuracy misleading?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Always predicting 'not fraud' achieves 99% accuracy while catching 0% of fraud"
+      },
+      {
+        "id": "b",
+        "text": "Precision is always equal to accuracy"
+      },
+      {
+        "id": "c",
+        "text": "Accuracy requires regression"
+      },
+      {
+        "id": "d",
+        "text": "Accuracy cannot exceed 50%"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "On imbalanced classes, precision, recall, F1, and PR-AUC are far more informative than raw accuracy.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "fbc2987a879669ede19d2131e631a9f4e1e28baf9ac566221b950d65ea3d3866",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-ensembles-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Ensembles",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In general, how do bagging (e.g., Random Forest) and gradient boosting differ in their bias-variance focus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bagging eliminates all bias"
+      },
+      {
+        "id": "b",
+        "text": "They use identical training objectives"
+      },
+      {
+        "id": "c",
+        "text": "Bagging primarily reduces variance by averaging independent deep trees; boosting primarily reduces bias sequentially"
+      },
+      {
+        "id": "d",
+        "text": "Boosting runs completely independently in parallel only"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Bagging stabilizes high-variance learners via averaging; boosting iteratively fits residuals to reduce bias.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "3aab9847c066a1f01b3daccabb0751942ed25aea1c3f2d91e7af28b617021337",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-cross-validation-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Cross-Validation",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which validation strategy is essential for forecasting future timestamps in time-series data?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Duplicate oversampling before split"
+      },
+      {
+        "id": "b",
+        "text": "Random K-Fold shuffling"
+      },
+      {
+        "id": "c",
+        "text": "Chronological / expanding-window time-series split"
+      },
+      {
+        "id": "d",
+        "text": "Stratified shuffle on target IDs"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Random shuffling leaks future observations into past training folds; chronological splits respect causality.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f9efc55e5c15e78146e2760b775f7636b76f005d5136e8cd9b6f6632815e6ae1",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-supervised-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Learning Paradigms",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What defines *supervised* machine learning?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compressing images without data"
+      },
+      {
+        "id": "b",
+        "text": "Training models on input features paired with labeled target outputs"
+      },
+      {
+        "id": "c",
+        "text": "Learning purely from delayed environment rewards"
+      },
+      {
+        "id": "d",
+        "text": "Finding hidden clusters without any labels"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Supervised learning learns a mapping from X to known labels y.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "de369dda59f3c7c20dae02ae27cf8e41be03ede6c575cb350d8ab25d83c3732d",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-unsupervised-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Learning Paradigms",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which of the following is an *unsupervised* learning algorithm?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Logistic Regression"
+      },
+      {
+        "id": "b",
+        "text": "K-Means clustering"
+      },
+      {
+        "id": "c",
+        "text": "Random Forest Classifier"
+      },
+      {
+        "id": "d",
+        "text": "Linear Regression"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "K-Means groups unlabeled data points by similarity.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "eb6879edc044b44ceb5d8eefb8612b0350b89d191e5e1dd5d942b23394f1cf52",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-reg-vs-clf-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Problem Framing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Predicting the continuous sale price of a house is an example of which task?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Clustering"
+      },
+      {
+        "id": "b",
+        "text": "Binary classification"
+      },
+      {
+        "id": "c",
+        "text": "Association rule mining"
+      },
+      {
+        "id": "d",
+        "text": "Regression"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Regression predicts continuous numerical values, whereas classification predicts discrete classes.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0269f0df0a89b3245a5298463012f160c305824564ae97540325deb0e3bb9d1b",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-underfitting-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Model Diagnostics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "A model exhibits high error on *both* the training set and the validation set. What is this called?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Underfitting (high bias)"
+      },
+      {
+        "id": "b",
+        "text": "Gradient explosion"
+      },
+      {
+        "id": "c",
+        "text": "Overfitting (high variance)"
+      },
+      {
+        "id": "d",
+        "text": "Data leakage"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Underfitting happens when a model is too simple to capture the underlying pattern.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2db458c5b34bfd663af60d0dcc5b22fff9dd38dcceab3ed845a7d3951c4b6bb0",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-confusion-matrix-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Metrics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a binary confusion matrix, what is a *False Negative* (FN)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An actually positive example correctly predicted as positive"
+      },
+      {
+        "id": "b",
+        "text": "An actually positive example incorrectly predicted as negative"
+      },
+      {
+        "id": "c",
+        "text": "An actually negative example incorrectly predicted as positive"
+      },
+      {
+        "id": "d",
+        "text": "An actually negative example correctly predicted as negative"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "False negatives are missed positive cases.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "963269936f11982a268dee370c6860d078df4d5453ca1348860942aa60f2a09c",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-precision-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Metrics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which metric answers: 'Of all items the model predicted as positive, what fraction were actually positive?'",
+    "options": [
+      {
+        "id": "a",
+        "text": "MAE"
+      },
+      {
+        "id": "b",
+        "text": "Specificity"
+      },
+      {
+        "id": "c",
+        "text": "Recall"
+      },
+      {
+        "id": "d",
+        "text": "Precision"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Precision = TP / (TP + FP).",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3643298c1273c5945b227591d9866e780499d81087d2ad41dcd2778fb29ee7bf",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-recall-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Metrics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In cancer screening where missing a sick patient is very costly, which metric is most critical to maximize?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Recall (sensitivity)"
+      },
+      {
+        "id": "b",
+        "text": "Training speed"
+      },
+      {
+        "id": "c",
+        "text": "Model size"
+      },
+      {
+        "id": "d",
+        "text": "Accuracy alone"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Recall = TP / (TP + FN) measures how many actual positives are caught.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "945cc59f299a74950300d94328ebe90e73441e2213abadaa31b6cec1bd6a305c",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-one-hot-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Feature Engineering",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is one-hot encoding often preferred over arbitrary integer labels for nominal categories like `{'red', 'green', 'blue'}` in linear models?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Linear models cannot multiply integers"
+      },
+      {
+        "id": "b",
+        "text": "Integer labels imply a false ordinal ranking (e.g., blue > green > red)"
+      },
+      {
+        "id": "c",
+        "text": "One-hot encoding removes missing values automatically"
+      },
+      {
+        "id": "d",
+        "text": "One-hot encoding reduces the number of columns to 1"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Nominal categories have no natural numeric order.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "66bcff14396f696b65e99952d5d0140c3236f4e7c20a335167ef6b6b78f66712",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-train-val-test-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Validation",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary role of a held-out *test* set in a standard train/validation/test split?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To replace feature scaling on training data"
+      },
+      {
+        "id": "b",
+        "text": "To train the final decision tree leaves"
+      },
+      {
+        "id": "c",
+        "text": "To provide an unbiased final estimate of generalization after all model and hyperparameter tuning is done"
+      },
+      {
+        "id": "d",
+        "text": "To tune learning rates repeatedly after every epoch"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Repeatedly peeking at the test set turns it into a validation set and biases performance estimates.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b4e05af8a8300b70e248a416a2a47c2d39cc5eb329c613cdd17ce68b285ae143",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-mse-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Loss Functions",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which loss function is most commonly used for standard linear regression?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hinge Loss"
+      },
+      {
+        "id": "b",
+        "text": "Cross-Entropy Loss"
+      },
+      {
+        "id": "c",
+        "text": "Cosine Similarity"
+      },
+      {
+        "id": "d",
+        "text": "Mean Squared Error (MSE)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "MSE averages the squared differences between predicted and true continuous values.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "046c378b271d12d4bbac4a07136a5b660fc01b9b4b107a9be78cdd3234cda783",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-knn-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Algorithms",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is feature scaling especially important for k-Nearest Neighbors (k-NN)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Distance metrics are dominated by features with larger numeric scales"
+      },
+      {
+        "id": "b",
+        "text": "k-NN cannot run on floats"
+      },
+      {
+        "id": "c",
+        "text": "Scaling prevents categorical labels"
+      },
+      {
+        "id": "d",
+        "text": "Scaling turns k-NN into a decision tree"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Unscaled features like salary (0..200k) drown out features like age (0..100) in Euclidean distance.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "c66d009f4a922f7aff47ff27d12808a178a1e82667c08de546d0230c690b1f61",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-hyperparam-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Training",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which of the following is a *hyperparameter* rather than a learned model parameter?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Linear regression weight w"
+      },
+      {
+        "id": "b",
+        "text": "Learning rate"
+      },
+      {
+        "id": "c",
+        "text": "Neural network bias b"
+      },
+      {
+        "id": "d",
+        "text": "Split threshold chosen by a decision tree"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Hyperparameters are set before training begins; parameters are learned from data during fitting.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7012f51ba34ce980c20c15e266dd46d05c14a29a7c3035c6f032895c65a4a94e",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-logistic-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Algorithms",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Despite its name, what type of task is *Logistic Regression* primarily used for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dimensionality reduction"
+      },
+      {
+        "id": "b",
+        "text": "Clustering unlabeled documents"
+      },
+      {
+        "id": "c",
+        "text": "Classification (estimating class probabilities via the sigmoid/softmax function)"
+      },
+      {
+        "id": "d",
+        "text": "Predicting unbounded continuous prices"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Logistic regression outputs probabilities between 0 and 1 for discrete classes.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f80524f01327eb4867837d9c4b515c6fbdbea8ccaf62d29bab216a9170fc2cf9",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-baseline-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Workflow",
+    "difficulty": "easy",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "Before deploying a complex deep neural network, why should you build a simple baseline model first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Because deep learning cannot run without a linear model inside it"
+      },
+      {
+        "id": "b",
+        "text": "To guarantee 100% accuracy"
+      },
+      {
+        "id": "c",
+        "text": "To eliminate the need for validation data"
+      },
+      {
+        "id": "d",
+        "text": "To verify the pipeline end-to-end and establish a benchmark to prove added complexity actually helps"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A simple baseline anchors evaluation and catches data/pipeline bugs early.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6e12388995a6ceeb2af045707f7bdd3a64fd4491acbd1aa2e1b6969cf40c992c",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-outliers-mae-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Metrics",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which regression metric is *less* sensitive to extreme outliers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mean Absolute Error (MAE)"
+      },
+      {
+        "id": "b",
+        "text": "Root Mean Squared Error (RMSE)"
+      },
+      {
+        "id": "c",
+        "text": "Mean Squared Error (MSE)"
+      },
+      {
+        "id": "d",
+        "text": "Sum of Squared Errors (SSE)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Squaring large errors in MSE/RMSE amplifies outliers, whereas MAE grows linearly.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5ea16203244355db68171a3dbbcdfb12596a68bc69067c3dbe516a80c98cc322",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-epoch-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Training",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In iterative training (e.g., SGD), what is one *epoch*?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Evaluating the model on the test set once"
+      },
+      {
+        "id": "b",
+        "text": "One complete pass through the entire training dataset"
+      },
+      {
+        "id": "c",
+        "text": "Saving the model checkpoint to disk"
+      },
+      {
+        "id": "d",
+        "text": "A single gradient update on one example"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Each epoch iterates over all mini-batches covering the training set.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "095652fd1f9ef9eea3c029a870782c21e2b9d0efd461af4618ec0b27e3fe1dbe",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-target-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Feature Engineering",
+    "difficulty": "easy",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "A churn model achieves 99.8% accuracy in validation because it includes the column `account_cancellation_date`. What is wrong?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gradient vanishing — increase learning rate"
+      },
+      {
+        "id": "b",
+        "text": "Underfitting — the model needs more layers"
+      },
+      {
+        "id": "c",
+        "text": "Target leakage — that feature is unavailable at prediction time and directly reveals the label"
+      },
+      {
+        "id": "d",
+        "text": "Class imbalance — add more accuracy metrics"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Features created after the outcome occurs leak the target into training.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7a3b530f82f0a63f224cb7248d42b6c9c110b4ad93b9f833d2d93eb8c1c170ab",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-decision-tree-easy-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Algorithms",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are tree-based models like Decision Trees largely insensitive to monotonic feature scaling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They automatically apply StandardScaler internally"
+      },
+      {
+        "id": "b",
+        "text": "They normalize outputs to sum to 1"
+      },
+      {
+        "id": "c",
+        "text": "They ignore all numeric features"
+      },
+      {
+        "id": "d",
+        "text": "They split on relative feature ordering/thresholds rather than computing distances or dot products"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Monotonic scaling preserves split rankings in trees.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "af0208b3ea1f4ca58b413e123a46a980be12b731ff5c46fbdc18e4599ede84c1",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-bias-variance-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Theory",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "As model complexity increases (e.g., higher-degree polynomial regression), how do bias and variance typically change?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bias decreases while variance increases"
+      },
+      {
+        "id": "b",
+        "text": "Neither changes"
+      },
+      {
+        "id": "c",
+        "text": "Both bias and variance strictly decrease"
+      },
+      {
+        "id": "d",
+        "text": "Bias increases while variance decreases"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Complex models fit training data closely (low bias) but become sensitive to training noise (high variance).",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7b0ed11674debc1d63b952b6910b601509d6f53ab59dc6fbaf54a62f8e47dd73",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-f1-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Metrics",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the F1 score?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The arithmetic mean of accuracy and precision"
+      },
+      {
+        "id": "b",
+        "text": "The harmonic mean of precision and recall"
+      },
+      {
+        "id": "c",
+        "text": "The difference between precision and recall"
+      },
+      {
+        "id": "d",
+        "text": "The area under the ROC curve"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Harmonic mean penalizes extreme imbalance between precision and recall.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6a188192ba8893539799e62801dff47d065a7fb7e468849f7f287a5e6aa1ade1",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-roc-vs-pr-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Metrics",
+    "difficulty": "medium",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "For an extremely imbalanced dataset (0.1% positives), why is a Precision-Recall (PR) curve often preferred over a ROC curve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ROC curves only work for regression"
+      },
+      {
+        "id": "b",
+        "text": "PR-AUC is always equal to 1.0"
+      },
+      {
+        "id": "c",
+        "text": "ROC-AUC can look overly optimistic because True Negatives dominate the False Positive Rate denominator"
+      },
+      {
+        "id": "d",
+        "text": "PR curves do not use thresholds"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Precision and recall focus directly on performance for the rare positive class.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5f247a59721a38284f55b848a816b1f0977a17b6ff9f79fabc5e6e95df3b0daa",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-stratified-kfold-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Cross-Validation",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is `StratifiedKFold` preferred over plain `KFold` for imbalanced classification?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It doubles the size of the minority class automatically"
+      },
+      {
+        "id": "b",
+        "text": "It sorts features alphabetically"
+      },
+      {
+        "id": "c",
+        "text": "It removes outliers before splitting"
+      },
+      {
+        "id": "d",
+        "text": "It preserves the target class proportions inside every fold"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Stratification prevents folds with few or zero minority-class samples.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "cbdc3bffba16cee66e995f26ea5fcf71e87deda8f9ddc5312bc32cfa4159e0e5",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-pca-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Dimensionality Reduction",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does Principal Component Analysis (PCA) maximize along the first principal component?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The variance of the projected data points"
+      },
+      {
+        "id": "b",
+        "text": "Cluster silhouette score"
+      },
+      {
+        "id": "c",
+        "text": "Number of zero feature weights"
+      },
+      {
+        "id": "d",
+        "text": "Correlation with the supervised target label"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "PCA is an unsupervised orthogonal transformation maximizing captured variance.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a679a1ae58700db25a00d8f0d4ea82d173b612c2ff752202b1a1160a3982ea27",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-pca-scaling-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Dimensionality Reduction",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why should you standardize features before running PCA?",
+    "options": [
+      {
+        "id": "a",
+        "text": "PCA cannot handle negative numbers"
+      },
+      {
+        "id": "b",
+        "text": "Without scaling, high-variance features measured in large units dominate the principal components"
+      },
+      {
+        "id": "c",
+        "text": "PCA drops string columns only after scaling"
+      },
+      {
+        "id": "d",
+        "text": "Standardization makes PCA supervised"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "PCA maximizes raw variance unless features are standardized to comparable scale.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3bc3e26996951514f0f1631411c1e7863c56b5b97f18ebf9209d4560a71a9708",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-imputation-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Feature Engineering",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is median imputation often preferred over mean imputation for skewed numeric features with outliers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The median always equals zero"
+      },
+      {
+        "id": "b",
+        "text": "The mean cannot be computed in Python"
+      },
+      {
+        "id": "c",
+        "text": "The median is robust to extreme outliers, whereas the mean gets pulled toward them"
+      },
+      {
+        "id": "d",
+        "text": "Median imputation removes all variance"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Skewed distributions like income are better represented by the median.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8039249cafd1cf959794588f4dd0ed7cd1e024f8ec215e872ac41a6b7bca2f53",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-threshold-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Metrics",
+    "difficulty": "medium",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "A fraud classifier outputs calibrated probabilities. Increasing the decision threshold from 0.5 to 0.8 generally causes:",
+    "options": [
+      {
+        "id": "a",
+        "text": "No change to predictions"
+      },
+      {
+        "id": "b",
+        "text": "Lower precision and higher recall"
+      },
+      {
+        "id": "c",
+        "text": "Higher precision and higher recall"
+      },
+      {
+        "id": "d",
+        "text": "Higher precision and lower recall"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A stricter threshold flags fewer positives (fewer FPs, raising precision) but misses more true positives (lowering recall).",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9f1478c66fe8e406a5aef652cffe2ae1d8cee6b786847e67017f472d3e4e9fbc",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-gradient-descent-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Optimization",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "What happens during gradient descent if the learning rate is set far too large?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Updates overshoot the minimum, causing the loss to oscillate wildly or diverge"
+      },
+      {
+        "id": "b",
+        "text": "The model becomes regularized by L1"
+      },
+      {
+        "id": "c",
+        "text": "Training converges strictly faster to the exact global optimum"
+      },
+      {
+        "id": "d",
+        "text": "Weights automatically freeze at zero"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Overshooting increases loss rather than descending smoothly.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d174339e03509aeb7f460d4a180250d5892c670213ad31eb163083cf642a27c0",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-early-stopping-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Regularization",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does *early stopping* act as a form of regularization during iterative training?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It deletes half the training dataset"
+      },
+      {
+        "id": "b",
+        "text": "It halts training when validation loss stops improving, preventing the model from memorizing training noise"
+      },
+      {
+        "id": "c",
+        "text": "It skips backpropagation entirely"
+      },
+      {
+        "id": "d",
+        "text": "It forces all weights to exact integers"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Stopping near the validation minimum limits effective model capacity.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "9242e67ee12086efededc03ae09eb5b530b10813864e2046fe05befe528a2bce",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-curse-dim-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Theory",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does k-NN struggle in very high-dimensional spaces (the *curse of dimensionality*)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Memory usage becomes O(1)"
+      },
+      {
+        "id": "b",
+        "text": "Sorting becomes impossible"
+      },
+      {
+        "id": "c",
+        "text": "Data becomes sparse and distances between nearest and farthest neighbors concentrate, becoming less informative"
+      },
+      {
+        "id": "d",
+        "text": "All labels turn into strings"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "High dimensions require exponentially more data to keep neighborhoods dense.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "d7e7d3f8c89f1f2e0ec07db0d0f44df67b616ed484b2783b5c5767eb72dc0e14",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-naive-bayes-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Algorithms",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the 'naive' assumption in Naive Bayes classifiers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Features must be strictly binary"
+      },
+      {
+        "id": "b",
+        "text": "Training data contains zero noise"
+      },
+      {
+        "id": "c",
+        "text": "All classes have equal prior probability"
+      },
+      {
+        "id": "d",
+        "text": "Input features are conditionally independent of each other given the class label"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Despite rarely holding strictly in practice, Naive Bayes performs surprisingly well on high-dimensional text tasks.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "21bbe75f9c65fdace8706b831e4807d731abab7b2e6ca1d1beef5d9f1884387e",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-random-forest-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Ensembles",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does Random Forest randomly sample a subset of *features* at each split in addition to bootstrapping rows?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To decorrelate individual trees so averaging them achieves greater variance reduction"
+      },
+      {
+        "id": "b",
+        "text": "To eliminate bias completely"
+      },
+      {
+        "id": "c",
+        "text": "To ensure every tree is identical"
+      },
+      {
+        "id": "d",
+        "text": "To speed up test-time inference to O(1)"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Without feature subsampling, a single dominant predictor causes all bagged trees to look similar.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "63df795cf2ca6736ec35a17eaf89d42fc05f5aa7450c023858eefea51f5fb46d",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-pipeline-leak-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Workflow",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "When running 5-fold cross-validation with `StandardScaler`, what is the right way to avoid data leakage?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fit StandardScaler on each validation fold independently"
+      },
+      {
+        "id": "b",
+        "text": "Wrap the scaler and estimator inside a Pipeline so the scaler is fit separately inside each training fold"
+      },
+      {
+        "id": "c",
+        "text": "Skip scaling during CV and apply it only in production"
+      },
+      {
+        "id": "d",
+        "text": "Fit StandardScaler once on the full dataset before calling cross_val_score"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Preprocessing must be fit strictly on the fold's training indices.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "46042a9f88cfefd69c9983ba482cd5c4cf47496674167c59a8933a1a4bac04a4",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-svm-kernel-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Algorithms",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does the *kernel trick* allow a Support Vector Machine (SVM) to do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eliminate all support vectors"
+      },
+      {
+        "id": "b",
+        "text": "Train without labels"
+      },
+      {
+        "id": "c",
+        "text": "Compute inner products in a high-dimensional feature space implicitly to learn nonlinear decision boundaries"
+      },
+      {
+        "id": "d",
+        "text": "Avoid choosing any hyperparameters"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "RBF and polynomial kernels avoid explicitly materializing high-dimensional feature vectors.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "24e2bd778000e1817f6559a145084a19fdee7efc91de30aa4e0717ef56028c13",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-log-loss-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Loss Functions",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why does Binary Cross-Entropy (log loss) heavily penalize a model that predicts probability 0.01 for a true positive example?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It multiplies the error by zero"
+      },
+      {
+        "id": "b",
+        "text": "Log loss only counts wrong discrete labels equally"
+      },
+      {
+        "id": "c",
+        "text": "It ignores probabilities below 0.5"
+      },
+      {
+        "id": "d",
+        "text": "The negative logarithm approaches infinity as predicted probability for the true class approaches zero"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Log loss strongly rewards well-calibrated confidence and penalizes confident mistakes.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bcfa3c304802d8944fb5c8fe3f9b37bbaf2c652de025fe072ed3f2acef417a76",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-learning-curve-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Model Diagnostics",
+    "difficulty": "medium",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "Your learning curve shows training loss near 0.02 and validation loss stuck at 0.45 with a wide gap. Which action is most likely to help?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gather more training data, add stronger regularization, or reduce model complexity"
+      },
+      {
+        "id": "b",
+        "text": "Decrease the size of the training set"
+      },
+      {
+        "id": "c",
+        "text": "Train for 10x more epochs"
+      },
+      {
+        "id": "d",
+        "text": "Increase model depth and remove regularization"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A wide train-val gap signals high variance (overfitting).",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "37fb26c17fa3ffaedb58a0e5372448297b37f0d7bc3e23c78bf6eb4e32efeb5c",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-silhouette-medium-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Clustering",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does a *silhouette score* close to +1 indicate for a clustering result?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Clusters overlap completely"
+      },
+      {
+        "id": "b",
+        "text": "Points are tightly grouped within their assigned cluster and well separated from neighboring clusters"
+      },
+      {
+        "id": "c",
+        "text": "Points are randomly assigned to wrong clusters"
+      },
+      {
+        "id": "d",
+        "text": "The optimal number of clusters is 1"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Silhouette score ranges from -1 (misclustered) to +1 (well-separated compact clusters).",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "80971ecf3a9d9238356840e4b23f7cc1f147d022f904b865c53f631d2e86e955",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-gbdt-residuals-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Ensembles",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Gradient Boosted Decision Trees (GBDT), what does each newly added weak tree fit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A fresh bootstrap sample of the raw labels only"
+      },
+      {
+        "id": "b",
+        "text": "The principal components of the input features"
+      },
+      {
+        "id": "c",
+        "text": "The negative gradient of the loss function with respect to the current ensemble predictions (pseudo-residuals)"
+      },
+      {
+        "id": "d",
+        "text": "Randomly shuffled target values"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Fitting negative gradients generalizes boosting to arbitrary differentiable loss functions.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "66359b4b8996be126d6017f73bb53ea5b9f85f74c126d9a20eface33b5f95dce",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-calibration-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Probabilities",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which technique converts poorly calibrated model scores (e.g., from SVM or boosted trees) into well-calibrated probabilities?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increasing max_depth of trees"
+      },
+      {
+        "id": "b",
+        "text": "Replacing log loss with raw accuracy"
+      },
+      {
+        "id": "c",
+        "text": "Sorting predictions alphabetically"
+      },
+      {
+        "id": "d",
+        "text": "Platt scaling (logistic calibration) or isotonic regression fit on a held-out calibration set"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Calibration ensures that a predicted probability of 0.7 truly corresponds to ~70% empirical positives.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3c1e6dc4cba79ae7c576326b7fadc08e0347da46cced8e312cd7dca4202483f7",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-shap-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Interpretability",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What game-theoretic property makes SHAP values uniquely attractive for local feature attribution?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shapley values uniquely satisfy local accuracy (additivity), missingness, and consistency across all features"
+      },
+      {
+        "id": "b",
+        "text": "They run in O(1) time for arbitrary black-box neural networks"
+      },
+      {
+        "id": "c",
+        "text": "They prove causal effects without randomized experiments"
+      },
+      {
+        "id": "d",
+        "text": "They require zero training data"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "SHAP fairly distributes a prediction's deviation from baseline across contributing features.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "943259b5d1c90b2f9fe514d7fc138c9dd1730f2889ef28975c14e504dc58c1e9",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-group-kfold-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Cross-Validation",
+    "difficulty": "hard",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "A medical dataset contains 10 scans per patient. Using standard random K-Fold splits causes inflated validation scores. What should you use instead?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oversampling minority scans before splitting"
+      },
+      {
+        "id": "b",
+        "text": "GroupKFold grouped by patient_id so all scans from the same patient stay in either train or validation, never both"
+      },
+      {
+        "id": "c",
+        "text": "StratifiedKFold on scan timestamp"
+      },
+      {
+        "id": "d",
+        "text": "Leave-one-scan-out CV"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Entity overlap leaks patient-specific artifacts between train and validation.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "238dd5ac018906f0f6d0be8432cef5af6f9fb0f6c30f060fb7daf706a9773442",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-elasticnet-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Regularization",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is Elastic Net (combining L1 and L2 penalties) often preferred over pure Lasso when features are strongly correlated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elastic Net removes the need for a loss function"
+      },
+      {
+        "id": "b",
+        "text": "Elastic Net guarantees zero bias"
+      },
+      {
+        "id": "c",
+        "text": "Pure Lasso arbitrarily picks one feature from a correlated group, whereas Elastic Net tends to select/shrink correlated groups together stably"
+      },
+      {
+        "id": "d",
+        "text": "Lasso cannot handle numeric features"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "The L2 component stabilizes solutions under multicollinearity while L1 preserves sparsity.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "26d4c75ea8033fd1567c92f78432a2e31feec2a1f54cac1ba1e963f5e4b2370f",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-em-gmm-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Clustering",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How do Gaussian Mixture Models (GMMs) trained with EM generalize K-Means clustering?",
+    "options": [
+      {
+        "id": "a",
+        "text": "GMMs always produce exactly 2 clusters"
+      },
+      {
+        "id": "b",
+        "text": "GMMs require labeled targets"
+      },
+      {
+        "id": "c",
+        "text": "K-Means models full covariance matrices"
+      },
+      {
+        "id": "d",
+        "text": "GMMs assign soft probabilistic memberships and model elliptical clusters with learned covariances rather than hard spherical Voronoi cells"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "K-Means is effectively a hard-assignment, equal-variance special case of GMM.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "089cf55579e77536dafb7b06aee417d441fb1c0ecff092e589ebbb1727888fe0",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-drift-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "MLOps & Production",
+    "difficulty": "hard",
+    "category": "scenario",
+    "question_type": "single_choice",
+    "question": "Six months after deployment, a credit model's input age distribution shifts drastically while `P(y|x)` remains stable. What is this called?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Covariate shift (input data drift)"
+      },
+      {
+        "id": "b",
+        "text": "Target leakage"
+      },
+      {
+        "id": "c",
+        "text": "Concept drift"
+      },
+      {
+        "id": "d",
+        "text": "Gradient vanishing"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Covariate shift changes P(X); concept drift changes the conditional relationship P(y|X).",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f898dde302de3d322879d489a4c9527c660a8daa32bbb0b59efe2303f345ff16",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-concept-drift-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "MLOps & Production",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does *concept drift* differ from *covariate shift* in production ML?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Covariate shift only happens during training"
+      },
+      {
+        "id": "b",
+        "text": "In concept drift, the relationship P(y|X) between features and target changes over time, degrading accuracy even if input distributions look unchanged"
+      },
+      {
+        "id": "c",
+        "text": "Concept drift only affects missing values"
+      },
+      {
+        "id": "d",
+        "text": "They are identical terms"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Monitoring label feedback or delayed ground-truth metrics is crucial to catch concept drift.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "e3600075962915222c7d03468296c12769369a67b059be942b25ab1515bf7661",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-nested-cv-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Cross-Validation",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is *nested cross-validation* used when both selecting hyperparameters and reporting an unbiased model performance estimate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It halves training time by skipping hyperparameter search"
+      },
+      {
+        "id": "b",
+        "text": "It only works with linear regression"
+      },
+      {
+        "id": "c",
+        "text": "An inner loop tunes hyperparameters while an outer loop evaluates generalization on untouched data, preventing optimistic selection bias"
+      },
+      {
+        "id": "d",
+        "text": "It eliminates the need for a loss function"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Reporting the best CV score from the same loop used to tune hyperparameters is optimistically biased.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7599697245ed8aad6fa57060fb8f0cd85ef3b01b87f55294916747400f597544",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-bayes-opt-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Hyperparameter Tuning",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Bayesian Optimization improve upon Grid Search for expensive model training runs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It trains models without validation data"
+      },
+      {
+        "id": "b",
+        "text": "It ignores previous evaluation results"
+      },
+      {
+        "id": "c",
+        "text": "It evaluates every single point on an exhaustive uniform grid"
+      },
+      {
+        "id": "d",
+        "text": "It builds a probabilistic surrogate model of the objective and uses an acquisition function to choose promising next configurations"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Bayesian optimization balances exploration and exploitation to find strong configs in fewer trials.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "788158e0cd5e29512ff296be89cba060fdc404dc3840bd6562cad4735e60ebcb",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-double-descent-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Theory",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In deep learning, what is the *double descent* phenomenon?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Test error rises near the interpolation threshold as model capacity grows, then decreases again in the strongly overparameterized regime"
+      },
+      {
+        "id": "b",
+        "text": "Gradient descent always finds two equal minima"
+      },
+      {
+        "id": "c",
+        "text": "Validation loss decreases only when learning rate is doubled"
+      },
+      {
+        "id": "d",
+        "text": "Training error drops twice per epoch"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Implicit regularization and minimum-norm interpolation help overparameterized models generalize.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "4f1929e064563df2e2b6c2c9dc0c79600687d9a757e97bf6d9f70c83abb78ea2",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-multiclass-auc-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Metrics",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the difference between macro-averaged F1 and micro-averaged F1 in multiclass classification with imbalanced classes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Macro F1 is always higher than micro F1"
+      },
+      {
+        "id": "b",
+        "text": "Macro F1 computes F1 per class and averages equally (highlighting minority classes); micro F1 aggregates global TP/FP/FN (weighted toward majority classes)"
+      },
+      {
+        "id": "c",
+        "text": "They are mathematically identical"
+      },
+      {
+        "id": "d",
+        "text": "Micro F1 ignores false positives"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Choose macro F1 when minority-class performance matters as much as majority classes.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "716e42ea254270f7300503b819ccf9970f93866022cd95ee33ccdf5376270064",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-xgboost-missing-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Ensembles",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does XGBoost handle missing feature values natively during tree training?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It raises ValueError on NaN inputs"
+      },
+      {
+        "id": "b",
+        "text": "It replaces all NaNs with the column mean before splitting"
+      },
+      {
+        "id": "c",
+        "text": "It learns an optimal default branch direction (left or right) for missing values at every split node to minimize training loss"
+      },
+      {
+        "id": "d",
+        "text": "It silently drops any row containing a NaN"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Sparsity-aware split finding lets XGBoost handle missingness directly without external imputation.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ca65662577f8e19d07acb59020bfbb50e5d882e0a2d52d84dc4b2f50edfc3c62",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-simpson-paradox-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Statistics",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *Simpson's Paradox* in data analysis and ML evaluation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Two correlated features cancelling out in PCA"
+      },
+      {
+        "id": "b",
+        "text": "A model with 100% training accuracy and 0% test accuracy"
+      },
+      {
+        "id": "c",
+        "text": "Loss increasing after every epoch"
+      },
+      {
+        "id": "d",
+        "text": "A trend that appears in several aggregated groups reverses or disappears when the data is broken down by a confounding subgroup"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Always segment evaluation metrics across key cohorts to avoid misleading aggregates.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "2deb7bd40c47aa70bce2cffbf4c5ed0c8336f24ea08ffa36aaf10fa2d774645f",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-regularization-bayes-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Theory",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "From a Bayesian MAP estimation perspective, what prior distribution over model weights corresponds to L2 (Ridge) regularization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A zero-mean Gaussian (Normal) prior"
+      },
+      {
+        "id": "b",
+        "text": "A Laplace (double exponential) prior"
+      },
+      {
+        "id": "c",
+        "text": "A Poisson prior"
+      },
+      {
+        "id": "d",
+        "text": "A Uniform prior on [0, 1]"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "A Gaussian prior produces a quadratic penalty (L2), while a Laplace prior produces an absolute-value penalty (L1).",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0d627de84e2d0348ecba3189188cb7baaefc49bead97f061bb8cc1af1ee69151",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-offline-online-skew-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "MLOps & Production",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "A recommendation model scores great offline but performs poorly in production because training used nightly SQL aggregates while serving computes raw real-time counts differently. What is this bug?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vanishing gradients"
+      },
+      {
+        "id": "b",
+        "text": "Training-serving skew"
+      },
+      {
+        "id": "c",
+        "text": "Underfitting"
+      },
+      {
+        "id": "d",
+        "text": "Class collapse"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Feature stores and shared transformation code eliminate training-serving skew.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0668607c6a570270ceb28d8eaaf918242cf732d11c24731c818cfbee14fd57a2",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-tree-variance-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Ensembles",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "If a single deep Decision Tree overfits badly, which hyperparameter change directly reduces its variance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adding random noise features"
+      },
+      {
+        "id": "b",
+        "text": "Setting `max_depth=None` and `min_samples_leaf=1`"
+      },
+      {
+        "id": "c",
+        "text": "Increasing `min_samples_leaf` or limiting `max_depth` (pruning)"
+      },
+      {
+        "id": "d",
+        "text": "Removing validation splits"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Constraining tree depth and minimum leaf size prevents overly specific memorization.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "edcb8588d7090268da298450419590b19538ff4920e13f7b7fc7e0416fc3e79e",
+    "is_active": true
+  },
+  {
+    "id": "machine-learning-smote-leak-hard-001",
+    "version": 1,
+    "skill": "Machine Learning",
+    "skill_normalized": "machine learning",
+    "secondary_skills": [],
+    "topic": "Imbalanced Data",
+    "difficulty": "hard",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "Why is applying SMOTE (synthetic oversampling) *before* splitting into train and validation sets a severe bug?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Validation sets must have equal class counts"
+      },
+      {
+        "id": "b",
+        "text": "SMOTE deletes majority classes permanently"
+      },
+      {
+        "id": "c",
+        "text": "SMOTE only works on regression targets"
+      },
+      {
+        "id": "d",
+        "text": "Synthetic minority examples generated from future validation neighbors leak validation information into training, artificially inflating CV scores"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Always split first and apply SMOTE strictly inside each training fold.",
+    "career_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "773e6dbc6595256fe1dd4ca62c837e4a316dd84bb10c7d688480e5af6102cdd1",
+    "is_active": true
+  }
+]

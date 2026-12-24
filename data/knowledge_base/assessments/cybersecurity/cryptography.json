@@ -1,0 +1,632 @@
+[
+  {
+    "id": "cryptography-hashing-easy-001",
+    "version": 1,
+    "skill": "Cryptography",
+    "skill_normalized": "cryptography",
+    "secondary_skills": [],
+    "topic": "Hashing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why should passwords be stored with slow salted hashes like bcrypt/Argon2 instead of SHA-256?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Argon2 stores plaintext"
+      },
+      {
+        "id": "b",
+        "text": "SHA-256 is fast and vulnerable to massive GPU brute-force/rainbow attacks; bcrypt/Argon2 are intentionally slow and salted"
+      },
+      {
+        "id": "c",
+        "text": "SHA-256 cannot hash strings"
+      },
+      {
+        "id": "d",
+        "text": "bcrypt is reversible"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Adaptive work factors and per-password salts resist offline cracking.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "65fd5f1b6996c473495256c12f27c4b36ef808b7b1def06f237df00a9d1542c5",
+    "is_active": true
+  },
+  {
+    "id": "cryptography-encryption-medium-001",
+    "version": 1,
+    "skill": "Cryptography",
+    "skill_normalized": "cryptography",
+    "secondary_skills": [],
+    "topic": "Encryption",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does asymmetric (public-key) cryptography differ from symmetric cryptography?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Asymmetric uses a public/private key pair; symmetric uses the same shared secret key for encrypt and decrypt"
+      },
+      {
+        "id": "b",
+        "text": "Symmetric cannot encrypt files"
+      },
+      {
+        "id": "c",
+        "text": "Asymmetric is always faster for bulk data"
+      },
+      {
+        "id": "d",
+        "text": "They are identical"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "TLS uses asymmetric crypto for key exchange and symmetric ciphers for fast bulk traffic.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "f65cfc6996cc5d26c00327b492cd6f6285599a5c1966156d2e78f798a839294c",
+    "is_active": true
+  },
+  {
+    "id": "cryptography-integrity-hard-001",
+    "version": 1,
+    "skill": "Cryptography",
+    "skill_normalized": "cryptography",
+    "secondary_skills": [],
+    "topic": "Integrity",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does an HMAC (Hash-based Message Authentication Code) guarantee that a plain hash does not?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Confidentiality (encryption)"
+      },
+      {
+        "id": "b",
+        "text": "Compression"
+      },
+      {
+        "id": "c",
+        "text": "Non-repudiation to third parties"
+      },
+      {
+        "id": "d",
+        "text": "Integrity AND authenticity proving the message was created by a holder of the shared secret key"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "A plain hash detects accidental change; HMAC resists active forgery by attackers lacking the key.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "ba20f0fa0744cdaf18909bf4d99f1719cfb659e41973ac10429378c72a2b8509",
+    "is_active": true
+  },
+  {
+    "id": "cryptography-hashing-easy-002",
+    "version": 1,
+    "skill": "Cryptography",
+    "skill_normalized": "cryptography",
+    "secondary_skills": [],
+    "topic": "Hashing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which property ensures that finding two different inputs producing the exact same cryptographic hash digest is computationally infeasible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compression speed"
+      },
+      {
+        "id": "b",
+        "text": "Key escrow"
+      },
+      {
+        "id": "c",
+        "text": "Collision resistance"
+      },
+      {
+        "id": "d",
+        "text": "Reversibility"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Collision resistance prevents attackers from forging distinct messages or certificates that share the same digest.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "8cee313054ac1816570a17a413376adbce8cdbbe9299d1b21f1fe9d3394ffd97",
+    "is_active": true
+  },
+  {
+    "id": "cryptography-encryption-easy-003",
+    "version": 1,
+    "skill": "Cryptography",
+    "skill_normalized": "cryptography",
+    "secondary_skills": [],
+    "topic": "Encryption",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which of the following is a widely used *symmetric* encryption algorithm standardized for modern bulk data protection?",
+    "options": [
+      {
+        "id": "a",
+        "text": "RSA"
+      },
+      {
+        "id": "b",
+        "text": "AES (Advanced Encryption Standard)"
+      },
+      {
+        "id": "c",
+        "text": "Diffie-Hellman"
+      },
+      {
+        "id": "d",
+        "text": "Ed25519"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "AES is a symmetric block cipher; RSA, Ed25519, and Diffie-Hellman are asymmetric primitives.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b061ca9d2e0d4e4afb1e0ac41a8721d21e46ed314932743bc8f703e57fc5f30d",
+    "is_active": true
+  },
+  {
+    "id": "cryptography-signatures-easy-004",
+    "version": 1,
+    "skill": "Cryptography",
+    "skill_normalized": "cryptography",
+    "secondary_skills": [],
+    "topic": "Signatures",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In a digital signature workflow, which key is used to *create* the signature and which key is used to *verify* it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sign with the sender's private key; verify with the sender's public key"
+      },
+      {
+        "id": "b",
+        "text": "Sign with the sender's public key; verify with the sender's private key"
+      },
+      {
+        "id": "c",
+        "text": "Sign with SHA-256; verify with Base64"
+      },
+      {
+        "id": "d",
+        "text": "Both signing and verifying use a shared password"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Only the holder of the private key can produce a valid signature, while anyone with the public key can verify authenticity and integrity.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3d7980408f2b5b2f7bf85f6387efe512059694b571decd1b9587108a05203381",
+    "is_active": true
+  },
+  {
+    "id": "cryptography-pki-easy-005",
+    "version": 1,
+    "skill": "Cryptography",
+    "skill_normalized": "cryptography",
+    "secondary_skills": [],
+    "topic": "PKI",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the primary role of a Certificate Authority (CA) in Public Key Infrastructure (PKI)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Storing users' plaintext passwords"
+      },
+      {
+        "id": "b",
+        "text": "Compressing HTTP payloads"
+      },
+      {
+        "id": "c",
+        "text": "Digitally signing certificates to bind a public key to a verified identity or domain name"
+      },
+      {
+        "id": "d",
+        "text": "Blocking ICMP ping traffic"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Browsers and OS trust stores validate server certificates by checking the signature chain up to a trusted root CA.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b79fd1a11004d57fee1954d6c92aa0efffd9a75dae12eecc74b07222089c465c",
+    "is_active": true
+  },
+  {
+    "id": "cryptography-modes-medium-002",
+    "version": 1,
+    "skill": "Cryptography",
+    "skill_normalized": "cryptography",
+    "secondary_skills": [],
+    "topic": "Modes",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is AES in ECB (Electronic Codebook) mode considered insecure for encrypting structured data such as images or repeated fields?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ECB stores the plaintext inside the IV"
+      },
+      {
+        "id": "b",
+        "text": "ECB requires a 4096-bit key"
+      },
+      {
+        "id": "c",
+        "text": "ECB cannot decrypt data on 64-bit CPUs"
+      },
+      {
+        "id": "d",
+        "text": "Identical plaintext blocks always encrypt to identical ciphertext blocks, leaking patterns"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Modern authenticated modes like AES-GCM or ChaCha20-Poly1305 provide semantic security and integrity verification.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7b342e2d39b5d369721885936b9b800ab2d7e290aec9fcbbf1763ef2dae4b6cf",
+    "is_active": true
+  },
+  {
+    "id": "cryptography-aead-medium-003",
+    "version": 1,
+    "skill": "Cryptography",
+    "skill_normalized": "cryptography",
+    "secondary_skills": [],
+    "topic": "AEAD",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What advantage does an AEAD cipher mode such as AES-GCM provide over AES-CBC alone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It eliminates the need for secret keys"
+      },
+      {
+        "id": "b",
+        "text": "It combines confidentiality and integrity/authenticity in one primitive, detecting ciphertext tampering"
+      },
+      {
+        "id": "c",
+        "text": "It allows safely reusing the same nonce forever"
+      },
+      {
+        "id": "d",
+        "text": "It compresses plaintext before encrypting"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "AEAD (Authenticated Encryption with Associated Data) produces an authentication tag that rejects modified ciphertexts before decryption output is trusted.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "14829406929edc8deb8034ac1b4fee8a34b1f41925cd36715ef973823e07c0df",
+    "is_active": true
+  },
+  {
+    "id": "cryptography-key-management-medium-004",
+    "version": 1,
+    "skill": "Cryptography",
+    "skill_normalized": "cryptography",
+    "secondary_skills": [],
+    "topic": "Key Management",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is *Perfect Forward Secrecy (PFS)* in TLS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using symmetric keys hardcoded in client binaries"
+      },
+      {
+        "id": "b",
+        "text": "Encrypting DNS queries with Base64"
+      },
+      {
+        "id": "c",
+        "text": "Using ephemeral key-exchange parameters per session so compromising a server's long-term private key later does not decrypt past recorded traffic"
+      },
+      {
+        "id": "d",
+        "text": "Never rotating TLS certificates"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Ephemeral Diffie-Hellman (ECDHE) derives unique session keys discarded after the connection closes.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "0dea2c4327074d974ff75252a4c853d5c4f19d2a4d81d9ccb2f3fe847c5d2062",
+    "is_active": true
+  },
+  {
+    "id": "cryptography-hashing-medium-005",
+    "version": 1,
+    "skill": "Cryptography",
+    "skill_normalized": "cryptography",
+    "secondary_skills": [],
+    "topic": "Hashing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is a unique random *salt* added to each user's password before hashing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To make password verification faster on GPUs"
+      },
+      {
+        "id": "b",
+        "text": "To allow recovering the original password on request"
+      },
+      {
+        "id": "c",
+        "text": "To shorten the database column length"
+      },
+      {
+        "id": "d",
+        "text": "To prevent identical passwords from producing the same hash and to defeat precomputed lookup/rainbow tables"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Per-user salts force an attacker to crack every password hash individually instead of reusing precomputed tables.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3687eb007d4c0df9ccc6985b925365339317e4f7d9bc51416931a5b824c062b4",
+    "is_active": true
+  },
+  {
+    "id": "cryptography-aead-hard-002",
+    "version": 1,
+    "skill": "Cryptography",
+    "skill_normalized": "cryptography",
+    "secondary_skills": [],
+    "topic": "AEAD",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What is the critical cryptographic consequence of reusing the same nonce/IV with the same key in AES-GCM?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It breaks confidentiality (allowing keystream recovery via XOR) and enables forging authentication tags"
+      },
+      {
+        "id": "b",
+        "text": "It automatically upgrades the key size to 512 bits"
+      },
+      {
+        "id": "c",
+        "text": "It has no security impact for messages under 1 MB"
+      },
+      {
+        "id": "d",
+        "text": "It only slows decryption by 5%"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "AES-GCM security relies strictly on nonce uniqueness per key; repeated nonces catastrophically compromise both secrecy and authenticity.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7a527749493457012bdde14490631802695eb65c101e3a58040047849bd1b111",
+    "is_active": true
+  },
+  {
+    "id": "cryptography-implementation-hard-003",
+    "version": 1,
+    "skill": "Cryptography",
+    "skill_normalized": "cryptography",
+    "secondary_skills": [],
+    "topic": "Implementation",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why must HMAC or password-hash comparisons use a *constant-time* comparison function instead of standard short-circuit string equality?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Standard equality returns earlier on the first mismatching byte, enabling timing side-channel leaks"
+      },
+      {
+        "id": "b",
+        "text": "Standard equality ignores uppercase characters"
+      },
+      {
+        "id": "c",
+        "text": "Constant-time comparison produces shorter hashes"
+      },
+      {
+        "id": "d",
+        "text": "Constant-time comparison prevents SQL injection"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Constant-time comparison avoids measurable latency differences that leak correct prefix bytes.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "19bd983a4c5440e839bb1987b9aaf82e0d65cff11cc62927993e9b6486255649",
+    "is_active": true
+  },
+  {
+    "id": "cryptography-randomness-hard-004",
+    "version": 1,
+    "skill": "Cryptography",
+    "skill_normalized": "cryptography",
+    "secondary_skills": [],
+    "topic": "Randomness",
+    "difficulty": "hard",
+    "category": "applied",
+    "question_type": "single_choice",
+    "question": "Why should cryptographic keys, salts, and session tokens always be generated using a CSPRNG (e.g., OS entropy) rather than a general-purpose PRNG?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CSPRNGs require an active internet connection for every byte"
+      },
+      {
+        "id": "b",
+        "text": "CSPRNGs always generate human-readable words"
+      },
+      {
+        "id": "c",
+        "text": "Standard PRNGs are predictable once seed/internal state is observed, whereas CSPRNGs resist state recovery and prediction"
+      },
+      {
+        "id": "d",
+        "text": "Standard PRNGs cannot output integers"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Predictable randomness undermines every downstream cryptographic guarantee regardless of algorithm strength.",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "255668a8b713a8ecb058d51e81f42d04b7ef99717092cc7db67d82c44e909063",
+    "is_active": true
+  },
+  {
+    "id": "cryptography-key-derivation-hard-005",
+    "version": 1,
+    "skill": "Cryptography",
+    "skill_normalized": "cryptography",
+    "secondary_skills": [],
+    "topic": "Key Derivation",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does a KDF like HKDF differ from a password-hashing function like Argon2id?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HKDF is intentionally slow and memory-hard"
+      },
+      {
+        "id": "b",
+        "text": "HKDF expands already high-entropy key material quickly into subkeys; Argon2id intentionally consumes CPU and memory to slow brute-force against low-entropy passwords"
+      },
+      {
+        "id": "c",
+        "text": "Argon2id is meant for high-speed TLS packet derivation"
+      },
+      {
+        "id": "d",
+        "text": "Both algorithms are reversible ciphers"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Use Argon2id/scrypt/bcrypt for human-chosen secrets and HKDF for deriving keys from strong shared secrets (e.g., ECDHE output).",
+    "career_roles": [
+      "Cybersecurity Analyst"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "a2f55a80f039c6b54b9923390085120e353dc1555e7f0290e15acc50d3b1ef56",
+    "is_active": true
+  }
+]

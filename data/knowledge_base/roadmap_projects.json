@@ -1,0 +1,1806 @@
+[
+  {
+    "project_id": "proj-role-sde-01",
+    "title": "Modular CLI Issue Tracker",
+    "role_ids": [
+      "role-sde"
+    ],
+    "role_title": "Software Development Engineer",
+    "skills": [
+      "Python",
+      "Data Structures and Algorithms",
+      "Git",
+      "Unit Testing"
+    ],
+    "difficulty": "intermediate",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Software Development Engineer applying Python, Data Structures and Algorithms, Git.",
+    "stages": [
+      {
+        "stage_id": "proj-role-sde-01-s1",
+        "title": "Modular CLI Issue Tracker: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Modular CLI Issue Tracker."
+      },
+      {
+        "stage_id": "proj-role-sde-01-s2",
+        "title": "Modular CLI Issue Tracker: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Modular CLI Issue Tracker."
+      },
+      {
+        "stage_id": "proj-role-sde-01-s3",
+        "title": "Modular CLI Issue Tracker: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Modular CLI Issue Tracker."
+      },
+      {
+        "stage_id": "proj-role-sde-01-s4",
+        "title": "Modular CLI Issue Tracker: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Modular CLI Issue Tracker."
+      },
+      {
+        "stage_id": "proj-role-sde-01-s5",
+        "title": "Modular CLI Issue Tracker: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Modular CLI Issue Tracker."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-sde-02",
+    "title": "Algorithm Visualizer & Benchmark Tool",
+    "role_ids": [
+      "role-sde"
+    ],
+    "role_title": "Software Development Engineer",
+    "skills": [
+      "Data Structures and Algorithms",
+      "Python",
+      "Object-Oriented Programming"
+    ],
+    "difficulty": "advanced",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Software Development Engineer applying Data Structures and Algorithms, Python, Object-Oriented Programming.",
+    "stages": [
+      {
+        "stage_id": "proj-role-sde-02-s1",
+        "title": "Algorithm Visualizer & Benchmark Tool: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Algorithm Visualizer & Benchmark Tool."
+      },
+      {
+        "stage_id": "proj-role-sde-02-s2",
+        "title": "Algorithm Visualizer & Benchmark Tool: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Algorithm Visualizer & Benchmark Tool."
+      },
+      {
+        "stage_id": "proj-role-sde-02-s3",
+        "title": "Algorithm Visualizer & Benchmark Tool: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Algorithm Visualizer & Benchmark Tool."
+      },
+      {
+        "stage_id": "proj-role-sde-02-s4",
+        "title": "Algorithm Visualizer & Benchmark Tool: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Algorithm Visualizer & Benchmark Tool."
+      },
+      {
+        "stage_id": "proj-role-sde-02-s5",
+        "title": "Algorithm Visualizer & Benchmark Tool: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Algorithm Visualizer & Benchmark Tool."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-fullstack-01",
+    "title": "Full-Stack Expense & Budget Tracker",
+    "role_ids": [
+      "role-fullstack"
+    ],
+    "role_title": "Full Stack Developer",
+    "skills": [
+      "React.js",
+      "Node.js",
+      "REST APIs",
+      "PostgreSQL",
+      "JWT"
+    ],
+    "difficulty": "intermediate",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Full Stack Developer applying React.js, Node.js, REST APIs.",
+    "stages": [
+      {
+        "stage_id": "proj-role-fullstack-01-s1",
+        "title": "Full-Stack Expense & Budget Tracker: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Full-Stack Expense & Budget Tracker."
+      },
+      {
+        "stage_id": "proj-role-fullstack-01-s2",
+        "title": "Full-Stack Expense & Budget Tracker: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Full-Stack Expense & Budget Tracker."
+      },
+      {
+        "stage_id": "proj-role-fullstack-01-s3",
+        "title": "Full-Stack Expense & Budget Tracker: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Full-Stack Expense & Budget Tracker."
+      },
+      {
+        "stage_id": "proj-role-fullstack-01-s4",
+        "title": "Full-Stack Expense & Budget Tracker: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Full-Stack Expense & Budget Tracker."
+      },
+      {
+        "stage_id": "proj-role-fullstack-01-s5",
+        "title": "Full-Stack Expense & Budget Tracker: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Full-Stack Expense & Budget Tracker."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-fullstack-02",
+    "title": "Team Task & Kanban Board",
+    "role_ids": [
+      "role-fullstack"
+    ],
+    "role_title": "Full Stack Developer",
+    "skills": [
+      "React.js",
+      "Express.js",
+      "MongoDB",
+      "HTML",
+      "CSS"
+    ],
+    "difficulty": "advanced",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Full Stack Developer applying React.js, Express.js, MongoDB.",
+    "stages": [
+      {
+        "stage_id": "proj-role-fullstack-02-s1",
+        "title": "Team Task & Kanban Board: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Team Task & Kanban Board."
+      },
+      {
+        "stage_id": "proj-role-fullstack-02-s2",
+        "title": "Team Task & Kanban Board: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Team Task & Kanban Board."
+      },
+      {
+        "stage_id": "proj-role-fullstack-02-s3",
+        "title": "Team Task & Kanban Board: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Team Task & Kanban Board."
+      },
+      {
+        "stage_id": "proj-role-fullstack-02-s4",
+        "title": "Team Task & Kanban Board: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Team Task & Kanban Board."
+      },
+      {
+        "stage_id": "proj-role-fullstack-02-s5",
+        "title": "Team Task & Kanban Board: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Team Task & Kanban Board."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-frontend-01",
+    "title": "Responsive Analytics Dashboard",
+    "role_ids": [
+      "role-frontend"
+    ],
+    "role_title": "Frontend Developer",
+    "skills": [
+      "React.js",
+      "JavaScript",
+      "Tailwind CSS",
+      "REST APIs"
+    ],
+    "difficulty": "intermediate",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Frontend Developer applying React.js, JavaScript, Tailwind CSS.",
+    "stages": [
+      {
+        "stage_id": "proj-role-frontend-01-s1",
+        "title": "Responsive Analytics Dashboard: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Responsive Analytics Dashboard."
+      },
+      {
+        "stage_id": "proj-role-frontend-01-s2",
+        "title": "Responsive Analytics Dashboard: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Responsive Analytics Dashboard."
+      },
+      {
+        "stage_id": "proj-role-frontend-01-s3",
+        "title": "Responsive Analytics Dashboard: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Responsive Analytics Dashboard."
+      },
+      {
+        "stage_id": "proj-role-frontend-01-s4",
+        "title": "Responsive Analytics Dashboard: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Responsive Analytics Dashboard."
+      },
+      {
+        "stage_id": "proj-role-frontend-01-s5",
+        "title": "Responsive Analytics Dashboard: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Responsive Analytics Dashboard."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-frontend-02",
+    "title": "Accessible Product Catalog & Filter App",
+    "role_ids": [
+      "role-frontend"
+    ],
+    "role_title": "Frontend Developer",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React.js",
+      "Unit Testing"
+    ],
+    "difficulty": "advanced",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Frontend Developer applying HTML, CSS, JavaScript.",
+    "stages": [
+      {
+        "stage_id": "proj-role-frontend-02-s1",
+        "title": "Accessible Product Catalog & Filter App: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Accessible Product Catalog & Filter App."
+      },
+      {
+        "stage_id": "proj-role-frontend-02-s2",
+        "title": "Accessible Product Catalog & Filter App: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Accessible Product Catalog & Filter App."
+      },
+      {
+        "stage_id": "proj-role-frontend-02-s3",
+        "title": "Accessible Product Catalog & Filter App: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Accessible Product Catalog & Filter App."
+      },
+      {
+        "stage_id": "proj-role-frontend-02-s4",
+        "title": "Accessible Product Catalog & Filter App: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Accessible Product Catalog & Filter App."
+      },
+      {
+        "stage_id": "proj-role-frontend-02-s5",
+        "title": "Accessible Product Catalog & Filter App: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Accessible Product Catalog & Filter App."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-backend-01",
+    "title": "Authenticated Task Management REST API",
+    "role_ids": [
+      "role-backend"
+    ],
+    "role_title": "Backend Developer",
+    "skills": [
+      "Python",
+      "REST APIs",
+      "PostgreSQL",
+      "JWT",
+      "Docker"
+    ],
+    "difficulty": "intermediate",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Backend Developer applying Python, REST APIs, PostgreSQL.",
+    "stages": [
+      {
+        "stage_id": "proj-role-backend-01-s1",
+        "title": "Authenticated Task Management REST API: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Authenticated Task Management REST API."
+      },
+      {
+        "stage_id": "proj-role-backend-01-s2",
+        "title": "Authenticated Task Management REST API: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Authenticated Task Management REST API."
+      },
+      {
+        "stage_id": "proj-role-backend-01-s3",
+        "title": "Authenticated Task Management REST API: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Authenticated Task Management REST API."
+      },
+      {
+        "stage_id": "proj-role-backend-01-s4",
+        "title": "Authenticated Task Management REST API: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Authenticated Task Management REST API."
+      },
+      {
+        "stage_id": "proj-role-backend-01-s5",
+        "title": "Authenticated Task Management REST API: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Authenticated Task Management REST API."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-backend-02",
+    "title": "Rate-Limited URL Shortener Service",
+    "role_ids": [
+      "role-backend"
+    ],
+    "role_title": "Backend Developer",
+    "skills": [
+      "REST APIs",
+      "Database Design",
+      "Redis",
+      "API Testing"
+    ],
+    "difficulty": "advanced",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Backend Developer applying REST APIs, Database Design, Redis.",
+    "stages": [
+      {
+        "stage_id": "proj-role-backend-02-s1",
+        "title": "Rate-Limited URL Shortener Service: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Rate-Limited URL Shortener Service."
+      },
+      {
+        "stage_id": "proj-role-backend-02-s2",
+        "title": "Rate-Limited URL Shortener Service: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Rate-Limited URL Shortener Service."
+      },
+      {
+        "stage_id": "proj-role-backend-02-s3",
+        "title": "Rate-Limited URL Shortener Service: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Rate-Limited URL Shortener Service."
+      },
+      {
+        "stage_id": "proj-role-backend-02-s4",
+        "title": "Rate-Limited URL Shortener Service: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Rate-Limited URL Shortener Service."
+      },
+      {
+        "stage_id": "proj-role-backend-02-s5",
+        "title": "Rate-Limited URL Shortener Service: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Rate-Limited URL Shortener Service."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-python-dev-01",
+    "title": "Automated CSV-to-Report Pipeline",
+    "role_ids": [
+      "role-python-dev"
+    ],
+    "role_title": "Python Developer",
+    "skills": [
+      "Python",
+      "SQL",
+      "Unit Testing",
+      "Git"
+    ],
+    "difficulty": "intermediate",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Python Developer applying Python, SQL, Unit Testing.",
+    "stages": [
+      {
+        "stage_id": "proj-role-python-dev-01-s1",
+        "title": "Automated CSV-to-Report Pipeline: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Automated CSV-to-Report Pipeline."
+      },
+      {
+        "stage_id": "proj-role-python-dev-01-s2",
+        "title": "Automated CSV-to-Report Pipeline: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Automated CSV-to-Report Pipeline."
+      },
+      {
+        "stage_id": "proj-role-python-dev-01-s3",
+        "title": "Automated CSV-to-Report Pipeline: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Automated CSV-to-Report Pipeline."
+      },
+      {
+        "stage_id": "proj-role-python-dev-01-s4",
+        "title": "Automated CSV-to-Report Pipeline: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Automated CSV-to-Report Pipeline."
+      },
+      {
+        "stage_id": "proj-role-python-dev-01-s5",
+        "title": "Automated CSV-to-Report Pipeline: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Automated CSV-to-Report Pipeline."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-python-dev-02",
+    "title": "Async FastAPI Bookmark Manager",
+    "role_ids": [
+      "role-python-dev"
+    ],
+    "role_title": "Python Developer",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "difficulty": "advanced",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Python Developer applying Python, FastAPI, PostgreSQL.",
+    "stages": [
+      {
+        "stage_id": "proj-role-python-dev-02-s1",
+        "title": "Async FastAPI Bookmark Manager: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Async FastAPI Bookmark Manager."
+      },
+      {
+        "stage_id": "proj-role-python-dev-02-s2",
+        "title": "Async FastAPI Bookmark Manager: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Async FastAPI Bookmark Manager."
+      },
+      {
+        "stage_id": "proj-role-python-dev-02-s3",
+        "title": "Async FastAPI Bookmark Manager: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Async FastAPI Bookmark Manager."
+      },
+      {
+        "stage_id": "proj-role-python-dev-02-s4",
+        "title": "Async FastAPI Bookmark Manager: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Async FastAPI Bookmark Manager."
+      },
+      {
+        "stage_id": "proj-role-python-dev-02-s5",
+        "title": "Async FastAPI Bookmark Manager: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Async FastAPI Bookmark Manager."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-java-dev-01",
+    "title": "Spring Boot Inventory Ledger API",
+    "role_ids": [
+      "role-java-dev"
+    ],
+    "role_title": "Java Developer",
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "REST APIs"
+    ],
+    "difficulty": "intermediate",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Java Developer applying Java, Spring Boot, MySQL.",
+    "stages": [
+      {
+        "stage_id": "proj-role-java-dev-01-s1",
+        "title": "Spring Boot Inventory Ledger API: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Spring Boot Inventory Ledger API."
+      },
+      {
+        "stage_id": "proj-role-java-dev-01-s2",
+        "title": "Spring Boot Inventory Ledger API: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Spring Boot Inventory Ledger API."
+      },
+      {
+        "stage_id": "proj-role-java-dev-01-s3",
+        "title": "Spring Boot Inventory Ledger API: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Spring Boot Inventory Ledger API."
+      },
+      {
+        "stage_id": "proj-role-java-dev-01-s4",
+        "title": "Spring Boot Inventory Ledger API: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Spring Boot Inventory Ledger API."
+      },
+      {
+        "stage_id": "proj-role-java-dev-01-s5",
+        "title": "Spring Boot Inventory Ledger API: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Spring Boot Inventory Ledger API."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-java-dev-02",
+    "title": "Modular Employee Payroll Service",
+    "role_ids": [
+      "role-java-dev"
+    ],
+    "role_title": "Java Developer",
+    "skills": [
+      "Java",
+      "Object-Oriented Programming",
+      "SQL",
+      "Unit Testing"
+    ],
+    "difficulty": "advanced",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Java Developer applying Java, Object-Oriented Programming, SQL.",
+    "stages": [
+      {
+        "stage_id": "proj-role-java-dev-02-s1",
+        "title": "Modular Employee Payroll Service: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Modular Employee Payroll Service."
+      },
+      {
+        "stage_id": "proj-role-java-dev-02-s2",
+        "title": "Modular Employee Payroll Service: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Modular Employee Payroll Service."
+      },
+      {
+        "stage_id": "proj-role-java-dev-02-s3",
+        "title": "Modular Employee Payroll Service: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Modular Employee Payroll Service."
+      },
+      {
+        "stage_id": "proj-role-java-dev-02-s4",
+        "title": "Modular Employee Payroll Service: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Modular Employee Payroll Service."
+      },
+      {
+        "stage_id": "proj-role-java-dev-02-s5",
+        "title": "Modular Employee Payroll Service: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Modular Employee Payroll Service."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-data-analyst-01",
+    "title": "Retail Sales KPI Dashboard",
+    "role_ids": [
+      "role-data-analyst"
+    ],
+    "role_title": "Data Analyst",
+    "skills": [
+      "SQL",
+      "Excel",
+      "Data Cleaning",
+      "Power BI"
+    ],
+    "difficulty": "intermediate",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Data Analyst applying SQL, Excel, Data Cleaning.",
+    "stages": [
+      {
+        "stage_id": "proj-role-data-analyst-01-s1",
+        "title": "Retail Sales KPI Dashboard: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Retail Sales KPI Dashboard."
+      },
+      {
+        "stage_id": "proj-role-data-analyst-01-s2",
+        "title": "Retail Sales KPI Dashboard: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Retail Sales KPI Dashboard."
+      },
+      {
+        "stage_id": "proj-role-data-analyst-01-s3",
+        "title": "Retail Sales KPI Dashboard: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Retail Sales KPI Dashboard."
+      },
+      {
+        "stage_id": "proj-role-data-analyst-01-s4",
+        "title": "Retail Sales KPI Dashboard: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Retail Sales KPI Dashboard."
+      },
+      {
+        "stage_id": "proj-role-data-analyst-01-s5",
+        "title": "Retail Sales KPI Dashboard: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Retail Sales KPI Dashboard."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-data-analyst-02",
+    "title": "Customer Churn Exploratory Report",
+    "role_ids": [
+      "role-data-analyst"
+    ],
+    "role_title": "Data Analyst",
+    "skills": [
+      "Python",
+      "Pandas",
+      "Data Visualization",
+      "Statistics"
+    ],
+    "difficulty": "advanced",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Data Analyst applying Python, Pandas, Data Visualization.",
+    "stages": [
+      {
+        "stage_id": "proj-role-data-analyst-02-s1",
+        "title": "Customer Churn Exploratory Report: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Customer Churn Exploratory Report."
+      },
+      {
+        "stage_id": "proj-role-data-analyst-02-s2",
+        "title": "Customer Churn Exploratory Report: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Customer Churn Exploratory Report."
+      },
+      {
+        "stage_id": "proj-role-data-analyst-02-s3",
+        "title": "Customer Churn Exploratory Report: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Customer Churn Exploratory Report."
+      },
+      {
+        "stage_id": "proj-role-data-analyst-02-s4",
+        "title": "Customer Churn Exploratory Report: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Customer Churn Exploratory Report."
+      },
+      {
+        "stage_id": "proj-role-data-analyst-02-s5",
+        "title": "Customer Churn Exploratory Report: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Customer Churn Exploratory Report."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-data-scientist-01",
+    "title": "House Price Regression & Feature Study",
+    "role_ids": [
+      "role-data-scientist"
+    ],
+    "role_title": "Data Scientist",
+    "skills": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "Feature Engineering"
+    ],
+    "difficulty": "intermediate",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Data Scientist applying Python, Pandas, Scikit-learn.",
+    "stages": [
+      {
+        "stage_id": "proj-role-data-scientist-01-s1",
+        "title": "House Price Regression & Feature Study: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for House Price Regression & Feature Study."
+      },
+      {
+        "stage_id": "proj-role-data-scientist-01-s2",
+        "title": "House Price Regression & Feature Study: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for House Price Regression & Feature Study."
+      },
+      {
+        "stage_id": "proj-role-data-scientist-01-s3",
+        "title": "House Price Regression & Feature Study: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for House Price Regression & Feature Study."
+      },
+      {
+        "stage_id": "proj-role-data-scientist-01-s4",
+        "title": "House Price Regression & Feature Study: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for House Price Regression & Feature Study."
+      },
+      {
+        "stage_id": "proj-role-data-scientist-01-s5",
+        "title": "House Price Regression & Feature Study: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for House Price Regression & Feature Study."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-data-scientist-02",
+    "title": "Customer Segmentation Clustering Project",
+    "role_ids": [
+      "role-data-scientist"
+    ],
+    "role_title": "Data Scientist",
+    "skills": [
+      "NumPy",
+      "Pandas",
+      "Statistics",
+      "Machine Learning"
+    ],
+    "difficulty": "advanced",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Data Scientist applying NumPy, Pandas, Statistics.",
+    "stages": [
+      {
+        "stage_id": "proj-role-data-scientist-02-s1",
+        "title": "Customer Segmentation Clustering Project: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Customer Segmentation Clustering Project."
+      },
+      {
+        "stage_id": "proj-role-data-scientist-02-s2",
+        "title": "Customer Segmentation Clustering Project: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Customer Segmentation Clustering Project."
+      },
+      {
+        "stage_id": "proj-role-data-scientist-02-s3",
+        "title": "Customer Segmentation Clustering Project: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Customer Segmentation Clustering Project."
+      },
+      {
+        "stage_id": "proj-role-data-scientist-02-s4",
+        "title": "Customer Segmentation Clustering Project: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Customer Segmentation Clustering Project."
+      },
+      {
+        "stage_id": "proj-role-data-scientist-02-s5",
+        "title": "Customer Segmentation Clustering Project: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Customer Segmentation Clustering Project."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-ml-engineer-01",
+    "title": "End-to-End Imbalanced Classification Pipeline",
+    "role_ids": [
+      "role-ml-engineer"
+    ],
+    "role_title": "Machine Learning Engineer",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Scikit-learn",
+      "Model Evaluation"
+    ],
+    "difficulty": "intermediate",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Machine Learning Engineer applying Python, Machine Learning, Scikit-learn.",
+    "stages": [
+      {
+        "stage_id": "proj-role-ml-engineer-01-s1",
+        "title": "End-to-End Imbalanced Classification Pipeline: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for End-to-End Imbalanced Classification Pipeline."
+      },
+      {
+        "stage_id": "proj-role-ml-engineer-01-s2",
+        "title": "End-to-End Imbalanced Classification Pipeline: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for End-to-End Imbalanced Classification Pipeline."
+      },
+      {
+        "stage_id": "proj-role-ml-engineer-01-s3",
+        "title": "End-to-End Imbalanced Classification Pipeline: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for End-to-End Imbalanced Classification Pipeline."
+      },
+      {
+        "stage_id": "proj-role-ml-engineer-01-s4",
+        "title": "End-to-End Imbalanced Classification Pipeline: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for End-to-End Imbalanced Classification Pipeline."
+      },
+      {
+        "stage_id": "proj-role-ml-engineer-01-s5",
+        "title": "End-to-End Imbalanced Classification Pipeline: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for End-to-End Imbalanced Classification Pipeline."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-ml-engineer-02",
+    "title": "PyTorch Image Classifier Inference API",
+    "role_ids": [
+      "role-ml-engineer"
+    ],
+    "role_title": "Machine Learning Engineer",
+    "skills": [
+      "PyTorch",
+      "Deep Learning",
+      "FastAPI",
+      "Docker"
+    ],
+    "difficulty": "advanced",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Machine Learning Engineer applying PyTorch, Deep Learning, FastAPI.",
+    "stages": [
+      {
+        "stage_id": "proj-role-ml-engineer-02-s1",
+        "title": "PyTorch Image Classifier Inference API: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for PyTorch Image Classifier Inference API."
+      },
+      {
+        "stage_id": "proj-role-ml-engineer-02-s2",
+        "title": "PyTorch Image Classifier Inference API: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for PyTorch Image Classifier Inference API."
+      },
+      {
+        "stage_id": "proj-role-ml-engineer-02-s3",
+        "title": "PyTorch Image Classifier Inference API: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for PyTorch Image Classifier Inference API."
+      },
+      {
+        "stage_id": "proj-role-ml-engineer-02-s4",
+        "title": "PyTorch Image Classifier Inference API: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for PyTorch Image Classifier Inference API."
+      },
+      {
+        "stage_id": "proj-role-ml-engineer-02-s5",
+        "title": "PyTorch Image Classifier Inference API: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for PyTorch Image Classifier Inference API."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-ai-engineer-01",
+    "title": "Grounded Document Q&A RAG System",
+    "role_ids": [
+      "role-ai-engineer"
+    ],
+    "role_title": "AI Engineer",
+    "skills": [
+      "Python",
+      "Retrieval-Augmented Generation",
+      "Embeddings",
+      "Vector Databases",
+      "FastAPI"
+    ],
+    "difficulty": "intermediate",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for AI Engineer applying Python, Retrieval-Augmented Generation, Embeddings.",
+    "stages": [
+      {
+        "stage_id": "proj-role-ai-engineer-01-s1",
+        "title": "Grounded Document Q&A RAG System: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Grounded Document Q&A RAG System."
+      },
+      {
+        "stage_id": "proj-role-ai-engineer-01-s2",
+        "title": "Grounded Document Q&A RAG System: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Grounded Document Q&A RAG System."
+      },
+      {
+        "stage_id": "proj-role-ai-engineer-01-s3",
+        "title": "Grounded Document Q&A RAG System: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Grounded Document Q&A RAG System."
+      },
+      {
+        "stage_id": "proj-role-ai-engineer-01-s4",
+        "title": "Grounded Document Q&A RAG System: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Grounded Document Q&A RAG System."
+      },
+      {
+        "stage_id": "proj-role-ai-engineer-01-s5",
+        "title": "Grounded Document Q&A RAG System: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Grounded Document Q&A RAG System."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-ai-engineer-02",
+    "title": "Structured Resume/Note Extraction Service",
+    "role_ids": [
+      "role-ai-engineer"
+    ],
+    "role_title": "AI Engineer",
+    "skills": [
+      "Large Language Models",
+      "Prompt Engineering",
+      "FastAPI",
+      "Model Evaluation"
+    ],
+    "difficulty": "advanced",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for AI Engineer applying Large Language Models, Prompt Engineering, FastAPI.",
+    "stages": [
+      {
+        "stage_id": "proj-role-ai-engineer-02-s1",
+        "title": "Structured Resume/Note Extraction Service: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Structured Resume/Note Extraction Service."
+      },
+      {
+        "stage_id": "proj-role-ai-engineer-02-s2",
+        "title": "Structured Resume/Note Extraction Service: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Structured Resume/Note Extraction Service."
+      },
+      {
+        "stage_id": "proj-role-ai-engineer-02-s3",
+        "title": "Structured Resume/Note Extraction Service: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Structured Resume/Note Extraction Service."
+      },
+      {
+        "stage_id": "proj-role-ai-engineer-02-s4",
+        "title": "Structured Resume/Note Extraction Service: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Structured Resume/Note Extraction Service."
+      },
+      {
+        "stage_id": "proj-role-ai-engineer-02-s5",
+        "title": "Structured Resume/Note Extraction Service: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Structured Resume/Note Extraction Service."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-devops-01",
+    "title": "Dockerized Multi-Service CI/CD Pipeline",
+    "role_ids": [
+      "role-devops"
+    ],
+    "role_title": "DevOps Engineer",
+    "skills": [
+      "Docker",
+      "CI/CD",
+      "GitHub",
+      "Linux"
+    ],
+    "difficulty": "intermediate",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for DevOps Engineer applying Docker, CI/CD, GitHub.",
+    "stages": [
+      {
+        "stage_id": "proj-role-devops-01-s1",
+        "title": "Dockerized Multi-Service CI/CD Pipeline: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Dockerized Multi-Service CI/CD Pipeline."
+      },
+      {
+        "stage_id": "proj-role-devops-01-s2",
+        "title": "Dockerized Multi-Service CI/CD Pipeline: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Dockerized Multi-Service CI/CD Pipeline."
+      },
+      {
+        "stage_id": "proj-role-devops-01-s3",
+        "title": "Dockerized Multi-Service CI/CD Pipeline: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Dockerized Multi-Service CI/CD Pipeline."
+      },
+      {
+        "stage_id": "proj-role-devops-01-s4",
+        "title": "Dockerized Multi-Service CI/CD Pipeline: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Dockerized Multi-Service CI/CD Pipeline."
+      },
+      {
+        "stage_id": "proj-role-devops-01-s5",
+        "title": "Dockerized Multi-Service CI/CD Pipeline: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Dockerized Multi-Service CI/CD Pipeline."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-devops-02",
+    "title": "Infrastructure-as-Code Staging Environment",
+    "role_ids": [
+      "role-devops"
+    ],
+    "role_title": "DevOps Engineer",
+    "skills": [
+      "Terraform",
+      "Infrastructure as Code",
+      "Linux",
+      "Monitoring and Logging"
+    ],
+    "difficulty": "advanced",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for DevOps Engineer applying Terraform, Infrastructure as Code, Linux.",
+    "stages": [
+      {
+        "stage_id": "proj-role-devops-02-s1",
+        "title": "Infrastructure-as-Code Staging Environment: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Infrastructure-as-Code Staging Environment."
+      },
+      {
+        "stage_id": "proj-role-devops-02-s2",
+        "title": "Infrastructure-as-Code Staging Environment: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Infrastructure-as-Code Staging Environment."
+      },
+      {
+        "stage_id": "proj-role-devops-02-s3",
+        "title": "Infrastructure-as-Code Staging Environment: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Infrastructure-as-Code Staging Environment."
+      },
+      {
+        "stage_id": "proj-role-devops-02-s4",
+        "title": "Infrastructure-as-Code Staging Environment: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Infrastructure-as-Code Staging Environment."
+      },
+      {
+        "stage_id": "proj-role-devops-02-s5",
+        "title": "Infrastructure-as-Code Staging Environment: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Infrastructure-as-Code Staging Environment."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-cloud-01",
+    "title": "Three-Tier Cloud Web Architecture Plan",
+    "role_ids": [
+      "role-cloud"
+    ],
+    "role_title": "Cloud Engineer",
+    "skills": [
+      "AWS",
+      "Computer Networks",
+      "Linux",
+      "Network Security"
+    ],
+    "difficulty": "intermediate",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Cloud Engineer applying AWS, Computer Networks, Linux.",
+    "stages": [
+      {
+        "stage_id": "proj-role-cloud-01-s1",
+        "title": "Three-Tier Cloud Web Architecture Plan: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Three-Tier Cloud Web Architecture Plan."
+      },
+      {
+        "stage_id": "proj-role-cloud-01-s2",
+        "title": "Three-Tier Cloud Web Architecture Plan: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Three-Tier Cloud Web Architecture Plan."
+      },
+      {
+        "stage_id": "proj-role-cloud-01-s3",
+        "title": "Three-Tier Cloud Web Architecture Plan: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Three-Tier Cloud Web Architecture Plan."
+      },
+      {
+        "stage_id": "proj-role-cloud-01-s4",
+        "title": "Three-Tier Cloud Web Architecture Plan: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Three-Tier Cloud Web Architecture Plan."
+      },
+      {
+        "stage_id": "proj-role-cloud-01-s5",
+        "title": "Three-Tier Cloud Web Architecture Plan: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Three-Tier Cloud Web Architecture Plan."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-cloud-02",
+    "title": "Containerized Serverless API Deployment",
+    "role_ids": [
+      "role-cloud"
+    ],
+    "role_title": "Cloud Engineer",
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "Infrastructure as Code",
+      "Azure"
+    ],
+    "difficulty": "advanced",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Cloud Engineer applying Docker, Kubernetes, Infrastructure as Code.",
+    "stages": [
+      {
+        "stage_id": "proj-role-cloud-02-s1",
+        "title": "Containerized Serverless API Deployment: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Containerized Serverless API Deployment."
+      },
+      {
+        "stage_id": "proj-role-cloud-02-s2",
+        "title": "Containerized Serverless API Deployment: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Containerized Serverless API Deployment."
+      },
+      {
+        "stage_id": "proj-role-cloud-02-s3",
+        "title": "Containerized Serverless API Deployment: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Containerized Serverless API Deployment."
+      },
+      {
+        "stage_id": "proj-role-cloud-02-s4",
+        "title": "Containerized Serverless API Deployment: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Containerized Serverless API Deployment."
+      },
+      {
+        "stage_id": "proj-role-cloud-02-s5",
+        "title": "Containerized Serverless API Deployment: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Containerized Serverless API Deployment."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-cybersecurity-01",
+    "title": "Defensive Log Anomaly & Alert Script",
+    "role_ids": [
+      "role-cybersecurity"
+    ],
+    "role_title": "Cybersecurity Analyst",
+    "skills": [
+      "Linux",
+      "Python",
+      "SIEM",
+      "Cybersecurity Fundamentals"
+    ],
+    "difficulty": "intermediate",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Cybersecurity Analyst applying Linux, Python, SIEM.",
+    "stages": [
+      {
+        "stage_id": "proj-role-cybersecurity-01-s1",
+        "title": "Defensive Log Anomaly & Alert Script: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Defensive Log Anomaly & Alert Script."
+      },
+      {
+        "stage_id": "proj-role-cybersecurity-01-s2",
+        "title": "Defensive Log Anomaly & Alert Script: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Defensive Log Anomaly & Alert Script."
+      },
+      {
+        "stage_id": "proj-role-cybersecurity-01-s3",
+        "title": "Defensive Log Anomaly & Alert Script: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Defensive Log Anomaly & Alert Script."
+      },
+      {
+        "stage_id": "proj-role-cybersecurity-01-s4",
+        "title": "Defensive Log Anomaly & Alert Script: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Defensive Log Anomaly & Alert Script."
+      },
+      {
+        "stage_id": "proj-role-cybersecurity-01-s5",
+        "title": "Defensive Log Anomaly & Alert Script: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Defensive Log Anomaly & Alert Script."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-cybersecurity-02",
+    "title": "OWASP Top-10 Web Hardening Audit",
+    "role_ids": [
+      "role-cybersecurity"
+    ],
+    "role_title": "Cybersecurity Analyst",
+    "skills": [
+      "Web Security",
+      "HTTP",
+      "Network Security",
+      "Cryptography"
+    ],
+    "difficulty": "advanced",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Cybersecurity Analyst applying Web Security, HTTP, Network Security.",
+    "stages": [
+      {
+        "stage_id": "proj-role-cybersecurity-02-s1",
+        "title": "OWASP Top-10 Web Hardening Audit: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for OWASP Top-10 Web Hardening Audit."
+      },
+      {
+        "stage_id": "proj-role-cybersecurity-02-s2",
+        "title": "OWASP Top-10 Web Hardening Audit: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for OWASP Top-10 Web Hardening Audit."
+      },
+      {
+        "stage_id": "proj-role-cybersecurity-02-s3",
+        "title": "OWASP Top-10 Web Hardening Audit: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for OWASP Top-10 Web Hardening Audit."
+      },
+      {
+        "stage_id": "proj-role-cybersecurity-02-s4",
+        "title": "OWASP Top-10 Web Hardening Audit: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for OWASP Top-10 Web Hardening Audit."
+      },
+      {
+        "stage_id": "proj-role-cybersecurity-02-s5",
+        "title": "OWASP Top-10 Web Hardening Audit: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for OWASP Top-10 Web Hardening Audit."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-embedded-01",
+    "title": "Simulated Microcontroller Sensor Driver",
+    "role_ids": [
+      "role-embedded"
+    ],
+    "role_title": "Embedded Software Engineer",
+    "skills": [
+      "Embedded C",
+      "Microcontrollers",
+      "UART",
+      "I2C"
+    ],
+    "difficulty": "intermediate",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Embedded Software Engineer applying Embedded C, Microcontrollers, UART.",
+    "stages": [
+      {
+        "stage_id": "proj-role-embedded-01-s1",
+        "title": "Simulated Microcontroller Sensor Driver: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Simulated Microcontroller Sensor Driver."
+      },
+      {
+        "stage_id": "proj-role-embedded-01-s2",
+        "title": "Simulated Microcontroller Sensor Driver: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Simulated Microcontroller Sensor Driver."
+      },
+      {
+        "stage_id": "proj-role-embedded-01-s3",
+        "title": "Simulated Microcontroller Sensor Driver: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Simulated Microcontroller Sensor Driver."
+      },
+      {
+        "stage_id": "proj-role-embedded-01-s4",
+        "title": "Simulated Microcontroller Sensor Driver: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Simulated Microcontroller Sensor Driver."
+      },
+      {
+        "stage_id": "proj-role-embedded-01-s5",
+        "title": "Simulated Microcontroller Sensor Driver: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Simulated Microcontroller Sensor Driver."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-embedded-02",
+    "title": "RTOS Multi-Task Telemetry Firmware Design",
+    "role_ids": [
+      "role-embedded"
+    ],
+    "role_title": "Embedded Software Engineer",
+    "skills": [
+      "RTOS",
+      "C",
+      "ARM Architecture",
+      "Firmware Development"
+    ],
+    "difficulty": "advanced",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for Embedded Software Engineer applying RTOS, C, ARM Architecture.",
+    "stages": [
+      {
+        "stage_id": "proj-role-embedded-02-s1",
+        "title": "RTOS Multi-Task Telemetry Firmware Design: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for RTOS Multi-Task Telemetry Firmware Design."
+      },
+      {
+        "stage_id": "proj-role-embedded-02-s2",
+        "title": "RTOS Multi-Task Telemetry Firmware Design: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for RTOS Multi-Task Telemetry Firmware Design."
+      },
+      {
+        "stage_id": "proj-role-embedded-02-s3",
+        "title": "RTOS Multi-Task Telemetry Firmware Design: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for RTOS Multi-Task Telemetry Firmware Design."
+      },
+      {
+        "stage_id": "proj-role-embedded-02-s4",
+        "title": "RTOS Multi-Task Telemetry Firmware Design: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for RTOS Multi-Task Telemetry Firmware Design."
+      },
+      {
+        "stage_id": "proj-role-embedded-02-s5",
+        "title": "RTOS Multi-Task Telemetry Firmware Design: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for RTOS Multi-Task Telemetry Firmware Design."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-iot-01",
+    "title": "Simulated MQTT Environmental Telemetry Hub",
+    "role_ids": [
+      "role-iot"
+    ],
+    "role_title": "IoT Developer",
+    "skills": [
+      "MQTT",
+      "Python",
+      "Sensor Interfacing",
+      "REST APIs"
+    ],
+    "difficulty": "intermediate",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for IoT Developer applying MQTT, Python, Sensor Interfacing.",
+    "stages": [
+      {
+        "stage_id": "proj-role-iot-01-s1",
+        "title": "Simulated MQTT Environmental Telemetry Hub: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for Simulated MQTT Environmental Telemetry Hub."
+      },
+      {
+        "stage_id": "proj-role-iot-01-s2",
+        "title": "Simulated MQTT Environmental Telemetry Hub: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for Simulated MQTT Environmental Telemetry Hub."
+      },
+      {
+        "stage_id": "proj-role-iot-01-s3",
+        "title": "Simulated MQTT Environmental Telemetry Hub: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for Simulated MQTT Environmental Telemetry Hub."
+      },
+      {
+        "stage_id": "proj-role-iot-01-s4",
+        "title": "Simulated MQTT Environmental Telemetry Hub: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for Simulated MQTT Environmental Telemetry Hub."
+      },
+      {
+        "stage_id": "proj-role-iot-01-s5",
+        "title": "Simulated MQTT Environmental Telemetry Hub: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for Simulated MQTT Environmental Telemetry Hub."
+      }
+    ],
+    "dataset_version": "1.0"
+  },
+  {
+    "project_id": "proj-role-iot-02",
+    "title": "ESP32 Low-Power Smart Energy Monitor",
+    "role_ids": [
+      "role-iot"
+    ],
+    "role_title": "IoT Developer",
+    "skills": [
+      "ESP32",
+      "Embedded C",
+      "I2C",
+      "Computer Networks"
+    ],
+    "difficulty": "advanced",
+    "estimated_minutes": 390,
+    "description": "Hands-on portfolio project tailored for IoT Developer applying ESP32, Embedded C, I2C.",
+    "stages": [
+      {
+        "stage_id": "proj-role-iot-02-s1",
+        "title": "ESP32 Low-Power Smart Energy Monitor: Requirements & Architecture",
+        "description": "Define functional scope, inputs/outputs, and module layout.",
+        "estimated_minutes": 60,
+        "activity_type": "learn",
+        "deliverable": "Completed requirements & architecture for ESP32 Low-Power Smart Energy Monitor."
+      },
+      {
+        "stage_id": "proj-role-iot-02-s2",
+        "title": "ESP32 Low-Power Smart Energy Monitor: Core Implementation",
+        "description": "Build the primary feature slice cleanly following best practices.",
+        "estimated_minutes": 120,
+        "activity_type": "implement",
+        "deliverable": "Completed core implementation for ESP32 Low-Power Smart Energy Monitor."
+      },
+      {
+        "stage_id": "proj-role-iot-02-s3",
+        "title": "ESP32 Low-Power Smart Energy Monitor: Integration & Edge Cases",
+        "description": "Connect components, handle invalid inputs, and resolve edge cases.",
+        "estimated_minutes": 90,
+        "activity_type": "implement",
+        "deliverable": "Completed integration & edge cases for ESP32 Low-Power Smart Energy Monitor."
+      },
+      {
+        "stage_id": "proj-role-iot-02-s4",
+        "title": "ESP32 Low-Power Smart Energy Monitor: Testing & Verification",
+        "description": "Add automated or reproducible checks verifying key requirements.",
+        "estimated_minutes": 75,
+        "activity_type": "practice",
+        "deliverable": "Completed testing & verification for ESP32 Low-Power Smart Energy Monitor."
+      },
+      {
+        "stage_id": "proj-role-iot-02-s5",
+        "title": "ESP32 Low-Power Smart Energy Monitor: Documentation & Portfolio Review",
+        "description": "Write a clear README explaining architecture, trade-offs, and usage.",
+        "estimated_minutes": 45,
+        "activity_type": "revise",
+        "deliverable": "Completed documentation & portfolio review for ESP32 Low-Power Smart Energy Monitor."
+      }
+    ],
+    "dataset_version": "1.0"
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "express-js-middleware-easy-001",
+    "version": 1,
+    "skill": "Express.js",
+    "skill_normalized": "express.js",
+    "secondary_skills": [],
+    "topic": "Middleware",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What function must Express middleware call to pass control to the next handler?",
+    "options": [
+      {
+        "id": "a",
+        "text": "next()"
+      },
+      {
+        "id": "b",
+        "text": "forward()"
+      },
+      {
+        "id": "c",
+        "text": "proceed()"
+      },
+      {
+        "id": "d",
+        "text": "continue()"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Calling next() invokes the next matching middleware or route handler in the stack.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "b46a1914e4bc7ca3f758b7c785b38d1f2835b3760390f433a0aceb637ed799ae",
+    "is_active": true
+  },
+  {
+    "id": "express-js-parsing-easy-001",
+    "version": 1,
+    "skill": "Express.js",
+    "skill_normalized": "express.js",
+    "secondary_skills": [],
+    "topic": "Parsing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which built-in Express middleware parses incoming JSON request bodies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "express.static()"
+      },
+      {
+        "id": "b",
+        "text": "express.rawJson()"
+      },
+      {
+        "id": "c",
+        "text": "express.text()"
+      },
+      {
+        "id": "d",
+        "text": "express.json()"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "express.json() parses JSON payloads and populates req.body.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "92e7b685c67775ffcc34d1c7d3f33fb9d8132dceb7553191f95acb22d113ba78",
+    "is_active": true
+  },
+  {
+    "id": "express-js-errors-medium-001",
+    "version": 1,
+    "skill": "Express.js",
+    "skill_normalized": "express.js",
+    "secondary_skills": [],
+    "topic": "Errors",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How does Express recognize an error-handling middleware function?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By returning a Promise"
+      },
+      {
+        "id": "b",
+        "text": "By its name starting with handleError"
+      },
+      {
+        "id": "c",
+        "text": "By its four-parameter signature `(err, req, res, next)`"
+      },
+      {
+        "id": "d",
+        "text": "By placing it before all routes"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Express inspects function arity (4 parameters) to route errors passed to next(err).",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "cffeadc24abd9164a7b99eebf684c4ea69bce5527988d089b2556a059217f139",
+    "is_active": true
+  },
+  {
+    "id": "express-js-routing-medium-001",
+    "version": 1,
+    "skill": "Express.js",
+    "skill_normalized": "express.js",
+    "secondary_skills": [],
+    "topic": "Routing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Express, if `/users/:id` is registered before `/users/me`, what happens on `GET /users/me`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Express automatically picks /users/me"
+      },
+      {
+        "id": "b",
+        "text": "Express matches /users/:id with req.params.id === 'me'"
+      },
+      {
+        "id": "c",
+        "text": "Express returns 404"
+      },
+      {
+        "id": "d",
+        "text": "Express calls both handlers automatically"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Express matches routes in registration order, so static paths must precede parameterized catch-alls.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "92236373bc9a0a5d7fb7ce83adf08a88f9b7df0b3b6d9a0c14451f30019aa346",
+    "is_active": true
+  },
+  {
+    "id": "express-js-security-hard-001",
+    "version": 1,
+    "skill": "Express.js",
+    "skill_normalized": "express.js",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why is mounting `helmet()` middleware recommended in production Express APIs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It sets security-related HTTP response headers (e.g., X-Content-Type-Options, CSP) to harden defaults"
+      },
+      {
+        "id": "b",
+        "text": "It optimizes MongoDB indexes"
+      },
+      {
+        "id": "c",
+        "text": "It handles file uploads"
+      },
+      {
+        "id": "d",
+        "text": "It replaces JWT authentication"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Helmet configures protective HTTP headers to mitigate common web vulnerabilities.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "00a1aa1ae6c07e7c79a4a66a09d7c0bb271993942933b632b6233782bdcdb2ff",
+    "is_active": true
+  },
+  {
+    "id": "express.js-routing-easy-001",
+    "version": 1,
+    "skill": "Express.js",
+    "skill_normalized": "express.js",
+    "secondary_skills": [],
+    "topic": "Routing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "In Express route handlers `(req, res)`, which property holds dynamic URL path parameters such as `:id` in `/users/:id`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`req.query`"
+      },
+      {
+        "id": "b",
+        "text": "`req.params`"
+      },
+      {
+        "id": "c",
+        "text": "`req.headers`"
+      },
+      {
+        "id": "d",
+        "text": "`req.body`"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "`req.params` stores route parameters, while `req.query` holds URL query string values (`?page=2`).",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "6861d95bd3cee708289440c152c6efa7c2f7f4f1990cee5c3bd6917709553e05",
+    "is_active": true
+  },
+  {
+    "id": "express.js-responses-easy-001",
+    "version": 1,
+    "skill": "Express.js",
+    "skill_normalized": "express.js",
+    "secondary_skills": [],
+    "topic": "Responses",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which Express response method sends a JSON payload with an appropriate `Content-Type: application/json` header?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`res.render(data)`"
+      },
+      {
+        "id": "b",
+        "text": "`res.append(data)`"
+      },
+      {
+        "id": "c",
+        "text": "`res.json(data)`"
+      },
+      {
+        "id": "d",
+        "text": "`res.redirect(data)`"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "`res.json()` serializes objects/arrays via `JSON.stringify` and sets `Content-Type: application/json`.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "506373bbb952cb0483e5e0c8f515c131736a3300ae71aee459c0e84fad0eac2a",
+    "is_active": true
+  },
+  {
+    "id": "express.js-static-files-easy-001",
+    "version": 1,
+    "skill": "Express.js",
+    "skill_normalized": "express.js",
+    "secondary_skills": [],
+    "topic": "Static Files",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Which built-in Express middleware serves static assets like images, CSS, and client-side JavaScript from a directory?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`express.assets('public')`"
+      },
+      {
+        "id": "b",
+        "text": "`express.urlencoded()`"
+      },
+      {
+        "id": "c",
+        "text": "`express.serve('public')`"
+      },
+      {
+        "id": "d",
+        "text": "`express.static('public')`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "`express.static()` maps URL paths to files inside the configured directory.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "acd30f00fb70db4c625fabe932431caa18dd289b638bc5ae3124e68c745f4144",
+    "is_active": true
+  },
+  {
+    "id": "express.js-async-errors-medium-001",
+    "version": 1,
+    "skill": "Express.js",
+    "skill_normalized": "express.js",
+    "secondary_skills": [],
+    "topic": "Async Errors",
+    "difficulty": "medium",
+    "category": "debugging",
+    "question_type": "single_choice",
+    "question": "In Express 4 (unlike Express 5), what happens if an `async` route handler rejects a promise without a `try/catch` calling `next(err)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Express 4 does not catch rejected promises automatically, so the request can hang or trigger an `unhandledRejection` crash"
+      },
+      {
+        "id": "b",
+        "text": "Express 4 automatically returns HTTP 500 JSON"
+      },
+      {
+        "id": "c",
+        "text": "Express 4 converts the rejection into HTTP 204"
+      },
+      {
+        "id": "d",
+        "text": "Express 4 retries the route handler three times"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Express 4 requires explicit `try/catch` + `next(err)` (or an async wrapper); Express 5 forwards rejected promises automatically.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f468de7faadac2f1e11e073424f1c2cfc37e23dac88645ee28868668486bc9fc",
+    "is_active": true
+  },
+  {
+    "id": "express.js-middleware-medium-001",
+    "version": 1,
+    "skill": "Express.js",
+    "skill_normalized": "express.js",
+    "secondary_skills": [],
+    "topic": "Middleware",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What happens in Express if a middleware sends a response (`res.send(...)`) and then calls `next()` and a subsequent middleware also attempts to send a response?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Express merges both responses into a JSON array"
+      },
+      {
+        "id": "b",
+        "text": "Node/Express throws `ERR_HTTP_HEADERS_SENT: Cannot set headers after they are sent to the client`"
+      },
+      {
+        "id": "c",
+        "text": "Nothing—Express ignores the first `res.send()`"
+      },
+      {
+        "id": "d",
+        "text": "The second response silently overwrites the first on the client browser"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Always `return res.status(...).json(...)` when short-circuiting so execution does not fall through to `next()`.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "39cbf7e8d5833e2efbbd1480f712106df91f140cd1f021236e44b30d33cbc86e",
+    "is_active": true
+  },
+  {
+    "id": "express.js-cors-medium-001",
+    "version": 1,
+    "skill": "Express.js",
+    "skill_normalized": "express.js",
+    "secondary_skills": [],
+    "topic": "CORS",
+    "difficulty": "medium",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "What is the primary purpose of registering the `cors()` middleware in an Express API?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To prevent SQL injection inside Mongoose queries"
+      },
+      {
+        "id": "b",
+        "text": "To encrypt database passwords with bcrypt"
+      },
+      {
+        "id": "c",
+        "text": "To emit appropriate Cross-Origin Resource Sharing response headers (like `Access-Control-Allow-Origin`) and handle preflight `OPTIONS` requests for browser clients"
+      },
+      {
+        "id": "d",
+        "text": "To compress HTML responses with gzip"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "CORS headers tell browsers which external origins, methods, and headers are permitted to read API responses.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "3e3af1be53d40c1b89470fa48b3db6af7cb1eed6186f75a1d39991af6f5e4d44",
+    "is_active": true
+  },
+  {
+    "id": "express.js-proxies-hard-001",
+    "version": 1,
+    "skill": "Express.js",
+    "skill_normalized": "express.js",
+    "secondary_skills": [],
+    "topic": "Proxies",
+    "difficulty": "hard",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "When an Express app runs behind a reverse proxy (like Nginx or an ALB), why is configuring `app.set('trust proxy', ...)` correctly important for rate limiting and secure cookies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables TCP keep-alive connections"
+      },
+      {
+        "id": "b",
+        "text": "It bypasses all Express middleware"
+      },
+      {
+        "id": "c",
+        "text": "It automatically renews TLS certificates"
+      },
+      {
+        "id": "d",
+        "text": "Without trusting the proxy hops properly, `req.ip` reflects the proxy's IP instead of the client's, and `req.secure` may appear `false`—while over-trusting lets clients spoof `X-Forwarded-For`"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Set `trust proxy` to the exact hop count or trusted subnet rather than blindly trusting arbitrary forwarded headers.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "7760ffba64206c3f56587eb3b67079c7a8cb6d0c4583f7b69b79734c7471eb93",
+    "is_active": true
+  },
+  {
+    "id": "express.js-performance-hard-001",
+    "version": 1,
+    "skill": "Express.js",
+    "skill_normalized": "express.js",
+    "secondary_skills": [],
+    "topic": "Performance",
+    "difficulty": "hard",
+    "category": "performance",
+    "question_type": "single_choice",
+    "question": "Why does calling `fs.readFileSync()` or doing heavy CPU parsing inside an Express request handler severely hurt concurrency?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Node.js terminates any route exceeding 1 ms"
+      },
+      {
+        "id": "b",
+        "text": "Express disables HTTP responses during sync file reads"
+      },
+      {
+        "id": "c",
+        "text": "Sync calls leak TLS session keys"
+      },
+      {
+        "id": "d",
+        "text": "Node.js runs JavaScript on a single event-loop thread, so blocking synchronous work stalls every other concurrent request until it finishes"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Use asynchronous I/O (`fs.promises`) and offload heavy CPU tasks to worker threads or background job queues.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b3192d9fba6b64ff6066cf200b874247446ecfb847b0629469f136cb27e922f0",
+    "is_active": true
+  },
+  {
+    "id": "express.js-architecture-hard-001",
+    "version": 1,
+    "skill": "Express.js",
+    "skill_normalized": "express.js",
+    "secondary_skills": [],
+    "topic": "Architecture",
+    "difficulty": "hard",
+    "category": "architecture",
+    "question_type": "single_choice",
+    "question": "When gracefully shutting down an Express server on `SIGTERM`, what sequence prevents dropping in-flight HTTP requests?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Delete `node_modules` and restart"
+      },
+      {
+        "id": "b",
+        "text": "Call `process.exit(0)` immediately inside the `SIGTERM` handler"
+      },
+      {
+        "id": "c",
+        "text": "Stop accepting new connections with `server.close()`, wait for active requests to finish, close DB/Redis pools, then exit (with a forced timeout fallback)"
+      },
+      {
+        "id": "d",
+        "text": "Ignore `SIGTERM` completely"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Graceful shutdown lets load balancers drain traffic cleanly during rolling deploys without returning 502 errors.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "053022f3b87fe876a8baa79e2073c7b3c74b31f3def401733dc8e67dc2f0d0a5",
+    "is_active": true
+  },
+  {
+    "id": "express.js-security-hard-001",
+    "version": 1,
+    "skill": "Express.js",
+    "skill_normalized": "express.js",
+    "secondary_skills": [],
+    "topic": "Security",
+    "difficulty": "hard",
+    "category": "security",
+    "question_type": "single_choice",
+    "question": "Why should you set an explicit body size limit (e.g., `express.json({ limit: '100kb' })`) on public Express APIs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To force clients to send XML instead"
+      },
+      {
+        "id": "b",
+        "text": "To prevent attackers from sending huge JSON payloads that exhaust memory and block the event loop during `JSON.parse` (DoS)"
+      },
+      {
+        "id": "c",
+        "text": "To disable gzip compression"
+      },
+      {
+        "id": "d",
+        "text": "Because JSON payloads larger than 100 KB are invalid RFC 8259"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Bounding payload size limits memory spikes and CPU time spent parsing untrusted requests.",
+    "career_roles": [
+      "Full Stack Developer"
+    ],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "dd339b2bf1bff5652124b9d98abfed693ba15fb1ea2ab1fc9ac5ecf220515799",
+    "is_active": true
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "id": "teamwork-collaboration-easy-001",
+    "version": 1,
+    "skill": "Teamwork",
+    "skill_normalized": "teamwork",
+    "secondary_skills": [],
+    "topic": "Collaboration",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What keeps shared team tasks running smoothly during sprint execution?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hiding incomplete code"
+      },
+      {
+        "id": "b",
+        "text": "Skipping handoffs"
+      },
+      {
+        "id": "c",
+        "text": "Clear ownership, transparent progress updates, and proactive communication when blocked"
+      },
+      {
+        "id": "d",
+        "text": "Working in total silence"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Visibility enables early help and smooth integration.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "4e52f924d5e59ee29cf4347a1022591bb9a9b7fccecefd6a2bae95167aeefb45",
+    "is_active": true
+  },
+  {
+    "id": "teamwork-ownership-medium-001",
+    "version": 1,
+    "skill": "Teamwork",
+    "skill_normalized": "teamwork",
+    "secondary_skills": [],
+    "topic": "Ownership",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What does shared code ownership encourage on an engineering team?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Never documenting"
+      },
+      {
+        "id": "b",
+        "text": "Anyone can safely improve, review, and maintain code guided by shared tests and standards"
+      },
+      {
+        "id": "c",
+        "text": "Only one person may read a file"
+      },
+      {
+        "id": "d",
+        "text": "Avoiding code reviews"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Shared ownership reduces bus-factor risk.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "53693ea081b5cb2258f5d78e17fafaf74e3408519d9d49b9e52a1ca5ec2eee78",
+    "is_active": true
+  },
+  {
+    "id": "teamwork-conflict-hard-001",
+    "version": 1,
+    "skill": "Teamwork",
+    "skill_normalized": "teamwork",
+    "secondary_skills": [],
+    "topic": "Conflict",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How should teams resolve persistent technical disagreements?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Timebox discussion, document pros/cons objectively, and run a small prototype/benchmark or escalate cleanly to a decision owner"
+      },
+      {
+        "id": "b",
+        "text": "Debate endlessly"
+      },
+      {
+        "id": "c",
+        "text": "Ignore concerns"
+      },
+      {
+        "id": "d",
+        "text": "Sabotage merges"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Evidence-based decisions keep teams aligned and moving.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "curated_original_unreviewed",
+    "content_hash": "fc9c648ef2c94e949e48651a15a0997c1cc7bf415a5784059627c079feecb521",
+    "is_active": true
+  },
+  {
+    "id": "teamwork-asking-for-help-easy-002",
+    "version": 1,
+    "skill": "Teamwork",
+    "skill_normalized": "teamwork",
+    "secondary_skills": [],
+    "topic": "Asking for Help",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "You have been stuck on the same obscure bug for 2 hours with no forward progress. What is the strongest team habit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Share a concise summary of what you tried, the error observed, and ask a teammate for a quick pair/second pair of eyes"
+      },
+      {
+        "id": "b",
+        "text": "Stay silent for three days trying not to bother anyone"
+      },
+      {
+        "id": "c",
+        "text": "Commit broken code to main"
+      },
+      {
+        "id": "d",
+        "text": "Rewrite the feature in a new language"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Timeboxing solo struggle balances self-reliance with team velocity.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "41ed4e9b33d74f56fc2e00f8ca272b62bbc85119d1c7739f034177a2dbf280f2",
+    "is_active": true
+  },
+  {
+    "id": "teamwork-pr-hygiene-easy-002",
+    "version": 1,
+    "skill": "Teamwork",
+    "skill_normalized": "teamwork",
+    "secondary_skills": [],
+    "topic": "PR Hygiene",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do teammates strongly prefer small, focused pull requests over one 2,000-line PR?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Git limits commits to 10 lines"
+      },
+      {
+        "id": "b",
+        "text": "Small PRs are faster to review thoroughly, easier to revert safely, and produce far fewer merge conflicts"
+      },
+      {
+        "id": "c",
+        "text": "Small PRs bypass CI checks"
+      },
+      {
+        "id": "d",
+        "text": "Large PRs run slower in production"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Focused changes keep review turnaround fast and catch subtle bugs more reliably.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "f2c6afe4917c4812355ffa3032546536fadd61a1bee9e14e052bb8d4a43e9fa6",
+    "is_active": true
+  },
+  {
+    "id": "teamwork-credit-sharing-easy-002",
+    "version": 1,
+    "skill": "Teamwork",
+    "skill_normalized": "teamwork",
+    "secondary_skills": [],
+    "topic": "Credit Sharing",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When a team launch succeeds, what builds long-term psychological safety and collaboration?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Taking sole credit during the demo"
+      },
+      {
+        "id": "b",
+        "text": "Hiding who wrote each component"
+      },
+      {
+        "id": "c",
+        "text": "Recognizing teammates' specific contributions openly alongside shared goals"
+      },
+      {
+        "id": "d",
+        "text": "Skipping retrospectives"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Generous attribution reinforces trust and cross-functional cooperation.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b29301ef3628666f9227b5761f1f84a4a0c61071de76e2fe73620ccc3def47cd",
+    "is_active": true
+  },
+  {
+    "id": "teamwork-blocker-visibility-easy-002",
+    "version": 1,
+    "skill": "Teamwork",
+    "skill_normalized": "teamwork",
+    "secondary_skills": [],
+    "topic": "Blocker Visibility",
+    "difficulty": "easy",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why are daily standups or async check-ins meant to highlight blockers rather than recite line-by-line task logs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Managers dislike hearing progress"
+      },
+      {
+        "id": "b",
+        "text": "Logs are encrypted"
+      },
+      {
+        "id": "c",
+        "text": "Standups forbid mentioning completed work"
+      },
+      {
+        "id": "d",
+        "text": "Surfacing dependencies and blockers early lets teammates unblock each other immediately instead of discovering slips on Friday"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Coordinating handoffs and dependencies is the core value of team syncs.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 45,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b652528097c5e50e30d1d138fb2f41933cb6877209365173820fbe909b13442a",
+    "is_active": true
+  },
+  {
+    "id": "teamwork-knowledge-sharing-medium-002",
+    "version": 1,
+    "skill": "Teamwork",
+    "skill_normalized": "teamwork",
+    "secondary_skills": [],
+    "topic": "Knowledge Sharing",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What risk does a 'bus factor of 1' create on a software team?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Critical system knowledge lives inside one person's head, creating severe delivery and outage risk when they are out or leave"
+      },
+      {
+        "id": "b",
+        "text": "Too many people review pull requests"
+      },
+      {
+        "id": "c",
+        "text": "CI builds run too slowly"
+      },
+      {
+        "id": "d",
+        "text": "Documentation grows too detailed"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Pairing, rotating on-call, code reviews, and concise runbooks raise the bus factor safely.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "77eb0f1d768fdd2a862b651fed50a3fe0f7d281b4ead48b0ce72c1bce9e1704b",
+    "is_active": true
+  },
+  {
+    "id": "teamwork-onboarding-medium-002",
+    "version": 1,
+    "skill": "Teamwork",
+    "skill_normalized": "teamwork",
+    "secondary_skills": [],
+    "topic": "Onboarding",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "How can an experienced engineer best help a newly joined teammate become productive quickly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assign them a critical production outage solo on day 1"
+      },
+      {
+        "id": "b",
+        "text": "Pair on an early starter PR, explain *why* architectural conventions exist, and point them to up-to-date setup docs"
+      },
+      {
+        "id": "c",
+        "text": "Tell them to read every commit from the last 5 years"
+      },
+      {
+        "id": "d",
+        "text": "Avoid reviewing their PRs"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Supportive early wins accelerate autonomy and improve team docs wherever newcomers hit friction.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "77d714e1177466f883c6214361819becf74552121708b38649e5bc35def9525a",
+    "is_active": true
+  },
+  {
+    "id": "teamwork-retrospectives-medium-002",
+    "version": 1,
+    "skill": "Teamwork",
+    "skill_normalized": "teamwork",
+    "secondary_skills": [],
+    "topic": "Retrospectives",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "What distinguishes an effective sprint retrospective from a complaining session?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assigning blame to specific people"
+      },
+      {
+        "id": "b",
+        "text": "Skipping action items entirely"
+      },
+      {
+        "id": "c",
+        "text": "Focusing on systemic process improvements and committing to 1–2 concrete, owned experiments for the next sprint"
+      },
+      {
+        "id": "d",
+        "text": "Canceling retros when a sprint misses goals"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Small owned follow-through items turn reflection into real continuous improvement.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "b92794aad8e544a7a2ba1869393c4405fe18fc092c3d8787db74b54e99edc08f",
+    "is_active": true
+  },
+  {
+    "id": "teamwork-hand-offs-medium-002",
+    "version": 1,
+    "skill": "Teamwork",
+    "skill_normalized": "teamwork",
+    "secondary_skills": [],
+    "topic": "Hand-offs",
+    "difficulty": "medium",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "When handing an in-progress investigation to another timezone or on-call shift, what should your handoff note contain?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Just 'still broken, good luck'"
+      },
+      {
+        "id": "b",
+        "text": "Only the raw terminal screenshot"
+      },
+      {
+        "id": "c",
+        "text": "A request to rewrite the service"
+      },
+      {
+        "id": "d",
+        "text": "Current status, confirmed facts vs hypotheses, links to dashboards/PRs, and the next concrete action to try"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "High-signal handoffs save the next shift hours of redundant discovery.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 60,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ed6633cca06a4e8d4a1a2ef6e718477183b2af3c40f4c26fd108d921bbe1d1b2",
+    "is_active": true
+  },
+  {
+    "id": "teamwork-blameless-culture-hard-002",
+    "version": 1,
+    "skill": "Teamwork",
+    "skill_normalized": "teamwork",
+    "secondary_skills": [],
+    "topic": "Blameless Culture",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Why do high-performing engineering organizations practice *blameless postmortems* after production incidents?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When people feel safe reporting mistakes honestly, teams surface true systemic gaps (missing tests, unclear runbooks, dangerous defaults) instead of hiding errors"
+      },
+      {
+        "id": "b",
+        "text": "It removes all accountability for quality"
+      },
+      {
+        "id": "c",
+        "text": "It prevents ever rolling back code"
+      },
+      {
+        "id": "d",
+        "text": "It eliminates the need for monitoring"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "Fix systems and guardrails rather than blaming human fallibility.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "ffb333ca7444d9b727481ca78fba8d2ce1a963b5a15d7d0c437d4a2cff7fbe5d",
+    "is_active": true
+  },
+  {
+    "id": "teamwork-scope-negotiation-hard-002",
+    "version": 1,
+    "skill": "Teamwork",
+    "skill_normalized": "teamwork",
+    "secondary_skills": [],
+    "topic": "Scope Negotiation",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Mid-sprint, an urgent customer escalation requires two engineers' attention. What is the healthiest team adjustment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quietly keep all original sprint commitments unchanged and work weekends"
+      },
+      {
+        "id": "b",
+        "text": "Collaborate with the PM/lead to explicitly reprioritize, pause, or drop lower-value sprint work to make room sustainably"
+      },
+      {
+        "id": "c",
+        "text": "Ignore the escalation until next sprint"
+      },
+      {
+        "id": "d",
+        "text": "Push untested code to catch up"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "Explicit trade-offs prevent silent burnout and missed expectations.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "bb6f03989a1963c2aecb487c3da7610509d3810dd7b2be6689e360b2bf1d2099",
+    "is_active": true
+  },
+  {
+    "id": "teamwork-cross-team-alignment-hard-002",
+    "version": 1,
+    "skill": "Teamwork",
+    "skill_normalized": "teamwork",
+    "secondary_skills": [],
+    "topic": "Cross-Team Alignment",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "Two teams depend on a shared API change and keep misunderstanding each other's timeline. What resolves this cleanly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep working separately until integration week"
+      },
+      {
+        "id": "b",
+        "text": "Send passive-aggressive Slack threads"
+      },
+      {
+        "id": "c",
+        "text": "Agree early on a written interface contract, mockable stub, milestone dates, and single point of contact on each side"
+      },
+      {
+        "id": "d",
+        "text": "Duplicate the entire service in both repos"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Clear contracts decouple parallel progress and prevent painful last-minute surprises.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "98895d07e610c9ef7c279547a06471a85f3219d6ddb9ca4bc26f82d06c9e35e9",
+    "is_active": true
+  },
+  {
+    "id": "teamwork-mentoring-hard-002",
+    "version": 1,
+    "skill": "Teamwork",
+    "skill_normalized": "teamwork",
+    "secondary_skills": [],
+    "topic": "Mentoring",
+    "difficulty": "hard",
+    "category": "conceptual",
+    "question_type": "single_choice",
+    "question": "During code review with a junior developer, what mentoring approach builds long-term engineering judgment fastest?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quietly rewrite their PR yourself with no explanation"
+      },
+      {
+        "id": "b",
+        "text": "Approve buggy code to be polite"
+      },
+      {
+        "id": "c",
+        "text": "Leave only one-word comments like 'fix'"
+      },
+      {
+        "id": "d",
+        "text": "Explain the underlying *why* and trade-offs, suggest guiding questions or references, and let the author drive the revision"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "Teaching principles scales the whole team's capability beyond a single PR.",
+    "career_roles": [],
+    "company_tags": [],
+    "estimated_seconds": 90,
+    "source_type": "talentorbit_curated",
+    "source_references": [],
+    "verification_status": "original_unreviewed",
+    "content_hash": "5c7e30e7bce7883862a344e2ab26eb3dfb4faab95e71827135a5958034305d78",
+    "is_active": true
+  }
+]
