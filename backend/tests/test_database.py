@@ -113,6 +113,11 @@ EXPECTED_ORM_TABLES: frozenset[str] = frozenset(
         "skill_evidence",
         "readiness_history",
         "career_scenarios",
+        # Phase 13 analytics, goals & action center
+        "user_goals",
+        "user_goal_progress",
+        "recommendation_actions",
+        "analytics_insights",
     }
 )
 
@@ -125,7 +130,7 @@ def test_all_tables_compile_for_postgresql_dialect():
     assert not missing and not unexpected, (
         f"ORM schema contract mismatch — missing={missing}, unexpected={unexpected}"
     )
-    assert len(actual_tables) == len(EXPECTED_ORM_TABLES) == 45
+    assert len(actual_tables) == len(EXPECTED_ORM_TABLES) == 49
 
     for table in Base.metadata.sorted_tables:
         ddl = str(CreateTable(table).compile(dialect=pg_dialect))

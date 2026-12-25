@@ -111,9 +111,9 @@ export const SIDEBAR_SECTIONS = [
       {
         id: 'analytics',
         label: 'Analytics',
+        to: ROUTES.ANALYTICS,
         icon: BarChart3,
-        available: false,
-        comingSoonLabel: 'Coming soon',
+        available: true,
       },
     ],
   },

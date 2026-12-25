@@ -1,5 +1,11 @@
 """Central export of all TalentOrbit ORM models for Alembic metadata discovery."""
 
+from models.analytics import (
+    AnalyticsInsight,
+    RecommendationActionState,
+    UserGoal,
+    UserGoalProgress,
+)
 from models.assessment_extensions import (
     AssessmentBankQuestion,
     AssessmentQuestionReport,
@@ -96,4 +102,8 @@ __all__ = [
     "SkillEvidence",
     "ReadinessHistory",
     "CareerScenario",
+    "UserGoal",
+    "UserGoalProgress",
+    "RecommendationActionState",
+    "AnalyticsInsight",
 ]

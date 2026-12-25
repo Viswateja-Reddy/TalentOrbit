@@ -1,38 +1,51 @@
+import { lazy, Suspense } from 'react'
 import { Route, Routes } from 'react-router-dom'
 import { ROUTES } from '../constants/routes.js'
 import Dashboard from '../pages/Dashboard.jsx'
-import KnowledgeAssistant from '../pages/KnowledgeAssistant.jsx'
 import Landing from '../pages/Landing.jsx'
-import LearningRoadmap from '../pages/LearningRoadmap.jsx'
-import PracticeTests from '../pages/PracticeTests.jsx'
-import CreateAssessment from '../pages/CreateAssessment.jsx'
-import AssessmentSession from '../pages/AssessmentSession.jsx'
-import AssessmentResults from '../pages/AssessmentResults.jsx'
-import AssessmentHistory from '../pages/AssessmentHistory.jsx'
-import AssessmentAnalytics from '../pages/AssessmentAnalytics.jsx'
-import MockInterviews from '../pages/MockInterviews.jsx'
-import CreateInterview from '../pages/CreateInterview.jsx'
-import InterviewSession from '../pages/InterviewSession.jsx'
-import InterviewReport from '../pages/InterviewReport.jsx'
-import InterviewHistory from '../pages/InterviewHistory.jsx'
-import InterviewAnalytics from '../pages/InterviewAnalytics.jsx'
-import SavedQuestions from '../pages/SavedQuestions.jsx'
-import RecruitmentSimulations from '../pages/RecruitmentSimulations.jsx'
-import CareerTwin from '../pages/CareerTwin.jsx'
-import CareerReadiness from '../pages/CareerReadiness.jsx'
 import Login from '../pages/Login.jsx'
 import NotFound from '../pages/NotFound.jsx'
 import Profile from '../pages/Profile.jsx'
 import Register from '../pages/Register.jsx'
-import ResumeAnalyzer from '../pages/ResumeAnalyzer.jsx'
 import Settings from '../pages/Settings.jsx'
-import SkillGapAnalysis from '../pages/SkillGapAnalysis.jsx'
 import SystemStatus from '../pages/SystemStatus.jsx'
 import ProtectedRoute from './ProtectedRoute.jsx'
 import PublicRoute from './PublicRoute.jsx'
 
+// Route-level code splitting to significantly reduce initial main bundle size
+const KnowledgeAssistant = lazy(() => import('../pages/KnowledgeAssistant.jsx'))
+const LearningRoadmap = lazy(() => import('../pages/LearningRoadmap.jsx'))
+const PracticeTests = lazy(() => import('../pages/PracticeTests.jsx'))
+const CreateAssessment = lazy(() => import('../pages/CreateAssessment.jsx'))
+const AssessmentSession = lazy(() => import('../pages/AssessmentSession.jsx'))
+const AssessmentResults = lazy(() => import('../pages/AssessmentResults.jsx'))
+const AssessmentHistory = lazy(() => import('../pages/AssessmentHistory.jsx'))
+const AssessmentAnalytics = lazy(() => import('../pages/AssessmentAnalytics.jsx'))
+const MockInterviews = lazy(() => import('../pages/MockInterviews.jsx'))
+const CreateInterview = lazy(() => import('../pages/CreateInterview.jsx'))
+const InterviewSession = lazy(() => import('../pages/InterviewSession.jsx'))
+const InterviewReport = lazy(() => import('../pages/InterviewReport.jsx'))
+const InterviewHistory = lazy(() => import('../pages/InterviewHistory.jsx'))
+const InterviewAnalytics = lazy(() => import('../pages/InterviewAnalytics.jsx'))
+const SavedQuestions = lazy(() => import('../pages/SavedQuestions.jsx'))
+const RecruitmentSimulations = lazy(() => import('../pages/RecruitmentSimulations.jsx'))
+const CareerTwin = lazy(() => import('../pages/CareerTwin.jsx'))
+const CareerReadiness = lazy(() => import('../pages/CareerReadiness.jsx'))
+const ResumeAnalyzer = lazy(() => import('../pages/ResumeAnalyzer.jsx'))
+const SkillGapAnalysis = lazy(() => import('../pages/SkillGapAnalysis.jsx'))
+const Analytics = lazy(() => import('../pages/Analytics.jsx'))
+
+function RouteLoader() {
+  return (
+    <div className="flex min-h-[40vh] items-center justify-center p-8 text-sm text-[var(--to-text-muted)]">
+      Loading workspace…
+    </div>
+  )
+}
+
 export default function AppRoutes() {
   return (
+    <Suspense fallback={<RouteLoader />}>
     <Routes>
       <Route path={ROUTES.LANDING} element={<Landing />} />
       <Route path={ROUTES.STATUS} element={<SystemStatus />} />
@@ -215,6 +228,16 @@ export default function AppRoutes() {
         }
       />
       <Route
+        path={ROUTES.ANALYTICS}
+        element={
+          <ProtectedRoute>
+            <Suspense fallback={<div className="p-8 text-center text-sm text-[var(--to-text-muted)]">Loading Analytics…</div>}>
+              <Analytics />
+            </Suspense>
+          </ProtectedRoute>
+        }
+      />
+      <Route
         path={ROUTES.MOCK_INTERVIEWS_SESSION}
         element={
           <ProtectedRoute>
@@ -241,5 +264,6 @@ export default function AppRoutes() {
 
       <Route path="*" element={<NotFound />} />
     </Routes>
+    </Suspense>
   )
 }

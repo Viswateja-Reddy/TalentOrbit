@@ -14,10 +14,13 @@ from ai.llm_engine import llm_engine
 from ai.rag.vector_store import vector_store
 from core.config import settings
 from core.database import dispose_engine
+from routers.analytics import router as analytics_router
 from routers.assessments import router as assessments_router
 from routers.auth import router as auth_router
 from routers.career_twin import router as career_twin_router
+from routers.dashboard import router as dashboard_router
 from routers.database import router as database_router
+from routers.goals import router as goals_router
 from routers.health import router as health_router
 from routers.interview_phase10_3 import router as interview_phase10_3_router
 from routers.interviews import router as interviews_router
@@ -132,6 +135,9 @@ def create_app() -> FastAPI:
     application.include_router(career_twin_router)
     application.include_router(readiness_router)
     application.include_router(scenarios_router)
+    application.include_router(dashboard_router)
+    application.include_router(analytics_router)
+    application.include_router(goals_router)
     application.include_router(interviews_router)
 
     @application.get("/", tags=["Root"], summary="API Welcome")
